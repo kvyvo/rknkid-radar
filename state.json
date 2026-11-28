@@ -330,7 +330,7 @@
 "ec5e18f75a17f0bc",
 "5b768f89f8ac81a4"
 ],
-"fails": 1
+"fails": 2
 },
 "ya_music_transparency": {
 "seen": [],
@@ -338,6 +338,47 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145056",
+"https://www.kommersant.ru/doc/9145057",
+"https://www.kommersant.ru/doc/9145054",
+"https://www.kommersant.ru/doc/9144997",
+"https://www.kommersant.ru/doc/9144993",
+"https://www.kommersant.ru/doc/9144991",
+"https://www.kommersant.ru/doc/9144985",
+"https://www.kommersant.ru/doc/9144983",
+"https://www.kommersant.ru/doc/9144979",
+"https://www.kommersant.ru/doc/9144977",
+"https://www.kommersant.ru/doc/9144973",
+"https://www.kommersant.ru/doc/9144974",
+"https://www.kommersant.ru/doc/9144967",
+"https://www.kommersant.ru/doc/9144970",
+"https://www.kommersant.ru/doc/9144963",
+"https://www.kommersant.ru/doc/9130954",
+"https://www.kommersant.ru/doc/9130941",
+"https://www.kommersant.ru/doc/9130944",
+"https://www.kommersant.ru/doc/9130922",
+"https://www.kommersant.ru/doc/9130936",
+"https://www.kommersant.ru/doc/9130924",
+"https://www.kommersant.ru/doc/9130926",
+"https://www.kommersant.ru/doc/9130898",
+"https://www.kommersant.ru/doc/9130894",
+"https://www.kommersant.ru/doc/9130907",
+"https://www.kommersant.ru/doc/9130897",
+"https://www.kommersant.ru/doc/9130886",
+"https://www.kommersant.ru/doc/9130888",
+"https://www.kommersant.ru/doc/9130885",
+"https://www.kommersant.ru/doc/9130874",
+"https://www.kommersant.ru/doc/9130876",
+"https://www.kommersant.ru/doc/9130875",
+"https://www.kommersant.ru/doc/9130872",
+"https://www.kommersant.ru/doc/9130868",
+"https://www.kommersant.ru/doc/9130800",
+"https://www.kommersant.ru/doc/9130867",
+"https://www.kommersant.ru/doc/9130692",
+"https://www.kommersant.ru/doc/9130844",
+"https://www.kommersant.ru/doc/9130843",
+"https://www.kommersant.ru/doc/9130723",
+"https://www.kommersant.ru/doc/9130751",
 "https://www.kommersant.ru/doc/9145052",
 "https://www.kommersant.ru/doc/9144962",
 "https://www.kommersant.ru/doc/9144956",
@@ -796,48 +837,7 @@
 "https://www.kommersant.ru/doc/9131810",
 "https://www.kommersant.ru/doc/9131792",
 "https://www.kommersant.ru/doc/9131572",
-"https://www.kommersant.ru/doc/9131579",
-"https://www.kommersant.ru/doc/9131587",
-"https://www.kommersant.ru/doc/9131564",
-"https://www.kommersant.ru/doc/9131545",
-"https://www.kommersant.ru/doc/9131573",
-"https://www.kommersant.ru/doc/9131575",
-"https://www.kommersant.ru/doc/9131570",
-"https://www.kommersant.ru/doc/9145087",
-"https://www.kommersant.ru/doc/9145004",
-"https://www.kommersant.ru/doc/9145003",
-"https://www.kommersant.ru/doc/9144999",
-"https://www.kommersant.ru/doc/9131560",
-"https://www.kommersant.ru/doc/9131535",
-"https://www.kommersant.ru/doc/9131551",
-"https://www.kommersant.ru/doc/9131547",
-"https://www.kommersant.ru/doc/9131544",
-"https://www.kommersant.ru/doc/9131546",
-"https://www.kommersant.ru/doc/9131482",
-"https://www.kommersant.ru/doc/9131524",
-"https://www.kommersant.ru/doc/9131527",
-"https://www.kommersant.ru/doc/9131520",
-"https://www.kommersant.ru/doc/9131468",
-"https://www.kommersant.ru/doc/9131474",
-"https://www.kommersant.ru/doc/9131471",
-"https://www.kommersant.ru/doc/9131464",
-"https://www.kommersant.ru/doc/9131433",
-"https://www.kommersant.ru/doc/9131457",
-"https://www.kommersant.ru/doc/9131450",
-"https://www.kommersant.ru/doc/9131436",
-"https://www.kommersant.ru/doc/9131424",
-"https://www.kommersant.ru/doc/9131416",
-"https://www.kommersant.ru/doc/9131411",
-"https://www.kommersant.ru/doc/9131410",
-"https://www.kommersant.ru/doc/9131370",
-"https://www.kommersant.ru/doc/9131401",
-"https://www.kommersant.ru/doc/9131393",
-"https://www.kommersant.ru/doc/9130985",
-"https://www.kommersant.ru/doc/9130984",
-"https://www.kommersant.ru/doc/9130974",
-"https://www.kommersant.ru/doc/9130960",
-"https://www.kommersant.ru/doc/9130963",
-"https://www.kommersant.ru/doc/9130947"
+"https://www.kommersant.ru/doc/9131579"
 ],
 "fails": 0
 },
@@ -2819,7 +2819,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 530
+"fails": 531
 },
 "netblocks": {
 "seen": [],
@@ -2929,6 +2929,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21264",
 "ekaterina_mizulina/21263",
 "ekaterina_mizulina/21262",
 "ekaterina_mizulina/21261",
@@ -4231,6 +4232,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102569",
 "shot_shot/102566",
 "shot_shot/102565",
 "shot_shot/102562",
@@ -4729,8 +4731,7 @@
 "shot_shot/101763",
 "shot_shot/101762",
 "shot_shot/101754",
-"shot_shot/101755",
-"shot_shot/101756"
+"shot_shot/101755"
 ],
 "fails": 0
 }
