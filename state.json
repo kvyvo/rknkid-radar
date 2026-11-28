@@ -839,7 +839,7 @@
 "https://www.kommersant.ru/doc/9144220",
 "https://www.kommersant.ru/doc/9144144"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
@@ -2819,7 +2819,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 535
+"fails": 536
 },
 "netblocks": {
 "seen": [],
