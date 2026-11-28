@@ -1352,6 +1352,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1112862/",
 "https://habr.com/ru/articles/1113636/",
 "https://habr.com/ru/articles/1113634/",
 "https://habr.com/ru/articles/1113624/",
@@ -1850,8 +1851,7 @@
 "https://habr.com/ru/companies/spring_aio/articles/1112322/",
 "https://habr.com/ru/companies/naumen/articles/1112318/",
 "https://habr.com/ru/articles/1112314/",
-"https://habr.com/ru/companies/selectel/articles/1112284/",
-"https://habr.com/ru/articles/1112254/"
+"https://habr.com/ru/companies/selectel/articles/1112284/"
 ],
 "fails": 0
 },
@@ -2821,7 +2821,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 592
+"fails": 593
 },
 "netblocks": {
 "seen": [],
