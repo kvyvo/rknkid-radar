@@ -339,6 +339,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145021",
+"https://www.kommersant.ru/doc/9145019",
+"https://www.kommersant.ru/doc/9144622",
+"https://www.kommersant.ru/doc/9144617",
+"https://www.kommersant.ru/doc/9144541",
+"https://www.kommersant.ru/doc/9144482",
 "https://www.kommersant.ru/doc/9145369",
 "https://www.kommersant.ru/doc/9144465",
 "https://www.kommersant.ru/doc/9144480",
@@ -832,18 +838,13 @@
 "https://www.kommersant.ru/doc/9130804",
 "https://www.kommersant.ru/doc/9130755",
 "https://www.kommersant.ru/doc/9130754",
-"https://www.kommersant.ru/doc/9130734",
-"https://www.kommersant.ru/doc/9130719",
-"https://www.kommersant.ru/doc/9145137",
-"https://www.kommersant.ru/doc/9145133",
-"https://www.kommersant.ru/doc/9145124",
-"https://www.kommersant.ru/doc/9145064",
-"https://www.kommersant.ru/doc/9145061"
+"https://www.kommersant.ru/doc/9130734"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0c3612f3203656bac28f5d",
 "rssexport.rbc.ru:politics:6b0c1a3df3203656bac28f45",
 "rssexport.rbc.ru:society:6b0c328e74a1e03013be6f7b",
 "rssexport.rbc.ru:sport:6b0c30f13b744503e60cbe49",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:politics:6b0910f2014b07ff52d3e3ab",
 "rssexport.rbc.ru:society:6b07871f6800d2327f50d7fc",
 "rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
-"rssexport.rbc.ru:society:6b09176e5eaa5b886e1a43fa",
-"rssexport.rbc.ru:finances:6b085501cabec9ea8a489492"
+"rssexport.rbc.ru:society:6b09176e5eaa5b886e1a43fa"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113756/",
+"https://habr.com/ru/articles/1113752/",
 "https://habr.com/ru/articles/1113754/",
 "https://habr.com/ru/articles/1113684/",
 "https://habr.com/ru/articles/1113708/",
@@ -1850,9 +1852,7 @@
 "https://habr.com/ru/articles/1112504/",
 "https://habr.com/ru/companies/ddosguard/articles/1112316/",
 "https://habr.com/ru/companies/otus/articles/1111806/",
-"https://habr.com/ru/companies/onlinepatent/articles/1112496/",
-"https://habr.com/ru/articles/1112408/",
-"https://habr.com/ru/articles/1112494/"
+"https://habr.com/ru/companies/onlinepatent/articles/1112496/"
 ],
 "fails": 0
 },
@@ -2828,7 +2828,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 781
+"fails": 782
 },
 "netblocks": {
 "seen": [],
