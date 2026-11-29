@@ -339,6 +339,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145325",
 "https://www.kommersant.ru/doc/9145319",
 "https://www.kommersant.ru/doc/9145318",
 "https://www.kommersant.ru/doc/9145129",
@@ -837,8 +838,7 @@
 "https://www.kommersant.ru/doc/9131305",
 "https://www.kommersant.ru/doc/9131226",
 "https://www.kommersant.ru/doc/9131174",
-"https://www.kommersant.ru/doc/9131232",
-"https://www.kommersant.ru/doc/9131224"
+"https://www.kommersant.ru/doc/9131232"
 ],
 "fails": 0
 },
@@ -2827,7 +2827,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 764
+"fails": 765
 },
 "netblocks": {
 "seen": [],
@@ -3737,6 +3737,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51213",
 "bazabazon/51212",
 "bazabazon/51211",
 "bazabazon/51210",
@@ -4235,13 +4236,13 @@
 "bazabazon/50482",
 "bazabazon/50481",
 "bazabazon/50480",
-"bazabazon/50479",
-"bazabazon/50478"
+"bazabazon/50479"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102589",
 "shot_shot/102586",
 "shot_shot/102585",
 "shot_shot/102582",
@@ -4740,8 +4741,7 @@
 "shot_shot/101798",
 "shot_shot/101791",
 "shot_shot/101786",
-"shot_shot/101785",
-"shot_shot/101775"
+"shot_shot/101785"
 ],
 "fails": 0
 }
