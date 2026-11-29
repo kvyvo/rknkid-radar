@@ -844,6 +844,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b0c04e7d31da4b02bb5ff0e",
 "rssexport.rbc.ru:sport:6b0c0677f3203656bac28f32",
 "rssexport.rbc.ru:politics:6b0be7fe6dec7e10aee15110",
 "rssexport.rbc.ru:sport:6b0bf86f3eca57a55b6d9f2a",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:politics:6b08b05ca96e79184186b5b0",
 "rssexport.rbc.ru:society:6b08ad41caec2fc9b7eabd6e",
 "rssexport.rbc.ru:society:6b08ac5cf99dc6939a45d269",
-"rssexport.rbc.ru:politics:6b08a22fcacc272b11dd9cc9",
-"rssexport.rbc.ru:sport:6b0897632596658e83010daf"
+"rssexport.rbc.ru:politics:6b08a22fcacc272b11dd9cc9"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113664/",
 "https://habr.com/ru/articles/1113714/",
 "https://habr.com/ru/articles/1113710/",
 "https://habr.com/ru/articles/1106544/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112458/",
 "https://habr.com/ru/articles/1112456/",
 "https://habr.com/ru/articles/1112454/",
-"https://habr.com/ru/articles/1112452/",
-"https://habr.com/ru/articles/1112450/"
+"https://habr.com/ru/articles/1112452/"
 ],
 "fails": 0
 },
@@ -2825,7 +2825,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 745
+"fails": 746
 },
 "netblocks": {
 "seen": [],
