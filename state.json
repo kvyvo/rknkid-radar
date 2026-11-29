@@ -339,6 +339,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145456",
+"https://www.kommersant.ru/doc/9132049",
+"https://www.kommersant.ru/doc/9132025",
 "https://www.kommersant.ru/doc/9145449",
 "https://www.kommersant.ru/doc/9132039",
 "https://www.kommersant.ru/doc/9131950",
@@ -835,10 +838,7 @@
 "https://www.kommersant.ru/doc/9132103",
 "https://www.kommersant.ru/doc/9132105",
 "https://www.kommersant.ru/doc/9132114",
-"https://www.kommersant.ru/doc/9132084",
-"https://www.kommersant.ru/doc/9132053",
-"https://www.kommersant.ru/doc/9132055",
-"https://www.kommersant.ru/doc/9132048"
+"https://www.kommersant.ru/doc/9132084"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113792/",
 "https://habr.com/ru/articles/1113808/",
 "https://habr.com/ru/articles/1113806/",
 "https://habr.com/ru/articles/1113804/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/companies/F6/articles/1110466/",
 "https://habr.com/ru/articles/1112528/",
 "https://habr.com/ru/companies/ru_mts/articles/1112274/",
-"https://habr.com/ru/companies/speshu_ai/articles/1112524/",
-"https://habr.com/ru/companies/yandex/articles/1110476/"
+"https://habr.com/ru/companies/speshu_ai/articles/1112524/"
 ],
 "fails": 0
 },
@@ -2831,7 +2831,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 832
+"fails": 833
 },
 "netblocks": {
 "seen": [],
