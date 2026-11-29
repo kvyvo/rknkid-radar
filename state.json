@@ -339,6 +339,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145434",
+"https://www.kommersant.ru/doc/9145428",
+"https://www.kommersant.ru/doc/9145443",
 "https://www.kommersant.ru/doc/9145440",
 "https://www.kommersant.ru/doc/9145436",
 "https://www.kommersant.ru/doc/9145432",
@@ -835,12 +838,9 @@
 "https://www.kommersant.ru/doc/9131213",
 "https://www.kommersant.ru/doc/9131245",
 "https://www.kommersant.ru/doc/9131235",
-"https://www.kommersant.ru/doc/9130695",
-"https://www.kommersant.ru/doc/9130686",
-"https://www.kommersant.ru/doc/9130766",
-"https://www.kommersant.ru/doc/9130835"
+"https://www.kommersant.ru/doc/9130695"
 ],
-"fails": 1
+"fails": 0
 },
 "rbc": {
 "seen": [
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113802/",
 "https://habr.com/ru/articles/1112324/",
 "https://habr.com/ru/articles/1113794/",
 "https://habr.com/ru/articles/1105594/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/companies/lansoft_career/articles/1112508/",
 "https://habr.com/ru/companies/ggsel/articles/1112478/",
 "https://habr.com/ru/companies/nanosoft/articles/1112098/",
-"https://habr.com/ru/companies/wirenboard/articles/1112330/",
-"https://habr.com/ru/companies/greenatom/articles/1112092/"
+"https://habr.com/ru/companies/wirenboard/articles/1112330/"
 ],
 "fails": 0
 },
@@ -2830,7 +2830,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 818
+"fails": 819
 },
 "netblocks": {
 "seen": [],
