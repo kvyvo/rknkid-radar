@@ -339,6 +339,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145261",
 "https://www.kommersant.ru/doc/9145259",
 "https://www.kommersant.ru/doc/9145255",
 "https://www.kommersant.ru/doc/9145252",
@@ -837,13 +838,16 @@
 "https://www.kommersant.ru/doc/9131750",
 "https://www.kommersant.ru/doc/9131746",
 "https://www.kommersant.ru/doc/9131721",
-"https://www.kommersant.ru/doc/9131724",
-"https://www.kommersant.ru/doc/9131719"
+"https://www.kommersant.ru/doc/9131724"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0bf8a2e6dcc29ec9bbb7a2",
+"rssexport.rbc.ru:politics:6b0bf8ed3eca57a55b6d9f2c",
+"rssexport.rbc.ru:sport:6b0bf04df25b137d6dbe8671",
+"rssexport.rbc.ru:society:6b0bf40d70cd4dfafd39d8e3",
 "rssexport.rbc.ru:economics:6b0bf7d470cd4dfafd39d8e6",
 "rssexport.rbc.ru:society:6b0bf58a905c0e2f16dbefa1",
 "rssexport.rbc.ru:politics:6b0becd7881866e00e1c209d",
@@ -1339,11 +1343,7 @@
 "rssexport.rbc.ru:society:6b087c68f99dc6939a45d259",
 "rssexport.rbc.ru:society:6b08884d3d7da285b8c89458",
 "rssexport.rbc.ru:sport:6b087f491012411d6fd55eb6",
-"rssexport.rbc.ru:sport:6b0873a9bb643fb59219c8f4",
-"rssexport.rbc.ru:politics:6b0883e4fd1dd45f88898d10",
-"rssexport.rbc.ru:politics:6b08771f5385ebe393b7085d",
-"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
-"rssexport.rbc.ru:sport:6b087913a96e79184186b583"
+"rssexport.rbc.ru:sport:6b0873a9bb643fb59219c8f4"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113704/",
 "https://habr.com/ru/companies/timeweb/articles/1113418/",
 "https://habr.com/ru/articles/1112260/",
 "https://habr.com/ru/articles/1112766/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112378/",
 "https://habr.com/ru/articles/1112440/",
 "https://habr.com/ru/articles/1112436/",
-"https://habr.com/ru/articles/1112434/",
-"https://habr.com/ru/articles/1112432/"
+"https://habr.com/ru/articles/1112434/"
 ],
 "fails": 0
 },
@@ -2825,7 +2825,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 733
+"fails": 734
 },
 "netblocks": {
 "seen": [],
