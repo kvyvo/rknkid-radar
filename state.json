@@ -844,6 +844,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0bc6289cc234c71f8a320f",
+"rssexport.rbc.ru:politics:6b0bc275881866e00e1c206d",
 "rssexport.rbc.ru:politics:6b0bb8ca2f87db4659843f21",
 "rssexport.rbc.ru:society:6b0bc0abce36ca4badca3089",
 "rssexport.rbc.ru:society:6b0bbab8881866e00e1c2065",
@@ -1341,9 +1343,7 @@
 "rssexport.rbc.ru::6b085616ec77465cc399926c",
 "rssexport.rbc.ru:society:6b0843f12b65e2b507c9d97e",
 "rssexport.rbc.ru:finances:6b084f5dcabec9ea8a489475",
-"rssexport.rbc.ru:politics:6b08500ca96e79184186b54d",
-"rssexport.rbc.ru:technology_and_media:6b0851d7850ab58d839d4d24",
-"rssexport.rbc.ru:technology_and_media:6b08510ecacc272b11dd9c6e"
+"rssexport.rbc.ru:politics:6b08500ca96e79184186b54d"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113650/",
 "https://habr.com/ru/articles/1113670/",
 "https://habr.com/ru/articles/1113632/",
 "https://habr.com/ru/articles/1112636/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/companies/infotecs_tech/articles/1112282/",
 "https://habr.com/ru/articles/1112348/",
 "https://habr.com/ru/articles/1112346/",
-"https://habr.com/ru/articles/1112344/",
-"https://habr.com/ru/articles/1112338/"
+"https://habr.com/ru/articles/1112344/"
 ],
 "fails": 0
 },
@@ -2822,7 +2822,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 691
+"fails": 692
 },
 "netblocks": {
 "seen": [],
