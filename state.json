@@ -339,6 +339,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145417",
+"https://www.kommersant.ru/doc/9144458",
+"https://www.kommersant.ru/doc/9144467",
+"https://www.kommersant.ru/doc/9144461",
+"https://www.kommersant.ru/doc/9144412",
+"https://www.kommersant.ru/doc/9144397",
 "https://www.kommersant.ru/doc/9144404",
 "https://www.kommersant.ru/doc/9144364",
 "https://www.kommersant.ru/doc/9144330",
@@ -832,13 +838,7 @@
 "https://www.kommersant.ru/doc/9145026",
 "https://www.kommersant.ru/doc/9144629",
 "https://www.kommersant.ru/doc/9144626",
-"https://www.kommersant.ru/doc/9144625",
-"https://www.kommersant.ru/doc/9144562",
-"https://www.kommersant.ru/doc/9144553",
-"https://www.kommersant.ru/doc/9144437",
-"https://www.kommersant.ru/doc/9144533",
-"https://www.kommersant.ru/doc/9144503",
-"https://www.kommersant.ru/doc/9144506"
+"https://www.kommersant.ru/doc/9144625"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113782/",
 "https://habr.com/ru/articles/1113776/",
 "https://habr.com/ru/articles/1113364/",
 "https://habr.com/ru/articles/1113780/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/companies/flant/articles/1112510/",
 "https://habr.com/ru/articles/1112400/",
 "https://habr.com/ru/articles/1112520/",
-"https://habr.com/ru/articles/1112518/",
-"https://habr.com/ru/articles/1112516/"
+"https://habr.com/ru/articles/1112518/"
 ],
 "fails": 0
 },
@@ -2829,7 +2829,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 804
+"fails": 805
 },
 "netblocks": {
 "seen": [],
@@ -3739,6 +3739,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51221",
 "bazabazon/51219",
 "bazabazon/51218",
 "bazabazon/51215",
@@ -4237,8 +4238,7 @@
 "bazabazon/50488",
 "bazabazon/50487",
 "bazabazon/50485",
-"bazabazon/50484",
-"bazabazon/50483"
+"bazabazon/50484"
 ],
 "fails": 0
 },
