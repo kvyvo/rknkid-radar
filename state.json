@@ -339,6 +339,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145432",
+"https://www.kommersant.ru/doc/9145430",
 "https://www.kommersant.ru/doc/9145425",
 "https://www.kommersant.ru/doc/9145424",
 "https://www.kommersant.ru/doc/9145138",
@@ -836,9 +838,7 @@
 "https://www.kommersant.ru/doc/9130766",
 "https://www.kommersant.ru/doc/9130835",
 "https://www.kommersant.ru/doc/9130834",
-"https://www.kommersant.ru/doc/9130714",
-"https://www.kommersant.ru/doc/9130799",
-"https://www.kommersant.ru/doc/9130660"
+"https://www.kommersant.ru/doc/9130714"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1105594/",
+"https://habr.com/ru/articles/1113790/",
+"https://habr.com/ru/articles/1113788/",
 "https://habr.com/ru/articles/1113786/",
 "https://habr.com/ru/articles/1113782/",
 "https://habr.com/ru/articles/1113776/",
@@ -1849,10 +1852,7 @@
 "https://habr.com/ru/companies/wirenboard/articles/1112330/",
 "https://habr.com/ru/companies/greenatom/articles/1112092/",
 "https://habr.com/ru/companies/alp_itsm/articles/1112070/",
-"https://habr.com/ru/companies/ozontech/articles/1111868/",
-"https://habr.com/ru/companies/flant/articles/1112510/",
-"https://habr.com/ru/articles/1112400/",
-"https://habr.com/ru/articles/1112520/"
+"https://habr.com/ru/companies/ozontech/articles/1111868/"
 ],
 "fails": 0
 },
@@ -2829,7 +2829,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 810
+"fails": 811
 },
 "netblocks": {
 "seen": [],
@@ -3739,6 +3739,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51222",
 "bazabazon/51221",
 "bazabazon/51219",
 "bazabazon/51218",
@@ -4237,8 +4238,7 @@
 "bazabazon/50490",
 "bazabazon/50488",
 "bazabazon/50487",
-"bazabazon/50485",
-"bazabazon/50484"
+"bazabazon/50485"
 ],
 "fails": 0
 },
