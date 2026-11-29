@@ -339,6 +339,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145239",
+"https://www.kommersant.ru/doc/9145087",
+"https://www.kommersant.ru/doc/9145056",
+"https://www.kommersant.ru/doc/9145057",
+"https://www.kommersant.ru/doc/9145054",
+"https://www.kommersant.ru/doc/9145004",
 "https://www.kommersant.ru/doc/9145238",
 "https://www.kommersant.ru/doc/9145003",
 "https://www.kommersant.ru/doc/9144999",
@@ -832,18 +838,13 @@
 "https://www.kommersant.ru/doc/9131589",
 "https://www.kommersant.ru/doc/9131670",
 "https://www.kommersant.ru/doc/9131691",
-"https://www.kommersant.ru/doc/9131184",
-"https://www.kommersant.ru/doc/9131178",
-"https://www.kommersant.ru/doc/9131175",
-"https://www.kommersant.ru/doc/9131153",
-"https://www.kommersant.ru/doc/9131130",
-"https://www.kommersant.ru/doc/9131151",
-"https://www.kommersant.ru/doc/9131124"
+"https://www.kommersant.ru/doc/9131184"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0be0ccc2deb79d4cb8f1a7",
 "rssexport.rbc.ru:politics:6b0be745ab2b24739c720849",
 "rssexport.rbc.ru:society:6b084b3aaa12b323db8f1f36",
 "rssexport.rbc.ru:politics:6b0be8da3b744503e60cbe2b",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:politics:6b0870e0fd1dd45f88898cdb",
 "rssexport.rbc.ru:politics:6b0863ba2596658e83010d96",
 "rssexport.rbc.ru:sport:6b085e785385ebe393b70857",
-"rssexport.rbc.ru:politics:6b086be0f0c406ce2a08390c",
-"rssexport.rbc.ru:society:6b08617b2596658e83010d88"
+"rssexport.rbc.ru:politics:6b086be0f0c406ce2a08390c"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ruvds/articles/1113044/",
 "https://habr.com/ru/articles/1113692/",
 "https://habr.com/ru/articles/1113648/",
 "https://habr.com/ru/articles/1113568/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112402/",
 "https://habr.com/ru/companies/otus/articles/1110872/",
 "https://habr.com/ru/articles/1112398/",
-"https://habr.com/ru/articles/1112394/",
-"https://habr.com/ru/articles/1112392/"
+"https://habr.com/ru/articles/1112394/"
 ],
 "fails": 0
 },
@@ -2824,7 +2824,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 720
+"fails": 721
 },
 "netblocks": {
 "seen": [],
