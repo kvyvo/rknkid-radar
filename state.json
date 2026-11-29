@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113740/",
 "https://habr.com/ru/articles/1113770/",
 "https://habr.com/ru/articles/1113768/",
 "https://habr.com/ru/articles/1113766/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112514/",
 "https://habr.com/ru/companies/sofros/articles/1110172/",
 "https://habr.com/ru/companies/ggsel/articles/1112474/",
-"https://habr.com/ru/articles/1112512/",
-"https://habr.com/ru/companies/ggsel/articles/1112472/"
+"https://habr.com/ru/articles/1112512/"
 ],
 "fails": 0
 },
@@ -2828,7 +2828,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 793
+"fails": 794
 },
 "netblocks": {
 "seen": [],
@@ -3738,6 +3738,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51218",
 "bazabazon/51215",
 "bazabazon/51214",
 "bazabazon/51213",
@@ -4236,8 +4237,7 @@
 "bazabazon/50485",
 "bazabazon/50484",
 "bazabazon/50483",
-"bazabazon/50482",
-"bazabazon/50481"
+"bazabazon/50482"
 ],
 "fails": 0
 },
