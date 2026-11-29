@@ -1353,6 +1353,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1112324/",
+"https://habr.com/ru/articles/1113794/",
 "https://habr.com/ru/articles/1105594/",
 "https://habr.com/ru/articles/1113790/",
 "https://habr.com/ru/articles/1113788/",
@@ -1850,9 +1852,7 @@
 "https://habr.com/ru/companies/ggsel/articles/1112478/",
 "https://habr.com/ru/companies/nanosoft/articles/1112098/",
 "https://habr.com/ru/companies/wirenboard/articles/1112330/",
-"https://habr.com/ru/companies/greenatom/articles/1112092/",
-"https://habr.com/ru/companies/alp_itsm/articles/1112070/",
-"https://habr.com/ru/companies/ozontech/articles/1111868/"
+"https://habr.com/ru/companies/greenatom/articles/1112092/"
 ],
 "fails": 0
 },
@@ -2830,7 +2830,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 816
+"fails": 817
 },
 "netblocks": {
 "seen": [],
