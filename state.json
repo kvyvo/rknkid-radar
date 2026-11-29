@@ -844,6 +844,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0bf86f3eca57a55b6d9f2a",
+"rssexport.rbc.ru:technology_and_media:6b0984f5d4aceef29ba46bad",
+"rssexport.rbc.ru::6b0c03bd4e514fd9d9a34e0a",
 "rssexport.rbc.ru:society:6b0bfd52f21da93c7d26c11f",
 "rssexport.rbc.ru:politics:6b0bfeb670cd4dfafd39d8f3",
 "rssexport.rbc.ru:politics:6b0beeaa4e514fd9d9a34df2",
@@ -1340,10 +1343,7 @@
 "rssexport.rbc.ru:politics:6b08a22fcacc272b11dd9cc9",
 "rssexport.rbc.ru:sport:6b0897632596658e83010daf",
 "rssexport.rbc.ru:politics:6b08021ef5a47c749ce724b1",
-"rssexport.rbc.ru:society:6b08917dcabec9ea8a48953c",
-"rssexport.rbc.ru:politics:6b0899131012411d6fd55ec2",
-"rssexport.rbc.ru:politics:6b0881ebd825205c50e94c8b",
-"rssexport.rbc.ru:politics:6b088d20288c4ab90b2f5a57"
+"rssexport.rbc.ru:society:6b08917dcabec9ea8a48953c"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/domate/articles/1113706/",
 "https://habr.com/ru/articles/1113600/",
 "https://habr.com/ru/articles/1113704/",
 "https://habr.com/ru/companies/timeweb/articles/1113418/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112450/",
 "https://habr.com/ru/articles/1112448/",
 "https://habr.com/ru/articles/1112378/",
-"https://habr.com/ru/articles/1112440/",
-"https://habr.com/ru/articles/1112436/"
+"https://habr.com/ru/articles/1112440/"
 ],
 "fails": 0
 },
@@ -2825,7 +2825,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 739
+"fails": 740
 },
 "netblocks": {
 "seen": [],
