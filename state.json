@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113654/",
 "https://habr.com/ru/articles/1113652/",
 "https://habr.com/ru/articles/1113672/",
 "https://habr.com/ru/articles/1113650/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1111906/",
 "https://habr.com/ru/articles/1112360/",
 "https://habr.com/ru/articles/1112354/",
-"https://habr.com/ru/companies/infotecs_tech/articles/1112282/",
-"https://habr.com/ru/articles/1112348/"
+"https://habr.com/ru/companies/infotecs_tech/articles/1112282/"
 ],
 "fails": 0
 },
@@ -2823,7 +2823,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 703
+"fails": 704
 },
 "netblocks": {
 "seen": [],
