@@ -1353,6 +1353,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113714/",
+"https://habr.com/ru/articles/1113710/",
 "https://habr.com/ru/articles/1106544/",
 "https://habr.com/ru/companies/domate/articles/1113706/",
 "https://habr.com/ru/articles/1113600/",
@@ -1850,9 +1852,7 @@
 "https://habr.com/ru/articles/1112456/",
 "https://habr.com/ru/articles/1112454/",
 "https://habr.com/ru/articles/1112452/",
-"https://habr.com/ru/articles/1112450/",
-"https://habr.com/ru/articles/1112448/",
-"https://habr.com/ru/articles/1112378/"
+"https://habr.com/ru/articles/1112450/"
 ],
 "fails": 0
 },
@@ -2825,7 +2825,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 742
+"fails": 743
 },
 "netblocks": {
 "seen": [],
