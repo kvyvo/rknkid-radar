@@ -339,6 +339,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9144404",
+"https://www.kommersant.ru/doc/9144364",
+"https://www.kommersant.ru/doc/9144330",
+"https://www.kommersant.ru/doc/9131947",
+"https://www.kommersant.ru/doc/9131375",
 "https://www.kommersant.ru/doc/9131927",
 "https://www.kommersant.ru/doc/9131924",
 "https://www.kommersant.ru/doc/9131935",
@@ -833,17 +838,13 @@
 "https://www.kommersant.ru/doc/9144437",
 "https://www.kommersant.ru/doc/9144533",
 "https://www.kommersant.ru/doc/9144503",
-"https://www.kommersant.ru/doc/9144506",
-"https://www.kommersant.ru/doc/9144458",
-"https://www.kommersant.ru/doc/9144467",
-"https://www.kommersant.ru/doc/9144461",
-"https://www.kommersant.ru/doc/9144412",
-"https://www.kommersant.ru/doc/9144397"
+"https://www.kommersant.ru/doc/9144506"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0c54a4f70604be13f31dcc",
 "rssexport.rbc.ru:society:6b0c4d2b82d90e71302914b7",
 "rssexport.rbc.ru:sport:6b0c4dce1d18f20f0d0d01e4",
 "rssexport.rbc.ru:business:6b0c423e9103e35e4b256faa",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:society:6b092ae0c559741977bff57c",
 "rssexport.rbc.ru:politics:6b091d22c559741977bff50f",
 "rssexport.rbc.ru:business:6b092553d825205c50e94c9a",
-"rssexport.rbc.ru:politics:6b092c872369b79e8b376b26",
-"rssexport.rbc.ru:politics:6b091f46f651c1cac73a7f8b"
+"rssexport.rbc.ru:politics:6b092c872369b79e8b376b26"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113776/",
 "https://habr.com/ru/articles/1113364/",
 "https://habr.com/ru/articles/1113780/",
 "https://habr.com/ru/articles/1113778/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112400/",
 "https://habr.com/ru/articles/1112520/",
 "https://habr.com/ru/articles/1112518/",
-"https://habr.com/ru/articles/1112516/",
-"https://habr.com/ru/articles/1112514/"
+"https://habr.com/ru/articles/1112516/"
 ],
 "fails": 0
 },
@@ -2829,7 +2829,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 803
+"fails": 804
 },
 "netblocks": {
 "seen": [],
