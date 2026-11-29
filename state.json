@@ -844,6 +844,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b05622fa98a53319a2c67a0",
+"rssexport.rbc.ru:sport:6b0bca174e514fd9d9a34dcd",
+"rssexport.rbc.ru:society:6b0bcb7a69d208dfe19fdbdd",
 "rssexport.rbc.ru:politics:6b0bc64ecd1aaca23eb91abb",
 "rssexport.rbc.ru:technology_and_media:6b0bc63c093db8abf366a5b1",
 "rssexport.rbc.ru:business:6b0bbbe50155b8c7f1472fa6",
@@ -1340,10 +1343,7 @@
 "rssexport.rbc.ru:politics:6b084742ea46f55c7c5c8a72",
 "rssexport.rbc.ru:base:6b084887aa12b323db8f1f2b",
 "rssexport.rbc.ru:sport:6b08524fbb643fb59219c8be",
-"rssexport.rbc.ru:politics:6b0857f54c62d0df59e7d89f",
-"rssexport.rbc.ru:politics:6b084a871badb1e2352935ca",
-"rssexport.rbc.ru:politics:6b0849d9f507cda14169063f",
-"rssexport.rbc.ru::6b085616ec77465cc399926c"
+"rssexport.rbc.ru:politics:6b0857f54c62d0df59e7d89f"
 ],
 "fails": 0
 },
@@ -2363,6 +2363,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28749",
 "kod_ru/28748",
 "kod_ru/28747",
 "kod_ru/28746",
@@ -2822,7 +2823,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 696
+"fails": 697
 },
 "netblocks": {
 "seen": [],
@@ -3226,6 +3227,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79723",
 "mash/79722",
 "mash/79720",
 "mash/79719",
@@ -3724,8 +3726,7 @@
 "mash/79035",
 "mash/79030",
 "mash/79029",
-"mash/79026",
-"mash/79021"
+"mash/79026"
 ],
 "fails": 0
 },
