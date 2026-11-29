@@ -1352,6 +1352,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113592/",
 "https://habr.com/ru/articles/1113514/",
 "https://habr.com/ru/companies/gptunnel/articles/1113662/",
 "https://habr.com/ru/articles/1113660/",
@@ -1850,8 +1851,7 @@
 "https://habr.com/ru/articles/1112338/",
 "https://habr.com/ru/companies/infowatch/articles/1112336/",
 "https://habr.com/ru/companies/rtlabs/articles/1111816/",
-"https://habr.com/ru/articles/1112332/",
-"https://habr.com/ru/articles/1112328/"
+"https://habr.com/ru/articles/1112332/"
 ],
 "fails": 0
 },
@@ -2821,7 +2821,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 670
+"fails": 671
 },
 "netblocks": {
 "seen": [],
