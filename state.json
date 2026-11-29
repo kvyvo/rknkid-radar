@@ -339,6 +339,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145295",
+"https://www.kommersant.ru/doc/9145304",
+"https://www.kommersant.ru/doc/9131923",
+"https://www.kommersant.ru/doc/9131909",
 "https://www.kommersant.ru/doc/9145303",
 "https://www.kommersant.ru/doc/9131914",
 "https://www.kommersant.ru/doc/9131907",
@@ -834,11 +838,7 @@
 "https://www.kommersant.ru/doc/9144239",
 "https://www.kommersant.ru/doc/9144204",
 "https://www.kommersant.ru/doc/9144174",
-"https://www.kommersant.ru/doc/9142714",
-"https://www.kommersant.ru/doc/9132028",
-"https://www.kommersant.ru/doc/9132008",
-"https://www.kommersant.ru/doc/9132026",
-"https://www.kommersant.ru/doc/9131925"
+"https://www.kommersant.ru/doc/9142714"
 ],
 "fails": 0
 },
@@ -2826,7 +2826,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 756
+"fails": 757
 },
 "netblocks": {
 "seen": [],
