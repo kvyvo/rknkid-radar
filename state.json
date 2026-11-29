@@ -339,6 +339,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145302",
+"https://www.kommersant.ru/doc/9144239",
+"https://www.kommersant.ru/doc/9144204",
+"https://www.kommersant.ru/doc/9144174",
+"https://www.kommersant.ru/doc/9142714",
 "https://www.kommersant.ru/doc/9132028",
 "https://www.kommersant.ru/doc/9132008",
 "https://www.kommersant.ru/doc/9132026",
@@ -833,17 +838,13 @@
 "https://www.kommersant.ru/doc/9144430",
 "https://www.kommersant.ru/doc/9144429",
 "https://www.kommersant.ru/doc/9144414",
-"https://www.kommersant.ru/doc/9144418",
-"https://www.kommersant.ru/doc/9144401",
-"https://www.kommersant.ru/doc/9144398",
-"https://www.kommersant.ru/doc/9144363",
-"https://www.kommersant.ru/doc/9144314",
-"https://www.kommersant.ru/doc/9144274"
+"https://www.kommersant.ru/doc/9144418"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0c18264e514fd9d9a34e3e",
 "rssexport.rbc.ru:sport:6b0c0e12f3203656bac28f36",
 "rssexport.rbc.ru:politics:6b0c12e13eca57a55b6d9f3a",
 "rssexport.rbc.ru:society:6b0bdcd4905c0e2f16dbef88",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:politics:6b08d82b4c62d0df59e7d8bd",
 "rssexport.rbc.ru:politics:6b08d598564cdd8d098fedf4",
 "rssexport.rbc.ru:politics:6b08d256a20d8baa4cb7937d",
-"rssexport.rbc.ru:politics:6b08ce3508921b8b778029ac",
-"rssexport.rbc.ru:politics:6b08c8523d7da285b8c89474"
+"rssexport.rbc.ru:politics:6b08ce3508921b8b778029ac"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113576/",
 "https://habr.com/ru/articles/1113730/",
 "https://habr.com/ru/articles/1113726/",
 "https://habr.com/ru/articles/1113720/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112480/",
 "https://habr.com/ru/articles/1112470/",
 "https://habr.com/ru/articles/1112466/",
-"https://habr.com/ru/articles/1112464/",
-"https://habr.com/ru/articles/1112462/"
+"https://habr.com/ru/articles/1112464/"
 ],
 "fails": 0
 },
@@ -2826,7 +2826,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 758
+"fails": 759
 },
 "netblocks": {
 "seen": [],
