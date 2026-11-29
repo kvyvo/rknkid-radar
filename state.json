@@ -339,6 +339,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145369",
+"https://www.kommersant.ru/doc/9144465",
+"https://www.kommersant.ru/doc/9144480",
+"https://www.kommersant.ru/doc/9144479",
+"https://www.kommersant.ru/doc/9144280",
+"https://www.kommersant.ru/doc/9144288",
 "https://www.kommersant.ru/doc/9144271",
 "https://www.kommersant.ru/doc/9144279",
 "https://www.kommersant.ru/doc/9144246",
@@ -832,13 +838,7 @@
 "https://www.kommersant.ru/doc/9145133",
 "https://www.kommersant.ru/doc/9145124",
 "https://www.kommersant.ru/doc/9145064",
-"https://www.kommersant.ru/doc/9145061",
-"https://www.kommersant.ru/doc/9145021",
-"https://www.kommersant.ru/doc/9145019",
-"https://www.kommersant.ru/doc/9144622",
-"https://www.kommersant.ru/doc/9144617",
-"https://www.kommersant.ru/doc/9144541",
-"https://www.kommersant.ru/doc/9144482"
+"https://www.kommersant.ru/doc/9145061"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113754/",
+"https://habr.com/ru/articles/1113684/",
 "https://habr.com/ru/articles/1113708/",
 "https://habr.com/ru/companies/bothub/articles/1113750/",
 "https://habr.com/ru/articles/1104300/",
@@ -1850,9 +1852,7 @@
 "https://habr.com/ru/companies/otus/articles/1111806/",
 "https://habr.com/ru/companies/onlinepatent/articles/1112496/",
 "https://habr.com/ru/articles/1112408/",
-"https://habr.com/ru/articles/1112494/",
-"https://habr.com/ru/articles/1112356/",
-"https://habr.com/ru/articles/1112490/"
+"https://habr.com/ru/articles/1112494/"
 ],
 "fails": 0
 },
@@ -2828,7 +2828,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 780
+"fails": 781
 },
 "netblocks": {
 "seen": [],
