@@ -843,6 +843,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0b945a5a7947f1a6014924",
 "rssexport.rbc.ru:finances:6b07e88fbfe9a28b085106bf",
 "rssexport.rbc.ru:society:6b0b8d8a69d208dfe19fdba9",
 "rssexport.rbc.ru:politics:6b0b8a306a6f6f7c842a8818",
@@ -1341,8 +1342,7 @@
 "rssexport.rbc.ru:sport:6b08411c1335363210f4ff7d",
 "rssexport.rbc.ru:politics:6b06dea67c4b5cebe26d14e6",
 "rssexport.rbc.ru:politics:6b07f7dde6153abf0d61dad8",
-"rssexport.rbc.ru:society:6b07e8802a0d53b1566b374f",
-"rssexport.rbc.ru:radio:6b08219ed3e48eca19e2fb6a"
+"rssexport.rbc.ru:society:6b07e8802a0d53b1566b374f"
 ],
 "fails": 0
 },
@@ -2821,7 +2821,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 653
+"fails": 654
 },
 "netblocks": {
 "seen": [],
