@@ -844,6 +844,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0c75517a7636556c120d3f",
+"rssexport.rbc.ru:sport:6b0c6a2ed31da4b02bb5ff11",
 "rssexport.rbc.ru:politics:6b0c73ca7165232b249e5d54",
 "rssexport.rbc.ru:sport:6b0c70ddb0d2a06efc3f35be",
 "rssexport.rbc.ru:politics:6b0c71dd3eca57a55b6d9f62",
@@ -1341,9 +1343,7 @@
 "rssexport.rbc.ru:society:6b093a32c8f78776711f97fb",
 "rssexport.rbc.ru:business:6b0933c5ec77465cc3999293",
 "rssexport.rbc.ru:quote:6b080a9160615dd999c3a705",
-"rssexport.rbc.ru:politics:6b0921db6b4725d246fdc75c",
-"rssexport.rbc.ru::6b093a1bc73a0df694b4e3c6",
-"rssexport.rbc.ru::6b0938ff615077a3ae5c64cd"
+"rssexport.rbc.ru:politics:6b0921db6b4725d246fdc75c"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113806/",
 "https://habr.com/ru/articles/1113804/",
 "https://habr.com/ru/articles/1113470/",
 "https://habr.com/ru/articles/1113802/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/companies/ru_mts/articles/1112274/",
 "https://habr.com/ru/companies/speshu_ai/articles/1112524/",
 "https://habr.com/ru/companies/yandex/articles/1110476/",
-"https://habr.com/ru/companies/lansoft_career/articles/1112508/",
-"https://habr.com/ru/companies/ggsel/articles/1112478/"
+"https://habr.com/ru/companies/lansoft_career/articles/1112508/"
 ],
 "fails": 0
 },
@@ -2363,6 +2363,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28757",
 "kod_ru/28756",
 "kod_ru/28755",
 "kod_ru/28754",
@@ -2830,7 +2831,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 828
+"fails": 829
 },
 "netblocks": {
 "seen": [],
