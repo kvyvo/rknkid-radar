@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113786/",
 "https://habr.com/ru/articles/1113782/",
 "https://habr.com/ru/articles/1113776/",
 "https://habr.com/ru/articles/1113364/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/companies/ozontech/articles/1111868/",
 "https://habr.com/ru/companies/flant/articles/1112510/",
 "https://habr.com/ru/articles/1112400/",
-"https://habr.com/ru/articles/1112520/",
-"https://habr.com/ru/articles/1112518/"
+"https://habr.com/ru/articles/1112520/"
 ],
 "fails": 0
 },
@@ -2829,7 +2829,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 809
+"fails": 810
 },
 "netblocks": {
 "seen": [],
@@ -4244,6 +4244,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102592",
 "shot_shot/102591",
 "shot_shot/102590",
 "shot_shot/102589",
@@ -4742,8 +4743,7 @@
 "shot_shot/101801",
 "shot_shot/101800",
 "shot_shot/101799",
-"shot_shot/101798",
-"shot_shot/101791"
+"shot_shot/101798"
 ],
 "fails": 0
 }
