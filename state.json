@@ -339,6 +339,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145252",
 "https://www.kommersant.ru/doc/9145250",
 "https://www.kommersant.ru/doc/9145243",
 "https://www.kommersant.ru/doc/9145239",
@@ -837,13 +838,13 @@
 "https://www.kommersant.ru/doc/9131724",
 "https://www.kommersant.ru/doc/9131719",
 "https://www.kommersant.ru/doc/9131708",
-"https://www.kommersant.ru/doc/9131589",
-"https://www.kommersant.ru/doc/9131670"
+"https://www.kommersant.ru/doc/9131589"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0bf16d70cd4dfafd39d8dc",
 "rssexport.rbc.ru:sport:6b0beb49f21da93c7d26c113",
 "rssexport.rbc.ru:society:6b0bcae4905c0e2f16dbef74",
 "rssexport.rbc.ru:politics:6b0bea8169d208dfe19fdc0d",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:sport:6b08738b2596658e83010da3",
 "rssexport.rbc.ru:business:6b087a76ecbec4dcc690ef19",
 "rssexport.rbc.ru:politics:6b087b07327cbe910c17c157",
-"rssexport.rbc.ru:politics:6b086b32fd1dd45f88898cd3",
-"rssexport.rbc.ru:politics:6b086c3cfd1dd45f88898cd5"
+"rssexport.rbc.ru:politics:6b086b32fd1dd45f88898cd3"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113642/",
 "https://habr.com/ru/articles/1113622/",
 "https://habr.com/ru/companies/ru_mts/articles/1113146/",
 "https://habr.com/ru/articles/1113690/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112426/",
 "https://habr.com/ru/companies/gptunnel/articles/1112424/",
 "https://habr.com/ru/articles/1111970/",
-"https://habr.com/ru/articles/1112420/",
-"https://habr.com/ru/articles/1112404/"
+"https://habr.com/ru/articles/1112420/"
 ],
 "fails": 0
 },
@@ -2824,7 +2824,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 726
+"fails": 727
 },
 "netblocks": {
 "seen": [],
@@ -3228,6 +3228,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79726",
 "mash/79725",
 "mash/79724",
 "mash/79723",
@@ -3726,8 +3727,7 @@
 "mash/79040",
 "mash/79039",
 "mash/79036",
-"mash/79035",
-"mash/79030"
+"mash/79035"
 ],
 "fails": 0
 },
