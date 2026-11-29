@@ -339,6 +339,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145237",
+"https://www.kommersant.ru/doc/9136346",
+"https://www.kommersant.ru/doc/9134664",
+"https://www.kommersant.ru/doc/9131688",
+"https://www.kommersant.ru/doc/9132099",
+"https://www.kommersant.ru/doc/9132081",
 "https://www.kommersant.ru/doc/9145236",
 "https://www.kommersant.ru/doc/9132076",
 "https://www.kommersant.ru/doc/9132086",
@@ -832,18 +838,14 @@
 "https://www.kommersant.ru/doc/9145056",
 "https://www.kommersant.ru/doc/9145057",
 "https://www.kommersant.ru/doc/9145054",
-"https://www.kommersant.ru/doc/9145004",
-"https://www.kommersant.ru/doc/9145003",
-"https://www.kommersant.ru/doc/9144999",
-"https://www.kommersant.ru/doc/9144997",
-"https://www.kommersant.ru/doc/9144134",
-"https://www.kommersant.ru/doc/9144140",
-"https://www.kommersant.ru/doc/9132137"
+"https://www.kommersant.ru/doc/9145004"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b084b3aaa12b323db8f1f36",
+"rssexport.rbc.ru:politics:6b0be8da3b744503e60cbe2b",
 "rssexport.rbc.ru:politics:6b0bcfd2f25b137d6dbe863b",
 "rssexport.rbc.ru:politics:6b0be0394e4ce3ce0a252d18",
 "rssexport.rbc.ru:society:6b0bdc69f21da93c7d26c0f2",
@@ -1341,9 +1343,7 @@
 "rssexport.rbc.ru:sport:6b085e785385ebe393b70857",
 "rssexport.rbc.ru:politics:6b086be0f0c406ce2a08390c",
 "rssexport.rbc.ru:society:6b08617b2596658e83010d88",
-"rssexport.rbc.ru:sport:6b086544ec77465cc3999271",
-"rssexport.rbc.ru:radio:6b0865c5c7c952f0aaa46e5a",
-"rssexport.rbc.ru:sport:6b085caafd1dd45f88898ca3"
+"rssexport.rbc.ru:sport:6b086544ec77465cc3999271"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113648/",
 "https://habr.com/ru/articles/1113568/",
 "https://habr.com/ru/articles/1113686/",
 "https://habr.com/ru/articles/1113682/",
@@ -1851,8 +1852,7 @@
 "https://habr.com/ru/articles/1112398/",
 "https://habr.com/ru/articles/1112394/",
 "https://habr.com/ru/articles/1112392/",
-"https://habr.com/ru/articles/1103350/",
-"https://habr.com/ru/articles/1112382/"
+"https://habr.com/ru/articles/1103350/"
 ],
 "fails": 0
 },
@@ -2824,7 +2824,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 718
+"fails": 719
 },
 "netblocks": {
 "seen": [],
@@ -3228,6 +3228,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79725",
 "mash/79724",
 "mash/79723",
 "mash/79722",
@@ -3726,8 +3727,7 @@
 "mash/79039",
 "mash/79036",
 "mash/79035",
-"mash/79030",
-"mash/79029"
+"mash/79030"
 ],
 "fails": 0
 },
