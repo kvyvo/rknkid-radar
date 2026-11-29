@@ -339,6 +339,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145095",
+"https://www.kommersant.ru/doc/9145027",
+"https://www.kommersant.ru/doc/9145026",
+"https://www.kommersant.ru/doc/9144629",
+"https://www.kommersant.ru/doc/9144626",
+"https://www.kommersant.ru/doc/9144625",
 "https://www.kommersant.ru/doc/9144562",
 "https://www.kommersant.ru/doc/9144553",
 "https://www.kommersant.ru/doc/9144437",
@@ -832,13 +838,7 @@
 "https://www.kommersant.ru/doc/9130819",
 "https://www.kommersant.ru/doc/9130818",
 "https://www.kommersant.ru/doc/9130815",
-"https://www.kommersant.ru/doc/9130810",
-"https://www.kommersant.ru/doc/9130814",
-"https://www.kommersant.ru/doc/9130813",
-"https://www.kommersant.ru/doc/9130808",
-"https://www.kommersant.ru/doc/9130806",
-"https://www.kommersant.ru/doc/9145138",
-"https://www.kommersant.ru/doc/9145114"
+"https://www.kommersant.ru/doc/9130810"
 ],
 "fails": 0
 },
@@ -2829,7 +2829,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 806
+"fails": 807
 },
 "netblocks": {
 "seen": [],
@@ -3234,6 +3234,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79736",
 "mash/79735",
 "mash/79730",
 "mash/79728",
@@ -3732,8 +3733,7 @@
 "mash/79046",
 "mash/79045",
 "mash/79043",
-"mash/79042",
-"mash/79041"
+"mash/79042"
 ],
 "fails": 0
 },
