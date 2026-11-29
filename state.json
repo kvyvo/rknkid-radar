@@ -339,6 +339,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145415",
+"https://www.kommersant.ru/doc/9131839",
+"https://www.kommersant.ru/doc/9131837",
+"https://www.kommersant.ru/doc/9131836",
+"https://www.kommersant.ru/doc/9131835",
 "https://www.kommersant.ru/doc/9145414",
 "https://www.kommersant.ru/doc/9131776",
 "https://www.kommersant.ru/doc/9131772",
@@ -833,17 +838,13 @@
 "https://www.kommersant.ru/doc/9144364",
 "https://www.kommersant.ru/doc/9144330",
 "https://www.kommersant.ru/doc/9131947",
-"https://www.kommersant.ru/doc/9131375",
-"https://www.kommersant.ru/doc/9131927",
-"https://www.kommersant.ru/doc/9131924",
-"https://www.kommersant.ru/doc/9131935",
-"https://www.kommersant.ru/doc/9131701",
-"https://www.kommersant.ru/doc/9131912"
+"https://www.kommersant.ru/doc/9131375"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0c4dce1d18f20f0d0d01e4",
 "rssexport.rbc.ru:business:6b0c423e9103e35e4b256faa",
 "rssexport.rbc.ru::6b0c5254db880f23647cc063",
 "rssexport.rbc.ru:politics:6b0c3b52c2deb79d4cb8f1e0",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:business:6b092553d825205c50e94c9a",
 "rssexport.rbc.ru:politics:6b092c872369b79e8b376b26",
 "rssexport.rbc.ru:politics:6b091f46f651c1cac73a7f8b",
-"rssexport.rbc.ru:sport:6b0410c499955f58fe7a9b57",
-"rssexport.rbc.ru:quote:6b08368a1dacb970ad9d3327"
+"rssexport.rbc.ru:sport:6b0410c499955f58fe7a9b57"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113364/",
+"https://habr.com/ru/articles/1113780/",
 "https://habr.com/ru/articles/1113778/",
 "https://habr.com/ru/articles/1113740/",
 "https://habr.com/ru/articles/1113770/",
@@ -1850,9 +1852,7 @@
 "https://habr.com/ru/articles/1112520/",
 "https://habr.com/ru/articles/1112518/",
 "https://habr.com/ru/articles/1112516/",
-"https://habr.com/ru/articles/1112514/",
-"https://habr.com/ru/companies/sofros/articles/1110172/",
-"https://habr.com/ru/companies/ggsel/articles/1112474/"
+"https://habr.com/ru/articles/1112514/"
 ],
 "fails": 0
 },
@@ -2829,7 +2829,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 801
+"fails": 802
 },
 "netblocks": {
 "seen": [],
