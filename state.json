@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145747",
 "https://www.kommersant.ru/doc/9145734",
 "https://www.kommersant.ru/doc/9145700",
 "https://www.kommersant.ru/doc/9145731",
@@ -839,8 +840,7 @@
 "https://www.kommersant.ru/doc/9144225",
 "https://www.kommersant.ru/doc/9144219",
 "https://www.kommersant.ru/doc/9144218",
-"https://www.kommersant.ru/doc/9144184",
-"https://www.kommersant.ru/doc/9144164"
+"https://www.kommersant.ru/doc/9144184"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/trinfico_private/articles/1113896/",
 "https://habr.com/ru/companies/onlinepatent/articles/1113894/",
 "https://habr.com/ru/articles/1113892/",
 "https://habr.com/ru/articles/1113890/",
@@ -1853,8 +1854,7 @@
 "https://habr.com/ru/articles/1111710/",
 "https://habr.com/ru/articles/1112640/",
 "https://habr.com/ru/companies/first/articles/1112062/",
-"https://habr.com/ru/companies/vktech/articles/1112638/",
-"https://habr.com/ru/articles/1112584/"
+"https://habr.com/ru/companies/vktech/articles/1112638/"
 ],
 "fails": 0
 },
