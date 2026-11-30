@@ -1357,6 +1357,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113370/",
 "https://habr.com/ru/companies/bothub/articles/1114094/",
 "https://habr.com/ru/companies/clearway/articles/1114088/",
 "https://habr.com/ru/companies/ru_mts/articles/1113328/",
@@ -1855,8 +1856,7 @@
 "https://habr.com/ru/articles/1112910/",
 "https://habr.com/ru/articles/1112906/",
 "https://habr.com/ru/articles/1112904/",
-"https://habr.com/ru/articles/1112902/",
-"https://habr.com/ru/articles/1112896/"
+"https://habr.com/ru/articles/1112902/"
 ],
 "fails": 0
 },
