@@ -344,6 +344,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146193",
+"https://www.kommersant.ru/doc/9145297",
+"https://www.kommersant.ru/doc/9145288",
+"https://www.kommersant.ru/doc/9145287",
+"https://www.kommersant.ru/doc/9145282",
+"https://www.kommersant.ru/doc/9145280",
+"https://www.kommersant.ru/doc/9145281",
+"https://www.kommersant.ru/doc/9145279",
 "https://www.kommersant.ru/doc/9145275",
 "https://www.kommersant.ru/doc/9145272",
 "https://www.kommersant.ru/doc/9145269",
@@ -835,20 +843,15 @@
 "https://www.kommersant.ru/doc/9132008",
 "https://www.kommersant.ru/doc/9132026",
 "https://www.kommersant.ru/doc/9131925",
-"https://www.kommersant.ru/doc/9145295",
-"https://www.kommersant.ru/doc/9145304",
-"https://www.kommersant.ru/doc/9131923",
-"https://www.kommersant.ru/doc/9131909",
-"https://www.kommersant.ru/doc/9145303",
-"https://www.kommersant.ru/doc/9131914",
-"https://www.kommersant.ru/doc/9131907",
-"https://www.kommersant.ru/doc/9131902",
-"https://www.kommersant.ru/doc/9145298"
+"https://www.kommersant.ru/doc/9145295"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d89dcaca88df6cf1911be",
+"rssexport.rbc.ru:society:6b0d87fd406d7abf33eb4543",
+"rssexport.rbc.ru:quote:6b0d6c0437583b7ef8e5d735",
 "rssexport.rbc.ru:finances:6b0d881540da9db05774547e",
 "rssexport.rbc.ru:sport:6b0d84edd0e6a05747005b05",
 "rssexport.rbc.ru:sport:6b0d84ac2a5cc42f714a26d6",
@@ -1345,10 +1348,7 @@
 "rssexport.rbc.ru:politics:6b09e3ba38ef3b65fb2e4df6",
 "rssexport.rbc.ru:politics:6b09dfa1bf589f52924f6a5f",
 "rssexport.rbc.ru:politics:6b09c39cee5210172bad470c",
-"rssexport.rbc.ru:politics:6b09db3dbf589f52924f6a59",
-"rssexport.rbc.ru:economics:6b09d38aaecf8074dd883442",
-"rssexport.rbc.ru:sport:6b09d259c7c952f0aaa46ed1",
-"rssexport.rbc.ru:society:6b09ceffbf589f52924f6a53"
+"rssexport.rbc.ru:politics:6b09db3dbf589f52924f6a59"
 ],
 "fails": 0
 },
@@ -3255,6 +3255,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79757",
 "mash/79756",
 "mash/79755",
 "mash/79754",
@@ -3753,8 +3754,7 @@
 "mash/79062",
 "mash/79061",
 "mash/79060",
-"mash/79059",
-"mash/79058"
+"mash/79059"
 ],
 "fails": 0
 },
