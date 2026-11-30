@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145810",
 "https://www.kommersant.ru/doc/9145809",
 "https://www.kommersant.ru/doc/9145781",
 "https://www.kommersant.ru/doc/9145786",
@@ -839,13 +840,13 @@
 "https://www.kommersant.ru/doc/9145046",
 "https://www.kommersant.ru/doc/9144627",
 "https://www.kommersant.ru/doc/9144615",
-"https://www.kommersant.ru/doc/9144596",
-"https://www.kommersant.ru/doc/9144580"
+"https://www.kommersant.ru/doc/9144596"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0d405c1aa0fb91ca5d3e2d",
 "rssexport.rbc.ru:society:6b0d408781da8e061c0444ac",
 "rssexport.rbc.ru:politics:6b0d430b0ab748143ace2a6e",
 "rssexport.rbc.ru:society:6b0d3cfa9a9d9a2d8aacbef9",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:politics:6b098e84e9cc5208cbb7de52",
 "rssexport.rbc.ru:society:6b0988fad08ea766c332d0aa",
 "rssexport.rbc.ru:society:6b0968f02f87db4659843ef3",
-"rssexport.rbc.ru:economics:6b097764965e275022b2ab13",
-"rssexport.rbc.ru:radio:6b09897f9e82f28fc09de69a"
+"rssexport.rbc.ru:economics:6b097764965e275022b2ab13"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113958/",
 "https://habr.com/ru/articles/1113954/",
 "https://habr.com/ru/articles/1113952/",
 "https://habr.com/ru/companies/selectel/articles/1113936/",
@@ -1853,13 +1854,14 @@
 "https://habr.com/ru/articles/1112730/",
 "https://habr.com/ru/companies/itsumma/articles/1112492/",
 "https://habr.com/ru/articles/1112716/",
-"https://habr.com/ru/articles/1112714/",
-"https://habr.com/ru/articles/1112700/"
+"https://habr.com/ru/articles/1112714/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-23_na_rynke_agentnoj_avtomatizatsii",
+"https://www.cnews.ru/news/top/2026-11-24_rossiyan_lishayut_komfortnogo",
 "https://www.cnews.ru/news/line/2026-11-30_biznes_kirovskoj_oblasti",
 "https://www.cnews.ru/news/line/2026-11-30_konstantin_gorbach_naznachen",
 "https://www.cnews.ru/news/line/2026-11-30_sber_vypustil_masshtabnoe",
@@ -2357,9 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_mts_polnostyu_pereshla_na",
 "https://www.cnews.ru/news/line/2026-11-24_chelovek_ostanetsya_v_kiberbezopasnosti",
 "https://www.cnews.ru/news/top/2026-11-24_skandal_vokrug_nvidia_sovet",
-"https://www.cnews.ru/news/line/2026-11-24_gazinformservis_i_1s-bitriks",
-"https://www.cnews.ru/news/line/2026-11-24_yandeks_razrabotal_pin",
-"https://www.cnews.ru/news/line/2026-11-24_operatsionnye_sistemy_alt"
+"https://www.cnews.ru/news/line/2026-11-24_gazinformservis_i_1s-bitriks"
 ],
 "fails": 0
 },
@@ -3244,6 +3244,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79751",
 "mash/79750",
 "mash/79747",
 "mash/79745",
@@ -3742,8 +3743,7 @@
 "mash/79056",
 "mash/79055",
 "mash/79054",
-"mash/79053",
-"mash/79051"
+"mash/79053"
 ],
 "fails": 0
 },
