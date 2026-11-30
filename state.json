@@ -846,6 +846,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d20350792de4f91961f10",
+"rssexport.rbc.ru:politics:6b0d14e53701b3238d4a8f7b",
 "rssexport.rbc.ru:sport:6b0d1c987a1cbbd1e2553d73",
 "rssexport.rbc.ru:finances:6b0d135762f8785bc631d522",
 "rssexport.rbc.ru:sport:6b0d149d6dec7e10aee1512e",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:sport:6b0964fd38ef3b65fb2e4d2d",
 "rssexport.rbc.ru:politics:6b0955adabc931fe73a2923f",
 "rssexport.rbc.ru:politics:6b0969fac88271e684d2f522",
-"rssexport.rbc.ru:politics:6b0959e2b52c2d949eea5626",
-"rssexport.rbc.ru:politics:6b09683f9e82f28fc09de607",
-"rssexport.rbc.ru:quote:6b08465aa56ff4a1db7a05ed"
+"rssexport.rbc.ru:politics:6b0959e2b52c2d949eea5626"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1112302/",
+"https://habr.com/ru/companies/otus/articles/1113360/",
 "https://habr.com/ru/articles/1110894/",
 "https://habr.com/ru/companies/smclinic/articles/1113410/",
 "https://habr.com/ru/companies/getaclass/articles/1113840/",
@@ -1852,14 +1854,16 @@
 "https://habr.com/ru/articles/1112308/",
 "https://habr.com/ru/companies/hisense_tv/articles/1112568/",
 "https://habr.com/ru/companies/oleg-bunin/articles/1112502/",
-"https://habr.com/ru/companies/w_code/articles/1112564/",
-"https://habr.com/ru/companies/shtab/articles/1112552/",
-"https://habr.com/ru/articles/1112562/"
+"https://habr.com/ru/companies/w_code/articles/1112564/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_bftholding_integriroval",
+"https://www.cnews.ru/news/line/2026-11-30_ao_oek_uskorilo_podgotovku",
+"https://www.cnews.ru/news/line/2026-11-30_marketplejs_gruzoperevozok",
+"https://www.cnews.ru/news/top/2026-11-23_golografiya_sverhvysokogo",
 "https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-30_wildberries_zapustila_spetsialnyj",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_niu_vshe_budut_gotovit",
@@ -2355,11 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-23_ataki_bpla_razognali_spros",
 "https://www.cnews.ru/news/line/2026-11-23_podtverzhdena_sovmestimost",
 "https://www.cnews.ru/news/line/2026-11-23_adtech-kompaniya_gradius_zapustila",
-"https://www.cnews.ru/news/line/2026-11-23_gk_solar_na_fone_razvitiya",
-"https://www.cnews.ru/news/line/2026-11-23_aam_sistemz_vypustila",
-"https://www.cnews.ru/news/top/2026-11-23_softlajn_rezko_sokratil",
-"https://www.cnews.ru/news/top/2026-11-23_iz-za_ii_gosvedomstva_i_kompanii",
-"https://www.cnews.ru/news/top/2026-11-23_sovladeltsu_gigantskogo"
+"https://www.cnews.ru/news/line/2026-11-23_gk_solar_na_fone_razvitiya"
 ],
 "fails": 0
 },
