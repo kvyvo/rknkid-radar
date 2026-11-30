@@ -344,6 +344,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146292",
+"https://www.kommersant.ru/doc/9146261",
+"https://www.kommersant.ru/doc/9146308",
+"https://www.kommersant.ru/doc/9146275",
+"https://www.kommersant.ru/doc/9145090",
+"https://www.kommersant.ru/doc/9145017",
+"https://www.kommersant.ru/doc/9145015",
 "https://www.kommersant.ru/doc/9146298",
 "https://www.kommersant.ru/doc/9146287",
 "https://www.kommersant.ru/doc/9145012",
@@ -836,19 +843,17 @@
 "https://www.kommersant.ru/doc/9145328",
 "https://www.kommersant.ru/doc/9145327",
 "https://www.kommersant.ru/doc/9145321",
-"https://www.kommersant.ru/doc/9145325",
-"https://www.kommersant.ru/doc/9145319",
-"https://www.kommersant.ru/doc/9145318",
-"https://www.kommersant.ru/doc/9145129",
-"https://www.kommersant.ru/doc/9145123",
-"https://www.kommersant.ru/doc/9145311",
-"https://www.kommersant.ru/doc/9145309",
-"https://www.kommersant.ru/doc/9145310"
+"https://www.kommersant.ru/doc/9145325"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0da13e611ee3e3ed5cae00",
+"rssexport.rbc.ru:society:6b0d9986e757878474d8cf14",
+"rssexport.rbc.ru:radio:6b0d9f5cfdf5290888465847",
+"rssexport.rbc.ru:politics:6b0da0090509cf11bee08fac",
+"rssexport.rbc.ru:politics:6b0d9f5afdf5290888465845",
 "rssexport.rbc.ru:technology_and_media:6b0d6ced20e353c825283448",
 "rssexport.rbc.ru:politics:6b0d6975d0e6a05747005a7f",
 "rssexport.rbc.ru:technology_and_media:6b0d9df76bcf3e9abd2338bb",
@@ -1343,12 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0a542de74ba73e6c341d94",
 "rssexport.rbc.ru:politics:6b0995d124e14361686bba88",
 "rssexport.rbc.ru:politics:6b0a4bcf093db8abf366a51f",
-"rssexport.rbc.ru:politics:6b0a348e19819775a8ef2837",
-"rssexport.rbc.ru:economics:6b0a48c7f4d5345623db4fe3",
-"rssexport.rbc.ru:politics:6b0a317719819775a8ef2835",
-"rssexport.rbc.ru:finances:6b07d71e9144335a03e80580",
-"rssexport.rbc.ru:politics:6b0a3f470ab748143ace2a5b",
-"rssexport.rbc.ru:technology_and_media:6b0a2bf719819775a8ef2833"
+"rssexport.rbc.ru:politics:6b0a348e19819775a8ef2837"
 ],
 "fails": 0
 },
