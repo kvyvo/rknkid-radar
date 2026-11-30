@@ -343,6 +343,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146118",
+"https://www.kommersant.ru/doc/9146108",
+"https://www.kommersant.ru/doc/9146092",
 "https://www.kommersant.ru/doc/9146090",
 "https://www.kommersant.ru/doc/9145230",
 "https://www.kommersant.ru/doc/9146077",
@@ -839,15 +842,16 @@
 "https://www.kommersant.ru/doc/9145237",
 "https://www.kommersant.ru/doc/9136346",
 "https://www.kommersant.ru/doc/9134664",
-"https://www.kommersant.ru/doc/9131688",
-"https://www.kommersant.ru/doc/9132099",
-"https://www.kommersant.ru/doc/9132081",
-"https://www.kommersant.ru/doc/9145236"
+"https://www.kommersant.ru/doc/9131688"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0d75850d9237ecd31e68e4",
+"rssexport.rbc.ru:quote:6b0d65a91efc69ec71b528ae",
+"rssexport.rbc.ru:politics:6b0d794bd0e6a05747005ad8",
+"rssexport.rbc.ru:society:6b0d7996a5733a5254a0f977",
 "rssexport.rbc.ru:radio:6b0d78b1d51a080b7c675214",
 "rssexport.rbc.ru:society:6b0d788740da9db057745419",
 "rssexport.rbc.ru:politics:6b0d7183406d7abf33eb44b0",
@@ -1343,11 +1347,7 @@
 "rssexport.rbc.ru:economics:6b09c0aaf4d5345623db4fbb",
 "rssexport.rbc.ru:politics:6b094c44564cdd8d098fee4c",
 "rssexport.rbc.ru:sport:6b09c0fdc17330ad4b614936",
-"rssexport.rbc.ru:society:6b09b437fc9e9c8315239a3d",
-"rssexport.rbc.ru:economics:6b09ac0492caba2d13611c66",
-"rssexport.rbc.ru:society:6b09b3a0e9cc5208cbb7ded8",
-"rssexport.rbc.ru:society:6b099e9fc4b4332f2adbe317",
-"rssexport.rbc.ru:society:6b09adcee9cc5208cbb7decc"
+"rssexport.rbc.ru:society:6b09b437fc9e9c8315239a3d"
 ],
 "fails": 0
 },
@@ -1862,6 +1862,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit",
 "https://www.cnews.ru/news/line/2026-11-30_alfastrahovanie_protestiruet",
 "https://www.cnews.ru/news/line/2026-11-30_samokat_zapuskaet_mcp-server",
 "https://www.cnews.ru/news/top/2026-11-30_gigantskij_rossijskij_ritejler",
@@ -2360,8 +2361,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_v_dataplan_25_poyavilis_tsifrovye",
 "https://www.cnews.ru/news/top/2026-11-18_utverzhdena_kontseptsiya_tsifrovizatsii",
 "https://www.cnews.ru/news/line/2026-11-24_t-tehnologii_otkryla_ii-agentam",
-"https://www.cnews.ru/news/line/2026-11-24_atisu_i_cargorun_obedinili_poisk",
-"https://www.cnews.ru/news/line/2026-11-24_fsk_sozdala_platformu_ii-agentov"
+"https://www.cnews.ru/news/line/2026-11-24_atisu_i_cargorun_obedinili_poisk"
 ],
 "fails": 0
 },
