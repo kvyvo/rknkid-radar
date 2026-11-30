@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146435",
 "https://www.kommersant.ru/doc/9146434",
 "https://www.kommersant.ru/doc/9146433",
 "https://www.kommersant.ru/doc/9146427",
@@ -842,13 +843,13 @@
 "https://www.kommersant.ru/doc/9131839",
 "https://www.kommersant.ru/doc/9131837",
 "https://www.kommersant.ru/doc/9131836",
-"https://www.kommersant.ru/doc/9131835",
-"https://www.kommersant.ru/doc/9145414"
+"https://www.kommersant.ru/doc/9131835"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b044a0be6e7ab4b28d2c974",
 "rssexport.rbc.ru:politics:6b0d98b839b43001a0d00f76",
 "rssexport.rbc.ru:business:6b0dde603a3559fe065c756d",
 "rssexport.rbc.ru:technology_and_media:6b0dc86b611ee3e3ed5cae70",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0a8db0e6064e98d7c834a4",
 "rssexport.rbc.ru:sport:6b0a90907a9d86199a337b10",
 "rssexport.rbc.ru:society:6b0a8f9ad31da4b02bb5fece",
-"rssexport.rbc.ru:radio:6b0954de4c62d0df59e7d925",
-"rssexport.rbc.ru:politics:6b0a80f279399ee2901186cc"
+"rssexport.rbc.ru:radio:6b0954de4c62d0df59e7d925"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/tantor/articles/1114124/",
+"https://habr.com/ru/articles/1113608/",
+"https://habr.com/ru/articles/1114280/",
 "https://habr.com/ru/articles/1114284/",
 "https://habr.com/ru/articles/1114282/",
 "https://habr.com/ru/companies/alfa/articles/1114280/",
@@ -1854,10 +1857,7 @@
 "https://habr.com/ru/articles/1113004/",
 "https://habr.com/ru/articles/1113002/",
 "https://habr.com/ru/articles/1112866/",
-"https://habr.com/ru/companies/habr/articles/1111108/",
-"https://habr.com/ru/companies/infostart/articles/1113000/",
-"https://habr.com/ru/articles/1112998/",
-"https://habr.com/ru/companies/timeweb/articles/1107290/"
+"https://habr.com/ru/companies/habr/articles/1111108/"
 ],
 "fails": 0
 },
@@ -4271,6 +4271,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102624",
 "shot_shot/102619",
 "shot_shot/102618",
 "shot_shot/102617",
@@ -4769,8 +4770,7 @@
 "shot_shot/101841",
 "shot_shot/101839",
 "shot_shot/101837",
-"shot_shot/101835",
-"shot_shot/101834"
+"shot_shot/101835"
 ],
 "fails": 0
 }
