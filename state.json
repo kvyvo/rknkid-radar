@@ -846,6 +846,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d3c54ce36ca4badca3097",
+"rssexport.rbc.ru:society:6b0d34309a9d9a2d8aacbeee",
 "rssexport.rbc.ru:sport:6b0d405c1aa0fb91ca5d3e2d",
 "rssexport.rbc.ru:society:6b0d408781da8e061c0444ac",
 "rssexport.rbc.ru:politics:6b0d430b0ab748143ace2a6e",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:technology_and_media:6b097dded8e4dc3823d314f3",
 "rssexport.rbc.ru:politics:6b0988afd4aceef29ba46bc4",
 "rssexport.rbc.ru:politics:6b098e84e9cc5208cbb7de52",
-"rssexport.rbc.ru:society:6b0988fad08ea766c332d0aa",
-"rssexport.rbc.ru:society:6b0968f02f87db4659843ef3",
-"rssexport.rbc.ru:economics:6b097764965e275022b2ab13"
+"rssexport.rbc.ru:society:6b0988fad08ea766c332d0aa"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113962/",
+"https://habr.com/ru/companies/multifactor/articles/1113960/",
 "https://habr.com/ru/articles/1113958/",
 "https://habr.com/ru/articles/1113954/",
 "https://habr.com/ru/articles/1113952/",
@@ -1852,14 +1854,15 @@
 "https://habr.com/ru/articles/1112736/",
 "https://habr.com/ru/articles/1112732/",
 "https://habr.com/ru/articles/1112730/",
-"https://habr.com/ru/companies/itsumma/articles/1112492/",
-"https://habr.com/ru/articles/1112716/",
-"https://habr.com/ru/articles/1112714/"
+"https://habr.com/ru/companies/itsumma/articles/1112492/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_tochnyj_gradus_vmesto_dorogih",
+"https://www.cnews.ru/news/line/2026-11-30_analiticheskaya_platforma",
+"https://www.cnews.ru/news/line/2026-11-30_biznes_permskogo_kraya_narastil",
 "https://www.cnews.ru/news/top/2026-11-23_na_rynke_agentnoj_avtomatizatsii",
 "https://www.cnews.ru/news/top/2026-11-24_rossiyan_lishayut_komfortnogo",
 "https://www.cnews.ru/news/line/2026-11-30_biznes_kirovskoj_oblasti",
@@ -2356,10 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_v_pochte_rossii_proshli_pervye",
 "https://www.cnews.ru/news/line/2026-11-24_gap_resurs_samostoyatelno",
 "https://www.cnews.ru/news/line/2026-11-24_positive_technologies_teper_v_standoff",
-"https://www.cnews.ru/news/line/2026-11-24_mts_polnostyu_pereshla_na",
-"https://www.cnews.ru/news/line/2026-11-24_chelovek_ostanetsya_v_kiberbezopasnosti",
-"https://www.cnews.ru/news/top/2026-11-24_skandal_vokrug_nvidia_sovet",
-"https://www.cnews.ru/news/line/2026-11-24_gazinformservis_i_1s-bitriks"
+"https://www.cnews.ru/news/line/2026-11-24_mts_polnostyu_pereshla_na"
 ],
 "fails": 0
 },
@@ -2949,6 +2949,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21267",
 "ekaterina_mizulina/21266",
 "ekaterina_mizulina/21265",
 "ekaterina_mizulina/21264",
