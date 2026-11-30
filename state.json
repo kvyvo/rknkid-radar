@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146263",
 "https://www.kommersant.ru/doc/9146247",
 "https://www.kommersant.ru/doc/9146251",
 "https://www.kommersant.ru/doc/9146248",
@@ -842,13 +843,14 @@
 "https://www.kommersant.ru/doc/9144432",
 "https://www.kommersant.ru/doc/9144430",
 "https://www.kommersant.ru/doc/9144429",
-"https://www.kommersant.ru/doc/9144414",
-"https://www.kommersant.ru/doc/9144418"
+"https://www.kommersant.ru/doc/9144414"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0d901543c8147bbd0111f8",
+"rssexport.rbc.ru:politics:6b0d819029c92fa31002c921",
 "rssexport.rbc.ru:society:6b0d925be5aa8460b44d3671",
 "rssexport.rbc.ru:finances:6b0d8efa4671da82d33fa978",
 "rssexport.rbc.ru:radio:6b0d93e8e0d2e19733393293",
@@ -1346,9 +1348,7 @@
 "rssexport.rbc.ru:society:6b0a2531b92f4bb38fbb6b34",
 "rssexport.rbc.ru:politics:6b0a271a8fc41060c499af82",
 "rssexport.rbc.ru:economics:6b0a220b92caba2d13611cd6",
-"rssexport.rbc.ru:politics:6b0a0c25e9cc5208cbb7df1c",
-"rssexport.rbc.ru:society:6b0a065bee5210172bad476a",
-"rssexport.rbc.ru:technology_and_media:6b0a19cf9cc234c71f8a31b8"
+"rssexport.rbc.ru:politics:6b0a0c25e9cc5208cbb7df1c"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114140/",
 "https://habr.com/ru/specials/1113332/",
 "https://habr.com/ru/companies/speshu_ai/articles/1114144/",
 "https://habr.com/ru/articles/1114142/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/articles/1112936/",
 "https://habr.com/ru/articles/1110796/",
 "https://habr.com/ru/articles/1112934/",
-"https://habr.com/ru/articles/1112932/",
-"https://habr.com/ru/articles/1112794/"
+"https://habr.com/ru/articles/1112932/"
 ],
 "fails": 0
 },
@@ -3255,6 +3255,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79758",
 "mash/79757",
 "mash/79756",
 "mash/79755",
@@ -3753,8 +3754,7 @@
 "mash/79063",
 "mash/79062",
 "mash/79061",
-"mash/79060",
-"mash/79059"
+"mash/79060"
 ],
 "fails": 0
 },
