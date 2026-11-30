@@ -840,10 +840,11 @@
 "https://www.kommersant.ru/doc/9131672",
 "https://www.kommersant.ru/doc/9131638"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0ccfaa1efc69ec71b52791",
 "rssexport.rbc.ru:politics:6b0cd16462f8785bc631d4fc",
 "rssexport.rbc.ru:politics:6b0cc3b137583b7ef8e5d6e4",
 "rssexport.rbc.ru:politics:6b0cc45d02259cb276ccdc4e",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:finances:6b09517f4c62d0df59e7d920",
 "rssexport.rbc.ru:politics:6b094cccf651c1cac73a8036",
 "rssexport.rbc.ru:technology_and_media:6b0943a9615077a3ae5c6502",
-"rssexport.rbc.ru:politics:6b09406c4e8c89cb1e578a81",
-"rssexport.rbc.ru:sport:6b093f4c288c4ab90b2f5aa1"
+"rssexport.rbc.ru:politics:6b09406c4e8c89cb1e578a81"
 ],
 "fails": 0
 },
