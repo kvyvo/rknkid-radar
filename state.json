@@ -341,6 +341,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146077",
+"https://www.kommersant.ru/doc/9146061",
+"https://www.kommersant.ru/doc/9145222",
+"https://www.kommersant.ru/doc/9145220",
 "https://www.kommersant.ru/doc/9145219",
 "https://www.kommersant.ru/doc/9145218",
 "https://www.kommersant.ru/doc/9145213",
@@ -836,16 +840,14 @@
 "https://www.kommersant.ru/doc/9132081",
 "https://www.kommersant.ru/doc/9145236",
 "https://www.kommersant.ru/doc/9132076",
-"https://www.kommersant.ru/doc/9132086",
-"https://www.kommersant.ru/doc/9132073",
-"https://www.kommersant.ru/doc/9132065",
-"https://www.kommersant.ru/doc/9145230",
-"https://www.kommersant.ru/doc/9132019"
+"https://www.kommersant.ru/doc/9132086"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0d7183406d7abf33eb44b0",
+"rssexport.rbc.ru:business:6b0d758a20e353c825283479",
 "rssexport.rbc.ru:sport:6b0d6ad220e353c82528343d",
 "rssexport.rbc.ru:politics:6b0d6bc889317cdca3ef9b54",
 "rssexport.rbc.ru:business:6b0d6d73d0e6a05747005a89",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:society:6b099e9fc4b4332f2adbe317",
 "rssexport.rbc.ru:society:6b09adcee9cc5208cbb7decc",
 "rssexport.rbc.ru:radio:6b085dd686fd968a730fadcd",
-"rssexport.rbc.ru:politics:6b09b43bc9336c11aa213ebf",
-"rssexport.rbc.ru:radio:6b09b6dc8fc41060c499af00",
-"rssexport.rbc.ru:society:6b09b5d3d825205c50e94d19"
+"rssexport.rbc.ru:politics:6b09b43bc9336c11aa213ebf"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114082/",
+"https://habr.com/ru/articles/1114078/",
+"https://habr.com/ru/companies/timeweb/articles/1109108/",
+"https://habr.com/ru/companies/habr/articles/1114034/",
 "https://habr.com/ru/articles/1114076/",
 "https://habr.com/ru/companies/beeline_tech/articles/1113946/",
 "https://habr.com/ru/companies/ruvds/articles/1112868/",
@@ -1850,16 +1854,13 @@
 "https://habr.com/ru/articles/1112894/",
 "https://habr.com/ru/articles/1112886/",
 "https://habr.com/ru/articles/1112878/",
-"https://habr.com/ru/articles/1112874/",
-"https://habr.com/ru/articles/1112706/",
-"https://habr.com/ru/articles/1112864/",
-"https://habr.com/ru/articles/1112860/",
-"https://habr.com/ru/articles/1112848/"
+"https://habr.com/ru/articles/1112874/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_gigantskij_rossijskij_ritejler",
 "https://www.cnews.ru/news/top/2026-11-24_gegemonii_google_chrome_konetsvyhodets",
 "https://www.cnews.ru/news/top/2026-11-24_moshenniki_maskiruyutsya_pod",
 "https://www.cnews.ru/news/line/2026-11-30_eksperty_mts_chislo_nezhelatelnyh",
@@ -2358,8 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_atisu_i_cargorun_obedinili_poisk",
 "https://www.cnews.ru/news/line/2026-11-24_fsk_sozdala_platformu_ii-agentov",
 "https://www.cnews.ru/news/line/2026-11-24_aeroflot_vnedril_tehnologiyu",
-"https://www.cnews.ru/news/top/2026-11-18_rossiyane_pobedili_nerabotayushchuyu",
-"https://www.cnews.ru/news/line/2026-11-24_partnery_ocs_smogut_zakryvat"
+"https://www.cnews.ru/news/top/2026-11-18_rossiyane_pobedili_nerabotayushchuyu"
 ],
 "fails": 0
 },
