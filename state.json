@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64617/",
 "http://duma.gov.ru/news/64616/",
 "http://duma.gov.ru/news/64615/",
 "http://duma.gov.ru/news/64614/",
@@ -844,6 +845,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
 "rssexport.rbc.ru:society:6b0cfa331efc69ec71b527ac",
 "rssexport.rbc.ru:sport:6b0acd83b92f4bb38fbb6b7a",
 "rssexport.rbc.ru:quote:6b084f9f0011f49ee7026129",
@@ -1342,8 +1344,7 @@
 "rssexport.rbc.ru:society:6b09553cabc931fe73a2923b",
 "rssexport.rbc.ru:politics:6b095570caec2fc9b7eabd96",
 "rssexport.rbc.ru:sport:6b09563982f6f027cc14e5c8",
-"rssexport.rbc.ru:base:6b05bd564013b4ebf3bc5946",
-"rssexport.rbc.ru:politics:6b095d1fde41e7576bd4a976"
+"rssexport.rbc.ru:base:6b05bd564013b4ebf3bc5946"
 ],
 "fails": 0
 },
@@ -2363,6 +2364,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28758",
 "kod_ru/28757",
 "kod_ru/28756",
 "kod_ru/28755",
@@ -4246,6 +4248,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102594",
 "shot_shot/102593",
 "shot_shot/102592",
 "shot_shot/102591",
@@ -4744,8 +4747,7 @@
 "shot_shot/101803",
 "shot_shot/101802",
 "shot_shot/101801",
-"shot_shot/101800",
-"shot_shot/101799"
+"shot_shot/101800"
 ],
 "fails": 0
 }
