@@ -846,6 +846,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0d135762f8785bc631d522",
 "rssexport.rbc.ru:sport:6b0d149d6dec7e10aee1512e",
 "rssexport.rbc.ru:society:6b0d0d327a1cbbd1e2553d1f",
 "rssexport.rbc.ru:politics:6b0d0ca67a1cbbd1e2553d1b",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:politics:6b0959e2b52c2d949eea5626",
 "rssexport.rbc.ru:politics:6b09683f9e82f28fc09de607",
 "rssexport.rbc.ru:quote:6b08465aa56ff4a1db7a05ed",
-"rssexport.rbc.ru:radio:6b0951542d72bd60552950ac",
-"rssexport.rbc.ru:politics:6b096417564cdd8d098fee70"
+"rssexport.rbc.ru:radio:6b0951542d72bd60552950ac"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113856/",
+"https://habr.com/ru/companies/ruvds/articles/1112674/",
+"https://habr.com/ru/articles/1113416/",
+"https://habr.com/ru/articles/1111496/",
 "https://habr.com/ru/articles/1113854/",
 "https://habr.com/ru/companies/solarsecurity/articles/1113264/",
 "https://habr.com/ru/companies/uzum/articles/1111248/",
@@ -1850,11 +1854,7 @@
 "https://habr.com/ru/articles/1112562/",
 "https://habr.com/ru/articles/1112412/",
 "https://habr.com/ru/companies/otus/articles/1111018/",
-"https://habr.com/ru/companies/lentatech/articles/1112558/",
-"https://habr.com/ru/companies/orion_soft/articles/1112556/",
-"https://habr.com/ru/companies/ruvds/articles/1110936/",
-"https://habr.com/ru/companies/selectel/articles/1112306/",
-"https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1112340/"
+"https://habr.com/ru/companies/lentatech/articles/1112558/"
 ],
 "fails": 0
 },
