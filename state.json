@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145928",
 "https://www.kommersant.ru/doc/9145934",
 "https://www.kommersant.ru/doc/9145931",
 "https://www.kommersant.ru/doc/9145885",
@@ -839,13 +840,15 @@
 "https://www.kommersant.ru/doc/9144571",
 "https://www.kommersant.ru/doc/9144570",
 "https://www.kommersant.ru/doc/9144559",
-"https://www.kommersant.ru/doc/9144557",
-"https://www.kommersant.ru/doc/9144514"
+"https://www.kommersant.ru/doc/9144557"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d4fdf81da8e061c04450a",
+"rssexport.rbc.ru:finances:6b0d3fa78c27dfe946161d25",
+"rssexport.rbc.ru:society:6b0d52ae70dceef9b37d9287",
 "rssexport.rbc.ru:politics:6b0d4beeb5b3ee6b95f2d187",
 "rssexport.rbc.ru:radio:6b0d4dc40d9237ecd31e6841",
 "rssexport.rbc.ru:society:6b0d4a9e81da8e061c0444f2",
@@ -1342,10 +1345,7 @@
 "rssexport.rbc.ru:society:6b09a0e6b92f4bb38fbb6b10",
 "rssexport.rbc.ru:politics:6b09a279521e55c3d8df99ed",
 "rssexport.rbc.ru:technology_and_media:6b0997ccd4aceef29ba46bfd",
-"rssexport.rbc.ru:radio:6b09a0b170dceef9b37d924d",
-"rssexport.rbc.ru:technology_and_media:6b09940ed148e7329dae9c00",
-"rssexport.rbc.ru:sport:6b09954724e14361686bba84",
-"rssexport.rbc.ru:sport:6b099a719cc234c71f8a317e"
+"rssexport.rbc.ru:radio:6b09a0b170dceef9b37d924d"
 ],
 "fails": 0
 },
@@ -1860,6 +1860,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-24_yandeks_sozdal_ustrojstvo",
 "https://www.cnews.ru/news/line/2026-11-30_obit_predstavil_rekomendatsii",
 "https://www.cnews.ru/news/line/2026-11-30_itfb_group_predstavila_mcp-server",
 "https://www.cnews.ru/news/line/2026-11-30_v_mts_razrabotali_tri_sposoba",
@@ -2358,8 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_v_rossii_poyavilas_metodologiya",
 "https://www.cnews.ru/news/line/2026-11-24_it-holding_t1_perevel_set",
 "https://www.cnews.ru/news/top/2026-11-24_polnyj_otkaz_airbus_ot_microsoft",
-"https://www.cnews.ru/news/line/2026-11-24_nyus_logistik_vnedryaet",
-"https://www.cnews.ru/news/line/2026-11-24_orion_soft_provedet_vebinar_po"
+"https://www.cnews.ru/news/line/2026-11-24_nyus_logistik_vnedryaet"
 ],
 "fails": 0
 },
