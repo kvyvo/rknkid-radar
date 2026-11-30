@@ -846,6 +846,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0d2a9d89e85385d5152a20",
+"rssexport.rbc.ru:politics:6b0d1fb71efc69ec71b52813",
+"rssexport.rbc.ru:politics:6b0d2908e345e511c00d452d",
 "rssexport.rbc.ru:quote:6b0d25f889317cdca3ef9a4f",
 "rssexport.rbc.ru:quote:6b0d2a41383137a3f4b21e5a",
 "rssexport.rbc.ru:society:6b0d28167165232b249e5ddc",
@@ -1342,10 +1345,7 @@
 "rssexport.rbc.ru:politics:6b0963b40c9ba57f2ba70084",
 "rssexport.rbc.ru:radio:6b09535f014b07ff52d3e439",
 "rssexport.rbc.ru:society:6b096d5fc5e29433457b3e68",
-"rssexport.rbc.ru:sport:6b096ea63b21aab0d976f202",
-"rssexport.rbc.ru::6b09716dc5e29433457b3e6e",
-"rssexport.rbc.ru:economics:6b09710bf1c06d133f885ccf",
-"rssexport.rbc.ru:politics:6b094e91d8e4dc3823d314d3"
+"rssexport.rbc.ru:sport:6b096ea63b21aab0d976f202"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113866/",
+"https://habr.com/ru/articles/1113864/",
 "https://habr.com/ru/companies/hostes/articles/1113862/",
 "https://habr.com/ru/articles/1113860/",
 "https://habr.com/ru/articles/1113858/",
@@ -1852,14 +1854,13 @@
 "https://habr.com/ru/articles/1112592/",
 "https://habr.com/ru/companies/korus_consulting/articles/1112586/",
 "https://habr.com/ru/articles/1112582/",
-"https://habr.com/ru/companies/X5Tech/articles/1108268/",
-"https://habr.com/ru/companies/rubytech/articles/1112576/",
-"https://habr.com/ru/companies/garage8/articles/1112578/"
+"https://habr.com/ru/companies/X5Tech/articles/1108268/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
 "https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu",
 "https://www.cnews.ru/news/line/2026-11-30_t-bank_zapustil_kriptokoshelek",
 "https://www.cnews.ru/news/line/2026-11-30_yandeks_nedvizhimost_zapustila",
@@ -2358,13 +2359,13 @@
 "https://www.cnews.ru/news/line/2026-11-24_novoe_ot_smartec_kompaktnaya",
 "https://www.cnews.ru/news/line/2026-11-24_zolotoe_yabloko_v_dni_rasprodazh",
 "https://www.cnews.ru/news/line/2026-11-23_pokupki_pryamo_s_bannera",
-"https://www.cnews.ru/news/top/2026-10-13_rexant_zapustil_sistemnuyu_garantiyu",
-"https://www.cnews.ru/news/line/2026-11-23_hyperpc_zapuskaet_novye_napravleniya"
+"https://www.cnews.ru/news/top/2026-10-13_rexant_zapustil_sistemnuyu_garantiyu"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28760",
 "kod_ru/28759",
 "kod_ru/28758",
 "kod_ru/28757",
@@ -3241,6 +3242,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79747",
 "mash/79745",
 "mash/79739",
 "mash/79738",
@@ -3739,13 +3741,13 @@
 "mash/79054",
 "mash/79053",
 "mash/79051",
-"mash/79048",
-"mash/79047"
+"mash/79048"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51236",
 "bazabazon/51235",
 "bazabazon/51233",
 "bazabazon/51232",
@@ -4244,8 +4246,7 @@
 "bazabazon/50497",
 "bazabazon/50496",
 "bazabazon/50495",
-"bazabazon/50493",
-"bazabazon/50494"
+"bazabazon/50493"
 ],
 "fails": 0
 },
