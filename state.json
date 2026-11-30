@@ -333,7 +333,7 @@
 "ec5e18f75a17f0bc",
 "5b768f89f8ac81a4"
 ],
-"fails": 1
+"fails": 0
 },
 "ya_music_transparency": {
 "seen": [],
@@ -341,6 +341,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145841",
+"https://www.kommersant.ru/doc/9145126",
+"https://www.kommersant.ru/doc/9145120",
+"https://www.kommersant.ru/doc/9145102",
 "https://www.kommersant.ru/doc/9145104",
 "https://www.kommersant.ru/doc/9145081",
 "https://www.kommersant.ru/doc/9145046",
@@ -836,16 +840,14 @@
 "https://www.kommersant.ru/doc/9144309",
 "https://www.kommersant.ru/doc/9144339",
 "https://www.kommersant.ru/doc/9144306",
-"https://www.kommersant.ru/doc/9144313",
-"https://www.kommersant.ru/doc/9144305",
-"https://www.kommersant.ru/doc/9144258",
-"https://www.kommersant.ru/doc/9145140",
-"https://www.kommersant.ru/doc/9145136"
+"https://www.kommersant.ru/doc/9144313"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0d4770b5b3ee6b95f2d162",
+"rssexport.rbc.ru:society:6b0d39024f0c5e5986379580",
 "rssexport.rbc.ru:politics:6b0d45d6b5b3ee6b95f2d156",
 "rssexport.rbc.ru:technology_and_media:6b0d2ef33841f28094fde97c",
 "rssexport.rbc.ru:society:6b0d3e230acf557885c81edc",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:politics:6b09894e4e920e25fbf3a671",
 "rssexport.rbc.ru:politics:6b098804d4aceef29ba46bbf",
 "rssexport.rbc.ru:politics:6b098ef6fc9e9c8315239a21",
-"rssexport.rbc.ru:society:6b098a2ccc8a718ef0e287f1",
-"rssexport.rbc.ru:sport:6b0986e2c9336c11aa213e29",
-"rssexport.rbc.ru:quote:6b098d2cc5e29433457b3ec8"
+"rssexport.rbc.ru:society:6b098a2ccc8a718ef0e287f1"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113984/",
+"https://habr.com/ru/companies/bothub/articles/1113980/",
+"https://habr.com/ru/companies/best_pam/articles/1113972/",
 "https://habr.com/ru/companies/pt/articles/1113976/",
 "https://habr.com/ru/companies/tantor/articles/1113922/",
 "https://habr.com/ru/articles/1113966/",
@@ -1851,10 +1854,7 @@
 "https://habr.com/ru/companies/otus/articles/1106686/",
 "https://habr.com/ru/companies/habr_career/articles/1112746/",
 "https://habr.com/ru/specials/1112580/",
-"https://habr.com/ru/companies/ruvds/articles/1112632/",
-"https://habr.com/ru/companies/hostkey/articles/1112742/",
-"https://habr.com/ru/articles/1112722/",
-"https://habr.com/ru/companies/alfa/articles/1111356/"
+"https://habr.com/ru/companies/ruvds/articles/1112632/"
 ],
 "fails": 0
 },
