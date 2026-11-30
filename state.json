@@ -849,6 +849,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b05e3df4013b4ebf3bc59a7",
 "rssexport.rbc.ru:society:6b044a0be6e7ab4b28d2c974",
 "rssexport.rbc.ru:politics:6b0d98b839b43001a0d00f76",
 "rssexport.rbc.ru:business:6b0dde603a3559fe065c756d",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:society:6b0a92e6f1c06d133f885cd6",
 "rssexport.rbc.ru:technology_and_media:6b0a8db0e6064e98d7c834a4",
 "rssexport.rbc.ru:sport:6b0a90907a9d86199a337b10",
-"rssexport.rbc.ru:society:6b0a8f9ad31da4b02bb5fece",
-"rssexport.rbc.ru:radio:6b0954de4c62d0df59e7d925"
+"rssexport.rbc.ru:society:6b0a8f9ad31da4b02bb5fece"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114292/",
+"https://habr.com/ru/articles/1114290/",
 "https://habr.com/ru/articles/1114288/",
 "https://habr.com/ru/companies/tantor/articles/1114124/",
 "https://habr.com/ru/articles/1113608/",
@@ -1855,9 +1857,7 @@
 "https://habr.com/ru/companies/oleg-bunin/articles/1112570/",
 "https://habr.com/ru/companies/infostart/articles/1113008/",
 "https://habr.com/ru/articles/1113006/",
-"https://habr.com/ru/articles/1113004/",
-"https://habr.com/ru/articles/1113002/",
-"https://habr.com/ru/articles/1112866/"
+"https://habr.com/ru/articles/1113004/"
 ],
 "fails": 0
 },
