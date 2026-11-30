@@ -341,6 +341,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145870",
+"https://www.kommersant.ru/doc/9145140",
+"https://www.kommersant.ru/doc/9145136",
 "https://www.kommersant.ru/doc/9145841",
 "https://www.kommersant.ru/doc/9145126",
 "https://www.kommersant.ru/doc/9145120",
@@ -837,10 +840,7 @@
 "https://www.kommersant.ru/doc/9144368",
 "https://www.kommersant.ru/doc/9144337",
 "https://www.kommersant.ru/doc/9144341",
-"https://www.kommersant.ru/doc/9144309",
-"https://www.kommersant.ru/doc/9144339",
-"https://www.kommersant.ru/doc/9144306",
-"https://www.kommersant.ru/doc/9144313"
+"https://www.kommersant.ru/doc/9144309"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113990/",
 "https://habr.com/ru/articles/1113984/",
 "https://habr.com/ru/companies/bothub/articles/1113980/",
 "https://habr.com/ru/companies/best_pam/articles/1113972/",
@@ -1853,8 +1854,7 @@
 "https://habr.com/ru/companies/flowwow/articles/1112718/",
 "https://habr.com/ru/companies/otus/articles/1106686/",
 "https://habr.com/ru/companies/habr_career/articles/1112746/",
-"https://habr.com/ru/specials/1112580/",
-"https://habr.com/ru/companies/ruvds/articles/1112632/"
+"https://habr.com/ru/specials/1112580/"
 ],
 "fails": 0
 },
@@ -3750,6 +3750,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51241",
 "bazabazon/51240",
 "bazabazon/51237",
 "bazabazon/51236",
@@ -4248,8 +4249,7 @@
 "bazabazon/50504",
 "bazabazon/50502",
 "bazabazon/50498",
-"bazabazon/50497",
-"bazabazon/50496"
+"bazabazon/50497"
 ],
 "fails": 0
 },
