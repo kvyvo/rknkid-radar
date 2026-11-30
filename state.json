@@ -344,6 +344,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145275",
+"https://www.kommersant.ru/doc/9145272",
+"https://www.kommersant.ru/doc/9145269",
+"https://www.kommersant.ru/doc/9145267",
+"https://www.kommersant.ru/doc/9145265",
+"https://www.kommersant.ru/doc/9145261",
+"https://www.kommersant.ru/doc/9145259",
 "https://www.kommersant.ru/doc/9146159",
 "https://www.kommersant.ru/doc/9145255",
 "https://www.kommersant.ru/doc/9145252",
@@ -836,19 +843,14 @@
 "https://www.kommersant.ru/doc/9131914",
 "https://www.kommersant.ru/doc/9131907",
 "https://www.kommersant.ru/doc/9131902",
-"https://www.kommersant.ru/doc/9145298",
-"https://www.kommersant.ru/doc/9145297",
-"https://www.kommersant.ru/doc/9145288",
-"https://www.kommersant.ru/doc/9145287",
-"https://www.kommersant.ru/doc/9145282",
-"https://www.kommersant.ru/doc/9145280",
-"https://www.kommersant.ru/doc/9145281",
-"https://www.kommersant.ru/doc/9145279"
+"https://www.kommersant.ru/doc/9145298"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0d881540da9db05774547e",
+"rssexport.rbc.ru:sport:6b0d84edd0e6a05747005b05",
 "rssexport.rbc.ru:sport:6b0d84ac2a5cc42f714a26d6",
 "rssexport.rbc.ru:politics:6b0d7774406d7abf33eb44e2",
 "rssexport.rbc.ru:technology_and_media:6b0d5ee789317cdca3ef9b10",
@@ -1346,9 +1348,7 @@
 "rssexport.rbc.ru:politics:6b09db3dbf589f52924f6a59",
 "rssexport.rbc.ru:economics:6b09d38aaecf8074dd883442",
 "rssexport.rbc.ru:sport:6b09d259c7c952f0aaa46ed1",
-"rssexport.rbc.ru:society:6b09ceffbf589f52924f6a53",
-"rssexport.rbc.ru:society:6b09b526e222cd94f7dff137",
-"rssexport.rbc.ru:sport:6b09cb01b77c1b7b821d3b9c"
+"rssexport.rbc.ru:society:6b09ceffbf589f52924f6a53"
 ],
 "fails": 0
 },
@@ -2368,6 +2368,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28765",
 "kod_ru/28764",
 "kod_ru/28763",
 "kod_ru/28762",
@@ -4264,6 +4265,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102613",
 "shot_shot/102612",
 "shot_shot/102609",
 "shot_shot/102608",
@@ -4762,8 +4764,7 @@
 "shot_shot/101825",
 "shot_shot/101824",
 "shot_shot/101823",
-"shot_shot/101819",
-"shot_shot/101815"
+"shot_shot/101819"
 ],
 "fails": 0
 }
