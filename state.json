@@ -846,6 +846,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0d1c987a1cbbd1e2553d73",
 "rssexport.rbc.ru:finances:6b0d135762f8785bc631d522",
 "rssexport.rbc.ru:sport:6b0d149d6dec7e10aee1512e",
 "rssexport.rbc.ru:society:6b0d0d327a1cbbd1e2553d1f",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:politics:6b0969fac88271e684d2f522",
 "rssexport.rbc.ru:politics:6b0959e2b52c2d949eea5626",
 "rssexport.rbc.ru:politics:6b09683f9e82f28fc09de607",
-"rssexport.rbc.ru:quote:6b08465aa56ff4a1db7a05ed",
-"rssexport.rbc.ru:radio:6b0951542d72bd60552950ac"
+"rssexport.rbc.ru:quote:6b08465aa56ff4a1db7a05ed"
 ],
 "fails": 0
 },
@@ -1860,6 +1860,11 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_wildberries_zapustila_spetsialnyj",
+"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_niu_vshe_budut_gotovit",
+"https://www.cnews.ru/news/line/2026-11-30_megafon_perevel_odnu_iz",
+"https://www.cnews.ru/news/line/2026-11-30_gk_softline_i_rr-teh_rasshiryayut",
+"https://www.cnews.ru/news/line/2026-11-30_vernyj_i_kontur_zapustili",
 "https://www.cnews.ru/news/top/2026-11-23_sdelat_windows_11_snova_velikoj",
 "https://www.cnews.ru/news/top/2026-11-30_google_massovo_banit_rossiyan",
 "https://www.cnews.ru/news/line/2026-11-30_poe_do_90_vt_na_port_telekommunikatsionnye",
@@ -2354,12 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-23_softlajn_rezko_sokratil",
 "https://www.cnews.ru/news/top/2026-11-23_iz-za_ii_gosvedomstva_i_kompanii",
 "https://www.cnews.ru/news/top/2026-11-23_sovladeltsu_gigantskogo",
-"https://www.cnews.ru/news/top/2026-11-23_golografiya_sverhvysokogo",
-"https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-23_vkusvill_vnedril_ii-pomoshchnika",
-"https://www.cnews.ru/news/line/2026-11-23_po_sistema_upravleniya_shd",
-"https://www.cnews.ru/news/line/2026-11-23_sberbank_otkryl_ofis_s_tsifrovym",
-"https://www.cnews.ru/news/line/2026-11-23_v_fabrike_xbrl_realizovano"
+"https://www.cnews.ru/news/top/2026-11-23_golografiya_sverhvysokogo"
 ],
 "fails": 0
 },
