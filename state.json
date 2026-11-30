@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145230",
 "https://www.kommersant.ru/doc/9146077",
 "https://www.kommersant.ru/doc/9146061",
 "https://www.kommersant.ru/doc/9145222",
@@ -839,8 +840,7 @@
 "https://www.kommersant.ru/doc/9132099",
 "https://www.kommersant.ru/doc/9132081",
 "https://www.kommersant.ru/doc/9145236",
-"https://www.kommersant.ru/doc/9132076",
-"https://www.kommersant.ru/doc/9132086"
+"https://www.kommersant.ru/doc/9132076"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/studyai/articles/1114084/",
 "https://habr.com/ru/articles/1114082/",
 "https://habr.com/ru/articles/1114078/",
 "https://habr.com/ru/companies/timeweb/articles/1109108/",
@@ -1853,13 +1854,14 @@
 "https://habr.com/ru/articles/1112896/",
 "https://habr.com/ru/articles/1112894/",
 "https://habr.com/ru/articles/1112886/",
-"https://habr.com/ru/articles/1112878/",
-"https://habr.com/ru/articles/1112874/"
+"https://habr.com/ru/articles/1112878/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_alfastrahovanie_protestiruet",
+"https://www.cnews.ru/news/line/2026-11-30_samokat_zapuskaet_mcp-server",
 "https://www.cnews.ru/news/top/2026-11-30_gigantskij_rossijskij_ritejler",
 "https://www.cnews.ru/news/top/2026-11-24_gegemonii_google_chrome_konetsvyhodets",
 "https://www.cnews.ru/news/top/2026-11-24_moshenniki_maskiruyutsya_pod",
@@ -2357,9 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-18_utverzhdena_kontseptsiya_tsifrovizatsii",
 "https://www.cnews.ru/news/line/2026-11-24_t-tehnologii_otkryla_ii-agentam",
 "https://www.cnews.ru/news/line/2026-11-24_atisu_i_cargorun_obedinili_poisk",
-"https://www.cnews.ru/news/line/2026-11-24_fsk_sozdala_platformu_ii-agentov",
-"https://www.cnews.ru/news/line/2026-11-24_aeroflot_vnedril_tehnologiyu",
-"https://www.cnews.ru/news/top/2026-11-18_rossiyane_pobedili_nerabotayushchuyu"
+"https://www.cnews.ru/news/line/2026-11-24_fsk_sozdala_platformu_ii-agentov"
 ],
 "fails": 0
 },
