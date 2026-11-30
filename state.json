@@ -849,6 +849,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d8b1adaec823a24505126",
+"rssexport.rbc.ru:politics:6b0d8638b082f6f8ec549e9a",
 "rssexport.rbc.ru:society:6b0d8bc80388c2b3e9bada55",
 "rssexport.rbc.ru:politics:6b0d7ed843c8147bbd0111bd",
 "rssexport.rbc.ru:society:6b0d89dcaca88df6cf1911be",
@@ -1346,9 +1348,7 @@
 "rssexport.rbc.ru:politics:6b09ebfad561dba2df866f83",
 "rssexport.rbc.ru:technology_and_media:6b09ba18aecf8074dd883411",
 "rssexport.rbc.ru:society:6b09eab5189f0d5faa2bfcf5",
-"rssexport.rbc.ru:politics:6b09d7bbc17330ad4b614964",
-"rssexport.rbc.ru:politics:6b09e3ba38ef3b65fb2e4df6",
-"rssexport.rbc.ru:politics:6b09dfa1bf589f52924f6a5f"
+"rssexport.rbc.ru:politics:6b09d7bbc17330ad4b614964"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/contentai/articles/1114110/",
 "https://habr.com/ru/companies/kaspersky/articles/1114026/",
 "https://habr.com/ru/articles/1114106/",
 "https://habr.com/ru/companies/cloud_ru/articles/1113978/",
@@ -1856,13 +1857,13 @@
 "https://habr.com/ru/articles/1112544/",
 "https://habr.com/ru/articles/1112922/",
 "https://habr.com/ru/articles/1112526/",
-"https://habr.com/ru/articles/1112920/",
-"https://habr.com/ru/articles/1112914/"
+"https://habr.com/ru/articles/1112920/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-24_vsemirno_izvestnyj_pochtovyj",
 "https://www.cnews.ru/news/top/2026-11-30_rossijskij_razrabotchik_subd",
 "https://www.cnews.ru/news/top/2026-11-30_pechatnye_platy_iz_importnyh",
 "https://www.cnews.ru/news/top/2026-11-30_lyubimye_milliardami_windows",
@@ -2361,8 +2362,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_mts_zapustila_prodazhi_virtualnoj",
 "https://www.cnews.ru/news/top/2026-11-18_kembridzhskij_slovar_vybral",
 "https://www.cnews.ru/news/line/2026-11-24_mts_krupnyj_nizhegorodskij",
-"https://www.cnews.ru/news/line/2026-11-24_okdesk_rasshiril_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-24_efsol_avtomatizirovala_kontrol"
+"https://www.cnews.ru/news/line/2026-11-24_okdesk_rasshiril_vozmozhnosti"
 ],
 "fails": 0
 },
@@ -3760,6 +3760,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51254",
 "bazabazon/51253",
 "bazabazon/51251",
 "bazabazon/51248",
@@ -4258,8 +4259,7 @@
 "bazabazon/50522",
 "bazabazon/50521",
 "bazabazon/50520",
-"bazabazon/50517",
-"bazabazon/50516"
+"bazabazon/50517"
 ],
 "fails": 0
 },
