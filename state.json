@@ -341,6 +341,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145654",
+"https://www.kommersant.ru/doc/9145661",
 "https://www.kommersant.ru/doc/9145675",
 "https://www.kommersant.ru/doc/9145668",
 "https://www.kommersant.ru/doc/9144611",
@@ -838,14 +840,14 @@
 "https://www.kommersant.ru/doc/9132132",
 "https://www.kommersant.ru/doc/9132133",
 "https://www.kommersant.ru/doc/9132130",
-"https://www.kommersant.ru/doc/9131977",
-"https://www.kommersant.ru/doc/9131959",
-"https://www.kommersant.ru/doc/9131955"
+"https://www.kommersant.ru/doc/9131977"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d28167165232b249e5ddc",
+"rssexport.rbc.ru::6b0d28940792de4f91961f2f",
 "rssexport.rbc.ru:politics:6b0d180a9a65f22bd6092ff2",
 "rssexport.rbc.ru:society:6b0d25b07a1cbbd1e2553db8",
 "rssexport.rbc.ru:society:6b0d12cc9a65f22bd6092fc4",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:economics:6b09710bf1c06d133f885ccf",
 "rssexport.rbc.ru:politics:6b094e91d8e4dc3823d314d3",
 "rssexport.rbc.ru:economics:6b096f1c38ef3b65fb2e4d51",
-"rssexport.rbc.ru:quote:6a68b9e49a79472f9b5ddffd",
-"rssexport.rbc.ru:politics:6b096bd5d08ea766c332d021",
-"rssexport.rbc.ru:sport:6b0964fd38ef3b65fb2e4d2d"
+"rssexport.rbc.ru:quote:6a68b9e49a79472f9b5ddffd"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/hostes/articles/1113862/",
 "https://habr.com/ru/articles/1113860/",
 "https://habr.com/ru/articles/1113858/",
 "https://habr.com/ru/companies/teamly/articles/1113054/",
@@ -1853,13 +1854,16 @@
 "https://habr.com/ru/articles/1112582/",
 "https://habr.com/ru/companies/X5Tech/articles/1108268/",
 "https://habr.com/ru/companies/rubytech/articles/1112576/",
-"https://habr.com/ru/companies/garage8/articles/1112578/",
-"https://habr.com/ru/articles/1112308/"
+"https://habr.com/ru/companies/garage8/articles/1112578/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu",
+"https://www.cnews.ru/news/line/2026-11-30_t-bank_zapustil_kriptokoshelek",
+"https://www.cnews.ru/news/line/2026-11-30_yandeks_nedvizhimost_zapustila",
+"https://www.cnews.ru/news/line/2026-11-30_vgate_52_ot_koda_bezopasnosti",
 "https://www.cnews.ru/news/line/2026-11-30_tsentr_sertifikatsii_aladdin_enterprise",
 "https://www.cnews.ru/news/line/2026-11-30_corpsoft24_zapustil_novoe_napravlenie",
 "https://www.cnews.ru/news/top/2026-11-23_iz_litsenzionnogo_soglasheniya",
@@ -2355,11 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_zolotoe_yabloko_v_dni_rasprodazh",
 "https://www.cnews.ru/news/line/2026-11-23_pokupki_pryamo_s_bannera",
 "https://www.cnews.ru/news/top/2026-10-13_rexant_zapustil_sistemnuyu_garantiyu",
-"https://www.cnews.ru/news/line/2026-11-23_hyperpc_zapuskaet_novye_napravleniya",
-"https://www.cnews.ru/news/line/2026-11-23_promyshlennye_predpriyatiya",
-"https://www.cnews.ru/news/line/2026-11-23_pri_apkit_sozdan_sovet_po",
-"https://www.cnews.ru/news/line/2026-11-23_47_studentov_nazvali_namerennyj",
-"https://www.cnews.ru/news/line/2026-11-23_befree_vydal_pokupatelyam_id"
+"https://www.cnews.ru/news/line/2026-11-23_hyperpc_zapuskaet_novye_napravleniya"
 ],
 "fails": 0
 },
@@ -2946,6 +2946,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21266",
 "ekaterina_mizulina/21265",
 "ekaterina_mizulina/21264",
 "ekaterina_mizulina/21263",
