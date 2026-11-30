@@ -341,6 +341,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145753",
+"https://www.kommersant.ru/doc/9145758",
+"https://www.kommersant.ru/doc/9145757",
 "https://www.kommersant.ru/doc/9145747",
 "https://www.kommersant.ru/doc/9145734",
 "https://www.kommersant.ru/doc/9145700",
@@ -837,10 +840,7 @@
 "https://www.kommersant.ru/doc/9144229",
 "https://www.kommersant.ru/doc/9144223",
 "https://www.kommersant.ru/doc/9144235",
-"https://www.kommersant.ru/doc/9144225",
-"https://www.kommersant.ru/doc/9144219",
-"https://www.kommersant.ru/doc/9144218",
-"https://www.kommersant.ru/doc/9144184"
+"https://www.kommersant.ru/doc/9144225"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113916/",
+"https://habr.com/ru/articles/1113914/",
+"https://habr.com/ru/articles/1113912/",
 "https://habr.com/ru/articles/1113910/",
 "https://habr.com/ru/articles/1113906/",
 "https://habr.com/ru/articles/1113904/",
@@ -1851,10 +1854,7 @@
 "https://habr.com/ru/companies/vk/articles/1112596/",
 "https://habr.com/ru/companies/piter/articles/1112132/",
 "https://habr.com/ru/articles/1112658/",
-"https://habr.com/ru/articles/1112646/",
-"https://habr.com/ru/companies/amiga_ru/articles/1112656/",
-"https://habr.com/ru/companies/orion_soft/articles/1112652/",
-"https://habr.com/ru/articles/1112650/"
+"https://habr.com/ru/articles/1112646/"
 ],
 "fails": 0
 },
