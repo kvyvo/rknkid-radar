@@ -344,6 +344,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146298",
+"https://www.kommersant.ru/doc/9146287",
+"https://www.kommersant.ru/doc/9145012",
 "https://www.kommersant.ru/doc/9146296",
 "https://www.kommersant.ru/doc/9146277",
 "https://www.kommersant.ru/doc/9146266",
@@ -840,15 +843,15 @@
 "https://www.kommersant.ru/doc/9145123",
 "https://www.kommersant.ru/doc/9145311",
 "https://www.kommersant.ru/doc/9145309",
-"https://www.kommersant.ru/doc/9145310",
-"https://www.kommersant.ru/doc/9145090",
-"https://www.kommersant.ru/doc/9145017",
-"https://www.kommersant.ru/doc/9145015"
+"https://www.kommersant.ru/doc/9145310"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b0d6ced20e353c825283448",
+"rssexport.rbc.ru:politics:6b0d6975d0e6a05747005a7f",
+"rssexport.rbc.ru:technology_and_media:6b0d9df76bcf3e9abd2338bb",
 "rssexport.rbc.ru:sport:6b0d9a2b611ee3e3ed5cadf2",
 "rssexport.rbc.ru:finances:6b0d8779348ec1b1356630bb",
 "rssexport.rbc.ru:politics:6b0d985d6bcf3e9abd2338b5",
@@ -1345,10 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0a317719819775a8ef2835",
 "rssexport.rbc.ru:finances:6b07d71e9144335a03e80580",
 "rssexport.rbc.ru:politics:6b0a3f470ab748143ace2a5b",
-"rssexport.rbc.ru:technology_and_media:6b0a2bf719819775a8ef2833",
-"rssexport.rbc.ru:politics:6b0a367492caba2d13611cda",
-"rssexport.rbc.ru:politics:6b0a1f73f4d5345623db4fde",
-"rssexport.rbc.ru:politics:6b0a317370dceef9b37d925a"
+"rssexport.rbc.ru:technology_and_media:6b0a2bf719819775a8ef2833"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114168/",
 "https://habr.com/ru/companies/bothub/articles/1114166/",
 "https://habr.com/ru/companies/smartengines/articles/1114162/",
 "https://habr.com/ru/articles/1114160/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/sberbank/articles/1111904/",
 "https://habr.com/ru/articles/1112944/",
 "https://habr.com/ru/companies/diasoft_company/articles/1112858/",
-"https://habr.com/ru/companies/safemobile/articles/1112734/",
-"https://habr.com/ru/articles/1112946/"
+"https://habr.com/ru/companies/safemobile/articles/1112734/"
 ],
 "fails": 0
 },
