@@ -1358,6 +1358,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114258/",
+"https://habr.com/ru/articles/1114042/",
 "https://habr.com/ru/articles/1114242/",
 "https://habr.com/ru/articles/1114240/",
 "https://habr.com/ru/articles/1114236/",
@@ -1855,9 +1857,7 @@
 "https://habr.com/ru/articles/1112970/",
 "https://habr.com/ru/articles/1112994/",
 "https://habr.com/ru/companies/sberbank/articles/1112846/",
-"https://habr.com/ru/companies/2gis/articles/1106468/",
-"https://habr.com/ru/articles/1112990/",
-"https://habr.com/ru/companies/okdesk/articles/1112988/"
+"https://habr.com/ru/companies/2gis/articles/1106468/"
 ],
 "fails": 0
 },
@@ -2960,6 +2960,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21278",
 "ekaterina_mizulina/21277",
 "ekaterina_mizulina/21274",
 "ekaterina_mizulina/21273",
