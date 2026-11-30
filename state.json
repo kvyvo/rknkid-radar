@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64624/",
 "http://duma.gov.ru/news/64622/",
 "http://duma.gov.ru/news/64623/",
 "http://duma.gov.ru/news/64618/",
@@ -343,6 +344,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146169",
+"https://www.kommersant.ru/doc/9146055",
+"https://www.kommersant.ru/doc/9145003",
+"https://www.kommersant.ru/doc/9144999",
+"https://www.kommersant.ru/doc/9144997",
 "https://www.kommersant.ru/doc/9146130",
 "https://www.kommersant.ru/doc/9146107",
 "https://www.kommersant.ru/doc/9146156",
@@ -837,17 +843,13 @@
 "https://www.kommersant.ru/doc/9145250",
 "https://www.kommersant.ru/doc/9145243",
 "https://www.kommersant.ru/doc/9145239",
-"https://www.kommersant.ru/doc/9145087",
-"https://www.kommersant.ru/doc/9145056",
-"https://www.kommersant.ru/doc/9145057",
-"https://www.kommersant.ru/doc/9145054",
-"https://www.kommersant.ru/doc/9145004",
-"https://www.kommersant.ru/doc/9145238"
+"https://www.kommersant.ru/doc/9145087"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b0d84d4348ec1b1356630b0",
 "rssexport.rbc.ru:quote:6b0d5d8920e353c8252833e5",
 "rssexport.rbc.ru:society:6b0d80eab082f6f8ec549e7f",
 "rssexport.rbc.ru:politics:6b0d716bb895ed8f1a216cd1",
@@ -1346,8 +1348,7 @@
 "rssexport.rbc.ru:sport:6b09cd8dd8e4dc3823d31501",
 "rssexport.rbc.ru::6b09c5f108ef4fbd6668ad97",
 "rssexport.rbc.ru:economics:6b09ca97de41e7576bd4a99f",
-"rssexport.rbc.ru:society:6b09c4cbf4d5345623db4fc1",
-"rssexport.rbc.ru:sport:6b09c8e738ef3b65fb2e4dec"
+"rssexport.rbc.ru:society:6b09c4cbf4d5345623db4fc1"
 ],
 "fails": 0
 },
@@ -1862,6 +1863,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_nachinayushchie_it-spetsialisty",
 "https://www.cnews.ru/news/line/2026-11-30_ii_pomogaet_pyaterochke",
 "https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit",
 "https://www.cnews.ru/news/line/2026-11-30_alfastrahovanie_protestiruet",
@@ -2360,8 +2362,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_red_security_kazhdoe_trete_obyavlenie",
 "https://www.cnews.ru/news/top/2026-11-24_vsemirno_izvestnyj_pochtovyj",
 "https://www.cnews.ru/news/line/2026-11-24_v_dataplan_25_poyavilis_tsifrovye",
-"https://www.cnews.ru/news/top/2026-11-18_utverzhdena_kontseptsiya_tsifrovizatsii",
-"https://www.cnews.ru/news/line/2026-11-24_t-tehnologii_otkryla_ii-agentam"
+"https://www.cnews.ru/news/top/2026-11-18_utverzhdena_kontseptsiya_tsifrovizatsii"
 ],
 "fails": 0
 },
