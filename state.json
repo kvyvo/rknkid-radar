@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145987",
 "https://www.kommersant.ru/doc/9145974",
 "https://www.kommersant.ru/doc/9145963",
 "https://www.kommersant.ru/doc/9145952",
@@ -839,8 +840,7 @@
 "https://www.kommersant.ru/doc/9144633",
 "https://www.kommersant.ru/doc/9144630",
 "https://www.kommersant.ru/doc/9144623",
-"https://www.kommersant.ru/doc/9144621",
-"https://www.kommersant.ru/doc/9144614"
+"https://www.kommersant.ru/doc/9144621"
 ],
 "fails": 0
 },
@@ -1860,6 +1860,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_sber_zavershil_importozameshchenie",
 "https://www.cnews.ru/news/line/2026-11-30_chetvert_rossiyan_do_sih_por",
 "https://www.cnews.ru/news/line/2026-11-30_iz-za_razvitiya_ii_spros_smb",
 "https://www.cnews.ru/news/line/2026-11-30_set_klinik_bud_zdorov",
@@ -2358,8 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-18_tsentrobank_potreboval_peredachi",
 "https://www.cnews.ru/news/line/2026-11-24_globus_zapuskaet_napravlenie",
 "https://www.cnews.ru/news/line/2026-11-24_vyshel_service_pack_3_dlya_model_studio",
-"https://www.cnews.ru/news/line/2026-11-24_novaya_versiya_sistemy_multifactor",
-"https://www.cnews.ru/news/line/2026-11-24_megafon_moderniziroval"
+"https://www.cnews.ru/news/line/2026-11-24_novaya_versiya_sistemy_multifactor"
 ],
 "fails": 0
 },
@@ -4257,6 +4257,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102608",
 "shot_shot/102606",
 "shot_shot/102605",
 "shot_shot/102604",
@@ -4755,8 +4756,7 @@
 "shot_shot/101819",
 "shot_shot/101815",
 "shot_shot/101814",
-"shot_shot/101813",
-"shot_shot/101812"
+"shot_shot/101813"
 ],
 "fails": 0
 }
