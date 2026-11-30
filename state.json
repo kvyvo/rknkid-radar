@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146452",
 "https://www.kommersant.ru/doc/9145414",
 "https://www.kommersant.ru/doc/9146435",
 "https://www.kommersant.ru/doc/9146434",
@@ -842,8 +843,7 @@
 "https://www.kommersant.ru/doc/9131912",
 "https://www.kommersant.ru/doc/9145415",
 "https://www.kommersant.ru/doc/9131839",
-"https://www.kommersant.ru/doc/9131837",
-"https://www.kommersant.ru/doc/9131836"
+"https://www.kommersant.ru/doc/9131837"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114288/",
 "https://habr.com/ru/companies/tantor/articles/1114124/",
 "https://habr.com/ru/articles/1113608/",
 "https://habr.com/ru/articles/1114280/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/articles/1113006/",
 "https://habr.com/ru/articles/1113004/",
 "https://habr.com/ru/articles/1113002/",
-"https://habr.com/ru/articles/1112866/",
-"https://habr.com/ru/companies/habr/articles/1111108/"
+"https://habr.com/ru/articles/1112866/"
 ],
 "fails": 0
 },
