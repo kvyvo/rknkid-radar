@@ -846,6 +846,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b0d34f18c27dfe946161cbb",
 "rssexport.rbc.ru:radio:6b0d33e3429a6cdbd0060ba1",
 "rssexport.rbc.ru:politics:6b0d2190cd1aaca23eb91b17",
 "rssexport.rbc.ru:politics:6b0d30a7429a6cdbd0060b94",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:politics:6b0975959e98df824d8e66b6",
 "rssexport.rbc.ru:quote:6b005517643dc7ef466fd939",
 "rssexport.rbc.ru:radio:6b09784bf5ab82e84b89391c",
-"rssexport.rbc.ru:politics:6b09786a564cdd8d098fee8e",
-"rssexport.rbc.ru:society:6b096b80c5e29433457b3e5e"
+"rssexport.rbc.ru:politics:6b09786a564cdd8d098fee8e"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,11 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113910/",
+"https://habr.com/ru/articles/1113906/",
+"https://habr.com/ru/articles/1113904/",
+"https://habr.com/ru/articles/1113902/",
+"https://habr.com/ru/articles/1113898/",
 "https://habr.com/ru/companies/trinfico_private/articles/1113896/",
 "https://habr.com/ru/companies/onlinepatent/articles/1113894/",
 "https://habr.com/ru/articles/1113892/",
@@ -1849,17 +1854,16 @@
 "https://habr.com/ru/articles/1112646/",
 "https://habr.com/ru/companies/amiga_ru/articles/1112656/",
 "https://habr.com/ru/companies/orion_soft/articles/1112652/",
-"https://habr.com/ru/articles/1112650/",
-"https://habr.com/ru/companies/nanosoft/articles/1112648/",
-"https://habr.com/ru/articles/1111710/",
-"https://habr.com/ru/articles/1112640/",
-"https://habr.com/ru/companies/first/articles/1112062/",
-"https://habr.com/ru/companies/vktech/articles/1112638/"
+"https://habr.com/ru/articles/1112650/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_mar_consult_48_polozhitelno_otnosyatsya",
+"https://www.cnews.ru/news/line/2026-11-30_cloudru_predstavil_novye_instrumenty",
+"https://www.cnews.ru/news/line/2026-11-30_sberteh_vnedril_ii-sovetnika",
+"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_axenix_pomogut_biznesu",
 "https://www.cnews.ru/news/line/2026-11-30_moskovskij_innovatsionnyj",
 "https://www.cnews.ru/news/line/2026-11-30_usergate_zanyal_pervoe_mesto_na",
 "https://www.cnews.ru/news/line/2026-11-30_developery_perehodyat_k_avtomatizatsii",
@@ -2355,11 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-17_flesh-pamyat_dlya_pk_i_smartfonov",
 "https://www.cnews.ru/news/line/2026-11-24_tsentr_kompetentsij_po_kiberbezopasnosti",
 "https://www.cnews.ru/news/line/2026-11-24_mts_obnovila_set_domashnego",
-"https://www.cnews.ru/news/line/2026-11-24_mts_vklyuchila_5g_v_severnoj",
-"https://www.cnews.ru/news/line/2026-11-24_gibkoe_upravlenie_setyu",
-"https://www.cnews.ru/news/top/2026-11-17_sluhi_o_blokirovke_steam_razveyany",
-"https://www.cnews.ru/news/line/2026-11-24_ii-analiz_proektov_i_otchet",
-"https://www.cnews.ru/news/line/2026-11-24_megafon_obnovil_sputnikovoe"
+"https://www.cnews.ru/news/line/2026-11-24_mts_vklyuchila_5g_v_severnoj"
 ],
 "fails": 0
 },
