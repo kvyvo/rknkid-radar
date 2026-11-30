@@ -341,6 +341,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146063",
+"https://www.kommersant.ru/doc/9145154",
+"https://www.kommersant.ru/doc/9145153",
+"https://www.kommersant.ru/doc/9145152",
+"https://www.kommersant.ru/doc/9145151",
+"https://www.kommersant.ru/doc/9145150",
+"https://www.kommersant.ru/doc/9145149",
+"https://www.kommersant.ru/doc/9145148",
+"https://www.kommersant.ru/doc/9145147",
+"https://www.kommersant.ru/doc/9145146",
 "https://www.kommersant.ru/doc/9146047",
 "https://www.kommersant.ru/doc/9145145",
 "https://www.kommersant.ru/doc/9145144",
@@ -830,22 +840,13 @@
 "https://www.kommersant.ru/doc/9144985",
 "https://www.kommersant.ru/doc/9144983",
 "https://www.kommersant.ru/doc/9144979",
-"https://www.kommersant.ru/doc/9144977",
-"https://www.kommersant.ru/doc/9144973",
-"https://www.kommersant.ru/doc/9144974",
-"https://www.kommersant.ru/doc/9144967",
-"https://www.kommersant.ru/doc/9144970",
-"https://www.kommersant.ru/doc/9144963",
-"https://www.kommersant.ru/doc/9144962",
-"https://www.kommersant.ru/doc/9144956",
-"https://www.kommersant.ru/doc/9144955",
-"https://www.kommersant.ru/doc/9131881",
-"https://www.kommersant.ru/doc/9131850"
+"https://www.kommersant.ru/doc/9144977"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0d6f9e29c92fa31002c8e9",
 "rssexport.rbc.ru::6b0d6d9a108d7b079f257694",
 "rssexport.rbc.ru:society:6b0d6cde20e353c825283446",
 "rssexport.rbc.ru:finances:6b0d6d5320e353c82528344b",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:society:6b09b6c7c8f78776711f9853",
 "rssexport.rbc.ru:politics:6b09ae5a4e920e25fbf3a71e",
 "rssexport.rbc.ru:society:6b09b4a4ebe10324bce586ca",
-"rssexport.rbc.ru:politics:6b09a00524e14361686bbaa6",
-"rssexport.rbc.ru:politics:6b09af6e4e920e25fbf3a720"
+"rssexport.rbc.ru:politics:6b09a00524e14361686bbaa6"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114064/",
 "https://habr.com/ru/companies/nanosoft/articles/1114062/",
 "https://habr.com/ru/companies/yougile/articles/1114060/",
 "https://habr.com/ru/companies/infostart/articles/1114058/",
@@ -1853,8 +1854,7 @@
 "https://habr.com/ru/companies/otus/articles/1101912/",
 "https://habr.com/ru/articles/1112816/",
 "https://habr.com/ru/articles/1112814/",
-"https://habr.com/ru/companies/cloud_ru/articles/1112680/",
-"https://habr.com/ru/articles/1112812/"
+"https://habr.com/ru/companies/cloud_ru/articles/1112680/"
 ],
 "fails": 0
 },
