@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146386",
 "https://www.kommersant.ru/doc/9146357",
 "https://www.kommersant.ru/doc/9146381",
 "https://www.kommersant.ru/doc/9146382",
@@ -842,8 +843,7 @@
 "https://www.kommersant.ru/doc/9145369",
 "https://www.kommersant.ru/doc/9144465",
 "https://www.kommersant.ru/doc/9144480",
-"https://www.kommersant.ru/doc/9144479",
-"https://www.kommersant.ru/doc/9144280"
+"https://www.kommersant.ru/doc/9144479"
 ],
 "fails": 0
 },
@@ -3257,6 +3257,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79762",
 "mash/79761",
 "mash/79760",
 "mash/79759",
@@ -3755,8 +3756,7 @@
 "mash/79073",
 "mash/79070",
 "mash/79065",
-"mash/79064",
-"mash/79063"
+"mash/79064"
 ],
 "fails": 0
 },
