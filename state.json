@@ -344,6 +344,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146159",
+"https://www.kommersant.ru/doc/9145255",
+"https://www.kommersant.ru/doc/9145252",
+"https://www.kommersant.ru/doc/9145250",
+"https://www.kommersant.ru/doc/9145243",
+"https://www.kommersant.ru/doc/9145239",
+"https://www.kommersant.ru/doc/9145087",
 "https://www.kommersant.ru/doc/9146179",
 "https://www.kommersant.ru/doc/9145238",
 "https://www.kommersant.ru/doc/9145056",
@@ -836,19 +843,15 @@
 "https://www.kommersant.ru/doc/9145282",
 "https://www.kommersant.ru/doc/9145280",
 "https://www.kommersant.ru/doc/9145281",
-"https://www.kommersant.ru/doc/9145279",
-"https://www.kommersant.ru/doc/9145275",
-"https://www.kommersant.ru/doc/9145272",
-"https://www.kommersant.ru/doc/9145269",
-"https://www.kommersant.ru/doc/9145267",
-"https://www.kommersant.ru/doc/9145265",
-"https://www.kommersant.ru/doc/9145261",
-"https://www.kommersant.ru/doc/9145259"
+"https://www.kommersant.ru/doc/9145279"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0d84ac2a5cc42f714a26d6",
+"rssexport.rbc.ru:politics:6b0d7774406d7abf33eb44e2",
+"rssexport.rbc.ru:technology_and_media:6b0d5ee789317cdca3ef9b10",
 "rssexport.rbc.ru:society:6b0d873c43c8147bbd0111d0",
 "rssexport.rbc.ru:technology_and_media:6b0d84d4348ec1b1356630b0",
 "rssexport.rbc.ru:quote:6b0d5d8920e353c8252833e5",
@@ -1345,10 +1348,7 @@
 "rssexport.rbc.ru:sport:6b09d259c7c952f0aaa46ed1",
 "rssexport.rbc.ru:society:6b09ceffbf589f52924f6a53",
 "rssexport.rbc.ru:society:6b09b526e222cd94f7dff137",
-"rssexport.rbc.ru:sport:6b09cb01b77c1b7b821d3b9c",
-"rssexport.rbc.ru:sport:6b09cd8dd8e4dc3823d31501",
-"rssexport.rbc.ru::6b09c5f108ef4fbd6668ad97",
-"rssexport.rbc.ru:economics:6b09ca97de41e7576bd4a99f"
+"rssexport.rbc.ru:sport:6b09cb01b77c1b7b821d3b9c"
 ],
 "fails": 0
 },
@@ -1863,6 +1863,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_lyubimye_milliardami_windows",
+"https://www.cnews.ru/news/top/2026-11-30_hakery_vzlomali_oblachnuyu",
 "https://www.cnews.ru/news/line/2026-11-30_nachinayushchie_it-spetsialisty",
 "https://www.cnews.ru/news/line/2026-11-30_ii_pomogaet_pyaterochke",
 "https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit",
@@ -2360,9 +2362,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_okdesk_rasshiril_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-24_efsol_avtomatizirovala_kontrol",
 "https://www.cnews.ru/news/line/2026-11-24_red_security_kazhdoe_trete_obyavlenie",
-"https://www.cnews.ru/news/top/2026-11-24_vsemirno_izvestnyj_pochtovyj",
-"https://www.cnews.ru/news/line/2026-11-24_v_dataplan_25_poyavilis_tsifrovye",
-"https://www.cnews.ru/news/top/2026-11-18_utverzhdena_kontseptsiya_tsifrovizatsii"
+"https://www.cnews.ru/news/top/2026-11-24_vsemirno_izvestnyj_pochtovyj"
 ],
 "fails": 0
 },
