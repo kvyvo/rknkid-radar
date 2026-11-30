@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145779",
 "https://www.kommersant.ru/doc/9145759",
 "https://www.kommersant.ru/doc/9145772",
 "https://www.kommersant.ru/doc/9145753",
@@ -839,13 +840,13 @@
 "https://www.kommersant.ru/doc/9144580",
 "https://www.kommersant.ru/doc/9144568",
 "https://www.kommersant.ru/doc/9144275",
-"https://www.kommersant.ru/doc/9144229",
-"https://www.kommersant.ru/doc/9144223"
+"https://www.kommersant.ru/doc/9144229"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru::6b0d3a524f0c5e598637958d",
 "rssexport.rbc.ru:society:6b0d3572383137a3f4b21e73",
 "rssexport.rbc.ru:politics:6b0d1e3e3841f28094fde932",
 "rssexport.rbc.ru:sport:6b0d2aad03d258cc9b7bb1e2",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:technology_and_media:6b094c1a82f6f027cc14e58b",
 "rssexport.rbc.ru:business:6b09769fdf1f17932af0bddc",
 "rssexport.rbc.ru:economics:6b097d4c9e98df824d8e66d9",
-"rssexport.rbc.ru:sport:6b097a4f9e82f28fc09de63e",
-"rssexport.rbc.ru:society:6b097bb60c9ba57f2ba70108"
+"rssexport.rbc.ru:sport:6b097a4f9e82f28fc09de63e"
 ],
 "fails": 0
 },
@@ -1860,6 +1860,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_kartochnye_printery_tretego",
+"https://www.cnews.ru/news/line/2026-11-30_solar_chislo_zablokirovannyh",
+"https://www.cnews.ru/news/line/2026-11-30_vypushchena_subd_tantor_postgres_18",
 "https://www.cnews.ru/news/line/2026-11-30_krasnoyarskij_kraj_popal",
 "https://www.cnews.ru/news/line/2026-11-30_mar_consult_48_polozhitelno_otnosyatsya",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_predstavil_novye_instrumenty",
@@ -2356,10 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-17_poka_passiya_huanga_zanimalas",
 "https://www.cnews.ru/news/line/2026-11-24_trassir_predstavil_kamery_rossijskogo",
 "https://www.cnews.ru/news/line/2026-11-24_v_oez_tehnopolis_moskva",
-"https://www.cnews.ru/news/top/2026-10-03_megakorporatsiya_rossii_mozhet",
-"https://www.cnews.ru/news/top/2026-11-17_flesh-pamyat_dlya_pk_i_smartfonov",
-"https://www.cnews.ru/news/line/2026-11-24_tsentr_kompetentsij_po_kiberbezopasnosti",
-"https://www.cnews.ru/news/line/2026-11-24_mts_obnovila_set_domashnego"
+"https://www.cnews.ru/news/top/2026-10-03_megakorporatsiya_rossii_mozhet"
 ],
 "fails": 0
 },
@@ -4252,6 +4252,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102600",
 "shot_shot/102599",
 "shot_shot/102597",
 "shot_shot/102596",
@@ -4750,8 +4751,7 @@
 "shot_shot/101812",
 "shot_shot/101809",
 "shot_shot/101806",
-"shot_shot/101805",
-"shot_shot/101804"
+"shot_shot/101805"
 ],
 "fails": 0
 }
