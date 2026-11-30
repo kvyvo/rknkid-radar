@@ -846,6 +846,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d408781da8e061c0444ac",
+"rssexport.rbc.ru:politics:6b0d430b0ab748143ace2a6e",
 "rssexport.rbc.ru:society:6b0d3cfa9a9d9a2d8aacbef9",
 "rssexport.rbc.ru:society:6b0d415d1aa0fb91ca5d3e32",
 "rssexport.rbc.ru:quote:6b0d3efa0792de4f91961f70",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:society:6b0988fad08ea766c332d0aa",
 "rssexport.rbc.ru:society:6b0968f02f87db4659843ef3",
 "rssexport.rbc.ru:economics:6b097764965e275022b2ab13",
-"rssexport.rbc.ru:radio:6b09897f9e82f28fc09de69a",
-"rssexport.rbc.ru:society:6b0981430c9ba57f2ba7011a",
-"rssexport.rbc.ru:politics:6b09846bb52c2d949eea573a"
+"rssexport.rbc.ru:radio:6b09897f9e82f28fc09de69a"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113954/",
 "https://habr.com/ru/articles/1113952/",
 "https://habr.com/ru/companies/selectel/articles/1113936/",
 "https://habr.com/ru/articles/1113948/",
@@ -1853,13 +1854,14 @@
 "https://habr.com/ru/companies/itsumma/articles/1112492/",
 "https://habr.com/ru/articles/1112716/",
 "https://habr.com/ru/articles/1112714/",
-"https://habr.com/ru/articles/1112700/",
-"https://habr.com/ru/companies/ru_mts/articles/1108662/"
+"https://habr.com/ru/articles/1112700/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_biznes_kirovskoj_oblasti",
+"https://www.cnews.ru/news/line/2026-11-30_konstantin_gorbach_naznachen",
 "https://www.cnews.ru/news/line/2026-11-30_sber_vypustil_masshtabnoe",
 "https://www.cnews.ru/news/line/2026-11-30_dve_treti_sotrudnikov_pritvoryayutsya",
 "https://www.cnews.ru/news/line/2026-11-30_neoflex_integrirovala_platformu",
@@ -2357,9 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-24_skandal_vokrug_nvidia_sovet",
 "https://www.cnews.ru/news/line/2026-11-24_gazinformservis_i_1s-bitriks",
 "https://www.cnews.ru/news/line/2026-11-24_yandeks_razrabotal_pin",
-"https://www.cnews.ru/news/line/2026-11-24_operatsionnye_sistemy_alt",
-"https://www.cnews.ru/news/top/2026-11-23_na_rynke_agentnoj_avtomatizatsii",
-"https://www.cnews.ru/news/top/2026-11-24_rossiyan_lishayut_komfortnogo"
+"https://www.cnews.ru/news/line/2026-11-24_operatsionnye_sistemy_alt"
 ],
 "fails": 0
 },
