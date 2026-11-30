@@ -341,6 +341,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146050",
+"https://www.kommersant.ru/doc/9144952",
+"https://www.kommersant.ru/doc/9144949",
+"https://www.kommersant.ru/doc/9144944",
+"https://www.kommersant.ru/doc/9144933",
+"https://www.kommersant.ru/doc/9144930",
+"https://www.kommersant.ru/doc/9144926",
+"https://www.kommersant.ru/doc/9144925",
 "https://www.kommersant.ru/doc/9146030",
 "https://www.kommersant.ru/doc/9144922",
 "https://www.kommersant.ru/doc/9144920",
@@ -832,20 +840,14 @@
 "https://www.kommersant.ru/doc/9145149",
 "https://www.kommersant.ru/doc/9145148",
 "https://www.kommersant.ru/doc/9145147",
-"https://www.kommersant.ru/doc/9145146",
-"https://www.kommersant.ru/doc/9145145",
-"https://www.kommersant.ru/doc/9145144",
-"https://www.kommersant.ru/doc/9145143",
-"https://www.kommersant.ru/doc/9145142",
-"https://www.kommersant.ru/doc/9145132",
-"https://www.kommersant.ru/doc/9145141",
-"https://www.kommersant.ru/doc/9145082",
-"https://www.kommersant.ru/doc/9144953"
+"https://www.kommersant.ru/doc/9145146"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0d6d5320e353c82528344b",
+"rssexport.rbc.ru:politics:6b0d64f840da9db0577453aa",
 "rssexport.rbc.ru:finances:6b0d661f40da9db0577453b5",
 "rssexport.rbc.ru:business:6b0d62c10d9237ecd31e68b3",
 "rssexport.rbc.ru:politics:6b0d618981da8e061c044578",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:politics:6b09a00524e14361686bbaa6",
 "rssexport.rbc.ru:politics:6b09af6e4e920e25fbf3a720",
 "rssexport.rbc.ru:society:6b099a0dd148e7329dae9c18",
-"rssexport.rbc.ru:society:6b099a5cae34646519426c20",
-"rssexport.rbc.ru:sport:6b09b06de9cc5208cbb7ded1",
-"rssexport.rbc.ru:politics:6b09aa50c5e29433457b3f07"
+"rssexport.rbc.ru:society:6b099a5cae34646519426c20"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yadro/articles/1113938/",
 "https://habr.com/ru/articles/1114056/",
 "https://habr.com/ru/companies/avito/articles/1114052/",
 "https://habr.com/ru/companies/severstal/articles/1114046/",
@@ -1853,8 +1854,7 @@
 "https://habr.com/ru/articles/1112812/",
 "https://habr.com/ru/articles/1112810/",
 "https://habr.com/ru/articles/1112806/",
-"https://habr.com/ru/articles/1112804/",
-"https://habr.com/ru/articles/1112802/"
+"https://habr.com/ru/articles/1112804/"
 ],
 "fails": 0
 },
@@ -3248,6 +3248,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79754",
 "mash/79753",
 "mash/79752",
 "mash/79751",
@@ -3746,8 +3747,7 @@
 "mash/79059",
 "mash/79058",
 "mash/79057",
-"mash/79056",
-"mash/79055"
+"mash/79056"
 ],
 "fails": 0
 },
