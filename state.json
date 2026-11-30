@@ -1350,7 +1350,7 @@
 "rssexport.rbc.ru:society:6b0a92e6f1c06d133f885cd6",
 "rssexport.rbc.ru:technology_and_media:6b0a8db0e6064e98d7c834a4"
 ],
-"fails": 3
+"fails": 4
 },
 "fontanka": {
 "seen": [],
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113386/",
 "https://habr.com/ru/articles/1114300/",
 "https://habr.com/ru/articles/1112790/",
 "https://habr.com/ru/articles/1114292/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/pvs-studio/articles/1113014/",
 "https://habr.com/ru/articles/1113012/",
 "https://habr.com/ru/articles/1113010/",
-"https://habr.com/ru/companies/oleg-bunin/articles/1112570/",
-"https://habr.com/ru/companies/infostart/articles/1113008/"
+"https://habr.com/ru/companies/oleg-bunin/articles/1112570/"
 ],
 "fails": 0
 },
