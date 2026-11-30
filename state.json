@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145786",
 "https://www.kommersant.ru/doc/9145779",
 "https://www.kommersant.ru/doc/9145759",
 "https://www.kommersant.ru/doc/9145772",
@@ -839,13 +840,14 @@
 "https://www.kommersant.ru/doc/9144596",
 "https://www.kommersant.ru/doc/9144580",
 "https://www.kommersant.ru/doc/9144568",
-"https://www.kommersant.ru/doc/9144275",
-"https://www.kommersant.ru/doc/9144229"
+"https://www.kommersant.ru/doc/9144275"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b0d2ca0383137a3f4b21e64",
+"rssexport.rbc.ru:politics:6b0d2f5d9a9d9a2d8aacbeea",
 "rssexport.rbc.ru::6b0d3a524f0c5e598637958d",
 "rssexport.rbc.ru:society:6b0d3572383137a3f4b21e73",
 "rssexport.rbc.ru:politics:6b0d1e3e3841f28094fde932",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:sport:6b097d6ef45f8e3d1b17eea7",
 "rssexport.rbc.ru:society:6b097d5fdf1f17932af0bdfd",
 "rssexport.rbc.ru:technology_and_media:6b094c1a82f6f027cc14e58b",
-"rssexport.rbc.ru:business:6b09769fdf1f17932af0bddc",
-"rssexport.rbc.ru:economics:6b097d4c9e98df824d8e66d9",
-"rssexport.rbc.ru:sport:6b097a4f9e82f28fc09de63e"
+"rssexport.rbc.ru:business:6b09769fdf1f17932af0bddc"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,12 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113646/",
+"https://habr.com/ru/companies/ruvds/articles/1113270/",
+"https://habr.com/ru/companies/tbank/articles/1111864/",
+"https://habr.com/ru/articles/1113640/",
+"https://habr.com/ru/companies/hex_team/articles/1110858/",
+"https://habr.com/ru/articles/1111934/",
 "https://habr.com/ru/companies/falcontech/articles/1113918/",
 "https://habr.com/ru/companies/2gis/articles/1112370/",
 "https://habr.com/ru/articles/1113916/",
@@ -1848,13 +1854,7 @@
 "https://habr.com/ru/articles/1112682/",
 "https://habr.com/ru/articles/1112678/",
 "https://habr.com/ru/companies/x-com/articles/1112676/",
-"https://habr.com/ru/articles/1110624/",
-"https://habr.com/ru/articles/1112660/",
-"https://habr.com/ru/articles/1112664/",
-"https://habr.com/ru/articles/1112668/",
-"https://habr.com/ru/companies/rwb/articles/1111362/",
-"https://habr.com/ru/companies/vk/articles/1112596/",
-"https://habr.com/ru/companies/piter/articles/1112132/"
+"https://habr.com/ru/articles/1110624/"
 ],
 "fails": 0
 },
