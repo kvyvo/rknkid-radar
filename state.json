@@ -1358,6 +1358,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114236/",
+"https://habr.com/ru/articles/1114234/",
 "https://habr.com/ru/articles/1114230/",
 "https://habr.com/ru/companies/otus/articles/1101920/",
 "https://habr.com/ru/articles/1114226/",
@@ -1855,9 +1857,7 @@
 "https://habr.com/ru/articles/1112990/",
 "https://habr.com/ru/companies/okdesk/articles/1112988/",
 "https://habr.com/ru/articles/1112916/",
-"https://habr.com/ru/articles/1112984/",
-"https://habr.com/ru/companies/ibs/articles/1112144/",
-"https://habr.com/ru/companies/teamly/articles/1112146/"
+"https://habr.com/ru/articles/1112984/"
 ],
 "fails": 0
 },
