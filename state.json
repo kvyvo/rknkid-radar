@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145916",
 "https://www.kommersant.ru/doc/9145901",
 "https://www.kommersant.ru/doc/9145900",
 "https://www.kommersant.ru/doc/9145891",
@@ -839,13 +840,13 @@
 "https://www.kommersant.ru/doc/9144517",
 "https://www.kommersant.ru/doc/9144516",
 "https://www.kommersant.ru/doc/9144500",
-"https://www.kommersant.ru/doc/9144494",
-"https://www.kommersant.ru/doc/9144499"
+"https://www.kommersant.ru/doc/9144494"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d4a9e81da8e061c0444f2",
 "rssexport.rbc.ru:finances:6b0d52aeb5b3ee6b95f2d1a4",
 "rssexport.rbc.ru:society:6b0d51111aa0fb91ca5d3eb4",
 "rssexport.rbc.ru:sport:6b0d45241aa0fb91ca5d3e5a",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:sport:6b09954724e14361686bba84",
 "rssexport.rbc.ru:sport:6b099a719cc234c71f8a317e",
 "rssexport.rbc.ru:quote:6b09722bd08ea766c332d03a",
-"rssexport.rbc.ru:society:6b0993a924e14361686bba73",
-"rssexport.rbc.ru:society:6b09998ac9336c11aa213e92"
+"rssexport.rbc.ru:society:6b0993a924e14361686bba73"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ingos_it/articles/1114012/",
+"https://habr.com/ru/articles/1114008/",
+"https://habr.com/ru/articles/1114006/",
 "https://habr.com/ru/articles/1114004/",
 "https://habr.com/ru/articles/1114000/",
 "https://habr.com/ru/companies/bothub/articles/1112778/",
@@ -1851,15 +1854,13 @@
 "https://habr.com/ru/companies/syntx_ai/articles/1112726/",
 "https://habr.com/ru/articles/1112748/",
 "https://habr.com/ru/articles/1112754/",
-"https://habr.com/ru/companies/selectel/articles/1112752/",
-"https://habr.com/ru/articles/1112740/",
-"https://habr.com/ru/companies/bhv_publishing/articles/1112750/",
-"https://habr.com/ru/companies/flowwow/articles/1112718/"
+"https://habr.com/ru/companies/selectel/articles/1112752/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_v_mts_razrabotali_tri_sposoba",
 "https://www.cnews.ru/news/line/2026-11-30_mobilnyj_geoinformatsionnyj",
 "https://www.cnews.ru/news/line/2026-11-30_bolee_41_tysvideokonsultatsij",
 "https://www.cnews.ru/news/line/2026-11-30_tatarstan_voshel_v_top-5_regionov",
@@ -2358,8 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_nyus_logistik_vnedryaet",
 "https://www.cnews.ru/news/line/2026-11-24_orion_soft_provedet_vebinar_po",
 "https://www.cnews.ru/news/top/2026-11-24_yandeks_sozdal_ustrojstvo",
-"https://www.cnews.ru/news/top/2026-11-18_novyj_tamagochi_dlya_hakerov",
-"https://www.cnews.ru/news/line/2026-11-24_mango_office_otkryl_polzovatelyam"
+"https://www.cnews.ru/news/top/2026-11-18_novyj_tamagochi_dlya_hakerov"
 ],
 "fails": 0
 },
