@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145413",
 "https://www.kommersant.ru/doc/9146419",
 "https://www.kommersant.ru/doc/9145412",
 "https://www.kommersant.ru/doc/9145372",
@@ -842,8 +843,7 @@
 "https://www.kommersant.ru/doc/9131776",
 "https://www.kommersant.ru/doc/9131772",
 "https://www.kommersant.ru/doc/9131778",
-"https://www.kommersant.ru/doc/9131781",
-"https://www.kommersant.ru/doc/9131783"
+"https://www.kommersant.ru/doc/9131781"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113724/",
 "https://habr.com/ru/articles/1114132/",
 "https://habr.com/ru/articles/1114212/",
 "https://habr.com/ru/articles/1114202/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/smclinic/articles/1112800/",
 "https://habr.com/ru/companies/speshu_ai/articles/1112976/",
 "https://habr.com/ru/companies/mws/articles/1112710/",
-"https://habr.com/ru/companies/ruvds/articles/1110830/",
-"https://habr.com/ru/articles/1108654/"
+"https://habr.com/ru/companies/ruvds/articles/1110830/"
 ],
 "fails": 0
 },
