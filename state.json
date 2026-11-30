@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145560",
 "https://www.kommersant.ru/doc/9145526",
 "https://www.kommersant.ru/doc/9145549",
 "https://www.kommersant.ru/doc/9145536",
@@ -839,8 +840,7 @@
 "https://www.kommersant.ru/doc/9145099",
 "https://www.kommersant.ru/doc/9145076",
 "https://www.kommersant.ru/doc/9145075",
-"https://www.kommersant.ru/doc/9145071",
-"https://www.kommersant.ru/doc/9145041"
+"https://www.kommersant.ru/doc/9145071"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113846/",
 "https://habr.com/ru/articles/1113842/",
 "https://habr.com/ru/companies/docdoc/articles/1113144/",
 "https://habr.com/ru/articles/1113836/",
@@ -1853,8 +1854,7 @@
 "https://habr.com/ru/companies/habr_career/articles/1112410/",
 "https://habr.com/ru/articles/1112406/",
 "https://habr.com/ru/companies/timeweb/articles/1095876/",
-"https://habr.com/ru/companies/domclick/articles/1111484/",
-"https://habr.com/ru/companies/selectel/articles/1111528/"
+"https://habr.com/ru/companies/domclick/articles/1111484/"
 ],
 "fails": 0
 },
@@ -3744,6 +3744,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51224",
 "bazabazon/51223",
 "bazabazon/51222",
 "bazabazon/51221",
@@ -4242,8 +4243,7 @@
 "bazabazon/50492",
 "bazabazon/50491",
 "bazabazon/50490",
-"bazabazon/50488",
-"bazabazon/50487"
+"bazabazon/50488"
 ],
 "fails": 0
 },
