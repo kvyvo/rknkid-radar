@@ -341,6 +341,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145830",
 "https://www.kommersant.ru/doc/9145849",
 "https://www.kommersant.ru/doc/9145833",
 "https://www.kommersant.ru/doc/9145810",
@@ -839,8 +840,7 @@
 "https://www.kommersant.ru/doc/9145102",
 "https://www.kommersant.ru/doc/9145104",
 "https://www.kommersant.ru/doc/9145081",
-"https://www.kommersant.ru/doc/9145046",
-"https://www.kommersant.ru/doc/9144627"
+"https://www.kommersant.ru/doc/9145046"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/tantor/articles/1113922/",
 "https://habr.com/ru/articles/1113966/",
 "https://habr.com/ru/articles/1113964/",
 "https://habr.com/ru/articles/1113962/",
@@ -1853,13 +1854,14 @@
 "https://habr.com/ru/companies/hostkey/articles/1112742/",
 "https://habr.com/ru/articles/1112722/",
 "https://habr.com/ru/companies/alfa/articles/1111356/",
-"https://habr.com/ru/articles/1112736/",
-"https://habr.com/ru/articles/1112732/"
+"https://habr.com/ru/articles/1112736/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_polzovateli_max_smogut_proverit",
+"https://www.cnews.ru/news/line/2026-11-30_tomskie_uchenye_razrabotali",
 "https://www.cnews.ru/news/top/2026-11-24_skandal_vokrug_nvidia_sovet",
 "https://www.cnews.ru/news/line/2026-11-30_tochnyj_gradus_vmesto_dorogih",
 "https://www.cnews.ru/news/line/2026-11-30_analiticheskaya_platforma",
@@ -2357,9 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_besplatnono_medlenno_publichnyj",
 "https://www.cnews.ru/news/line/2026-11-24_v_basis_digital_energy_18_uluchsheny",
 "https://www.cnews.ru/news/line/2026-11-24_chislo_ddos-atak_na_rossijskie",
-"https://www.cnews.ru/news/line/2026-11-24_v_pochte_rossii_proshli_pervye",
-"https://www.cnews.ru/news/line/2026-11-24_gap_resurs_samostoyatelno",
-"https://www.cnews.ru/news/line/2026-11-24_positive_technologies_teper_v_standoff"
+"https://www.cnews.ru/news/line/2026-11-24_v_pochte_rossii_proshli_pervye"
 ],
 "fails": 0
 },
