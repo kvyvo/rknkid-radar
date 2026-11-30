@@ -846,6 +846,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d36491aa0fb91ca5d3dec",
+"rssexport.rbc.ru:politics:6b0d30051aa0fb91ca5d3dd4",
 "rssexport.rbc.ru:quote:6b0d2ca0383137a3f4b21e64",
 "rssexport.rbc.ru:politics:6b0d2f5d9a9d9a2d8aacbeea",
 "rssexport.rbc.ru::6b0d3a524f0c5e598637958d",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:quote:6b0966aeae34646519426b77",
 "rssexport.rbc.ru:politics:6b09765e89bd06eee3e94f25",
 "rssexport.rbc.ru:sport:6b097d6ef45f8e3d1b17eea7",
-"rssexport.rbc.ru:society:6b097d5fdf1f17932af0bdfd",
-"rssexport.rbc.ru:technology_and_media:6b094c1a82f6f027cc14e58b",
-"rssexport.rbc.ru:business:6b09769fdf1f17932af0bddc"
+"rssexport.rbc.ru:society:6b097d5fdf1f17932af0bdfd"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113928/",
+"https://habr.com/ru/articles/1113926/",
 "https://habr.com/ru/articles/1113646/",
 "https://habr.com/ru/companies/ruvds/articles/1113270/",
 "https://habr.com/ru/companies/tbank/articles/1111864/",
@@ -1852,14 +1854,17 @@
 "https://habr.com/ru/articles/1112684/",
 "https://habr.com/ru/companies/ringo_mdm/articles/1112352/",
 "https://habr.com/ru/articles/1112682/",
-"https://habr.com/ru/articles/1112678/",
-"https://habr.com/ru/companies/x-com/articles/1112676/",
-"https://habr.com/ru/articles/1110624/"
+"https://habr.com/ru/articles/1112678/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_f6_i_mgimo_zaklyuchili_soglashenie",
+"https://www.cnews.ru/news/line/2026-11-30_zamedlenie_najma_tolko",
+"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_askona_obedinyayut",
+"https://www.cnews.ru/news/line/2026-11-30_wink_vnedril_rossijskuyu_sistemu",
+"https://www.cnews.ru/news/top/2026-11-30_effekt_ot_tsifrovoj_transformatsii",
 "https://www.cnews.ru/news/line/2026-11-30_kartochnye_printery_tretego",
 "https://www.cnews.ru/news/line/2026-11-30_solar_chislo_zablokirovannyh",
 "https://www.cnews.ru/news/line/2026-11-30_vypushchena_subd_tantor_postgres_18",
@@ -2354,12 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_onlajn-shkola_onstudy_perevela",
 "https://www.cnews.ru/news/line/2026-11-24_emotsionalnaya_podderzhka",
 "https://www.cnews.ru/news/line/2026-11-24_ii-platforma_novogo_pokoleniya",
-"https://www.cnews.ru/news/top/2026-11-17_ilon_mask_sobiraetsya_cherez",
-"https://www.cnews.ru/news/line/2026-11-24_novaya_versiya_docsvision_ai_pozvolyaet",
-"https://www.cnews.ru/news/top/2026-11-17_poka_passiya_huanga_zanimalas",
-"https://www.cnews.ru/news/line/2026-11-24_trassir_predstavil_kamery_rossijskogo",
-"https://www.cnews.ru/news/line/2026-11-24_v_oez_tehnopolis_moskva",
-"https://www.cnews.ru/news/top/2026-10-03_megakorporatsiya_rossii_mozhet"
+"https://www.cnews.ru/news/top/2026-11-17_ilon_mask_sobiraetsya_cherez"
 ],
 "fails": 0
 },
@@ -2875,6 +2875,7 @@
 },
 "gorelkin_tg": {
 "seen": [
+"webstrangler/5082",
 "webstrangler/5081",
 "webstrangler/5080",
 "webstrangler/5079",
@@ -3747,6 +3748,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51237",
 "bazabazon/51236",
 "bazabazon/51235",
 "bazabazon/51233",
@@ -4245,8 +4247,7 @@
 "bazabazon/50498",
 "bazabazon/50497",
 "bazabazon/50496",
-"bazabazon/50495",
-"bazabazon/50493"
+"bazabazon/50495"
 ],
 "fails": 0
 },
