@@ -339,6 +339,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145512",
 "https://www.kommersant.ru/doc/9145510",
 "https://www.kommersant.ru/doc/9145504",
 "https://www.kommersant.ru/doc/9145507",
@@ -837,10 +838,9 @@
 "https://www.kommersant.ru/doc/9131758",
 "https://www.kommersant.ru/doc/9131755",
 "https://www.kommersant.ru/doc/9131685",
-"https://www.kommersant.ru/doc/9131672",
-"https://www.kommersant.ru/doc/9131638"
+"https://www.kommersant.ru/doc/9131672"
 ],
-"fails": 1
+"fails": 0
 },
 "rbc": {
 "seen": [
