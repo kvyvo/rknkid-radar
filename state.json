@@ -849,6 +849,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b0da5b05dc175efa26f600f",
 "rssexport.rbc.ru:radio:6b0d9700f4b54af54f6d212b",
 "rssexport.rbc.ru:politics:6b0db5a7fdf5290888465889",
 "rssexport.rbc.ru:sport:6b0db3d8e757878474d8cf74",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0a72c17a9d86199a337ab8",
 "rssexport.rbc.ru:politics:6b0a6c5fd561dba2df866f99",
 "rssexport.rbc.ru:politics:6b0a6549a684e7a85d1c5602",
-"rssexport.rbc.ru:quote:6b08d01dcacc272b11dd9cd2",
-"rssexport.rbc.ru:politics:6b0a6c2ae74ba73e6c341da8"
+"rssexport.rbc.ru:quote:6b08d01dcacc272b11dd9cd2"
 ],
 "fails": 0
 },
@@ -2958,6 +2958,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21277",
 "ekaterina_mizulina/21274",
 "ekaterina_mizulina/21273",
 "ekaterina_mizulina/21267",
