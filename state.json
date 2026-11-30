@@ -846,6 +846,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0d2aad03d258cc9b7bb1e2",
+"rssexport.rbc.ru:economics:6b0d2d167165232b249e5de9",
+"rssexport.rbc.ru:society:6b0d324e429a6cdbd0060b9c",
 "rssexport.rbc.ru:technology_and_media:6b0d34f18c27dfe946161cbb",
 "rssexport.rbc.ru:radio:6b0d33e3429a6cdbd0060ba1",
 "rssexport.rbc.ru:politics:6b0d2190cd1aaca23eb91b17",
@@ -1342,10 +1345,7 @@
 "rssexport.rbc.ru:sport:6b097a4f9e82f28fc09de63e",
 "rssexport.rbc.ru:society:6b097bb60c9ba57f2ba70108",
 "rssexport.rbc.ru:politics:6b0967a6df1f17932af0bd85",
-"rssexport.rbc.ru:politics:6b0975959e98df824d8e66b6",
-"rssexport.rbc.ru:quote:6b005517643dc7ef466fd939",
-"rssexport.rbc.ru:radio:6b09784bf5ab82e84b89391c",
-"rssexport.rbc.ru:politics:6b09786a564cdd8d098fee8e"
+"rssexport.rbc.ru:politics:6b0975959e98df824d8e66b6"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/2gis/articles/1112370/",
 "https://habr.com/ru/articles/1113916/",
 "https://habr.com/ru/articles/1113914/",
 "https://habr.com/ru/articles/1113912/",
@@ -1853,13 +1854,13 @@
 "https://habr.com/ru/companies/rwb/articles/1111362/",
 "https://habr.com/ru/companies/vk/articles/1112596/",
 "https://habr.com/ru/companies/piter/articles/1112132/",
-"https://habr.com/ru/articles/1112658/",
-"https://habr.com/ru/articles/1112646/"
+"https://habr.com/ru/articles/1112658/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_krasnoyarskij_kraj_popal",
 "https://www.cnews.ru/news/line/2026-11-30_mar_consult_48_polozhitelno_otnosyatsya",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_predstavil_novye_instrumenty",
 "https://www.cnews.ru/news/line/2026-11-30_sberteh_vnedril_ii-sovetnika",
@@ -2358,8 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-10-03_megakorporatsiya_rossii_mozhet",
 "https://www.cnews.ru/news/top/2026-11-17_flesh-pamyat_dlya_pk_i_smartfonov",
 "https://www.cnews.ru/news/line/2026-11-24_tsentr_kompetentsij_po_kiberbezopasnosti",
-"https://www.cnews.ru/news/line/2026-11-24_mts_obnovila_set_domashnego",
-"https://www.cnews.ru/news/line/2026-11-24_mts_vklyuchila_5g_v_severnoj"
+"https://www.cnews.ru/news/line/2026-11-24_mts_obnovila_set_domashnego"
 ],
 "fails": 0
 },
