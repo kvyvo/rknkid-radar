@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/teamly/articles/1113054/",
 "https://habr.com/ru/articles/1112302/",
 "https://habr.com/ru/companies/otus/articles/1113360/",
 "https://habr.com/ru/articles/1110894/",
@@ -1853,13 +1854,19 @@
 "https://habr.com/ru/companies/garage8/articles/1112578/",
 "https://habr.com/ru/articles/1112308/",
 "https://habr.com/ru/companies/hisense_tv/articles/1112568/",
-"https://habr.com/ru/companies/oleg-bunin/articles/1112502/",
-"https://habr.com/ru/companies/w_code/articles/1112564/"
+"https://habr.com/ru/companies/oleg-bunin/articles/1112502/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_v_2026_gkibershpiony_rare_werewolf",
+"https://www.cnews.ru/news/line/2026-11-30_yandeks_pogoda_vnedrila",
+"https://www.cnews.ru/news/line/2026-11-30_analitika_mts_smartfony",
+"https://www.cnews.ru/news/line/2026-11-30_stolichnyj_3d-printer_dlya_pechati",
+"https://www.cnews.ru/news/top/2026-11-23_softlajn_rezko_sokratil",
+"https://www.cnews.ru/news/top/2026-11-23_sovladeltsu_gigantskogo",
+"https://www.cnews.ru/news/top/2026-11-23_iz-za_ii_gosvedomstva_i_kompanii",
 "https://www.cnews.ru/news/line/2026-11-30_bftholding_integriroval",
 "https://www.cnews.ru/news/line/2026-11-30_ao_oek_uskorilo_podgotovku",
 "https://www.cnews.ru/news/line/2026-11-30_marketplejs_gruzoperevozok",
@@ -2352,14 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-23_ii-pomoshchnik_po_matematike",
 "https://www.cnews.ru/news/top/2026-11-17_dvojnaya_ugroza_dlya_rossijskih",
 "https://www.cnews.ru/news/line/2026-11-23_kislorod_vyyavila_problemy_s_obnovleniem",
-"https://www.cnews.ru/news/line/2026-11-23_rfid-tehnologii_pozvolyayut",
-"https://www.cnews.ru/news/top/2026-11-17_sovladelets_yandeksa_pokinul",
-"https://www.cnews.ru/news/top/2026-11-23_iz_litsenzionnogo_soglasheniya",
-"https://www.cnews.ru/news/line/2026-11-23_rossiyane_nazvali_samyj_zhelannyj",
-"https://www.cnews.ru/news/top/2026-11-23_ataki_bpla_razognali_spros",
-"https://www.cnews.ru/news/line/2026-11-23_podtverzhdena_sovmestimost",
-"https://www.cnews.ru/news/line/2026-11-23_adtech-kompaniya_gradius_zapustila",
-"https://www.cnews.ru/news/line/2026-11-23_gk_solar_na_fone_razvitiya"
+"https://www.cnews.ru/news/line/2026-11-23_rfid-tehnologii_pozvolyayut"
 ],
 "fails": 0
 },
@@ -3745,6 +3745,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51233",
 "bazabazon/51232",
 "bazabazon/51231",
 "bazabazon/51224",
@@ -4243,8 +4244,7 @@
 "bazabazon/50495",
 "bazabazon/50493",
 "bazabazon/50494",
-"bazabazon/50492",
-"bazabazon/50491"
+"bazabazon/50492"
 ],
 "fails": 0
 },
