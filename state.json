@@ -849,6 +849,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0db3d8e757878474d8cf74",
 "rssexport.rbc.ru:politics:6b0dac0f2b97322615e5c5e9",
 "rssexport.rbc.ru:sport:6b0db0345f83a113f2d745ae",
 "rssexport.rbc.ru:technology_and_media:6b0d7ef5d3e64fd98c831c75",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:quote:6b08d01dcacc272b11dd9cd2",
 "rssexport.rbc.ru:politics:6b0a6c2ae74ba73e6c341da8",
 "rssexport.rbc.ru:politics:6b0a6737e74ba73e6c341da4",
-"rssexport.rbc.ru:politics:6b0a61d2a8b484065945568f",
-"rssexport.rbc.ru:business:6b0a6534bf589f52924f6aa9"
+"rssexport.rbc.ru:politics:6b0a61d2a8b484065945568f"
 ],
 "fails": 0
 },
@@ -3762,6 +3762,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51257",
 "bazabazon/51256",
 "bazabazon/51255",
 "bazabazon/51254",
@@ -4260,8 +4261,7 @@
 "bazabazon/50525",
 "bazabazon/50524",
 "bazabazon/50523",
-"bazabazon/50522",
-"bazabazon/50521"
+"bazabazon/50522"
 ],
 "fails": 0
 },
