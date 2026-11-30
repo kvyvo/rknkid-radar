@@ -844,6 +844,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0cf36f03d258cc9b7bb155",
 "rssexport.rbc.ru:society:6b0ceac2c2deb79d4cb8f1f9",
 "rssexport.rbc.ru:society:6b0cee12383137a3f4b21db1",
 "rssexport.rbc.ru:politics:6b0ce189cd1aaca23eb91b0a",
@@ -1342,8 +1343,7 @@
 "rssexport.rbc.ru:society:6b0938846b4725d246fdc7fb",
 "rssexport.rbc.ru:finances:6b0948e5c73a0df694b4e3fa",
 "rssexport.rbc.ru:sport:6b094fae30a3f85ca5620ed2",
-"rssexport.rbc.ru::6b0952ba460012560b56bc6f",
-"rssexport.rbc.ru:sport:6b094d5b82f6f027cc14e592"
+"rssexport.rbc.ru::6b0952ba460012560b56bc6f"
 ],
 "fails": 0
 },
@@ -1353,6 +1353,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/docdoc/articles/1113144/",
 "https://habr.com/ru/articles/1113836/",
 "https://habr.com/ru/articles/1113722/",
 "https://habr.com/ru/articles/1113834/",
@@ -1851,13 +1852,13 @@
 "https://habr.com/ru/companies/timeweb/articles/1095876/",
 "https://habr.com/ru/companies/domclick/articles/1111484/",
 "https://habr.com/ru/companies/selectel/articles/1111528/",
-"https://habr.com/ru/articles/1112538/",
-"https://habr.com/ru/companies/finam_broker/articles/1112536/"
+"https://habr.com/ru/articles/1112538/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_sberbank_predstavil_omnimodal",
 "https://www.cnews.ru/news/line/2026-11-30_sberbank_predstavil_frejmvork",
 "https://www.cnews.ru/news/line/2026-11-30_novyj_optoelektronnyj_tenzornyj",
 "https://www.cnews.ru/news/line/2026-11-30_polzovateli_gigacode_poluchili",
@@ -2356,8 +2357,7 @@
 "https://www.cnews.ru/news/top/2026-11-23_dali_bolshechem_za_ubijstvo",
 "https://www.cnews.ru/news/line/2026-11-23_razrabotchik_po_dlya_neftegazovoj",
 "https://www.cnews.ru/news/line/2026-11-23_v_sberuniversitete_otsenili",
-"https://www.cnews.ru/news/line/2026-11-23_k2teh_uskorila_vnesenie",
-"https://www.cnews.ru/news/line/2026-11-23_opros_prosveta_pochti_dve"
+"https://www.cnews.ru/news/line/2026-11-23_k2teh_uskorila_vnesenie"
 ],
 "fails": 0
 },
