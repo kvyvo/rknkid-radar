@@ -344,6 +344,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146301",
+"https://www.kommersant.ru/doc/9145319",
+"https://www.kommersant.ru/doc/9145318",
+"https://www.kommersant.ru/doc/9145311",
+"https://www.kommersant.ru/doc/9145309",
+"https://www.kommersant.ru/doc/9145310",
+"https://www.kommersant.ru/doc/9145129",
+"https://www.kommersant.ru/doc/9145123",
 "https://www.kommersant.ru/doc/9146292",
 "https://www.kommersant.ru/doc/9146261",
 "https://www.kommersant.ru/doc/9146308",
@@ -835,20 +843,13 @@
 "https://www.kommersant.ru/doc/9145349",
 "https://www.kommersant.ru/doc/9145338",
 "https://www.kommersant.ru/doc/9145296",
-"https://www.kommersant.ru/doc/9145337",
-"https://www.kommersant.ru/doc/9145323",
-"https://www.kommersant.ru/doc/9145320",
-"https://www.kommersant.ru/doc/9145315",
-"https://www.kommersant.ru/doc/9145331",
-"https://www.kommersant.ru/doc/9145328",
-"https://www.kommersant.ru/doc/9145327",
-"https://www.kommersant.ru/doc/9145321",
-"https://www.kommersant.ru/doc/9145325"
+"https://www.kommersant.ru/doc/9145337"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0d9ef7e757878474d8cf26",
 "rssexport.rbc.ru:politics:6b0da13e611ee3e3ed5cae00",
 "rssexport.rbc.ru:society:6b0d9986e757878474d8cf14",
 "rssexport.rbc.ru:radio:6b0d9f5cfdf5290888465847",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:business:6b0a4ecef4d5345623db4fe6",
 "rssexport.rbc.ru:politics:6b0a542de74ba73e6c341d94",
 "rssexport.rbc.ru:politics:6b0995d124e14361686bba88",
-"rssexport.rbc.ru:politics:6b0a4bcf093db8abf366a51f",
-"rssexport.rbc.ru:politics:6b0a348e19819775a8ef2837"
+"rssexport.rbc.ru:politics:6b0a4bcf093db8abf366a51f"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114172/",
+"https://habr.com/ru/articles/1114170/",
 "https://habr.com/ru/articles/1114168/",
 "https://habr.com/ru/companies/bothub/articles/1114166/",
 "https://habr.com/ru/companies/smartengines/articles/1114162/",
@@ -1855,9 +1857,7 @@
 "https://habr.com/ru/articles/1112964/",
 "https://habr.com/ru/articles/1112954/",
 "https://habr.com/ru/companies/sberbank/articles/1111904/",
-"https://habr.com/ru/articles/1112944/",
-"https://habr.com/ru/companies/diasoft_company/articles/1112858/",
-"https://habr.com/ru/companies/safemobile/articles/1112734/"
+"https://habr.com/ru/articles/1112944/"
 ],
 "fails": 0
 },
