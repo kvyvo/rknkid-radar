@@ -1355,6 +1355,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/testops_tms/articles/1113280/",
+"https://habr.com/ru/articles/1113944/",
+"https://habr.com/ru/articles/1113942/",
 "https://habr.com/ru/articles/1111392/",
 "https://habr.com/ru/companies/softpoint/articles/1113940/",
 "https://habr.com/ru/articles/1113928/",
@@ -1851,15 +1854,16 @@
 "https://habr.com/ru/companies/ruvds/articles/1112704/",
 "https://habr.com/ru/companies/night_street/articles/1112702/",
 "https://habr.com/ru/companies/leader-id/articles/1112670/",
-"https://habr.com/ru/articles/1112694/",
-"https://habr.com/ru/articles/1112688/",
-"https://habr.com/ru/articles/1112684/",
-"https://habr.com/ru/companies/ringo_mdm/articles/1112352/"
+"https://habr.com/ru/articles/1112694/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_povyshenie_bezopasnosti_upravleniya",
+"https://www.cnews.ru/news/line/2026-11-30_uchenye_sozdali_sistemu_kompyuternogo",
+"https://www.cnews.ru/news/line/2026-11-30_kaluzhskij_merkator_i_sberbank",
+"https://www.cnews.ru/news/line/2026-11-30_k2_nejroteh_i_yadro_sozdayut",
 "https://www.cnews.ru/news/line/2026-11-30_f6_i_mgimo_zaklyuchili_soglashenie",
 "https://www.cnews.ru/news/line/2026-11-30_zamedlenie_najma_tolko",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_askona_obedinyayut",
@@ -2355,11 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_iskusstvennyj_intellekt",
 "https://www.cnews.ru/news/line/2026-11-24_eltex_i_orion_soft_podtverdili_polnuyu",
 "https://www.cnews.ru/news/top/2026-11-17_pribyl_sovladeltsa_yandeksa",
-"https://www.cnews.ru/news/line/2026-11-24_set_klinik_bud_zdorov",
-"https://www.cnews.ru/news/line/2026-11-24_onlajn-shkola_onstudy_perevela",
-"https://www.cnews.ru/news/line/2026-11-24_emotsionalnaya_podderzhka",
-"https://www.cnews.ru/news/line/2026-11-24_ii-platforma_novogo_pokoleniya",
-"https://www.cnews.ru/news/top/2026-11-17_ilon_mask_sobiraetsya_cherez"
+"https://www.cnews.ru/news/line/2026-11-24_set_klinik_bud_zdorov"
 ],
 "fails": 0
 },
