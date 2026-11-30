@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/solarsecurity/articles/1113264/",
 "https://habr.com/ru/companies/uzum/articles/1111248/",
 "https://habr.com/ru/articles/1113824/",
 "https://habr.com/ru/articles/1113852/",
@@ -1853,8 +1854,7 @@
 "https://habr.com/ru/companies/ruvds/articles/1110936/",
 "https://habr.com/ru/companies/selectel/articles/1112306/",
 "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1112340/",
-"https://habr.com/ru/companies/svoi_ru/articles/1112554/",
-"https://habr.com/ru/articles/1112548/"
+"https://habr.com/ru/companies/svoi_ru/articles/1112554/"
 ],
 "fails": 0
 },
