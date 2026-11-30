@@ -846,6 +846,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d25b07a1cbbd1e2553db8",
+"rssexport.rbc.ru:society:6b0d12cc9a65f22bd6092fc4",
 "rssexport.rbc.ru:society:6b0d20350792de4f91961f10",
 "rssexport.rbc.ru:politics:6b0d14e53701b3238d4a8f7b",
 "rssexport.rbc.ru:sport:6b0d1c987a1cbbd1e2553d73",
@@ -1343,9 +1345,7 @@
 "rssexport.rbc.ru:quote:6a68b9e49a79472f9b5ddffd",
 "rssexport.rbc.ru:politics:6b096bd5d08ea766c332d021",
 "rssexport.rbc.ru:sport:6b0964fd38ef3b65fb2e4d2d",
-"rssexport.rbc.ru:politics:6b0955adabc931fe73a2923f",
-"rssexport.rbc.ru:politics:6b0969fac88271e684d2f522",
-"rssexport.rbc.ru:politics:6b0959e2b52c2d949eea5626"
+"rssexport.rbc.ru:politics:6b0955adabc931fe73a2923f"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113860/",
+"https://habr.com/ru/articles/1113858/",
 "https://habr.com/ru/companies/teamly/articles/1113054/",
 "https://habr.com/ru/articles/1112302/",
 "https://habr.com/ru/companies/otus/articles/1113360/",
@@ -1852,14 +1854,14 @@
 "https://habr.com/ru/companies/X5Tech/articles/1108268/",
 "https://habr.com/ru/companies/rubytech/articles/1112576/",
 "https://habr.com/ru/companies/garage8/articles/1112578/",
-"https://habr.com/ru/articles/1112308/",
-"https://habr.com/ru/companies/hisense_tv/articles/1112568/",
-"https://habr.com/ru/companies/oleg-bunin/articles/1112502/"
+"https://habr.com/ru/articles/1112308/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_tsentr_sertifikatsii_aladdin_enterprise",
+"https://www.cnews.ru/news/line/2026-11-30_corpsoft24_zapustil_novoe_napravlenie",
 "https://www.cnews.ru/news/top/2026-11-23_iz_litsenzionnogo_soglasheniya",
 "https://www.cnews.ru/news/top/2026-11-23_ataki_bpla_razognali_spros",
 "https://www.cnews.ru/news/line/2026-11-30_v_2026_gkibershpiony_rare_werewolf",
@@ -2357,9 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-23_promyshlennye_predpriyatiya",
 "https://www.cnews.ru/news/line/2026-11-23_pri_apkit_sozdan_sovet_po",
 "https://www.cnews.ru/news/line/2026-11-23_47_studentov_nazvali_namerennyj",
-"https://www.cnews.ru/news/line/2026-11-23_befree_vydal_pokupatelyam_id",
-"https://www.cnews.ru/news/line/2026-11-23_ii-pomoshchnik_po_matematike",
-"https://www.cnews.ru/news/top/2026-11-17_dvojnaya_ugroza_dlya_rossijskih"
+"https://www.cnews.ru/news/line/2026-11-23_befree_vydal_pokupatelyam_id"
 ],
 "fails": 0
 },
