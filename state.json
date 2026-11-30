@@ -343,6 +343,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146035",
+"https://www.kommersant.ru/doc/9146096",
 "https://www.kommersant.ru/doc/9146125",
 "https://www.kommersant.ru/doc/9146117",
 "https://www.kommersant.ru/doc/9145236",
@@ -840,9 +842,7 @@
 "https://www.kommersant.ru/doc/9144999",
 "https://www.kommersant.ru/doc/9144997",
 "https://www.kommersant.ru/doc/9144134",
-"https://www.kommersant.ru/doc/9144140",
-"https://www.kommersant.ru/doc/9132137",
-"https://www.kommersant.ru/doc/9145237"
+"https://www.kommersant.ru/doc/9144140"
 ],
 "fails": 0
 },
@@ -1357,6 +1357,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114098/",
+"https://habr.com/ru/articles/1114096/",
 "https://habr.com/ru/articles/1113370/",
 "https://habr.com/ru/companies/bothub/articles/1114094/",
 "https://habr.com/ru/companies/clearway/articles/1114088/",
@@ -1854,9 +1856,7 @@
 "https://habr.com/ru/articles/1112914/",
 "https://habr.com/ru/articles/1112912/",
 "https://habr.com/ru/articles/1112910/",
-"https://habr.com/ru/articles/1112906/",
-"https://habr.com/ru/articles/1112904/",
-"https://habr.com/ru/articles/1112902/"
+"https://habr.com/ru/articles/1112906/"
 ],
 "fails": 0
 },
@@ -2954,6 +2954,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21274",
 "ekaterina_mizulina/21273",
 "ekaterina_mizulina/21267",
 "ekaterina_mizulina/21266",
