@@ -1355,6 +1355,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1110894/",
+"https://habr.com/ru/companies/smclinic/articles/1113410/",
+"https://habr.com/ru/companies/getaclass/articles/1113840/",
 "https://habr.com/ru/articles/1113856/",
 "https://habr.com/ru/companies/ruvds/articles/1112674/",
 "https://habr.com/ru/articles/1113416/",
@@ -1851,15 +1854,13 @@
 "https://habr.com/ru/companies/oleg-bunin/articles/1112502/",
 "https://habr.com/ru/companies/w_code/articles/1112564/",
 "https://habr.com/ru/companies/shtab/articles/1112552/",
-"https://habr.com/ru/articles/1112562/",
-"https://habr.com/ru/articles/1112412/",
-"https://habr.com/ru/companies/otus/articles/1111018/",
-"https://habr.com/ru/companies/lentatech/articles/1112558/"
+"https://habr.com/ru/articles/1112562/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-30_wildberries_zapustila_spetsialnyj",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_niu_vshe_budut_gotovit",
 "https://www.cnews.ru/news/line/2026-11-30_megafon_perevel_odnu_iz",
@@ -2358,8 +2359,7 @@
 "https://www.cnews.ru/news/line/2026-11-23_aam_sistemz_vypustila",
 "https://www.cnews.ru/news/top/2026-11-23_softlajn_rezko_sokratil",
 "https://www.cnews.ru/news/top/2026-11-23_iz-za_ii_gosvedomstva_i_kompanii",
-"https://www.cnews.ru/news/top/2026-11-23_sovladeltsu_gigantskogo",
-"https://www.cnews.ru/news/top/2026-11-23_golografiya_sverhvysokogo"
+"https://www.cnews.ru/news/top/2026-11-23_sovladeltsu_gigantskogo"
 ],
 "fails": 0
 },
@@ -3240,6 +3240,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79745",
 "mash/79739",
 "mash/79738",
 "mash/79737",
@@ -3738,8 +3739,7 @@
 "mash/79053",
 "mash/79051",
 "mash/79048",
-"mash/79047",
-"mash/79046"
+"mash/79047"
 ],
 "fails": 0
 },
