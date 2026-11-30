@@ -344,6 +344,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146208",
+"https://www.kommersant.ru/doc/9146270",
 "https://www.kommersant.ru/doc/9146281",
 "https://www.kommersant.ru/doc/9146263",
 "https://www.kommersant.ru/doc/9146247",
@@ -841,14 +843,13 @@
 "https://www.kommersant.ru/doc/9145015",
 "https://www.kommersant.ru/doc/9145012",
 "https://www.kommersant.ru/doc/9144453",
-"https://www.kommersant.ru/doc/9144432",
-"https://www.kommersant.ru/doc/9144430",
-"https://www.kommersant.ru/doc/9144429"
+"https://www.kommersant.ru/doc/9144432"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0d8779348ec1b1356630bb",
 "rssexport.rbc.ru:politics:6b0d985d6bcf3e9abd2338b5",
 "rssexport.rbc.ru:politics:6b0d96fdf4b54af54f6d2129",
 "rssexport.rbc.ru:society:6b0d92fad81be2d3d715f72a",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0a367492caba2d13611cda",
 "rssexport.rbc.ru:politics:6b0a1f73f4d5345623db4fde",
 "rssexport.rbc.ru:politics:6b0a317370dceef9b37d925a",
-"rssexport.rbc.ru:society:6b0a16aafc9e9c8315239a4d",
-"rssexport.rbc.ru:society:6b0a2531b92f4bb38fbb6b34"
+"rssexport.rbc.ru:society:6b0a16aafc9e9c8315239a4d"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114160/",
 "https://habr.com/ru/articles/1114158/",
 "https://habr.com/ru/articles/1114152/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1114150/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/safemobile/articles/1112734/",
 "https://habr.com/ru/articles/1112946/",
 "https://habr.com/ru/companies/alfa/articles/1111542/",
-"https://habr.com/ru/articles/1112882/",
-"https://habr.com/ru/articles/1112880/"
+"https://habr.com/ru/articles/1112882/"
 ],
 "fails": 0
 },
@@ -4265,6 +4265,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102616",
 "shot_shot/102614",
 "shot_shot/102613",
 "shot_shot/102612",
@@ -4763,8 +4764,7 @@
 "shot_shot/101834",
 "shot_shot/101833",
 "shot_shot/101825",
-"shot_shot/101824",
-"shot_shot/101823"
+"shot_shot/101824"
 ],
 "fails": 0
 }
