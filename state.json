@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146247",
 "https://www.kommersant.ru/doc/9146251",
 "https://www.kommersant.ru/doc/9146248",
 "https://www.kommersant.ru/doc/9145302",
@@ -842,13 +843,13 @@
 "https://www.kommersant.ru/doc/9144430",
 "https://www.kommersant.ru/doc/9144429",
 "https://www.kommersant.ru/doc/9144414",
-"https://www.kommersant.ru/doc/9144418",
-"https://www.kommersant.ru/doc/9144401"
+"https://www.kommersant.ru/doc/9144418"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0d925be5aa8460b44d3671",
 "rssexport.rbc.ru:finances:6b0d8efa4671da82d33fa978",
 "rssexport.rbc.ru:radio:6b0d93e8e0d2e19733393293",
 "rssexport.rbc.ru:society:6b0d88e49a9d9a2d8aacbf35",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:economics:6b0a220b92caba2d13611cd6",
 "rssexport.rbc.ru:politics:6b0a0c25e9cc5208cbb7df1c",
 "rssexport.rbc.ru:society:6b0a065bee5210172bad476a",
-"rssexport.rbc.ru:technology_and_media:6b0a19cf9cc234c71f8a31b8",
-"rssexport.rbc.ru:politics:6b0a177bbf589f52924f6a83"
+"rssexport.rbc.ru:technology_and_media:6b0a19cf9cc234c71f8a31b8"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/specials/1113332/",
+"https://habr.com/ru/companies/speshu_ai/articles/1114144/",
 "https://habr.com/ru/articles/1114142/",
 "https://habr.com/ru/companies/otus/articles/1101916/",
 "https://habr.com/ru/companies/syntx_ai/articles/1114066/",
@@ -1855,9 +1857,7 @@
 "https://habr.com/ru/articles/1110796/",
 "https://habr.com/ru/articles/1112934/",
 "https://habr.com/ru/articles/1112932/",
-"https://habr.com/ru/articles/1112794/",
-"https://habr.com/ru/articles/1112854/",
-"https://habr.com/ru/articles/1112822/"
+"https://habr.com/ru/articles/1112794/"
 ],
 "fails": 0
 },
@@ -4265,6 +4265,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102614",
 "shot_shot/102613",
 "shot_shot/102612",
 "shot_shot/102609",
@@ -4763,8 +4764,7 @@
 "shot_shot/101833",
 "shot_shot/101825",
 "shot_shot/101824",
-"shot_shot/101823",
-"shot_shot/101819"
+"shot_shot/101823"
 ],
 "fails": 0
 }
