@@ -341,6 +341,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145131",
+"https://www.kommersant.ru/doc/9145048",
+"https://www.kommersant.ru/doc/9144903",
+"https://www.kommersant.ru/doc/9144898",
 "https://www.kommersant.ru/doc/9146008",
 "https://www.kommersant.ru/doc/9144901",
 "https://www.kommersant.ru/doc/9144896",
@@ -836,16 +840,13 @@
 "https://www.kommersant.ru/doc/9144912",
 "https://www.kommersant.ru/doc/9144908",
 "https://www.kommersant.ru/doc/9144907",
-"https://www.kommersant.ru/doc/9144911",
-"https://www.kommersant.ru/doc/9144906",
-"https://www.kommersant.ru/doc/9144905",
-"https://www.kommersant.ru/doc/9144900",
-"https://www.kommersant.ru/doc/9144899"
+"https://www.kommersant.ru/doc/9144911"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0d618981da8e061c044578",
 "rssexport.rbc.ru:business:6b0d66074726b2d7de0cd52f",
 "rssexport.rbc.ru:politics:6b0d23007165232b249e5dc6",
 "rssexport.rbc.ru:sport:6b0d5bc470a14e1c7e6ba779",
@@ -1344,8 +1345,7 @@
 "rssexport.rbc.ru:sport:6b09b06de9cc5208cbb7ded1",
 "rssexport.rbc.ru:politics:6b09aa50c5e29433457b3f07",
 "rssexport.rbc.ru:quote:6b09a5dcebf1249c67529eb7",
-"rssexport.rbc.ru:politics:6b09af505509a3c1711f5820",
-"rssexport.rbc.ru:sport:6b09ad14b92f4bb38fbb6b21"
+"rssexport.rbc.ru:politics:6b09af505509a3c1711f5820"
 ],
 "fails": 0
 },
@@ -1355,6 +1355,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/avito/articles/1114052/",
 "https://habr.com/ru/companies/severstal/articles/1114046/",
 "https://habr.com/ru/companies/solarsecurity/articles/1113982/",
 "https://habr.com/ru/companies/productradar/articles/1114044/",
@@ -1853,13 +1854,16 @@
 "https://habr.com/ru/articles/1112806/",
 "https://habr.com/ru/articles/1112804/",
 "https://habr.com/ru/articles/1112802/",
-"https://habr.com/ru/articles/1112720/",
-"https://habr.com/ru/articles/1109904/"
+"https://habr.com/ru/articles/1112720/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-11-30_kompaniya_vseinstrumenty",
+"https://www.cnews.ru/news/line/2026-11-30_pochta_rossii_i_evrosib",
+"https://www.cnews.ru/news/line/2026-11-30_sber_v_ramkah_cnews_forum_2026_rasskazal",
+"https://www.cnews.ru/news/line/2026-11-30_t2_avtomatiziroval_kommunikatsii",
 "https://www.cnews.ru/news/top/2026-11-30_do_mitapa_cnews_po_infrastrukture",
 "https://www.cnews.ru/news/line/2026-11-30_nanosoft_vypuskaet_vtoruyu",
 "https://www.cnews.ru/news/line/2026-11-30_sber_zavershil_importozameshchenie",
@@ -2355,11 +2359,7 @@
 "https://www.cnews.ru/news/top/2026-11-24_gegemonii_google_chrome_konetsvyhodets",
 "https://www.cnews.ru/news/top/2026-11-24_moshenniki_maskiruyutsya_pod",
 "https://www.cnews.ru/news/line/2026-11-24_simplity_i_diasoft_podpisali",
-"https://www.cnews.ru/news/line/2026-11-24_metascan_otkryla_programmu_bagbaunti",
-"https://www.cnews.ru/news/line/2026-11-24_innostage_pam_podtverdil_sovmestimost",
-"https://www.cnews.ru/news/line/2026-11-24_rtu_mirea_predstavil_ii-razrabotku",
-"https://www.cnews.ru/news/top/2026-11-18_tsentrobank_potreboval_peredachi",
-"https://www.cnews.ru/news/line/2026-11-24_globus_zapuskaet_napravlenie"
+"https://www.cnews.ru/news/line/2026-11-24_metascan_otkryla_programmu_bagbaunti"
 ],
 "fails": 0
 },
