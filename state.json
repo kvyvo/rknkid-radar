@@ -344,6 +344,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146240",
+"https://www.kommersant.ru/doc/9146236",
 "https://www.kommersant.ru/doc/9146226",
 "https://www.kommersant.ru/doc/9146189",
 "https://www.kommersant.ru/doc/9145295",
@@ -841,14 +843,16 @@
 "https://www.kommersant.ru/doc/9144401",
 "https://www.kommersant.ru/doc/9144398",
 "https://www.kommersant.ru/doc/9144363",
-"https://www.kommersant.ru/doc/9144314",
-"https://www.kommersant.ru/doc/9144274",
-"https://www.kommersant.ru/doc/9145302"
+"https://www.kommersant.ru/doc/9144314"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b0d89d3299ab032e0aacc3f",
+"rssexport.rbc.ru:sport:6b0d8dbc521e55c3d8df9a1d",
+"rssexport.rbc.ru:technology_and_media:6b0d8dccd0e6a05747005b42",
+"rssexport.rbc.ru:quote:6a4e2b819a7947ad5aa44021",
 "rssexport.rbc.ru:finances:6b0d8fe521fd5132324c8c33",
 "rssexport.rbc.ru:society:6b0d7f44a5733a5254a0f987",
 "rssexport.rbc.ru:radio:6b0d8fbdaca88df6cf1911ca",
@@ -1344,11 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0a1081c17330ad4b61497d",
 "rssexport.rbc.ru:politics:6b0a0a7cc17330ad4b61497a",
 "rssexport.rbc.ru:politics:6b09fae1d825205c50e94d25",
-"rssexport.rbc.ru:society:6b09f4b178374861c9ea32bb",
-"rssexport.rbc.ru:society:6b09feb2d0b9ce9c36b7fa15",
-"rssexport.rbc.ru:politics:6b09f92c5509a3c1711f584b",
-"rssexport.rbc.ru:technology_and_media:6b09f13f78374861c9ea32b8",
-"rssexport.rbc.ru:politics:6b09ebfad561dba2df866f83"
+"rssexport.rbc.ru:society:6b09f4b178374861c9ea32bb"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114130/",
 "https://habr.com/ru/articles/1113812/",
 "https://habr.com/ru/companies/contentai/articles/1114110/",
 "https://habr.com/ru/companies/kaspersky/articles/1114026/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/articles/1112822/",
 "https://habr.com/ru/articles/1112924/",
 "https://habr.com/ru/articles/1112544/",
-"https://habr.com/ru/articles/1112922/",
-"https://habr.com/ru/articles/1112526/"
+"https://habr.com/ru/articles/1112922/"
 ],
 "fails": 0
 },
