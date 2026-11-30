@@ -344,6 +344,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146277",
+"https://www.kommersant.ru/doc/9146266",
 "https://www.kommersant.ru/doc/9146208",
 "https://www.kommersant.ru/doc/9146270",
 "https://www.kommersant.ru/doc/9146281",
@@ -841,9 +843,7 @@
 "https://www.kommersant.ru/doc/9145090",
 "https://www.kommersant.ru/doc/9145017",
 "https://www.kommersant.ru/doc/9145015",
-"https://www.kommersant.ru/doc/9145012",
-"https://www.kommersant.ru/doc/9144453",
-"https://www.kommersant.ru/doc/9144432"
+"https://www.kommersant.ru/doc/9145012"
 ],
 "fails": 0
 },
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/smartengines/articles/1114162/",
 "https://habr.com/ru/articles/1114160/",
 "https://habr.com/ru/articles/1114158/",
 "https://habr.com/ru/articles/1114152/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/diasoft_company/articles/1112858/",
 "https://habr.com/ru/companies/safemobile/articles/1112734/",
 "https://habr.com/ru/articles/1112946/",
-"https://habr.com/ru/companies/alfa/articles/1111542/",
-"https://habr.com/ru/articles/1112882/"
+"https://habr.com/ru/companies/alfa/articles/1111542/"
 ],
 "fails": 0
 },
@@ -2368,6 +2368,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28766",
 "kod_ru/28765",
 "kod_ru/28764",
 "kod_ru/28763",
@@ -3255,6 +3256,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79759",
 "mash/79758",
 "mash/79757",
 "mash/79756",
@@ -3753,8 +3755,7 @@
 "mash/79064",
 "mash/79063",
 "mash/79062",
-"mash/79061",
-"mash/79060"
+"mash/79061"
 ],
 "fails": 0
 },
