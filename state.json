@@ -345,6 +345,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145494",
+"https://www.kommersant.ru/doc/9145493",
+"https://www.kommersant.ru/doc/9145491",
+"https://www.kommersant.ru/doc/9145490",
 "https://www.kommersant.ru/doc/9146695",
 "https://www.kommersant.ru/doc/9145459",
 "https://www.kommersant.ru/doc/9145476",
@@ -840,16 +844,13 @@
 "https://www.kommersant.ru/doc/9145460",
 "https://www.kommersant.ru/doc/9145458",
 "https://www.kommersant.ru/doc/9145453",
-"https://www.kommersant.ru/doc/9145451",
-"https://www.kommersant.ru/doc/9145450",
-"https://www.kommersant.ru/doc/9145498",
-"https://www.kommersant.ru/doc/9145497",
-"https://www.kommersant.ru/doc/9145495"
+"https://www.kommersant.ru/doc/9145451"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b0e8430a066fb34f0ee9470",
 "rssexport.rbc.ru:sport:6b0e82da927237f2130bd110",
 "rssexport.rbc.ru:economics:6b0e81ec0933d3343588ccb5",
 "rssexport.rbc.ru:technology_and_media:6b0e7cf3e1276171d31a3b0b",
@@ -1348,8 +1349,7 @@
 "rssexport.rbc.ru:society:6b0b14e4d263488673772217",
 "rssexport.rbc.ru:business:6b0ae6a37f8bd29225bd76eb",
 "rssexport.rbc.ru:technology_and_media:6b0b13921f36f358c114bc85",
-"rssexport.rbc.ru:politics:6b0b0cda30a3f85ca5620ee1",
-"rssexport.rbc.ru:sport:6b0b12b570a14e1c7e6ba75f"
+"rssexport.rbc.ru:politics:6b0b0cda30a3f85ca5620ee1"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114432/",
 "https://habr.com/ru/articles/1114416/",
 "https://habr.com/ru/companies/pvs-studio/articles/1114092/",
 "https://habr.com/ru/articles/1114426/",
@@ -1857,8 +1858,7 @@
 "https://habr.com/ru/articles/1113170/",
 "https://habr.com/ru/articles/1113168/",
 "https://habr.com/ru/companies/ru_mts/articles/1113132/",
-"https://habr.com/ru/companies/hostes/articles/1113166/",
-"https://habr.com/ru/companies/onlinepatent/articles/1113164/"
+"https://habr.com/ru/companies/hostes/articles/1113166/"
 ],
 "fails": 0
 },
@@ -2369,6 +2369,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28773",
 "kod_ru/28772",
 "kod_ru/28771",
 "kod_ru/28770",
@@ -4275,6 +4276,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102650",
 "shot_shot/102649",
 "shot_shot/102646",
 "shot_shot/102643",
@@ -4773,8 +4775,7 @@
 "shot_shot/101856",
 "shot_shot/101855",
 "shot_shot/101854",
-"shot_shot/101853",
-"shot_shot/101850"
+"shot_shot/101853"
 ],
 "fails": 0
 }
