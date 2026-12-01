@@ -345,6 +345,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146557",
+"https://www.kommersant.ru/doc/9146554",
 "https://www.kommersant.ru/doc/9146547",
 "https://www.kommersant.ru/doc/9146533",
 "https://www.kommersant.ru/doc/9146528",
@@ -842,9 +844,7 @@
 "https://www.kommersant.ru/doc/9144319",
 "https://www.kommersant.ru/doc/9144345",
 "https://www.kommersant.ru/doc/9144343",
-"https://www.kommersant.ru/doc/9144292",
-"https://www.kommersant.ru/doc/9144297",
-"https://www.kommersant.ru/doc/9144263"
+"https://www.kommersant.ru/doc/9144292"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114364/",
 "https://habr.com/ru/companies/psb/articles/1112296/",
 "https://habr.com/ru/articles/1105070/",
 "https://habr.com/ru/articles/1114336/",
@@ -1857,13 +1858,14 @@
 "https://habr.com/ru/articles/1113092/",
 "https://habr.com/ru/companies/vk/articles/1113080/",
 "https://habr.com/ru/articles/1113084/",
-"https://habr.com/ru/articles/1113076/",
-"https://habr.com/ru/companies/tbank/articles/1113048/"
+"https://habr.com/ru/articles/1113076/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_ii-assistent_v_serchinform",
+"https://www.cnews.ru/news/line/2026-12-01_moskovskaya_birzha_nachala",
 "https://www.cnews.ru/news/line/2026-12-01_infowatch_ocr_povysit_kachestvo",
 "https://www.cnews.ru/news/line/2026-12-01_doveryayut_i_ne_proveryayut",
 "https://www.cnews.ru/news/line/2026-12-01_kontent_v_kvadrate_vkontakte",
@@ -2361,14 +2363,13 @@
 "https://www.cnews.ru/news/line/2026-11-25_dve_treti_otso_perehodyat_na",
 "https://www.cnews.ru/news/line/2026-11-25_ksb-soft_otsenil_primenimost",
 "https://www.cnews.ru/news/line/2026-11-25_gk_umnye_resheniya_80_oblakov",
-"https://www.cnews.ru/news/line/2026-11-25_subd_rudb_vklyuchena_v_reestr",
-"https://www.cnews.ru/news/line/2026-11-25_zhivaya_shlyapa_zloumyshlenniki",
-"https://www.cnews.ru/news/line/2026-11-24_moskovskaya_birzha_nachinaet"
+"https://www.cnews.ru/news/line/2026-11-25_subd_rudb_vklyuchena_v_reestr"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28772",
 "kod_ru/28771",
 "kod_ru/28770",
 "kod_ru/28769",
@@ -4274,6 +4275,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102643",
 "shot_shot/102642",
 "shot_shot/102635",
 "shot_shot/102629",
@@ -4772,8 +4774,7 @@
 "shot_shot/101853",
 "shot_shot/101850",
 "shot_shot/101847",
-"shot_shot/101846",
-"shot_shot/101844"
+"shot_shot/101846"
 ],
 "fails": 0
 }
