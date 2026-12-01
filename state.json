@@ -346,6 +346,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147061",
+"https://www.kommersant.ru/doc/9146117",
+"https://www.kommersant.ru/doc/9146118",
+"https://www.kommersant.ru/doc/9146108",
+"https://www.kommersant.ru/doc/9146092",
+"https://www.kommersant.ru/doc/9146090",
+"https://www.kommersant.ru/doc/9146077",
+"https://www.kommersant.ru/doc/9146061",
+"https://www.kommersant.ru/doc/9145236",
+"https://www.kommersant.ru/doc/9145230",
+"https://www.kommersant.ru/doc/9145222",
+"https://www.kommersant.ru/doc/9145220",
 "https://www.kommersant.ru/doc/9147031",
 "https://www.kommersant.ru/doc/9147051",
 "https://www.kommersant.ru/doc/9145219",
@@ -833,19 +845,7 @@
 "https://www.kommersant.ru/doc/9145057",
 "https://www.kommersant.ru/doc/9145054",
 "https://www.kommersant.ru/doc/9145004",
-"https://www.kommersant.ru/doc/9146169",
-"https://www.kommersant.ru/doc/9146055",
-"https://www.kommersant.ru/doc/9145003",
-"https://www.kommersant.ru/doc/9144999",
-"https://www.kommersant.ru/doc/9144997",
-"https://www.kommersant.ru/doc/9146130",
-"https://www.kommersant.ru/doc/9146107",
-"https://www.kommersant.ru/doc/9146156",
-"https://www.kommersant.ru/doc/9146161",
-"https://www.kommersant.ru/doc/9145237",
-"https://www.kommersant.ru/doc/9146035",
-"https://www.kommersant.ru/doc/9146096",
-"https://www.kommersant.ru/doc/9146125"
+"https://www.kommersant.ru/doc/9146169"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 33
+"fails": 34
 },
 "fontanka": {
 "seen": [],
@@ -1865,6 +1865,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
 "https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete",
@@ -2363,8 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_megafon_moderniziroval",
 "https://www.cnews.ru/news/line/2026-11-25_nanocad_geonics_26_dostupen_na_rossijskih",
 "https://www.cnews.ru/news/line/2026-11-25_v_maks_poyavilas_vozmozhnost",
-"https://www.cnews.ru/news/line/2026-11-25_bezopasnaya_autentifikatsiya",
-"https://www.cnews.ru/news/line/2026-11-25_ruvds_razvernet_plavuchij_data-tsentr"
+"https://www.cnews.ru/news/line/2026-11-25_bezopasnaya_autentifikatsiya"
 ],
 "fails": 0
 },
@@ -2969,6 +2969,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21280",
 "ekaterina_mizulina/21279",
 "ekaterina_mizulina/21278",
 "ekaterina_mizulina/21277",
