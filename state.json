@@ -345,6 +345,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146830",
+"https://www.kommersant.ru/doc/9146831",
+"https://www.kommersant.ru/doc/9146826",
+"https://www.kommersant.ru/doc/9145999",
+"https://www.kommersant.ru/doc/9146004",
+"https://www.kommersant.ru/doc/9145995",
+"https://www.kommersant.ru/doc/9145988",
+"https://www.kommersant.ru/doc/9145989",
+"https://www.kommersant.ru/doc/9145987",
+"https://www.kommersant.ru/doc/9145974",
 "https://www.kommersant.ru/doc/9146829",
 "https://www.kommersant.ru/doc/9146827",
 "https://www.kommersant.ru/doc/9146825",
@@ -834,17 +844,7 @@
 "https://www.kommersant.ru/doc/9144912",
 "https://www.kommersant.ru/doc/9144908",
 "https://www.kommersant.ru/doc/9144907",
-"https://www.kommersant.ru/doc/9144911",
-"https://www.kommersant.ru/doc/9146022",
-"https://www.kommersant.ru/doc/9144906",
-"https://www.kommersant.ru/doc/9144905",
-"https://www.kommersant.ru/doc/9144900",
-"https://www.kommersant.ru/doc/9144899",
-"https://www.kommersant.ru/doc/9145131",
-"https://www.kommersant.ru/doc/9145048",
-"https://www.kommersant.ru/doc/9144903",
-"https://www.kommersant.ru/doc/9144898",
-"https://www.kommersant.ru/doc/9146008"
+"https://www.kommersant.ru/doc/9144911"
 ],
 "fails": 0
 },
@@ -1351,7 +1351,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 3
+"fails": 4
 },
 "fontanka": {
 "seen": [],
@@ -1359,6 +1359,11 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/cloud4y/articles/1114496/",
+"https://habr.com/ru/articles/1114494/",
+"https://habr.com/ru/companies/itglobalcom/articles/1114482/",
+"https://habr.com/ru/companies/postgrespro/articles/1082014/",
+"https://habr.com/ru/articles/1114490/",
 "https://habr.com/ru/companies/otus/articles/1114488/",
 "https://habr.com/ru/articles/1114456/",
 "https://habr.com/ru/articles/1114486/",
@@ -1853,17 +1858,13 @@
 "https://habr.com/ru/companies/otus/articles/1111440/",
 "https://habr.com/ru/companies/postgrespro/articles/1113058/",
 "https://habr.com/ru/articles/1113374/",
-"https://habr.com/ru/companies/swd_es/articles/1113368/",
-"https://habr.com/ru/articles/1113366/",
-"https://habr.com/ru/articles/1113358/",
-"https://habr.com/ru/companies/naumen/articles/1113352/",
-"https://habr.com/ru/companies/codescoring/articles/1113350/",
-"https://habr.com/ru/articles/1113336/"
+"https://habr.com/ru/companies/swd_es/articles/1113368/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_telfin_obespechil_besperebojnuyu",
 "https://www.cnews.ru/news/top/2026-12-01_besplatnyj_ubijtsa_photoshop",
 "https://www.cnews.ru/news/line/2026-12-01_mts_zapuskaet_servis_oplaty",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_putin_poruchil_stroit_data-tsentry",
 "https://www.cnews.ru/news/line/2026-11-25_desnol_predpriyatiya_zhdut",
 "https://www.cnews.ru/news/line/2026-11-25_sravni_kazhdyj_vtoroj_rossiyanin",
-"https://www.cnews.ru/news/line/2026-11-25_axiom_jdk_pro_i_integra_podtverdili",
-"https://www.cnews.ru/news/line/2026-11-25_niu_vshe_sdelaet_ii_chastyu"
+"https://www.cnews.ru/news/line/2026-11-25_axiom_jdk_pro_i_integra_podtverdili"
 ],
 "fails": 0
 },
@@ -3772,6 +3772,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51275",
 "bazabazon/51272",
 "bazabazon/51269",
 "bazabazon/51268",
@@ -4270,8 +4271,7 @@
 "bazabazon/50539",
 "bazabazon/50538",
 "bazabazon/50535",
-"bazabazon/50534",
-"bazabazon/50533"
+"bazabazon/50534"
 ],
 "fails": 0
 },
