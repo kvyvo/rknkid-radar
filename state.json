@@ -346,6 +346,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146976",
+"https://www.kommersant.ru/doc/9146972",
+"https://www.kommersant.ru/doc/9146939",
 "https://www.kommersant.ru/doc/9146063",
 "https://www.kommersant.ru/doc/9145154",
 "https://www.kommersant.ru/doc/9145153",
@@ -842,10 +845,7 @@
 "https://www.kommersant.ru/doc/9144993",
 "https://www.kommersant.ru/doc/9144991",
 "https://www.kommersant.ru/doc/9144985",
-"https://www.kommersant.ru/doc/9144983",
-"https://www.kommersant.ru/doc/9144979",
-"https://www.kommersant.ru/doc/9144977",
-"https://www.kommersant.ru/doc/9144973"
+"https://www.kommersant.ru/doc/9144983"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 23
+"fails": 24
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114558/",
+"https://habr.com/ru/companies/piter/articles/1114554/",
 "https://habr.com/ru/articles/1114548/",
 "https://habr.com/ru/companies/korus_consulting/articles/1113638/",
 "https://habr.com/ru/articles/1114544/",
@@ -1857,14 +1859,13 @@
 "https://habr.com/ru/articles/1113462/",
 "https://habr.com/ru/articles/1113390/",
 "https://habr.com/ru/articles/1113398/",
-"https://habr.com/ru/articles/1113454/",
-"https://habr.com/ru/articles/1113452/",
-"https://habr.com/ru/articles/1113446/"
+"https://habr.com/ru/articles/1113454/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
 "https://www.cnews.ru/news/line/2026-12-01_spetsstroj-svyaz_podtverdila",
 "https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
 "https://www.cnews.ru/news/line/2026-12-01_mts_obyavila_o_zapuske_5g",
@@ -2363,8 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_sprutmonitor_otkryl_dostup",
 "https://www.cnews.ru/news/line/2026-11-25_postgres_professional_i_kriptopro",
 "https://www.cnews.ru/news/line/2026-11-25_trikolor_zapuskaet_personalizirovannuyu",
-"https://www.cnews.ru/news/line/2026-11-25_v_saratovskoj_oblasti_uskorili",
-"https://www.cnews.ru/news/line/2026-11-25_arhivy_yamala_v_tsifrovoj_srede"
+"https://www.cnews.ru/news/line/2026-11-25_v_saratovskoj_oblasti_uskorili"
 ],
 "fails": 0
 },
