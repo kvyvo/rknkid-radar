@@ -346,6 +346,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147002",
 "https://www.kommersant.ru/doc/9146985",
 "https://www.kommersant.ru/doc/9146978",
 "https://www.kommersant.ru/doc/9146976",
@@ -844,8 +845,7 @@
 "https://www.kommersant.ru/doc/9146076",
 "https://www.kommersant.ru/doc/9145156",
 "https://www.kommersant.ru/doc/9145155",
-"https://www.kommersant.ru/doc/9144993",
-"https://www.kommersant.ru/doc/9144991"
+"https://www.kommersant.ru/doc/9144993"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 26
+"fails": 27
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/selectel/articles/1113920/",
 "https://habr.com/ru/companies/aurorium/articles/1105258/",
 "https://habr.com/ru/articles/1114564/",
 "https://habr.com/ru/articles/1114562/",
@@ -1858,13 +1859,15 @@
 "https://habr.com/ru/articles/1113466/",
 "https://habr.com/ru/companies/sberbank/articles/1112312/",
 "https://habr.com/ru/articles/1111526/",
-"https://habr.com/ru/articles/1112996/",
-"https://habr.com/ru/articles/1113464/"
+"https://habr.com/ru/articles/1112996/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete",
+"https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
+"https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet",
 "https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
 "https://www.cnews.ru/news/line/2026-12-01_spetsstroj-svyaz_podtverdila",
 "https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
@@ -2361,10 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_bezopasnaya_autentifikatsiya",
 "https://www.cnews.ru/news/line/2026-11-25_ruvds_razvernet_plavuchij_data-tsentr",
 "https://www.cnews.ru/news/line/2026-11-25_rd-laboratoriya_rtk-tsod_vozglavila",
-"https://www.cnews.ru/news/line/2026-11-25_sprutmonitor_otkryl_dostup",
-"https://www.cnews.ru/news/line/2026-11-25_postgres_professional_i_kriptopro",
-"https://www.cnews.ru/news/line/2026-11-25_trikolor_zapuskaet_personalizirovannuyu",
-"https://www.cnews.ru/news/line/2026-11-25_v_saratovskoj_oblasti_uskorili"
+"https://www.cnews.ru/news/line/2026-11-25_sprutmonitor_otkryl_dostup"
 ],
 "fails": 0
 },
@@ -3272,6 +3272,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79796",
 "mash/79794",
 "mash/79789",
 "mash/79787",
@@ -3770,8 +3771,7 @@
 "mash/79096",
 "mash/79095",
 "mash/79094",
-"mash/79093",
-"mash/79092"
+"mash/79093"
 ],
 "fails": 0
 },
