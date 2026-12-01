@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 21
+"fails": 22
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/habr/articles/1114736/",
 "https://habr.com/ru/articles/1114784/",
 "https://habr.com/ru/articles/1114602/",
 "https://habr.com/ru/articles/1114770/",
@@ -1859,8 +1860,7 @@
 "https://habr.com/ru/companies/gptunnel/articles/1113662/",
 "https://habr.com/ru/articles/1113660/",
 "https://habr.com/ru/articles/1113480/",
-"https://habr.com/ru/articles/1113656/",
-"https://habr.com/ru/articles/1112862/"
+"https://habr.com/ru/articles/1113656/"
 ],
 "fails": 0
 },
@@ -3284,6 +3284,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79804",
 "mash/79803",
 "mash/79802",
 "mash/79801",
@@ -3782,13 +3783,13 @@
 "mash/79106",
 "mash/79107",
 "mash/79108",
-"mash/79101",
-"mash/79100"
+"mash/79101"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51302",
 "bazabazon/51301",
 "bazabazon/51300",
 "bazabazon/51299",
@@ -4287,13 +4288,13 @@
 "bazabazon/50565",
 "bazabazon/50564",
 "bazabazon/50561",
-"bazabazon/50560",
-"bazabazon/50559"
+"bazabazon/50560"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102675",
 "shot_shot/102674",
 "shot_shot/102673",
 "shot_shot/102672",
@@ -4792,8 +4793,7 @@
 "shot_shot/101886",
 "shot_shot/101884",
 "shot_shot/101883",
-"shot_shot/101881",
-"shot_shot/101880"
+"shot_shot/101881"
 ],
 "fails": 0
 }
