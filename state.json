@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64626/",
 "http://duma.gov.ru/news/64625/",
 "http://duma.gov.ru/news/64624/",
 "http://duma.gov.ru/news/64622/",
@@ -345,6 +346,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146853",
 "https://www.kommersant.ru/doc/9146852",
 "https://www.kommersant.ru/doc/9146855",
 "https://www.kommersant.ru/doc/9146843",
@@ -843,8 +845,7 @@
 "https://www.kommersant.ru/doc/9144918",
 "https://www.kommersant.ru/doc/9144916",
 "https://www.kommersant.ru/doc/9144909",
-"https://www.kommersant.ru/doc/9144915",
-"https://www.kommersant.ru/doc/9146023"
+"https://www.kommersant.ru/doc/9144915"
 ],
 "fails": 0
 },
@@ -1351,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 7
+"fails": 8
 },
 "fontanka": {
 "seen": [],
@@ -1359,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114286/",
 "https://habr.com/ru/companies/runity/articles/1114508/",
 "https://habr.com/ru/companies/speshu_ai/articles/1114506/",
 "https://habr.com/ru/articles/1114466/",
@@ -1857,13 +1859,16 @@
 "https://habr.com/ru/articles/1113396/",
 "https://habr.com/ru/articles/1113394/",
 "https://habr.com/ru/articles/1113388/",
-"https://habr.com/ru/articles/1112884/",
-"https://habr.com/ru/articles/1113380/"
+"https://habr.com/ru/articles/1112884/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_rukseo_i_postgres_professional_podtverdili",
+"https://www.cnews.ru/news/line/2026-12-01_ezhednevnaya_auditoriya_rutube",
+"https://www.cnews.ru/news/line/2026-12-01_86_oproshennyh_schitayut_obnaruzhenie",
+"https://www.cnews.ru/news/line/2026-12-01_nag_avtomatiziroval_obsluzhivanie",
 "https://www.cnews.ru/news/top/2026-11-25_putin_poruchil_stroit_data-tsentry",
 "https://www.cnews.ru/news/line/2026-12-01_mws_cloud_spros_na_oblachnye_servisy",
 "https://www.cnews.ru/news/line/2026-12-01_podtverzhdena_sovmestimost",
@@ -2359,11 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_rw_30_rossijskih_polzovatelej",
 "https://www.cnews.ru/news/line/2026-11-25_appius_avtomatiziruet_rutinnye",
 "https://www.cnews.ru/news/line/2026-11-25_vas_experts_rasskazalakak_botnety",
-"https://www.cnews.ru/news/line/2026-11-25_hhru_dlya_74_soiskatelej_pri",
-"https://www.cnews.ru/news/line/2026-11-25_bizone_edr_rasshiryaet_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-25_hybrid_zapuskaet_programmu",
-"https://www.cnews.ru/news/line/2026-11-25_tsifrovye_instrumenty_i_postamaty",
-"https://www.cnews.ru/news/line/2026-11-25_aladdin_enterprise_ca_osnova_doverennogo"
+"https://www.cnews.ru/news/line/2026-11-25_hhru_dlya_74_soiskatelej_pri"
 ],
 "fails": 0
 },
