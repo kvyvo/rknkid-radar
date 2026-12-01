@@ -346,6 +346,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147138",
+"https://www.kommersant.ru/doc/9146471",
+"https://www.kommersant.ru/doc/9146469",
+"https://www.kommersant.ru/doc/9146470",
+"https://www.kommersant.ru/doc/9146467",
+"https://www.kommersant.ru/doc/9146466",
+"https://www.kommersant.ru/doc/9146464",
+"https://www.kommersant.ru/doc/9146463",
+"https://www.kommersant.ru/doc/9146462",
+"https://www.kommersant.ru/doc/9146460",
+"https://www.kommersant.ru/doc/9146458",
+"https://www.kommersant.ru/doc/9146457",
+"https://www.kommersant.ru/doc/9145415",
 "https://www.kommersant.ru/doc/9147081",
 "https://www.kommersant.ru/doc/9147151",
 "https://www.kommersant.ru/doc/9146454",
@@ -832,20 +845,7 @@
 "https://www.kommersant.ru/doc/9146407",
 "https://www.kommersant.ru/doc/9146410",
 "https://www.kommersant.ru/doc/9146411",
-"https://www.kommersant.ru/doc/9146412",
-"https://www.kommersant.ru/doc/9146429",
-"https://www.kommersant.ru/doc/9146409",
-"https://www.kommersant.ru/doc/9146406",
-"https://www.kommersant.ru/doc/9146459",
-"https://www.kommersant.ru/doc/9146422",
-"https://www.kommersant.ru/doc/9146421",
-"https://www.kommersant.ru/doc/9146499",
-"https://www.kommersant.ru/doc/9146500",
-"https://www.kommersant.ru/doc/9145417",
-"https://www.kommersant.ru/doc/9146489",
-"https://www.kommersant.ru/doc/9146488",
-"https://www.kommersant.ru/doc/9146476",
-"https://www.kommersant.ru/doc/9146474"
+"https://www.kommersant.ru/doc/9146412"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 47
+"fails": 48
 },
 "fontanka": {
 "seen": [],
@@ -3278,6 +3278,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79799",
 "mash/79798",
 "mash/79797",
 "mash/79796",
@@ -3776,8 +3777,7 @@
 "mash/79099",
 "mash/79098",
 "mash/79097",
-"mash/79096",
-"mash/79095"
+"mash/79096"
 ],
 "fails": 0
 },
