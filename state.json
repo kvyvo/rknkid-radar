@@ -346,6 +346,22 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147118",
+"https://www.kommersant.ru/doc/9146394",
+"https://www.kommersant.ru/doc/9146402",
+"https://www.kommersant.ru/doc/9146400",
+"https://www.kommersant.ru/doc/9146397",
+"https://www.kommersant.ru/doc/9146344",
+"https://www.kommersant.ru/doc/9146395",
+"https://www.kommersant.ru/doc/9146391",
+"https://www.kommersant.ru/doc/9146386",
+"https://www.kommersant.ru/doc/9146357",
+"https://www.kommersant.ru/doc/9146381",
+"https://www.kommersant.ru/doc/9146382",
+"https://www.kommersant.ru/doc/9146364",
+"https://www.kommersant.ru/doc/9146369",
+"https://www.kommersant.ru/doc/9146372",
+"https://www.kommersant.ru/doc/9145369",
 "https://www.kommersant.ru/doc/9147107",
 "https://www.kommersant.ru/doc/9146353",
 "https://www.kommersant.ru/doc/9146351",
@@ -829,23 +845,7 @@
 "https://www.kommersant.ru/doc/9145407",
 "https://www.kommersant.ru/doc/9145402",
 "https://www.kommersant.ru/doc/9145401",
-"https://www.kommersant.ru/doc/9145400",
-"https://www.kommersant.ru/doc/9145389",
-"https://www.kommersant.ru/doc/9145385",
-"https://www.kommersant.ru/doc/9145386",
-"https://www.kommersant.ru/doc/9146418",
-"https://www.kommersant.ru/doc/9145382",
-"https://www.kommersant.ru/doc/9145356",
-"https://www.kommersant.ru/doc/9145137",
-"https://www.kommersant.ru/doc/9145133",
-"https://www.kommersant.ru/doc/9145124",
-"https://www.kommersant.ru/doc/9145064",
-"https://www.kommersant.ru/doc/9146414",
-"https://www.kommersant.ru/doc/9145061",
-"https://www.kommersant.ru/doc/9145021",
-"https://www.kommersant.ru/doc/9146403",
-"https://www.kommersant.ru/doc/9145019",
-"https://www.kommersant.ru/doc/9146401"
+"https://www.kommersant.ru/doc/9145400"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 43
+"fails": 44
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/finam_broker/articles/1114608/",
+"https://habr.com/ru/articles/1114624/",
 "https://habr.com/ru/companies/orion_soft/articles/1114622/",
 "https://habr.com/ru/companies/cloud4y/articles/1114620/",
 "https://habr.com/ru/articles/1114618/",
@@ -1857,9 +1859,7 @@
 "https://habr.com/ru/articles/1113460/",
 "https://habr.com/ru/articles/1113504/",
 "https://habr.com/ru/articles/1113502/",
-"https://habr.com/ru/articles/1113500/",
-"https://habr.com/ru/companies/studyai/articles/1113498/",
-"https://habr.com/ru/articles/1113412/"
+"https://habr.com/ru/articles/1113500/"
 ],
 "fails": 0
 },
