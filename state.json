@@ -345,6 +345,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146658",
+"https://www.kommersant.ru/doc/9146688",
+"https://www.kommersant.ru/doc/9145473",
 "https://www.kommersant.ru/doc/9145466",
 "https://www.kommersant.ru/doc/9146680",
 "https://www.kommersant.ru/doc/9146668",
@@ -841,15 +844,13 @@
 "https://www.kommersant.ru/doc/9145494",
 "https://www.kommersant.ru/doc/9145493",
 "https://www.kommersant.ru/doc/9145491",
-"https://www.kommersant.ru/doc/9145490",
-"https://www.kommersant.ru/doc/9145459",
-"https://www.kommersant.ru/doc/9145476",
-"https://www.kommersant.ru/doc/9145474"
+"https://www.kommersant.ru/doc/9145490"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e561a8a783a20ac1fe487",
 "rssexport.rbc.ru:society:6b0e8273d736994127bde108",
 "rssexport.rbc.ru:society:6b0e6ef06bcf3e9abd233907",
 "rssexport.rbc.ru:economics:6b0e8148d736994127bde100",
@@ -1348,8 +1349,7 @@
 "rssexport.rbc.ru:sport:6b0b12b570a14e1c7e6ba75f",
 "rssexport.rbc.ru:sport:6b0b13e1e6064e98d7c834a9",
 "rssexport.rbc.ru:sport:6b0b10f61cd4309a8158fce3",
-"rssexport.rbc.ru:politics:6b0b06b3790e686f1a085ebb",
-"rssexport.rbc.ru:politics:6b0b09ba1f36f358c114bc55"
+"rssexport.rbc.ru:politics:6b0b06b3790e686f1a085ebb"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114424/",
 "https://habr.com/ru/articles/1114248/",
 "https://habr.com/ru/articles/1114414/",
 "https://habr.com/ru/companies/timeweb/articles/1110926/",
@@ -1857,13 +1858,13 @@
 "https://habr.com/ru/companies/onlinepatent/articles/1113164/",
 "https://habr.com/ru/companies/beeline_tech/articles/1113160/",
 "https://habr.com/ru/companies/otus/articles/1101910/",
-"https://habr.com/ru/companies/ru_mts/articles/1108908/",
-"https://habr.com/ru/articles/1113156/"
+"https://habr.com/ru/companies/ru_mts/articles/1108908/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya",
 "https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor",
 "https://www.cnews.ru/news/line/2026-12-01_tsentr_sertifikatsii_aladdin_enterpriseca",
 "https://www.cnews.ru/news/line/2026-12-01_klientskie_sistemy_graviton",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
 "https://www.cnews.ru/news/line/2026-11-25_pochti_dve_treti_uchastnikov",
 "https://www.cnews.ru/news/line/2026-11-25_megafon_vklyuchil_5g_na_krupnejshih",
-"https://www.cnews.ru/news/line/2026-11-25_it-ekspertiza_i_ideco_podpisali",
-"https://www.cnews.ru/news/line/2026-11-25_hajsteks_akura_47_lentochnye"
+"https://www.cnews.ru/news/line/2026-11-25_it-ekspertiza_i_ideco_podpisali"
 ],
 "fails": 0
 },
@@ -3265,6 +3265,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79777",
 "mash/79776",
 "mash/79775",
 "mash/79774",
@@ -3763,8 +3764,7 @@
 "mash/79087",
 "mash/79086",
 "mash/79085",
-"mash/79084",
-"mash/79083"
+"mash/79084"
 ],
 "fails": 0
 },
