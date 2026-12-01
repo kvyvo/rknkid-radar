@@ -346,6 +346,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146928",
+"https://www.kommersant.ru/doc/9146921",
+"https://www.kommersant.ru/doc/9146050",
 "https://www.kommersant.ru/doc/9146885",
 "https://www.kommersant.ru/doc/9146908",
 "https://www.kommersant.ru/doc/9146917",
@@ -842,10 +845,7 @@
 "https://www.kommersant.ru/doc/9145144",
 "https://www.kommersant.ru/doc/9145143",
 "https://www.kommersant.ru/doc/9145142",
-"https://www.kommersant.ru/doc/9145141",
-"https://www.kommersant.ru/doc/9145132",
-"https://www.kommersant.ru/doc/9145082",
-"https://www.kommersant.ru/doc/9144953"
+"https://www.kommersant.ru/doc/9145141"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 16
+"fails": 17
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114536/",
+"https://habr.com/ru/companies/x-com/articles/1114532/",
 "https://habr.com/ru/companies/yadro/articles/1112498/",
 "https://habr.com/ru/articles/1114528/",
 "https://habr.com/ru/companies/ruvds/articles/1114478/",
@@ -1857,14 +1859,15 @@
 "https://habr.com/ru/articles/1113444/",
 "https://habr.com/ru/articles/1113438/",
 "https://habr.com/ru/articles/1113432/",
-"https://habr.com/ru/articles/1113430/",
-"https://habr.com/ru/articles/1112876/",
-"https://habr.com/ru/articles/1113422/"
+"https://habr.com/ru/articles/1113430/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_rggu_perevel_korporativnye",
+"https://www.cnews.ru/news/line/2026-12-01_merlion_voshla_v_top-3_rejtinga",
+"https://www.cnews.ru/news/line/2026-12-01_holodnyj_skauting_opazdyvaet",
 "https://www.cnews.ru/news/line/2026-12-01_mws_cloud_novgorodskaya_oblast",
 "https://www.cnews.ru/news/line/2026-12-01_galeks_perevela_infrastrukturu",
 "https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil",
@@ -2361,10 +2364,7 @@
 "https://www.cnews.ru/news/top/2026-11-19_cnews_provodit_konferentsiyu",
 "https://www.cnews.ru/news/line/2026-11-25_antiplagiat_i_gpntb_rossii",
 "https://www.cnews.ru/news/line/2026-11-25_uchenye_niu_vshe_sankt-peterburg",
-"https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
-"https://www.cnews.ru/news/line/2026-11-25_tecno_rasshirila_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-25_kazhdaya_desyataya_kompaniya",
-"https://www.cnews.ru/news/top/2026-11-18_tsian_uvelichil_zarplaty"
+"https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya"
 ],
 "fails": 0
 },
