@@ -345,6 +345,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146752",
+"https://www.kommersant.ru/doc/9146745",
+"https://www.kommersant.ru/doc/9145462",
+"https://www.kommersant.ru/doc/9145461",
+"https://www.kommersant.ru/doc/9145460",
+"https://www.kommersant.ru/doc/9145458",
+"https://www.kommersant.ru/doc/9145453",
+"https://www.kommersant.ru/doc/9145451",
 "https://www.kommersant.ru/doc/9146740",
 "https://www.kommersant.ru/doc/9146738",
 "https://www.kommersant.ru/doc/9145450",
@@ -836,15 +844,7 @@
 "https://www.kommersant.ru/doc/9145512",
 "https://www.kommersant.ru/doc/9145510",
 "https://www.kommersant.ru/doc/9145504",
-"https://www.kommersant.ru/doc/9145507",
-"https://www.kommersant.ru/doc/9145506",
-"https://www.kommersant.ru/doc/9145505",
-"https://www.kommersant.ru/doc/9145503",
-"https://www.kommersant.ru/doc/9145502",
-"https://www.kommersant.ru/doc/9145501",
-"https://www.kommersant.ru/doc/9145500",
-"https://www.kommersant.ru/doc/9145499",
-"https://www.kommersant.ru/doc/9145463"
+"https://www.kommersant.ru/doc/9145507"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114446/",
+"https://habr.com/ru/articles/1114444/",
 "https://habr.com/ru/articles/1114442/",
 "https://habr.com/ru/articles/1114436/",
 "https://habr.com/ru/articles/1114432/",
@@ -1856,14 +1858,13 @@
 "https://habr.com/ru/articles/1113182/",
 "https://habr.com/ru/articles/1113180/",
 "https://habr.com/ru/articles/1113178/",
-"https://habr.com/ru/articles/1113176/",
-"https://habr.com/ru/articles/1113170/",
-"https://habr.com/ru/articles/1113168/"
+"https://habr.com/ru/articles/1113176/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat",
 "https://www.cnews.ru/news/line/2026-12-01_itogi_chernoj_pyatnitsy_2026",
 "https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapuskaet_domashnij",
 "https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_niu_vshe_sdelaet_ii_chastyu",
 "https://www.cnews.ru/news/line/2026-11-25_bazis_prodlil_sertifikat",
 "https://www.cnews.ru/news/top/2026-11-18_rostelekom_oshtrafovan",
-"https://www.cnews.ru/news/line/2026-11-25_evraz_zsmk_vnedril_spektrometr",
-"https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe"
+"https://www.cnews.ru/news/line/2026-11-25_evraz_zsmk_vnedril_spektrometr"
 ],
 "fails": 0
 },
