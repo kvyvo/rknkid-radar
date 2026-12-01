@@ -345,6 +345,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146603",
 "https://www.kommersant.ru/doc/9146593",
 "https://www.kommersant.ru/doc/9146599",
 "https://www.kommersant.ru/doc/9146592",
@@ -843,8 +844,7 @@
 "https://www.kommersant.ru/doc/9144628",
 "https://www.kommersant.ru/doc/9144619",
 "https://www.kommersant.ru/doc/9144610",
-"https://www.kommersant.ru/doc/9144583",
-"https://www.kommersant.ru/doc/9145464"
+"https://www.kommersant.ru/doc/9144583"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114386/",
+"https://habr.com/ru/companies/cloud4y/articles/1114392/",
 "https://habr.com/ru/articles/1114390/",
 "https://habr.com/ru/companies/netologyru/articles/1112540/",
 "https://habr.com/ru/companies/mclouds/articles/1109890/",
@@ -1856,14 +1858,14 @@
 "https://habr.com/ru/companies/cloud4y/articles/1113128/",
 "https://habr.com/ru/companies/it_sense/articles/1113122/",
 "https://habr.com/ru/articles/1113112/",
-"https://habr.com/ru/articles/1113120/",
-"https://habr.com/ru/companies/yadro/articles/1112796/",
-"https://habr.com/ru/articles/1113118/"
+"https://habr.com/ru/articles/1113120/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_selectel_obrashchaetsya_v_konstitutsionnyj",
+"https://www.cnews.ru/news/line/2026-12-01_regoblako_i_ispmanager_zapustili",
 "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
 "https://www.cnews.ru/news/line/2026-12-01_ksk_tehnologii_avtomatizirovala",
 "https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika",
@@ -2361,9 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_mts_obespechila_mobilnoj",
 "https://www.cnews.ru/news/line/2026-11-25_reliz_arenadata_streaming_rasshirenie",
 "https://www.cnews.ru/news/line/2026-11-25_gossektor_uvelichili_investitsii",
-"https://www.cnews.ru/news/line/2026-11-25_importozameshchenie_i_ustojchivaya",
-"https://www.cnews.ru/news/line/2026-11-25_radio_dfm_i_yandeks_radio",
-"https://www.cnews.ru/news/line/2026-11-25_novosibirsk_stal_tretim"
+"https://www.cnews.ru/news/line/2026-11-25_importozameshchenie_i_ustojchivaya"
 ],
 "fails": 0
 },
