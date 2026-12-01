@@ -346,6 +346,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147031",
+"https://www.kommersant.ru/doc/9147051",
+"https://www.kommersant.ru/doc/9145219",
+"https://www.kommersant.ru/doc/9145218",
+"https://www.kommersant.ru/doc/9145213",
+"https://www.kommersant.ru/doc/9145214",
+"https://www.kommersant.ru/doc/9145210",
+"https://www.kommersant.ru/doc/9145207",
+"https://www.kommersant.ru/doc/9145205",
+"https://www.kommersant.ru/doc/9145204",
+"https://www.kommersant.ru/doc/9145199",
 "https://www.kommersant.ru/doc/9147045",
 "https://www.kommersant.ru/doc/9146084",
 "https://www.kommersant.ru/doc/9145198",
@@ -834,18 +845,7 @@
 "https://www.kommersant.ru/doc/9145237",
 "https://www.kommersant.ru/doc/9146035",
 "https://www.kommersant.ru/doc/9146096",
-"https://www.kommersant.ru/doc/9146125",
-"https://www.kommersant.ru/doc/9146117",
-"https://www.kommersant.ru/doc/9145236",
-"https://www.kommersant.ru/doc/9146118",
-"https://www.kommersant.ru/doc/9146108",
-"https://www.kommersant.ru/doc/9146092",
-"https://www.kommersant.ru/doc/9146090",
-"https://www.kommersant.ru/doc/9145230",
-"https://www.kommersant.ru/doc/9146077",
-"https://www.kommersant.ru/doc/9146061",
-"https://www.kommersant.ru/doc/9145222",
-"https://www.kommersant.ru/doc/9145220"
+"https://www.kommersant.ru/doc/9146125"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 32
+"fails": 33
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114584/",
 "https://habr.com/ru/articles/1114582/",
 "https://habr.com/ru/articles/1114580/",
 "https://habr.com/ru/articles/1114576/",
@@ -1858,8 +1859,7 @@
 "https://habr.com/ru/articles/1113476/",
 "https://habr.com/ru/articles/1113482/",
 "https://habr.com/ru/articles/1113472/",
-"https://habr.com/ru/articles/1113434/",
-"https://habr.com/ru/articles/1113478/"
+"https://habr.com/ru/articles/1113434/"
 ],
 "fails": 0
 },
@@ -3777,6 +3777,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51286",
 "bazabazon/51285",
 "bazabazon/51284",
 "bazabazon/51281",
@@ -4275,13 +4276,13 @@
 "bazabazon/50548",
 "bazabazon/50547",
 "bazabazon/50544",
-"bazabazon/50543",
-"bazabazon/50542"
+"bazabazon/50543"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102661",
 "shot_shot/102660",
 "shot_shot/102657",
 "shot_shot/102656",
@@ -4780,8 +4781,7 @@
 "shot_shot/101866",
 "shot_shot/101863",
 "shot_shot/101862",
-"shot_shot/101861",
-"shot_shot/101859"
+"shot_shot/101861"
 ],
 "fails": 0
 }
