@@ -345,6 +345,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146343",
+"https://www.kommersant.ru/doc/9145446",
+"https://www.kommersant.ru/doc/9145434",
+"https://www.kommersant.ru/doc/9145428",
+"https://www.kommersant.ru/doc/9145443",
+"https://www.kommersant.ru/doc/9145440",
+"https://www.kommersant.ru/doc/9145436",
 "https://www.kommersant.ru/doc/9146337",
 "https://www.kommersant.ru/doc/9146380",
 "https://www.kommersant.ru/doc/9145432",
@@ -837,14 +844,7 @@
 "https://www.kommersant.ru/doc/9132048",
 "https://www.kommersant.ru/doc/9145456",
 "https://www.kommersant.ru/doc/9132049",
-"https://www.kommersant.ru/doc/9132025",
-"https://www.kommersant.ru/doc/9145449",
-"https://www.kommersant.ru/doc/9132039",
-"https://www.kommersant.ru/doc/9131950",
-"https://www.kommersant.ru/doc/9145452",
-"https://www.kommersant.ru/doc/9145444",
-"https://www.kommersant.ru/doc/9145448",
-"https://www.kommersant.ru/doc/9145447"
+"https://www.kommersant.ru/doc/9132025"
 ],
 "fails": 0
 },
@@ -1864,6 +1864,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_megafon_obnovil_telekom-set",
 "https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali",
 "https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej",
 "https://www.cnews.ru/news/top/2026-11-24_rosteh_postavil_lazer",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/top/2026-11-18_windows_11_pozvolit_distantsionno",
 "https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj",
 "https://www.cnews.ru/news/top/2026-11-24_sovetskoe_izobretenie_70-letnej",
-"https://www.cnews.ru/news/line/2026-11-24_server_storex_srv_d16_gen3_vklyuchen",
-"https://www.cnews.ru/news/line/2026-11-24_bilajn_biznes_predlagaet"
+"https://www.cnews.ru/news/line/2026-11-24_server_storex_srv_d16_gen3_vklyuchen"
 ],
 "fails": 0
 },
@@ -4273,6 +4273,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102635",
 "shot_shot/102629",
 "shot_shot/102626",
 "shot_shot/102625",
@@ -4771,8 +4772,7 @@
 "shot_shot/101847",
 "shot_shot/101846",
 "shot_shot/101844",
-"shot_shot/101843",
-"shot_shot/101841"
+"shot_shot/101843"
 ],
 "fails": 0
 }
