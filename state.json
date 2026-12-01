@@ -345,6 +345,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146740",
+"https://www.kommersant.ru/doc/9146738",
+"https://www.kommersant.ru/doc/9145450",
+"https://www.kommersant.ru/doc/9145498",
+"https://www.kommersant.ru/doc/9145497",
+"https://www.kommersant.ru/doc/9145495",
 "https://www.kommersant.ru/doc/9145494",
 "https://www.kommersant.ru/doc/9145493",
 "https://www.kommersant.ru/doc/9145491",
@@ -838,18 +844,15 @@
 "https://www.kommersant.ru/doc/9145501",
 "https://www.kommersant.ru/doc/9145500",
 "https://www.kommersant.ru/doc/9145499",
-"https://www.kommersant.ru/doc/9145463",
-"https://www.kommersant.ru/doc/9145462",
-"https://www.kommersant.ru/doc/9145461",
-"https://www.kommersant.ru/doc/9145460",
-"https://www.kommersant.ru/doc/9145458",
-"https://www.kommersant.ru/doc/9145453",
-"https://www.kommersant.ru/doc/9145451"
+"https://www.kommersant.ru/doc/9145463"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0e7d878406c85d92152c3d",
+"rssexport.rbc.ru:sport:6b0e7f95a066fb34f0ee943f",
+"rssexport.rbc.ru:society:6b0e876fe1276171d31a3b5a",
 "rssexport.rbc.ru:economics:6b0e8430a066fb34f0ee9470",
 "rssexport.rbc.ru:sport:6b0e82da927237f2130bd110",
 "rssexport.rbc.ru:economics:6b0e81ec0933d3343588ccb5",
@@ -1346,10 +1349,7 @@
 "rssexport.rbc.ru:sport:6b0b208fd263488673772225",
 "rssexport.rbc.ru:sport:6b0b1e06e45a0d0ed6cdb8e1",
 "rssexport.rbc.ru:politics:6b0b0f656cf30417b82fcc9e",
-"rssexport.rbc.ru:society:6b0b14e4d263488673772217",
-"rssexport.rbc.ru:business:6b0ae6a37f8bd29225bd76eb",
-"rssexport.rbc.ru:technology_and_media:6b0b13921f36f358c114bc85",
-"rssexport.rbc.ru:politics:6b0b0cda30a3f85ca5620ee1"
+"rssexport.rbc.ru:society:6b0b14e4d263488673772217"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114442/",
+"https://habr.com/ru/articles/1114436/",
 "https://habr.com/ru/articles/1114432/",
 "https://habr.com/ru/articles/1114416/",
 "https://habr.com/ru/companies/pvs-studio/articles/1114092/",
@@ -1856,14 +1858,14 @@
 "https://habr.com/ru/articles/1113178/",
 "https://habr.com/ru/articles/1113176/",
 "https://habr.com/ru/articles/1113170/",
-"https://habr.com/ru/articles/1113168/",
-"https://habr.com/ru/companies/ru_mts/articles/1113132/",
-"https://habr.com/ru/companies/hostes/articles/1113166/"
+"https://habr.com/ru/articles/1113168/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_itogi_chernoj_pyatnitsy_2026",
+"https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapuskaet_domashnij",
 "https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
 "https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya",
 "https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor",
@@ -2361,9 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_bazis_prodlil_sertifikat",
 "https://www.cnews.ru/news/top/2026-11-18_rostelekom_oshtrafovan",
 "https://www.cnews.ru/news/line/2026-11-25_evraz_zsmk_vnedril_spektrometr",
-"https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
-"https://www.cnews.ru/news/line/2026-11-25_pochti_dve_treti_uchastnikov",
-"https://www.cnews.ru/news/line/2026-11-25_megafon_vklyuchil_5g_na_krupnejshih"
+"https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe"
 ],
 "fails": 0
 },
@@ -3266,6 +3266,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79779",
 "mash/79777",
 "mash/79776",
 "mash/79775",
@@ -3764,8 +3765,7 @@
 "mash/79089",
 "mash/79087",
 "mash/79086",
-"mash/79085",
-"mash/79084"
+"mash/79085"
 ],
 "fails": 0
 },
