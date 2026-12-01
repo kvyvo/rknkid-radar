@@ -346,6 +346,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146876",
+"https://www.kommersant.ru/doc/9146870",
+"https://www.kommersant.ru/doc/9146879",
 "https://www.kommersant.ru/doc/9146877",
 "https://www.kommersant.ru/doc/9146023",
 "https://www.kommersant.ru/doc/9146853",
@@ -842,12 +845,9 @@
 "https://www.kommersant.ru/doc/9144926",
 "https://www.kommersant.ru/doc/9144925",
 "https://www.kommersant.ru/doc/9146030",
-"https://www.kommersant.ru/doc/9144922",
-"https://www.kommersant.ru/doc/9144920",
-"https://www.kommersant.ru/doc/9144918",
-"https://www.kommersant.ru/doc/9144916"
+"https://www.kommersant.ru/doc/9144922"
 ],
-"fails": 1
+"fails": 0
 },
 "rbc": {
 "seen": [
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 12
+"fails": 13
 },
 "fontanka": {
 "seen": [],
@@ -1865,6 +1865,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_it_task_stal_servisnym_partnerom",
+"https://www.cnews.ru/news/line/2026-12-01_50_ottenkov_vanadiya_uchenye",
 "https://www.cnews.ru/news/line/2026-12-01_aggregate_obyavila_o_vypuske",
 "https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
 "https://www.cnews.ru/news/line/2026-12-01_monitoring_zakonodatelstva",
@@ -2362,9 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_ruletka_s_podvohom_laboratoriya",
 "https://www.cnews.ru/news/line/2026-11-25_v_smart_monitor_62_usileny_moduli",
 "https://www.cnews.ru/news/line/2026-11-25_platforma_ofd_pomozhet",
-"https://www.cnews.ru/news/line/2026-11-25_chistaya_pribyl_gruppy_astra",
-"https://www.cnews.ru/news/line/2026-11-25_kak_snizhenie_skidok_na_marketplejsah",
-"https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie"
+"https://www.cnews.ru/news/line/2026-11-25_chistaya_pribyl_gruppy_astra"
 ],
 "fails": 0
 },
