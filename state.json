@@ -345,6 +345,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146500",
 "https://www.kommersant.ru/doc/9145417",
 "https://www.kommersant.ru/doc/9146489",
 "https://www.kommersant.ru/doc/9146488",
@@ -843,8 +844,7 @@
 "https://www.kommersant.ru/doc/9144562",
 "https://www.kommersant.ru/doc/9144553",
 "https://www.kommersant.ru/doc/9144437",
-"https://www.kommersant.ru/doc/9144533",
-"https://www.kommersant.ru/doc/9144503"
+"https://www.kommersant.ru/doc/9144533"
 ],
 "fails": 0
 },
@@ -1864,6 +1864,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej",
 "https://www.cnews.ru/news/top/2026-11-24_rosteh_postavil_lazer",
 "https://www.cnews.ru/news/line/2026-12-01_v_selah_zarubino_i_zuyata",
 "https://www.cnews.ru/news/line/2026-12-01_polywell_vyvodit_nvidia_jetson_thor_na",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/top/2026-11-24_sovetskoe_izobretenie_70-letnej",
 "https://www.cnews.ru/news/line/2026-11-24_server_storex_srv_d16_gen3_vklyuchen",
 "https://www.cnews.ru/news/line/2026-11-24_bilajn_biznes_predlagaet",
-"https://www.cnews.ru/news/line/2026-11-24_pyat_kompanij_obespechili",
-"https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali"
+"https://www.cnews.ru/news/line/2026-11-24_pyat_kompanij_obespechili"
 ],
 "fails": 0
 },
@@ -4273,6 +4273,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102629",
 "shot_shot/102626",
 "shot_shot/102625",
 "shot_shot/102624",
@@ -4771,8 +4772,7 @@
 "shot_shot/101846",
 "shot_shot/101844",
 "shot_shot/101843",
-"shot_shot/101841",
-"shot_shot/101839"
+"shot_shot/101841"
 ],
 "fails": 0
 }
