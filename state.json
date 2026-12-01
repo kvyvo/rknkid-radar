@@ -345,6 +345,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146511",
+"https://www.kommersant.ru/doc/9145454",
+"https://www.kommersant.ru/doc/9145455",
 "https://www.kommersant.ru/doc/9146371",
 "https://www.kommersant.ru/doc/9145456",
 "https://www.kommersant.ru/doc/9146508",
@@ -841,10 +844,7 @@
 "https://www.kommersant.ru/doc/9144130",
 "https://www.kommersant.ru/doc/9144175",
 "https://www.kommersant.ru/doc/9132141",
-"https://www.kommersant.ru/doc/9132103",
-"https://www.kommersant.ru/doc/9132105",
-"https://www.kommersant.ru/doc/9132114",
-"https://www.kommersant.ru/doc/9132084"
+"https://www.kommersant.ru/doc/9132103"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/otus/articles/1110884/",
 "https://habr.com/ru/articles/1113968/",
 "https://habr.com/ru/companies/haulmont/articles/1113152/",
 "https://habr.com/ru/articles/1114334/",
@@ -1857,13 +1858,13 @@
 "https://habr.com/ru/companies/T1Holding/articles/1112114/",
 "https://habr.com/ru/companies/garda/articles/1108518/",
 "https://habr.com/ru/companies/yougile/articles/1113066/",
-"https://habr.com/ru/articles/1113056/",
-"https://habr.com/ru/companies/banki/articles/1113050/"
+"https://habr.com/ru/articles/1113056/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-24_sovetskoe_izobretenie_70-letnej",
 "https://www.cnews.ru/news/line/2026-12-01_reliz_adh_cloud_podderzhka_starrocks",
 "https://www.cnews.ru/news/line/2026-12-01_issledovanie_rukontekst",
 "https://www.cnews.ru/news/line/2026-12-01_megafon_obnovil_telekom-set",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_rynok_upravleniya_dannymi",
 "https://www.cnews.ru/news/line/2026-11-24_kazhdyj_vtoroj_klient_otkazyvaetsya",
 "https://www.cnews.ru/news/line/2026-11-24_ne_zabudte_kupit_h5",
-"https://www.cnews.ru/news/top/2026-11-18_windows_11_pozvolit_distantsionno",
-"https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj"
+"https://www.cnews.ru/news/top/2026-11-18_windows_11_pozvolit_distantsionno"
 ],
 "fails": 0
 },
