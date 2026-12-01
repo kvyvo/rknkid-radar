@@ -848,7 +848,7 @@
 "https://www.kommersant.ru/doc/9145337",
 "https://www.kommersant.ru/doc/9145323"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 22
+"fails": 23
 },
 "fontanka": {
 "seen": [],
