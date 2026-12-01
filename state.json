@@ -346,6 +346,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146951",
+"https://www.kommersant.ru/doc/9146948",
+"https://www.kommersant.ru/doc/9146922",
+"https://www.kommersant.ru/doc/9145145",
+"https://www.kommersant.ru/doc/9145144",
+"https://www.kommersant.ru/doc/9145143",
 "https://www.kommersant.ru/doc/9146940",
 "https://www.kommersant.ru/doc/9146935",
 "https://www.kommersant.ru/doc/9145142",
@@ -839,13 +845,7 @@
 "https://www.kommersant.ru/doc/9145154",
 "https://www.kommersant.ru/doc/9145153",
 "https://www.kommersant.ru/doc/9145152",
-"https://www.kommersant.ru/doc/9145151",
-"https://www.kommersant.ru/doc/9145150",
-"https://www.kommersant.ru/doc/9145149",
-"https://www.kommersant.ru/doc/9145148",
-"https://www.kommersant.ru/doc/9145147",
-"https://www.kommersant.ru/doc/9145146",
-"https://www.kommersant.ru/doc/9146047"
+"https://www.kommersant.ru/doc/9145151"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 20
+"fails": 21
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114548/",
+"https://habr.com/ru/companies/korus_consulting/articles/1113638/",
+"https://habr.com/ru/articles/1114544/",
 "https://habr.com/ru/articles/1114540/",
 "https://habr.com/ru/articles/1114314/",
 "https://habr.com/ru/articles/1114536/",
@@ -1856,10 +1859,7 @@
 "https://habr.com/ru/articles/1113398/",
 "https://habr.com/ru/articles/1113454/",
 "https://habr.com/ru/articles/1113452/",
-"https://habr.com/ru/articles/1113446/",
-"https://habr.com/ru/articles/1113442/",
-"https://habr.com/ru/articles/1113444/",
-"https://habr.com/ru/articles/1113438/"
+"https://habr.com/ru/articles/1113446/"
 ],
 "fails": 0
 },
