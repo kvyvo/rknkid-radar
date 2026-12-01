@@ -346,6 +346,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147056",
+"https://www.kommersant.ru/doc/9147072",
+"https://www.kommersant.ru/doc/9146179",
+"https://www.kommersant.ru/doc/9146169",
+"https://www.kommersant.ru/doc/9145250",
+"https://www.kommersant.ru/doc/9145243",
+"https://www.kommersant.ru/doc/9145239",
+"https://www.kommersant.ru/doc/9145238",
 "https://www.kommersant.ru/doc/9147069",
 "https://www.kommersant.ru/doc/9147070",
 "https://www.kommersant.ru/doc/9146055",
@@ -837,15 +845,7 @@
 "https://www.kommersant.ru/doc/9145281",
 "https://www.kommersant.ru/doc/9145279",
 "https://www.kommersant.ru/doc/9145275",
-"https://www.kommersant.ru/doc/9145272",
-"https://www.kommersant.ru/doc/9145269",
-"https://www.kommersant.ru/doc/9145267",
-"https://www.kommersant.ru/doc/9145265",
-"https://www.kommersant.ru/doc/9145261",
-"https://www.kommersant.ru/doc/9145259",
-"https://www.kommersant.ru/doc/9146159",
-"https://www.kommersant.ru/doc/9145255",
-"https://www.kommersant.ru/doc/9145252"
+"https://www.kommersant.ru/doc/9145272"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 35
+"fails": 36
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114596/",
 "https://habr.com/ru/articles/1114592/",
 "https://habr.com/ru/companies/amiga_ru/articles/1114590/",
 "https://habr.com/ru/companies/astralinux/articles/1114586/",
@@ -1858,13 +1859,13 @@
 "https://habr.com/ru/companies/selectel/articles/1111748/",
 "https://habr.com/ru/articles/1109974/",
 "https://habr.com/ru/articles/1113448/",
-"https://habr.com/ru/articles/1110790/",
-"https://habr.com/ru/articles/1113476/"
+"https://habr.com/ru/articles/1110790/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server",
 "https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
 "https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
@@ -2363,13 +2364,13 @@
 "https://www.cnews.ru/news/line/2026-11-25_servicepipe_poluchila_sertifikat",
 "https://www.cnews.ru/news/line/2026-11-25_megafon_moderniziroval",
 "https://www.cnews.ru/news/line/2026-11-25_nanocad_geonics_26_dostupen_na_rossijskih",
-"https://www.cnews.ru/news/line/2026-11-25_v_maks_poyavilas_vozmozhnost",
-"https://www.cnews.ru/news/line/2026-11-25_bezopasnaya_autentifikatsiya"
+"https://www.cnews.ru/news/line/2026-11-25_v_maks_poyavilas_vozmozhnost"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28776",
 "kod_ru/28775",
 "kod_ru/28774",
 "kod_ru/28773",
@@ -3201,6 +3202,7 @@
 },
 "na_svyazi_tg": {
 "seen": [
+"na_svyazi_helpdesk/1408",
 "na_svyazi_helpdesk/1407",
 "na_svyazi_helpdesk/1406",
 "na_svyazi_helpdesk/1405",
@@ -3778,6 +3780,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51290",
 "bazabazon/51286",
 "bazabazon/51285",
 "bazabazon/51284",
@@ -4276,13 +4279,13 @@
 "bazabazon/50549",
 "bazabazon/50548",
 "bazabazon/50547",
-"bazabazon/50544",
-"bazabazon/50543"
+"bazabazon/50544"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102665",
 "shot_shot/102661",
 "shot_shot/102660",
 "shot_shot/102657",
@@ -4781,8 +4784,7 @@
 "shot_shot/101871",
 "shot_shot/101866",
 "shot_shot/101863",
-"shot_shot/101862",
-"shot_shot/101861"
+"shot_shot/101862"
 ],
 "fails": 0
 }
