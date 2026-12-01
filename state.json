@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114412/",
 "https://habr.com/ru/companies/bothub/articles/1114408/",
 "https://habr.com/ru/articles/1114406/",
 "https://habr.com/ru/articles/1114404/",
@@ -1857,13 +1858,15 @@
 "https://habr.com/ru/companies/speshu_ai/articles/1113148/",
 "https://habr.com/ru/companies/sberbank/articles/1112468/",
 "https://habr.com/ru/companies/sberbank/articles/1112572/",
-"https://habr.com/ru/companies/amiga_ru/articles/1113098/",
-"https://habr.com/ru/companies/sberbank/articles/1112286/"
+"https://habr.com/ru/companies/amiga_ru/articles/1113098/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_bizone_antifraud_moshenniki_v_sem",
+"https://www.cnews.ru/news/line/2026-12-01_mts_tyumenskaya_oblast_stala",
+"https://www.cnews.ru/news/line/2026-12-01_magnit_zapuskaet_dostavku",
 "https://www.cnews.ru/news/line/2026-12-01_u_peterburgskogo_biznesa",
 "https://www.cnews.ru/news/line/2026-12-01_mts_uluchshila_svyaz_na_stantsiyah",
 "https://www.cnews.ru/news/line/2026-12-01_mts_vklyuchila_skorostnoj",
@@ -2360,10 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_hajsteks_akura_47_lentochnye",
 "https://www.cnews.ru/news/top/2026-11-10_dlya_gas_pravosudie_potratyat",
 "https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya",
-"https://www.cnews.ru/news/line/2026-11-25_it-kompaniya_priobrela_chetyre",
-"https://www.cnews.ru/news/line/2026-11-25_corpsoft24_predstavila_kontseptsiyu",
-"https://www.cnews.ru/news/line/2026-11-25_proekty_blagoustrojstva",
-"https://www.cnews.ru/news/top/2026-11-18_ii-modeli_openaianthropic_i_google"
+"https://www.cnews.ru/news/line/2026-11-25_it-kompaniya_priobrela_chetyre"
 ],
 "fails": 0
 },
@@ -3265,6 +3265,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79775",
 "mash/79774",
 "mash/79773",
 "mash/79770",
@@ -3763,8 +3764,7 @@
 "mash/79085",
 "mash/79084",
 "mash/79083",
-"mash/79082",
-"mash/79081"
+"mash/79082"
 ],
 "fails": 0
 },
