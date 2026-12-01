@@ -338,7 +338,7 @@
 "ec5e18f75a17f0bc",
 "5b768f89f8ac81a4"
 ],
-"fails": 1
+"fails": 0
 },
 "ya_music_transparency": {
 "seen": [],
@@ -346,6 +346,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147087",
+"https://www.kommersant.ru/doc/9147062",
+"https://www.kommersant.ru/doc/9145297",
+"https://www.kommersant.ru/doc/9145288",
+"https://www.kommersant.ru/doc/9145287",
+"https://www.kommersant.ru/doc/9145282",
+"https://www.kommersant.ru/doc/9145280",
+"https://www.kommersant.ru/doc/9145281",
+"https://www.kommersant.ru/doc/9145279",
+"https://www.kommersant.ru/doc/9145275",
+"https://www.kommersant.ru/doc/9145272",
 "https://www.kommersant.ru/doc/9147043",
 "https://www.kommersant.ru/doc/9146159",
 "https://www.kommersant.ru/doc/9145269",
@@ -834,18 +845,7 @@
 "https://www.kommersant.ru/doc/9146251",
 "https://www.kommersant.ru/doc/9146248",
 "https://www.kommersant.ru/doc/9145302",
-"https://www.kommersant.ru/doc/9146240",
-"https://www.kommersant.ru/doc/9146236",
-"https://www.kommersant.ru/doc/9146226",
-"https://www.kommersant.ru/doc/9146189",
-"https://www.kommersant.ru/doc/9145295",
-"https://www.kommersant.ru/doc/9146201",
-"https://www.kommersant.ru/doc/9146198",
-"https://www.kommersant.ru/doc/9146135",
-"https://www.kommersant.ru/doc/9145304",
-"https://www.kommersant.ru/doc/9145303",
-"https://www.kommersant.ru/doc/9145298",
-"https://www.kommersant.ru/doc/9146193"
+"https://www.kommersant.ru/doc/9146240"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 37
+"fails": 38
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/mws/articles/1114542/",
 "https://habr.com/ru/companies/ruvds/articles/1112016/",
 "https://habr.com/ru/articles/1114596/",
 "https://habr.com/ru/articles/1114592/",
@@ -1858,8 +1859,7 @@
 "https://habr.com/ru/articles/1113490/",
 "https://habr.com/ru/articles/1113488/",
 "https://habr.com/ru/companies/selectel/articles/1111748/",
-"https://habr.com/ru/articles/1109974/",
-"https://habr.com/ru/articles/1113448/"
+"https://habr.com/ru/articles/1109974/"
 ],
 "fails": 0
 },
