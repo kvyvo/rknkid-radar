@@ -849,6 +849,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b0da2018c6f5aa9a3c5fc74",
+"rssexport.rbc.ru:society:6b0da8825940f6dfad838fe8",
+"rssexport.rbc.ru:finances:6b0d06173841f28094fde8ed",
 "rssexport.rbc.ru:politics:6b0e41c52c2b4af15e2a8989",
 "rssexport.rbc.ru:society:6b0e40ee5dc175efa26f6035",
 "rssexport.rbc.ru:society:6b0d6379521e55c3d8df9a15",
@@ -1345,10 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0ab6257f8bd29225bd76a9",
 "rssexport.rbc.ru:sport:6b0abe4bcb33ba310a31fb88",
 "rssexport.rbc.ru:technology_and_media:6b067569b7d40466d132dc01",
-"rssexport.rbc.ru:politics:6b0ab408a684e7a85d1c5677",
-"rssexport.rbc.ru:finances:6b0aa9c5c65be7045043a87a",
-"rssexport.rbc.ru:society:6b0ab056a95d7485953944cb",
-"rssexport.rbc.ru:business:6b0aab71093db8abf366a573"
+"rssexport.rbc.ru:politics:6b0ab408a684e7a85d1c5677"
 ],
 "fails": 0
 },
@@ -1859,10 +1859,11 @@
 "https://habr.com/ru/companies/rubytech/articles/1113026/",
 "https://habr.com/ru/companies/ua-hosting/articles/1113022/"
 ],
-"fails": 0
+"fails": 1
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_hyperpc_vysokoproizvoditelnye",
 "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
 "https://www.cnews.ru/news/line/2026-11-30_ao_bank_natsionalnyj_standart",
 "https://www.cnews.ru/news/top/2026-11-24_vsemirno_izvestnyj_pochtovyj",
@@ -2361,8 +2362,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_bilajn_zapuskaet_udvoyajzer",
 "https://www.cnews.ru/news/top/2026-11-18_mir_na_poroge_massovogo_begstva",
 "https://www.cnews.ru/news/line/2026-11-24_krossteh_defitsit_moshchnostej",
-"https://www.cnews.ru/news/line/2026-11-24_mts_zapustila_prodazhi_virtualnoj",
-"https://www.cnews.ru/news/top/2026-11-18_kembridzhskij_slovar_vybral"
+"https://www.cnews.ru/news/line/2026-11-24_mts_zapustila_prodazhi_virtualnoj"
 ],
 "fails": 0
 },
