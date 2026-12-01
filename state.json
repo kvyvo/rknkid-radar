@@ -850,6 +850,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e5c71e0d2e19733393317",
+"rssexport.rbc.ru:society:6b0e64e28ee5762d1930db0e",
 "rssexport.rbc.ru:politics:6b0e54ce090ee97762f688a2",
 "rssexport.rbc.ru:quote:6b0e67c7d89b23be222731e6",
 "rssexport.rbc.ru:sport:6b0e653df0bd771d64abc933",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:society:6b0ae09f14224d589204382a",
 "rssexport.rbc.ru:society:6b0ade0fa684e7a85d1c56aa",
 "rssexport.rbc.ru:sport:6b0addeea684e7a85d1c56a8",
-"rssexport.rbc.ru:politics:6b0ad40c7b4ece5d551b89dc",
-"rssexport.rbc.ru:politics:6b0ad6b0053b2d23bbeae557",
-"rssexport.rbc.ru:politics:6b0a782fd825205c50e94d2b"
+"rssexport.rbc.ru:politics:6b0ad40c7b4ece5d551b89dc"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114374/",
 "https://habr.com/ru/articles/1114164/",
 "https://habr.com/ru/companies/ggsel/articles/1114232/",
 "https://habr.com/ru/articles/1114364/",
@@ -1857,13 +1858,13 @@
 "https://habr.com/ru/articles/1113100/",
 "https://habr.com/ru/companies/bizone/articles/1112818/",
 "https://habr.com/ru/articles/1113086/",
-"https://habr.com/ru/articles/1113092/",
-"https://habr.com/ru/companies/vk/articles/1113080/"
+"https://habr.com/ru/articles/1113092/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_predstavlena_tehnologiya",
 "https://www.cnews.ru/news/line/2026-12-01_ii-assistent_v_serchinform",
 "https://www.cnews.ru/news/line/2026-12-01_moskovskaya_birzha_nachala",
 "https://www.cnews.ru/news/line/2026-12-01_infowatch_ocr_povysit_kachestvo",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_evraz_steel_building_zavershil_pervyj",
 "https://www.cnews.ru/news/line/2026-11-25_dve_treti_otso_perehodyat_na",
 "https://www.cnews.ru/news/line/2026-11-25_ksb-soft_otsenil_primenimost",
-"https://www.cnews.ru/news/line/2026-11-25_gk_umnye_resheniya_80_oblakov",
-"https://www.cnews.ru/news/line/2026-11-25_subd_rudb_vklyuchena_v_reestr"
+"https://www.cnews.ru/news/line/2026-11-25_gk_umnye_resheniya_80_oblakov"
 ],
 "fails": 0
 },
@@ -3770,6 +3770,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51266",
 "bazabazon/51265",
 "bazabazon/51264",
 "bazabazon/51262",
@@ -4268,8 +4269,7 @@
 "bazabazon/50532",
 "bazabazon/50531",
 "bazabazon/50530",
-"bazabazon/50528",
-"bazabazon/50526"
+"bazabazon/50528"
 ],
 "fails": 0
 },
