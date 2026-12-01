@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64625/",
 "http://duma.gov.ru/news/64624/",
 "http://duma.gov.ru/news/64622/",
 "http://duma.gov.ru/news/64623/",
@@ -1358,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/haulmont/articles/1113152/",
 "https://habr.com/ru/articles/1114334/",
 "https://habr.com/ru/articles/1113484/",
 "https://habr.com/ru/companies/cosmo-connect/articles/1114298/",
@@ -1856,13 +1858,13 @@
 "https://habr.com/ru/companies/yougile/articles/1113066/",
 "https://habr.com/ru/articles/1113056/",
 "https://habr.com/ru/companies/banki/articles/1113050/",
-"https://habr.com/ru/companies/tochka/articles/1112542/",
-"https://habr.com/ru/articles/1113046/"
+"https://habr.com/ru/companies/tochka/articles/1112542/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-24_rosteh_postavil_lazer",
 "https://www.cnews.ru/news/line/2026-12-01_v_selah_zarubino_i_zuyata",
 "https://www.cnews.ru/news/line/2026-12-01_polywell_vyvodit_nvidia_jetson_thor_na",
 "https://www.cnews.ru/news/line/2026-12-01_spros_primorskogo_biznesa",
@@ -2361,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_server_storex_srv_d16_gen3_vklyuchen",
 "https://www.cnews.ru/news/line/2026-11-24_bilajn_biznes_predlagaet",
 "https://www.cnews.ru/news/line/2026-11-24_pyat_kompanij_obespechili",
-"https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali",
-"https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej"
+"https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali"
 ],
 "fails": 0
 },
