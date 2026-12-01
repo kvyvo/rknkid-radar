@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146470",
 "https://www.kommersant.ru/doc/9146467",
 "https://www.kommersant.ru/doc/9146466",
 "https://www.kommersant.ru/doc/9146464",
@@ -842,8 +843,7 @@
 "https://www.kommersant.ru/doc/9144467",
 "https://www.kommersant.ru/doc/9144461",
 "https://www.kommersant.ru/doc/9144412",
-"https://www.kommersant.ru/doc/9144397",
-"https://www.kommersant.ru/doc/9144404"
+"https://www.kommersant.ru/doc/9144397"
 ],
 "fails": 0
 },
@@ -1350,7 +1350,7 @@
 "rssexport.rbc.ru:society:6b0a92e6f1c06d133f885cd6",
 "rssexport.rbc.ru:technology_and_media:6b0a8db0e6064e98d7c834a4"
 ],
-"fails": 45
+"fails": 46
 },
 "fontanka": {
 "seen": [],
@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113970/",
 "https://habr.com/ru/articles/1114086/",
 "https://habr.com/ru/companies/aenix/articles/1114324/",
 "https://habr.com/ru/articles/1114320/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/rubytech/articles/1113026/",
 "https://habr.com/ru/companies/ua-hosting/articles/1113022/",
 "https://habr.com/ru/articles/1112870/",
-"https://habr.com/ru/articles/1113020/",
-"https://habr.com/ru/companies/avito/articles/1109954/"
+"https://habr.com/ru/articles/1113020/"
 ],
 "fails": 0
 },
