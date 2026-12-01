@@ -346,6 +346,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146940",
+"https://www.kommersant.ru/doc/9146935",
+"https://www.kommersant.ru/doc/9145142",
 "https://www.kommersant.ru/doc/9145141",
 "https://www.kommersant.ru/doc/9146932",
 "https://www.kommersant.ru/doc/9146928",
@@ -842,10 +845,7 @@
 "https://www.kommersant.ru/doc/9145148",
 "https://www.kommersant.ru/doc/9145147",
 "https://www.kommersant.ru/doc/9145146",
-"https://www.kommersant.ru/doc/9146047",
-"https://www.kommersant.ru/doc/9145145",
-"https://www.kommersant.ru/doc/9145144",
-"https://www.kommersant.ru/doc/9145143"
+"https://www.kommersant.ru/doc/9146047"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 19
+"fails": 20
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114540/",
 "https://habr.com/ru/articles/1114314/",
 "https://habr.com/ru/articles/1114536/",
 "https://habr.com/ru/companies/x-com/articles/1114532/",
@@ -1858,13 +1859,14 @@
 "https://habr.com/ru/articles/1113446/",
 "https://habr.com/ru/articles/1113442/",
 "https://habr.com/ru/articles/1113444/",
-"https://habr.com/ru/articles/1113438/",
-"https://habr.com/ru/articles/1113432/"
+"https://habr.com/ru/articles/1113438/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_spetsstroj-svyaz_podtverdila",
+"https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
 "https://www.cnews.ru/news/line/2026-12-01_mts_obyavila_o_zapuske_5g",
 "https://www.cnews.ru/news/line/2026-12-01_sibirskaya_kletchatka_sokratila",
 "https://www.cnews.ru/news/line/2026-12-01_rggu_perevel_korporativnye",
@@ -2362,14 +2364,13 @@
 "https://www.cnews.ru/news/line/2026-11-25_postgres_professional_i_kriptopro",
 "https://www.cnews.ru/news/line/2026-11-25_trikolor_zapuskaet_personalizirovannuyu",
 "https://www.cnews.ru/news/line/2026-11-25_v_saratovskoj_oblasti_uskorili",
-"https://www.cnews.ru/news/line/2026-11-25_arhivy_yamala_v_tsifrovoj_srede",
-"https://www.cnews.ru/news/top/2026-11-19_cnews_provodit_konferentsiyu",
-"https://www.cnews.ru/news/line/2026-11-25_antiplagiat_i_gpntb_rossii"
+"https://www.cnews.ru/news/line/2026-11-25_arhivy_yamala_v_tsifrovoj_srede"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28775",
 "kod_ru/28774",
 "kod_ru/28773",
 "kod_ru/28772",
