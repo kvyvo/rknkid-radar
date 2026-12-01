@@ -346,6 +346,22 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147178",
+"https://www.kommersant.ru/doc/9147170",
+"https://www.kommersant.ru/doc/9146547",
+"https://www.kommersant.ru/doc/9146533",
+"https://www.kommersant.ru/doc/9146528",
+"https://www.kommersant.ru/doc/9146378",
+"https://www.kommersant.ru/doc/9146523",
+"https://www.kommersant.ru/doc/9146519",
+"https://www.kommersant.ru/doc/9146518",
+"https://www.kommersant.ru/doc/9146515",
+"https://www.kommersant.ru/doc/9146511",
+"https://www.kommersant.ru/doc/9146371",
+"https://www.kommersant.ru/doc/9146508",
+"https://www.kommersant.ru/doc/9145454",
+"https://www.kommersant.ru/doc/9145455",
+"https://www.kommersant.ru/doc/9145456",
 "https://www.kommersant.ru/doc/9146343",
 "https://www.kommersant.ru/doc/9146337",
 "https://www.kommersant.ru/doc/9146380",
@@ -829,23 +845,7 @@
 "https://www.kommersant.ru/doc/9146661",
 "https://www.kommersant.ru/doc/9146647",
 "https://www.kommersant.ru/doc/9146640",
-"https://www.kommersant.ru/doc/9146632",
-"https://www.kommersant.ru/doc/9146622",
-"https://www.kommersant.ru/doc/9146631",
-"https://www.kommersant.ru/doc/9146618",
-"https://www.kommersant.ru/doc/9146607",
-"https://www.kommersant.ru/doc/9146608",
-"https://www.kommersant.ru/doc/9145464",
-"https://www.kommersant.ru/doc/9146603",
-"https://www.kommersant.ru/doc/9146593",
-"https://www.kommersant.ru/doc/9146599",
-"https://www.kommersant.ru/doc/9146592",
-"https://www.kommersant.ru/doc/9146562",
-"https://www.kommersant.ru/doc/9146565",
-"https://www.kommersant.ru/doc/9146572",
-"https://www.kommersant.ru/doc/9146561",
-"https://www.kommersant.ru/doc/9146557",
-"https://www.kommersant.ru/doc/9146554"
+"https://www.kommersant.ru/doc/9146632"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 51
+"fails": 52
 },
 "fontanka": {
 "seen": [],
@@ -1865,6 +1865,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
 "https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
 "https://www.cnews.ru/news/line/2026-12-01_navitel_predstavila_navitel_mapkit",
 "https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server",
@@ -2363,8 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_masshtabirovanie_bez_granits",
 "https://www.cnews.ru/news/line/2026-11-25_sovet_direktorov_master",
 "https://www.cnews.ru/news/top/2026-11-19_malo_nam_huangavideokarty",
-"https://www.cnews.ru/news/line/2026-11-25_servicepipe_poluchila_sertifikat",
-"https://www.cnews.ru/news/line/2026-11-25_megafon_moderniziroval"
+"https://www.cnews.ru/news/line/2026-11-25_servicepipe_poluchila_sertifikat"
 ],
 "fails": 0
 },
