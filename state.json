@@ -346,6 +346,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145141",
 "https://www.kommersant.ru/doc/9146932",
 "https://www.kommersant.ru/doc/9146928",
 "https://www.kommersant.ru/doc/9146921",
@@ -844,8 +845,7 @@
 "https://www.kommersant.ru/doc/9146047",
 "https://www.kommersant.ru/doc/9145145",
 "https://www.kommersant.ru/doc/9145144",
-"https://www.kommersant.ru/doc/9145143",
-"https://www.kommersant.ru/doc/9145142"
+"https://www.kommersant.ru/doc/9145143"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 18
+"fails": 19
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114314/",
 "https://habr.com/ru/articles/1114536/",
 "https://habr.com/ru/companies/x-com/articles/1114532/",
 "https://habr.com/ru/companies/yadro/articles/1112498/",
@@ -1858,13 +1859,14 @@
 "https://habr.com/ru/articles/1113442/",
 "https://habr.com/ru/articles/1113444/",
 "https://habr.com/ru/articles/1113438/",
-"https://habr.com/ru/articles/1113432/",
-"https://habr.com/ru/articles/1113430/"
+"https://habr.com/ru/articles/1113432/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_mts_obyavila_o_zapuske_5g",
+"https://www.cnews.ru/news/line/2026-12-01_sibirskaya_kletchatka_sokratila",
 "https://www.cnews.ru/news/line/2026-12-01_rggu_perevel_korporativnye",
 "https://www.cnews.ru/news/line/2026-12-01_merlion_voshla_v_top-3_rejtinga",
 "https://www.cnews.ru/news/line/2026-12-01_holodnyj_skauting_opazdyvaet",
@@ -2362,9 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_v_saratovskoj_oblasti_uskorili",
 "https://www.cnews.ru/news/line/2026-11-25_arhivy_yamala_v_tsifrovoj_srede",
 "https://www.cnews.ru/news/top/2026-11-19_cnews_provodit_konferentsiyu",
-"https://www.cnews.ru/news/line/2026-11-25_antiplagiat_i_gpntb_rossii",
-"https://www.cnews.ru/news/line/2026-11-25_uchenye_niu_vshe_sankt-peterburg",
-"https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya"
+"https://www.cnews.ru/news/line/2026-11-25_antiplagiat_i_gpntb_rossii"
 ],
 "fails": 0
 },
