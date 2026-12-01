@@ -850,6 +850,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b0e60c2d736994127bde07c",
+"rssexport.rbc.ru::6b0e5ea8d736994127bde07a",
 "rssexport.rbc.ru:politics:6b0e5e050509cf11bee08ffc",
 "rssexport.rbc.ru:quote:6b0e4dfb0509cf11bee08feb",
 "rssexport.rbc.ru:society:6b0e5793ac7a72739d46458c",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:sport:6b0acfc2a684e7a85d1c5698",
 "rssexport.rbc.ru:technology_and_media:6b0ac8d5cb33ba310a31fba1",
 "rssexport.rbc.ru:politics:6b0abce414224d58920437e2",
-"rssexport.rbc.ru:sport:6b0ac98ae45a0d0ed6cdb8bb",
-"rssexport.rbc.ru:society:6b0ac93865ee3a2c63c8a98d",
-"rssexport.rbc.ru:society:6b0abf5f79399ee290118715"
+"rssexport.rbc.ru:sport:6b0ac98ae45a0d0ed6cdb8bb"
 ],
 "fails": 0
 },
@@ -3769,6 +3769,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51265",
 "bazabazon/51264",
 "bazabazon/51262",
 "bazabazon/51261",
@@ -4267,8 +4268,7 @@
 "bazabazon/50531",
 "bazabazon/50530",
 "bazabazon/50528",
-"bazabazon/50526",
-"bazabazon/50525"
+"bazabazon/50526"
 ],
 "fails": 0
 },
