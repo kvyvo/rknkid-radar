@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 25
+"fails": 26
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/aurorium/articles/1105258/",
+"https://habr.com/ru/articles/1114564/",
 "https://habr.com/ru/articles/1114562/",
 "https://habr.com/ru/companies/avitoads/articles/1114560/",
 "https://habr.com/ru/companies/T1Holding/articles/1114120/",
@@ -1857,9 +1859,7 @@
 "https://habr.com/ru/companies/sberbank/articles/1112312/",
 "https://habr.com/ru/articles/1111526/",
 "https://habr.com/ru/articles/1112996/",
-"https://habr.com/ru/articles/1113464/",
-"https://habr.com/ru/articles/1112986/",
-"https://habr.com/ru/articles/1113462/"
+"https://habr.com/ru/articles/1113464/"
 ],
 "fails": 0
 },
