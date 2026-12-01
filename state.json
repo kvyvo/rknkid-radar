@@ -346,6 +346,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147011",
+"https://www.kommersant.ru/doc/9147007",
 "https://www.kommersant.ru/doc/9147002",
 "https://www.kommersant.ru/doc/9146985",
 "https://www.kommersant.ru/doc/9146978",
@@ -843,9 +845,7 @@
 "https://www.kommersant.ru/doc/9146056",
 "https://www.kommersant.ru/doc/9146033",
 "https://www.kommersant.ru/doc/9146076",
-"https://www.kommersant.ru/doc/9145156",
-"https://www.kommersant.ru/doc/9145155",
-"https://www.kommersant.ru/doc/9144993"
+"https://www.kommersant.ru/doc/9145156"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 27
+"fails": 28
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114570/",
 "https://habr.com/ru/companies/selectel/articles/1113920/",
 "https://habr.com/ru/companies/aurorium/articles/1105258/",
 "https://habr.com/ru/articles/1114564/",
@@ -1858,8 +1859,7 @@
 "https://habr.com/ru/articles/1113032/",
 "https://habr.com/ru/articles/1113466/",
 "https://habr.com/ru/companies/sberbank/articles/1112312/",
-"https://habr.com/ru/articles/1111526/",
-"https://habr.com/ru/articles/1112996/"
+"https://habr.com/ru/articles/1111526/"
 ],
 "fails": 0
 },
@@ -3777,6 +3777,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51285",
 "bazabazon/51284",
 "bazabazon/51281",
 "bazabazon/51279",
@@ -4275,8 +4276,7 @@
 "bazabazon/50547",
 "bazabazon/50544",
 "bazabazon/50543",
-"bazabazon/50542",
-"bazabazon/50539"
+"bazabazon/50542"
 ],
 "fails": 0
 },
