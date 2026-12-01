@@ -345,6 +345,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146593",
+"https://www.kommersant.ru/doc/9146599",
 "https://www.kommersant.ru/doc/9146592",
 "https://www.kommersant.ru/doc/9146562",
 "https://www.kommersant.ru/doc/9146565",
@@ -842,14 +844,14 @@
 "https://www.kommersant.ru/doc/9144619",
 "https://www.kommersant.ru/doc/9144610",
 "https://www.kommersant.ru/doc/9144583",
-"https://www.kommersant.ru/doc/9145464",
-"https://www.kommersant.ru/doc/9144581",
-"https://www.kommersant.ru/doc/9144303"
+"https://www.kommersant.ru/doc/9145464"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0e632e090ee97762f688dc",
+"rssexport.rbc.ru:sport:6b0e6c0af0bd771d64abc97c",
 "rssexport.rbc.ru:society:6b0e71208c6f5aa9a3c5fc81",
 "rssexport.rbc.ru:quote:6b0e67c3a505aaf88e202d74",
 "rssexport.rbc.ru:technology_and_media:6b0e6176e0d2e19733393319",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:sport:6b0ae61d41266c5bdbce4001",
 "rssexport.rbc.ru:politics:6b0ad78614224d5892043821",
 "rssexport.rbc.ru:society:6b0ae26b14224d589204382c",
-"rssexport.rbc.ru:politics:6b0ae9fdd61fbb8b5e4a87cf",
-"rssexport.rbc.ru:society:6b0adf4305dde2eb98a3ff15",
-"rssexport.rbc.ru:politics:6b0ae75cebf1249c67529edd"
+"rssexport.rbc.ru:politics:6b0ae9fdd61fbb8b5e4a87cf"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,17 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/netologyru/articles/1112540/",
+"https://habr.com/ru/companies/mclouds/articles/1109890/",
+"https://habr.com/ru/articles/1114116/",
+"https://habr.com/ru/companies/lanit/articles/1108434/",
+"https://habr.com/ru/articles/1113924/",
+"https://habr.com/ru/companies/wirenboard/articles/1114114/",
+"https://habr.com/ru/companies/ggsel/articles/1114238/",
+"https://habr.com/ru/articles/1114048/",
+"https://habr.com/ru/articles/1108206/",
+"https://habr.com/ru/articles/1111824/",
+"https://habr.com/ru/articles/1112206/",
 "https://habr.com/ru/articles/1114388/",
 "https://habr.com/ru/articles/1114384/",
 "https://habr.com/ru/articles/1114374/",
@@ -1847,18 +1858,7 @@
 "https://habr.com/ru/articles/1113120/",
 "https://habr.com/ru/companies/yadro/articles/1112796/",
 "https://habr.com/ru/articles/1113118/",
-"https://habr.com/ru/articles/1113116/",
-"https://habr.com/ru/companies/agima/articles/1113106/",
-"https://habr.com/ru/articles/1113094/",
-"https://habr.com/ru/companies/piter/articles/1113104/",
-"https://habr.com/ru/companies/ruvds/articles/1113060/",
-"https://habr.com/ru/articles/1113088/",
-"https://habr.com/ru/companies/pt/articles/1113096/",
-"https://habr.com/ru/companies/habr_weeek/articles/1112756/",
-"https://habr.com/ru/articles/1113102/",
-"https://habr.com/ru/articles/1113110/",
-"https://habr.com/ru/articles/1113100/",
-"https://habr.com/ru/companies/bizone/articles/1112818/"
+"https://habr.com/ru/articles/1113116/"
 ],
 "fails": 0
 },
