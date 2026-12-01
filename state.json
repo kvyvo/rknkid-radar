@@ -345,6 +345,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146337",
+"https://www.kommersant.ru/doc/9146380",
+"https://www.kommersant.ru/doc/9145432",
+"https://www.kommersant.ru/doc/9145430",
+"https://www.kommersant.ru/doc/9145425",
+"https://www.kommersant.ru/doc/9145424",
 "https://www.kommersant.ru/doc/9146503",
 "https://www.kommersant.ru/doc/9146333",
 "https://www.kommersant.ru/doc/9146492",
@@ -838,18 +844,13 @@
 "https://www.kommersant.ru/doc/9145452",
 "https://www.kommersant.ru/doc/9145444",
 "https://www.kommersant.ru/doc/9145448",
-"https://www.kommersant.ru/doc/9145447",
-"https://www.kommersant.ru/doc/9145446",
-"https://www.kommersant.ru/doc/9145434",
-"https://www.kommersant.ru/doc/9145428",
-"https://www.kommersant.ru/doc/9145443",
-"https://www.kommersant.ru/doc/9145440",
-"https://www.kommersant.ru/doc/9145436"
+"https://www.kommersant.ru/doc/9145447"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0e541e0509cf11bee08ff0",
 "rssexport.rbc.ru:finances:6b0dd6100509cf11bee08fdc",
 "rssexport.rbc.ru:finances:6b0db1ebe757878474d8cf6c",
 "rssexport.rbc.ru:society:6b0e49762c2b4af15e2a898d",
@@ -1348,8 +1349,7 @@
 "rssexport.rbc.ru:finances:6b0abbb4a684e7a85d1c567a",
 "rssexport.rbc.ru:business:6b0aacdfcb33ba310a31fb5e",
 "rssexport.rbc.ru:sport:6b0728399144335a03e804f8",
-"rssexport.rbc.ru:politics:6b0ac38aeeafe661cd57d9c5",
-"rssexport.rbc.ru:technology_and_media:6b0ac1a6cb33ba310a31fb91"
+"rssexport.rbc.ru:politics:6b0ac38aeeafe661cd57d9c5"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113968/",
 "https://habr.com/ru/companies/haulmont/articles/1113152/",
 "https://habr.com/ru/articles/1114334/",
 "https://habr.com/ru/articles/1113484/",
@@ -1857,8 +1858,7 @@
 "https://habr.com/ru/companies/garda/articles/1108518/",
 "https://habr.com/ru/companies/yougile/articles/1113066/",
 "https://habr.com/ru/articles/1113056/",
-"https://habr.com/ru/companies/banki/articles/1113050/",
-"https://habr.com/ru/companies/tochka/articles/1112542/"
+"https://habr.com/ru/companies/banki/articles/1113050/"
 ],
 "fails": 0
 },
