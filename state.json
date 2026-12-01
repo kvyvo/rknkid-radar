@@ -345,6 +345,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145466",
 "https://www.kommersant.ru/doc/9146680",
 "https://www.kommersant.ru/doc/9146668",
 "https://www.kommersant.ru/doc/9146664",
@@ -843,13 +844,15 @@
 "https://www.kommersant.ru/doc/9145490",
 "https://www.kommersant.ru/doc/9145459",
 "https://www.kommersant.ru/doc/9145476",
-"https://www.kommersant.ru/doc/9145474",
-"https://www.kommersant.ru/doc/9145473"
+"https://www.kommersant.ru/doc/9145474"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e8273d736994127bde108",
+"rssexport.rbc.ru:society:6b0e6ef06bcf3e9abd233907",
+"rssexport.rbc.ru:economics:6b0e8148d736994127bde100",
 "rssexport.rbc.ru:society:6b0e7f298406c85d92152c45",
 "rssexport.rbc.ru:politics:6b0e6860f0bd771d64abc946",
 "rssexport.rbc.ru:society:6b0e7b15a98d6df01b0dca64",
@@ -1346,10 +1349,7 @@
 "rssexport.rbc.ru:sport:6b0b13e1e6064e98d7c834a9",
 "rssexport.rbc.ru:sport:6b0b10f61cd4309a8158fce3",
 "rssexport.rbc.ru:politics:6b0b06b3790e686f1a085ebb",
-"rssexport.rbc.ru:politics:6b0b09ba1f36f358c114bc55",
-"rssexport.rbc.ru:society:6b0b013b7d1f9a9b5aa508fe",
-"rssexport.rbc.ru:politics:6b0af73445ef1f0426dfdc6b",
-"rssexport.rbc.ru:sport:6b0b0633ab2b24739c7207e1"
+"rssexport.rbc.ru:politics:6b0b09ba1f36f358c114bc55"
 ],
 "fails": 0
 },
@@ -1864,6 +1864,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor",
+"https://www.cnews.ru/news/line/2026-12-01_tsentr_sertifikatsii_aladdin_enterpriseca",
 "https://www.cnews.ru/news/line/2026-12-01_klientskie_sistemy_graviton",
 "https://www.cnews.ru/news/line/2026-12-01_bizone_antifraud_moshenniki_v_sem",
 "https://www.cnews.ru/news/line/2026-12-01_mts_tyumenskaya_oblast_stala",
@@ -2361,9 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_pochti_dve_treti_uchastnikov",
 "https://www.cnews.ru/news/line/2026-11-25_megafon_vklyuchil_5g_na_krupnejshih",
 "https://www.cnews.ru/news/line/2026-11-25_it-ekspertiza_i_ideco_podpisali",
-"https://www.cnews.ru/news/line/2026-11-25_hajsteks_akura_47_lentochnye",
-"https://www.cnews.ru/news/top/2026-11-10_dlya_gas_pravosudie_potratyat",
-"https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya"
+"https://www.cnews.ru/news/line/2026-11-25_hajsteks_akura_47_lentochnye"
 ],
 "fails": 0
 },
@@ -3770,6 +3770,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51269",
 "bazabazon/51268",
 "bazabazon/51267",
 "bazabazon/51266",
@@ -4268,8 +4269,7 @@
 "bazabazon/50535",
 "bazabazon/50534",
 "bazabazon/50533",
-"bazabazon/50532",
-"bazabazon/50531"
+"bazabazon/50532"
 ],
 "fails": 0
 },
