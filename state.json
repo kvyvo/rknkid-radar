@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 10
+"fails": 11
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/secware/articles/1114518/",
 "https://habr.com/ru/companies/amvera/articles/1114512/",
 "https://habr.com/ru/companies/angarasecurity/articles/1114516/",
 "https://habr.com/ru/articles/1114480/",
@@ -1858,13 +1859,16 @@
 "https://habr.com/ru/articles/1113420/",
 "https://habr.com/ru/articles/1113414/",
 "https://habr.com/ru/articles/1113408/",
-"https://habr.com/ru/articles/1113406/",
-"https://habr.com/ru/articles/1113404/"
+"https://habr.com/ru/articles/1113406/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_aggregate_obyavila_o_vypuske",
+"https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
+"https://www.cnews.ru/news/line/2026-12-01_monitoring_zakonodatelstva",
+"https://www.cnews.ru/news/line/2026-12-01_na_stavropole_osenyu_chislo",
 "https://www.cnews.ru/news/line/2026-12-01_t2_polnostyu_importozamestil",
 "https://www.cnews.ru/news/line/2026-12-01_laboratoriya_kasperskogo",
 "https://www.cnews.ru/news/line/2026-12-01_otsenivat_rezultatstavit",
@@ -2360,11 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_platforma_ofd_pomozhet",
 "https://www.cnews.ru/news/line/2026-11-25_chistaya_pribyl_gruppy_astra",
 "https://www.cnews.ru/news/line/2026-11-25_kak_snizhenie_skidok_na_marketplejsah",
-"https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie",
-"https://www.cnews.ru/news/line/2026-11-25_vk_ai_space_nauchil_ii-agentov",
-"https://www.cnews.ru/news/line/2026-11-25_ot_protsessnoj_analitiki",
-"https://www.cnews.ru/news/line/2026-11-25_v_infowatch_traffic_monitor_rasshiren",
-"https://www.cnews.ru/news/line/2026-11-25_rejnskie_masla_zapustili"
+"https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie"
 ],
 "fails": 0
 },
