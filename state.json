@@ -1350,7 +1350,7 @@
 "rssexport.rbc.ru:society:6b0a92e6f1c06d133f885cd6",
 "rssexport.rbc.ru:technology_and_media:6b0a8db0e6064e98d7c834a4"
 ],
-"fails": 22
+"fails": 23
 },
 "fontanka": {
 "seen": [],
@@ -4272,6 +4272,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102625",
 "shot_shot/102624",
 "shot_shot/102619",
 "shot_shot/102618",
@@ -4770,8 +4771,7 @@
 "shot_shot/101843",
 "shot_shot/101841",
 "shot_shot/101839",
-"shot_shot/101837",
-"shot_shot/101835"
+"shot_shot/101837"
 ],
 "fails": 0
 }
