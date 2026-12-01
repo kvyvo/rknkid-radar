@@ -345,6 +345,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146765",
+"https://www.kommersant.ru/doc/9145569",
+"https://www.kommersant.ru/doc/9145570",
+"https://www.kommersant.ru/doc/9145587",
+"https://www.kommersant.ru/doc/9145585",
+"https://www.kommersant.ru/doc/9144534",
+"https://www.kommersant.ru/doc/9144529",
+"https://www.kommersant.ru/doc/9145532",
 "https://www.kommersant.ru/doc/9146783",
 "https://www.kommersant.ru/doc/9146776",
 "https://www.kommersant.ru/doc/9145571",
@@ -836,20 +844,15 @@
 "https://www.kommersant.ru/doc/9145635",
 "https://www.kommersant.ru/doc/9145636",
 "https://www.kommersant.ru/doc/9144594",
-"https://www.kommersant.ru/doc/9144590",
-"https://www.kommersant.ru/doc/9145607",
-"https://www.kommersant.ru/doc/9145624",
-"https://www.kommersant.ru/doc/9145619",
-"https://www.kommersant.ru/doc/9145621",
-"https://www.kommersant.ru/doc/9145601",
-"https://www.kommersant.ru/doc/9145606",
-"https://www.kommersant.ru/doc/9145583",
-"https://www.kommersant.ru/doc/9145597"
+"https://www.kommersant.ru/doc/9144590"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0e74c7537c71b35498bbd0",
+"rssexport.rbc.ru:economics:6b0e87ced0ea076bb56e4e8c",
+"rssexport.rbc.ru:finances:6b0e8ad0e1276171d31a3b7d",
 "rssexport.rbc.ru:politics:6b0e8df1d736994127bde147",
 "rssexport.rbc.ru:economics:6b0e8aa2e1276171d31a3b79",
 "rssexport.rbc.ru:society:6b0e8c3dbfd57de635ab6853",
@@ -1346,10 +1349,7 @@
 "rssexport.rbc.ru:society:6b0b529fa95d74859539450b",
 "rssexport.rbc.ru:society:6b0b57d079399ee29011873a",
 "rssexport.rbc.ru:politics:6b0b4e250b12533c49249a77",
-"rssexport.rbc.ru:politics:6b0b3dd979399ee290118729",
-"rssexport.rbc.ru:society:6b0b4bea89e85385d5152a16",
-"rssexport.rbc.ru:politics:6b0b15e4d561dba2df866fe8",
-"rssexport.rbc.ru:society:6b0b3e55de41e7576bd4a9dc"
+"rssexport.rbc.ru:politics:6b0b3dd979399ee290118729"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114440/",
+"https://habr.com/ru/companies/first/articles/1112798/",
 "https://habr.com/ru/companies/ruvds/articles/1113216/",
 "https://habr.com/ru/companies/selectel/articles/1114378/",
 "https://habr.com/ru/articles/1114460/",
@@ -1856,9 +1858,7 @@
 "https://habr.com/ru/companies/selectel/articles/1113062/",
 "https://habr.com/ru/articles/1113312/",
 "https://habr.com/ru/articles/1113298/",
-"https://habr.com/ru/articles/1113262/",
-"https://habr.com/ru/companies/pari_blog/articles/1113234/",
-"https://habr.com/ru/articles/1113206/"
+"https://habr.com/ru/articles/1113262/"
 ],
 "fails": 0
 },
