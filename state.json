@@ -850,6 +850,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e64ecd736994127bde0b0",
 "rssexport.rbc.ru:quote:6b0d9c7e6bcf3e9abd2338b9",
 "rssexport.rbc.ru:economics:6b0e5bbc53b2875d5bf32089",
 "rssexport.rbc.ru:society:6b0e5c71e0d2e19733393317",
@@ -1348,8 +1349,7 @@
 "rssexport.rbc.ru:politics:6b0ad422ce36ca4badca3085",
 "rssexport.rbc.ru:politics:6b0ae13a05dde2eb98a3ff18",
 "rssexport.rbc.ru:sport:6b0ae398857a4b4af5b20f15",
-"rssexport.rbc.ru:society:6b0ae09f14224d589204382a",
-"rssexport.rbc.ru:society:6b0ade0fa684e7a85d1c56aa"
+"rssexport.rbc.ru:society:6b0ae09f14224d589204382a"
 ],
 "fails": 0
 },
@@ -1864,6 +1864,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_ibs_vnedrila_sistemu_integrirovannogo",
 "https://www.cnews.ru/news/line/2026-12-01_predstavlena_tehnologiya",
 "https://www.cnews.ru/news/line/2026-12-01_ii-assistent_v_serchinform",
 "https://www.cnews.ru/news/line/2026-12-01_moskovskaya_birzha_nachala",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_rynok_upravleniya_dannymi",
 "https://www.cnews.ru/news/line/2026-11-25_evraz_steel_building_zavershil_pervyj",
 "https://www.cnews.ru/news/line/2026-11-25_dve_treti_otso_perehodyat_na",
-"https://www.cnews.ru/news/line/2026-11-25_ksb-soft_otsenil_primenimost",
-"https://www.cnews.ru/news/line/2026-11-25_gk_umnye_resheniya_80_oblakov"
+"https://www.cnews.ru/news/line/2026-11-25_ksb-soft_otsenil_primenimost"
 ],
 "fails": 0
 },
