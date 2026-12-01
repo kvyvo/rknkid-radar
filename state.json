@@ -346,6 +346,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146499",
+"https://www.kommersant.ru/doc/9146500",
+"https://www.kommersant.ru/doc/9146489",
+"https://www.kommersant.ru/doc/9146488",
+"https://www.kommersant.ru/doc/9146476",
+"https://www.kommersant.ru/doc/9146474",
+"https://www.kommersant.ru/doc/9146429",
+"https://www.kommersant.ru/doc/9146409",
+"https://www.kommersant.ru/doc/9146406",
+"https://www.kommersant.ru/doc/9146459",
+"https://www.kommersant.ru/doc/9146422",
+"https://www.kommersant.ru/doc/9146421",
+"https://www.kommersant.ru/doc/9145417",
 "https://www.kommersant.ru/doc/9147138",
 "https://www.kommersant.ru/doc/9146471",
 "https://www.kommersant.ru/doc/9146469",
@@ -832,20 +845,7 @@
 "https://www.kommersant.ru/doc/9145440",
 "https://www.kommersant.ru/doc/9145436",
 "https://www.kommersant.ru/doc/9146337",
-"https://www.kommersant.ru/doc/9146380",
-"https://www.kommersant.ru/doc/9145432",
-"https://www.kommersant.ru/doc/9145430",
-"https://www.kommersant.ru/doc/9145425",
-"https://www.kommersant.ru/doc/9145424",
-"https://www.kommersant.ru/doc/9146503",
-"https://www.kommersant.ru/doc/9146333",
-"https://www.kommersant.ru/doc/9146492",
-"https://www.kommersant.ru/doc/9146483",
-"https://www.kommersant.ru/doc/9146480",
-"https://www.kommersant.ru/doc/9146407",
-"https://www.kommersant.ru/doc/9146410",
-"https://www.kommersant.ru/doc/9146411",
-"https://www.kommersant.ru/doc/9146412"
+"https://www.kommersant.ru/doc/9146380"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 48
+"fails": 49
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/betboom/articles/1114630/",
+"https://habr.com/ru/articles/1114636/",
+"https://habr.com/ru/articles/1114634/",
 "https://habr.com/ru/articles/1114628/",
 "https://habr.com/ru/companies/finam_broker/articles/1114608/",
 "https://habr.com/ru/articles/1114624/",
@@ -1856,10 +1859,7 @@
 "https://habr.com/ru/companies/ruvds/articles/1113310/",
 "https://habr.com/ru/articles/1113496/",
 "https://habr.com/ru/articles/1113516/",
-"https://habr.com/ru/articles/1113510/",
-"https://habr.com/ru/articles/1113460/",
-"https://habr.com/ru/articles/1113504/",
-"https://habr.com/ru/articles/1113502/"
+"https://habr.com/ru/articles/1113510/"
 ],
 "fails": 0
 },
