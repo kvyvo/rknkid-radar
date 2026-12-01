@@ -346,6 +346,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147040",
+"https://www.kommersant.ru/doc/9147035",
+"https://www.kommersant.ru/doc/9145165",
+"https://www.kommersant.ru/doc/9145162",
+"https://www.kommersant.ru/doc/9145161",
+"https://www.kommersant.ru/doc/9145158",
+"https://www.kommersant.ru/doc/9145157",
+"https://www.kommersant.ru/doc/9145159",
 "https://www.kommersant.ru/doc/9147037",
 "https://www.kommersant.ru/doc/9147036",
 "https://www.kommersant.ru/doc/9146071",
@@ -837,15 +845,7 @@
 "https://www.kommersant.ru/doc/9145207",
 "https://www.kommersant.ru/doc/9145205",
 "https://www.kommersant.ru/doc/9145204",
-"https://www.kommersant.ru/doc/9145199",
-"https://www.kommersant.ru/doc/9145198",
-"https://www.kommersant.ru/doc/9145192",
-"https://www.kommersant.ru/doc/9145190",
-"https://www.kommersant.ru/doc/9145180",
-"https://www.kommersant.ru/doc/9146084",
-"https://www.kommersant.ru/doc/9145171",
-"https://www.kommersant.ru/doc/9145170",
-"https://www.kommersant.ru/doc/9145167"
+"https://www.kommersant.ru/doc/9145199"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 30
+"fails": 31
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114580/",
+"https://habr.com/ru/articles/1114576/",
 "https://habr.com/ru/articles/1114316/",
 "https://habr.com/ru/companies/ru_mts/articles/1111794/",
 "https://habr.com/ru/articles/1114570/",
@@ -1857,14 +1859,13 @@
 "https://habr.com/ru/articles/1113472/",
 "https://habr.com/ru/articles/1113434/",
 "https://habr.com/ru/articles/1113478/",
-"https://habr.com/ru/articles/1113468/",
-"https://habr.com/ru/articles/1113032/",
-"https://habr.com/ru/articles/1113466/"
+"https://habr.com/ru/articles/1113468/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete",
 "https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
@@ -2363,8 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_nanocad_geonics_26_dostupen_na_rossijskih",
 "https://www.cnews.ru/news/line/2026-11-25_v_maks_poyavilas_vozmozhnost",
 "https://www.cnews.ru/news/line/2026-11-25_bezopasnaya_autentifikatsiya",
-"https://www.cnews.ru/news/line/2026-11-25_ruvds_razvernet_plavuchij_data-tsentr",
-"https://www.cnews.ru/news/line/2026-11-25_rd-laboratoriya_rtk-tsod_vozglavila"
+"https://www.cnews.ru/news/line/2026-11-25_ruvds_razvernet_plavuchij_data-tsentr"
 ],
 "fails": 0
 },
