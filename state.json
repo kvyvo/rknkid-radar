@@ -850,6 +850,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e6b79f0bd771d64abc97a",
+"rssexport.rbc.ru:society:6b0e72a526bbcea2083d3e29",
 "rssexport.rbc.ru:politics:6b0e632e090ee97762f688dc",
 "rssexport.rbc.ru:sport:6b0e6c0af0bd771d64abc97c",
 "rssexport.rbc.ru:society:6b0e71208c6f5aa9a3c5fc81",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:politics:6b0aec2914224d5892043845",
 "rssexport.rbc.ru:economics:6b0ad902d561dba2df866fd8",
 "rssexport.rbc.ru:sport:6b0ae61d41266c5bdbce4001",
-"rssexport.rbc.ru:politics:6b0ad78614224d5892043821",
-"rssexport.rbc.ru:society:6b0ae26b14224d589204382c",
-"rssexport.rbc.ru:politics:6b0ae9fdd61fbb8b5e4a87cf"
+"rssexport.rbc.ru:politics:6b0ad78614224d5892043821"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114390/",
 "https://habr.com/ru/companies/netologyru/articles/1112540/",
 "https://habr.com/ru/companies/mclouds/articles/1109890/",
 "https://habr.com/ru/articles/1114116/",
@@ -1857,13 +1858,15 @@
 "https://habr.com/ru/articles/1113112/",
 "https://habr.com/ru/articles/1113120/",
 "https://habr.com/ru/companies/yadro/articles/1112796/",
-"https://habr.com/ru/articles/1113118/",
-"https://habr.com/ru/articles/1113116/"
+"https://habr.com/ru/articles/1113118/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
+"https://www.cnews.ru/news/line/2026-12-01_ksk_tehnologii_avtomatizirovala",
+"https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika",
 "https://www.cnews.ru/news/top/2026-11-30_na_konferentsii_isp_ran_predstavyat",
 "https://www.cnews.ru/news/line/2026-12-01_infosecurity_moshenniki_predlagayut",
 "https://www.cnews.ru/news/line/2026-12-01_shkolnitsa_iz_detskogo_tehnoparka",
@@ -2360,10 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_gossektor_uvelichili_investitsii",
 "https://www.cnews.ru/news/line/2026-11-25_importozameshchenie_i_ustojchivaya",
 "https://www.cnews.ru/news/line/2026-11-25_radio_dfm_i_yandeks_radio",
-"https://www.cnews.ru/news/line/2026-11-25_novosibirsk_stal_tretim",
-"https://www.cnews.ru/news/line/2026-11-25_skyward_sms_antifraud_v18_filtratsiya",
-"https://www.cnews.ru/news/top/2026-11-18_lyubimye_millionami_programmy",
-"https://www.cnews.ru/news/line/2026-11-25_rynok_upravleniya_dannymi"
+"https://www.cnews.ru/news/line/2026-11-25_novosibirsk_stal_tretim"
 ],
 "fails": 0
 },
