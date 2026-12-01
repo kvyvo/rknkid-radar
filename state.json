@@ -345,6 +345,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146695",
+"https://www.kommersant.ru/doc/9145459",
+"https://www.kommersant.ru/doc/9145476",
+"https://www.kommersant.ru/doc/9145474",
 "https://www.kommersant.ru/doc/9146658",
 "https://www.kommersant.ru/doc/9146688",
 "https://www.kommersant.ru/doc/9145473",
@@ -840,16 +844,15 @@
 "https://www.kommersant.ru/doc/9145450",
 "https://www.kommersant.ru/doc/9145498",
 "https://www.kommersant.ru/doc/9145497",
-"https://www.kommersant.ru/doc/9145495",
-"https://www.kommersant.ru/doc/9145494",
-"https://www.kommersant.ru/doc/9145493",
-"https://www.kommersant.ru/doc/9145491",
-"https://www.kommersant.ru/doc/9145490"
+"https://www.kommersant.ru/doc/9145495"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b0e82da927237f2130bd110",
+"rssexport.rbc.ru:economics:6b0e81ec0933d3343588ccb5",
+"rssexport.rbc.ru:technology_and_media:6b0e7cf3e1276171d31a3b0b",
 "rssexport.rbc.ru:society:6b0e561a8a783a20ac1fe487",
 "rssexport.rbc.ru:society:6b0e8273d736994127bde108",
 "rssexport.rbc.ru:society:6b0e6ef06bcf3e9abd233907",
@@ -1346,10 +1349,7 @@
 "rssexport.rbc.ru:business:6b0ae6a37f8bd29225bd76eb",
 "rssexport.rbc.ru:technology_and_media:6b0b13921f36f358c114bc85",
 "rssexport.rbc.ru:politics:6b0b0cda30a3f85ca5620ee1",
-"rssexport.rbc.ru:sport:6b0b12b570a14e1c7e6ba75f",
-"rssexport.rbc.ru:sport:6b0b13e1e6064e98d7c834a9",
-"rssexport.rbc.ru:sport:6b0b10f61cd4309a8158fce3",
-"rssexport.rbc.ru:politics:6b0b06b3790e686f1a085ebb"
+"rssexport.rbc.ru:sport:6b0b12b570a14e1c7e6ba75f"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114416/",
+"https://habr.com/ru/companies/pvs-studio/articles/1114092/",
+"https://habr.com/ru/articles/1114426/",
 "https://habr.com/ru/articles/1114424/",
 "https://habr.com/ru/articles/1114248/",
 "https://habr.com/ru/articles/1114414/",
@@ -1855,15 +1858,13 @@
 "https://habr.com/ru/articles/1113168/",
 "https://habr.com/ru/companies/ru_mts/articles/1113132/",
 "https://habr.com/ru/companies/hostes/articles/1113166/",
-"https://habr.com/ru/companies/onlinepatent/articles/1113164/",
-"https://habr.com/ru/companies/beeline_tech/articles/1113160/",
-"https://habr.com/ru/companies/otus/articles/1101910/",
-"https://habr.com/ru/companies/ru_mts/articles/1108908/"
+"https://habr.com/ru/companies/onlinepatent/articles/1113164/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
 "https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya",
 "https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor",
 "https://www.cnews.ru/news/line/2026-12-01_tsentr_sertifikatsii_aladdin_enterpriseca",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_evraz_zsmk_vnedril_spektrometr",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
 "https://www.cnews.ru/news/line/2026-11-25_pochti_dve_treti_uchastnikov",
-"https://www.cnews.ru/news/line/2026-11-25_megafon_vklyuchil_5g_na_krupnejshih",
-"https://www.cnews.ru/news/line/2026-11-25_it-ekspertiza_i_ideco_podpisali"
+"https://www.cnews.ru/news/line/2026-11-25_megafon_vklyuchil_5g_na_krupnejshih"
 ],
 "fails": 0
 },
