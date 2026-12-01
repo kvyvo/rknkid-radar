@@ -847,7 +847,7 @@
 "https://www.kommersant.ru/doc/9144918",
 "https://www.kommersant.ru/doc/9144916"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 11
+"fails": 12
 },
 "fontanka": {
 "seen": [],
@@ -4280,6 +4280,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102656",
 "shot_shot/102653",
 "shot_shot/102650",
 "shot_shot/102649",
@@ -4778,8 +4779,7 @@
 "shot_shot/101861",
 "shot_shot/101859",
 "shot_shot/101856",
-"shot_shot/101855",
-"shot_shot/101854"
+"shot_shot/101855"
 ],
 "fails": 0
 }
