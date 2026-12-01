@@ -345,6 +345,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146829",
+"https://www.kommersant.ru/doc/9146827",
+"https://www.kommersant.ru/doc/9146825",
+"https://www.kommersant.ru/doc/9145963",
+"https://www.kommersant.ru/doc/9145952",
+"https://www.kommersant.ru/doc/9145957",
+"https://www.kommersant.ru/doc/9145956",
+"https://www.kommersant.ru/doc/9145935",
+"https://www.kommersant.ru/doc/9145941",
+"https://www.kommersant.ru/doc/9145943",
+"https://www.kommersant.ru/doc/9145939",
+"https://www.kommersant.ru/doc/9145928",
 "https://www.kommersant.ru/doc/9146815",
 "https://www.kommersant.ru/doc/9146811",
 "https://www.kommersant.ru/doc/9145934",
@@ -832,19 +844,7 @@
 "https://www.kommersant.ru/doc/9145048",
 "https://www.kommersant.ru/doc/9144903",
 "https://www.kommersant.ru/doc/9144898",
-"https://www.kommersant.ru/doc/9146008",
-"https://www.kommersant.ru/doc/9144901",
-"https://www.kommersant.ru/doc/9144896",
-"https://www.kommersant.ru/doc/9144634",
-"https://www.kommersant.ru/doc/9145999",
-"https://www.kommersant.ru/doc/9146004",
-"https://www.kommersant.ru/doc/9144633",
-"https://www.kommersant.ru/doc/9144630",
-"https://www.kommersant.ru/doc/9145995",
-"https://www.kommersant.ru/doc/9145988",
-"https://www.kommersant.ru/doc/9145989",
-"https://www.kommersant.ru/doc/9145987",
-"https://www.kommersant.ru/doc/9145974"
+"https://www.kommersant.ru/doc/9146008"
 ],
 "fails": 0
 },
@@ -1351,7 +1351,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 2
+"fails": 3
 },
 "fontanka": {
 "seen": [],
@@ -1359,6 +1359,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/otus/articles/1114488/",
+"https://habr.com/ru/articles/1114456/",
+"https://habr.com/ru/articles/1114486/",
 "https://habr.com/ru/companies/haulmont/articles/1114398/",
 "https://habr.com/ru/articles/1114484/",
 "https://habr.com/ru/articles/1114246/",
@@ -1855,10 +1858,7 @@
 "https://habr.com/ru/articles/1113358/",
 "https://habr.com/ru/companies/naumen/articles/1113352/",
 "https://habr.com/ru/companies/codescoring/articles/1113350/",
-"https://habr.com/ru/articles/1113336/",
-"https://habr.com/ru/companies/pvs-studio/articles/1113334/",
-"https://habr.com/ru/articles/1112948/",
-"https://habr.com/ru/companies/kaspersky/articles/1113108/"
+"https://habr.com/ru/articles/1113336/"
 ],
 "fails": 0
 },
