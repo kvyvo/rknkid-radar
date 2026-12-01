@@ -345,6 +345,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146515",
 "https://www.kommersant.ru/doc/9146511",
 "https://www.kommersant.ru/doc/9145454",
 "https://www.kommersant.ru/doc/9145455",
@@ -843,8 +844,7 @@
 "https://www.kommersant.ru/doc/9144154",
 "https://www.kommersant.ru/doc/9144130",
 "https://www.kommersant.ru/doc/9144175",
-"https://www.kommersant.ru/doc/9132141",
-"https://www.kommersant.ru/doc/9132103"
+"https://www.kommersant.ru/doc/9132141"
 ],
 "fails": 0
 },
@@ -1864,6 +1864,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_spros_na_oblachnye_resheniya",
+"https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj",
 "https://www.cnews.ru/news/top/2026-11-24_sovetskoe_izobretenie_70-letnej",
 "https://www.cnews.ru/news/line/2026-12-01_reliz_adh_cloud_podderzhka_starrocks",
 "https://www.cnews.ru/news/line/2026-12-01_issledovanie_rukontekst",
@@ -2361,14 +2363,13 @@
 "https://www.cnews.ru/news/line/2026-11-24_flant_vypustil_deckhouse_airlock",
 "https://www.cnews.ru/news/line/2026-11-24_platforma_a4_podtverdila",
 "https://www.cnews.ru/news/line/2026-11-24_rynok_upravleniya_dannymi",
-"https://www.cnews.ru/news/line/2026-11-24_kazhdyj_vtoroj_klient_otkazyvaetsya",
-"https://www.cnews.ru/news/line/2026-11-24_ne_zabudte_kupit_h5",
-"https://www.cnews.ru/news/top/2026-11-18_windows_11_pozvolit_distantsionno"
+"https://www.cnews.ru/news/line/2026-11-24_kazhdyj_vtoroj_klient_otkazyvaetsya"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28771",
 "kod_ru/28770",
 "kod_ru/28769",
 "kod_ru/28768",
@@ -3263,6 +3264,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79769",
 "mash/79768",
 "mash/79764",
 "mash/79763",
@@ -3761,8 +3763,7 @@
 "mash/79081",
 "mash/79080",
 "mash/79079",
-"mash/79074",
-"mash/79073"
+"mash/79074"
 ],
 "fails": 0
 },
