@@ -344,6 +344,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145417",
 "https://www.kommersant.ru/doc/9146489",
 "https://www.kommersant.ru/doc/9146488",
 "https://www.kommersant.ru/doc/9146476",
@@ -842,13 +843,13 @@
 "https://www.kommersant.ru/doc/9144553",
 "https://www.kommersant.ru/doc/9144437",
 "https://www.kommersant.ru/doc/9144533",
-"https://www.kommersant.ru/doc/9144503",
-"https://www.kommersant.ru/doc/9144506"
+"https://www.kommersant.ru/doc/9144503"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e49762c2b4af15e2a898d",
 "rssexport.rbc.ru:politics:6b0e46ef090ee97762f68889",
 "rssexport.rbc.ru:politics:6b0e4a9b8a783a20ac1fe470",
 "rssexport.rbc.ru:politics:6b0e192b8ee5762d1930dae1",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:politics:6b0ac38aeeafe661cd57d9c5",
 "rssexport.rbc.ru:technology_and_media:6b0ac1a6cb33ba310a31fb91",
 "rssexport.rbc.ru:politics:6b0ac536e45a0d0ed6cdb8b8",
-"rssexport.rbc.ru:sport:6b0ac1dd1cd4309a8158fcde",
-"rssexport.rbc.ru:business:6b0ab21f7a9d86199a337b44"
+"rssexport.rbc.ru:sport:6b0ac1dd1cd4309a8158fcde"
 ],
 "fails": 0
 },
@@ -1863,6 +1863,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_v_selah_zarubino_i_zuyata",
 "https://www.cnews.ru/news/line/2026-12-01_polywell_vyvodit_nvidia_jetson_thor_na",
 "https://www.cnews.ru/news/line/2026-12-01_spros_primorskogo_biznesa",
 "https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapustil_sovremennye",
@@ -2361,8 +2362,7 @@
 "https://www.cnews.ru/news/line/2026-11-24_bilajn_biznes_predlagaet",
 "https://www.cnews.ru/news/line/2026-11-24_pyat_kompanij_obespechili",
 "https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali",
-"https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej",
-"https://www.cnews.ru/news/top/2026-11-24_rosteh_postavil_lazer"
+"https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej"
 ],
 "fails": 0
 },
