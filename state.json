@@ -345,6 +345,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146794",
+"https://www.kommersant.ru/doc/9145759",
+"https://www.kommersant.ru/doc/9145772",
+"https://www.kommersant.ru/doc/9145753",
+"https://www.kommersant.ru/doc/9145758",
+"https://www.kommersant.ru/doc/9145757",
+"https://www.kommersant.ru/doc/9145747",
+"https://www.kommersant.ru/doc/9145734",
+"https://www.kommersant.ru/doc/9145700",
+"https://www.kommersant.ru/doc/9145731",
+"https://www.kommersant.ru/doc/9145707",
+"https://www.kommersant.ru/doc/9145712",
+"https://www.kommersant.ru/doc/9145694",
 "https://www.kommersant.ru/doc/9146805",
 "https://www.kommersant.ru/doc/9145698",
 "https://www.kommersant.ru/doc/9145680",
@@ -831,20 +844,7 @@
 "https://www.kommersant.ru/doc/9145126",
 "https://www.kommersant.ru/doc/9145120",
 "https://www.kommersant.ru/doc/9145102",
-"https://www.kommersant.ru/doc/9145104",
-"https://www.kommersant.ru/doc/9145081",
-"https://www.kommersant.ru/doc/9145046",
-"https://www.kommersant.ru/doc/9145858",
-"https://www.kommersant.ru/doc/9145831",
-"https://www.kommersant.ru/doc/9145848",
-"https://www.kommersant.ru/doc/9145830",
-"https://www.kommersant.ru/doc/9145849",
-"https://www.kommersant.ru/doc/9145833",
-"https://www.kommersant.ru/doc/9145810",
-"https://www.kommersant.ru/doc/9145809",
-"https://www.kommersant.ru/doc/9145781",
-"https://www.kommersant.ru/doc/9145786",
-"https://www.kommersant.ru/doc/9145779"
+"https://www.kommersant.ru/doc/9145104"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114450/",
+"https://habr.com/ru/articles/1114476/",
+"https://habr.com/ru/companies/garage8/articles/1114474/",
 "https://habr.com/ru/articles/1114472/",
 "https://habr.com/ru/articles/1114272/",
 "https://habr.com/ru/companies/glowbyte/articles/1114112/",
@@ -1855,15 +1858,13 @@
 "https://habr.com/ru/companies/kaspersky/articles/1113108/",
 "https://habr.com/ru/articles/1110670/",
 "https://habr.com/ru/articles/1113324/",
-"https://habr.com/ru/companies/cloud_ru/articles/1113316/",
-"https://habr.com/ru/articles/1113318/",
-"https://habr.com/ru/companies/infostart/articles/1113314/",
-"https://habr.com/ru/companies/selectel/articles/1113062/"
+"https://habr.com/ru/companies/cloud_ru/articles/1113316/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_mts_zapuskaet_servis_oplaty",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
 "https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat",
 "https://www.cnews.ru/news/line/2026-12-01_itogi_chernoj_pyatnitsy_2026",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_sravni_kazhdyj_vtoroj_rossiyanin",
 "https://www.cnews.ru/news/line/2026-11-25_axiom_jdk_pro_i_integra_podtverdili",
 "https://www.cnews.ru/news/line/2026-11-25_niu_vshe_sdelaet_ii_chastyu",
-"https://www.cnews.ru/news/line/2026-11-25_bazis_prodlil_sertifikat",
-"https://www.cnews.ru/news/top/2026-11-18_rostelekom_oshtrafovan"
+"https://www.cnews.ru/news/line/2026-11-25_bazis_prodlil_sertifikat"
 ],
 "fails": 0
 },
@@ -2965,6 +2965,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21279",
 "ekaterina_mizulina/21278",
 "ekaterina_mizulina/21277",
 "ekaterina_mizulina/21274",
@@ -3266,6 +3267,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79780",
 "mash/79779",
 "mash/79777",
 "mash/79776",
@@ -3764,8 +3766,7 @@
 "mash/79090",
 "mash/79089",
 "mash/79087",
-"mash/79086",
-"mash/79085"
+"mash/79086"
 ],
 "fails": 0
 },
