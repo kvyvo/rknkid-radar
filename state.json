@@ -345,6 +345,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146022",
+"https://www.kommersant.ru/doc/9146008",
 "https://www.kommersant.ru/doc/9146830",
 "https://www.kommersant.ru/doc/9146831",
 "https://www.kommersant.ru/doc/9146826",
@@ -842,9 +844,7 @@
 "https://www.kommersant.ru/doc/9146023",
 "https://www.kommersant.ru/doc/9144914",
 "https://www.kommersant.ru/doc/9144912",
-"https://www.kommersant.ru/doc/9144908",
-"https://www.kommersant.ru/doc/9144907",
-"https://www.kommersant.ru/doc/9144911"
+"https://www.kommersant.ru/doc/9144908"
 ],
 "fails": 0
 },
@@ -1351,7 +1351,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 4
+"fails": 5
 },
 "fontanka": {
 "seen": [],
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yoomoney/articles/1114498/",
 "https://habr.com/ru/companies/cloud4y/articles/1114496/",
 "https://habr.com/ru/articles/1114494/",
 "https://habr.com/ru/companies/itglobalcom/articles/1114482/",
@@ -1857,8 +1858,7 @@
 "https://habr.com/ru/articles/1113380/",
 "https://habr.com/ru/companies/otus/articles/1111440/",
 "https://habr.com/ru/companies/postgrespro/articles/1113058/",
-"https://habr.com/ru/articles/1113374/",
-"https://habr.com/ru/companies/swd_es/articles/1113368/"
+"https://habr.com/ru/articles/1113374/"
 ],
 "fails": 0
 },
@@ -2369,6 +2369,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28774",
 "kod_ru/28773",
 "kod_ru/28772",
 "kod_ru/28771",
@@ -3196,6 +3197,7 @@
 },
 "na_svyazi_tg": {
 "seen": [
+"na_svyazi_helpdesk/1407",
 "na_svyazi_helpdesk/1406",
 "na_svyazi_helpdesk/1405",
 "na_svyazi_helpdesk/1404",
