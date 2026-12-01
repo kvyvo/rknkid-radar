@@ -346,6 +346,21 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147092",
+"https://www.kommersant.ru/doc/9147068",
+"https://www.kommersant.ru/doc/9147096",
+"https://www.kommersant.ru/doc/9146296",
+"https://www.kommersant.ru/doc/9146277",
+"https://www.kommersant.ru/doc/9146266",
+"https://www.kommersant.ru/doc/9146208",
+"https://www.kommersant.ru/doc/9146270",
+"https://www.kommersant.ru/doc/9146281",
+"https://www.kommersant.ru/doc/9146263",
+"https://www.kommersant.ru/doc/9146247",
+"https://www.kommersant.ru/doc/9146251",
+"https://www.kommersant.ru/doc/9146248",
+"https://www.kommersant.ru/doc/9146240",
+"https://www.kommersant.ru/doc/9145302",
 "https://www.kommersant.ru/doc/9147095",
 "https://www.kommersant.ru/doc/9147027",
 "https://www.kommersant.ru/doc/9146236",
@@ -830,22 +845,7 @@
 "https://www.kommersant.ru/doc/9145321",
 "https://www.kommersant.ru/doc/9145325",
 "https://www.kommersant.ru/doc/9146301",
-"https://www.kommersant.ru/doc/9145319",
-"https://www.kommersant.ru/doc/9145318",
-"https://www.kommersant.ru/doc/9145311",
-"https://www.kommersant.ru/doc/9145309",
-"https://www.kommersant.ru/doc/9145310",
-"https://www.kommersant.ru/doc/9145129",
-"https://www.kommersant.ru/doc/9145123",
-"https://www.kommersant.ru/doc/9146292",
-"https://www.kommersant.ru/doc/9146261",
-"https://www.kommersant.ru/doc/9146308",
-"https://www.kommersant.ru/doc/9146275",
-"https://www.kommersant.ru/doc/9145090",
-"https://www.kommersant.ru/doc/9145017",
-"https://www.kommersant.ru/doc/9145015",
-"https://www.kommersant.ru/doc/9146298",
-"https://www.kommersant.ru/doc/9146287"
+"https://www.kommersant.ru/doc/9145319"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 39
+"fails": 40
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114318/",
+"https://habr.com/ru/articles/1114606/",
 "https://habr.com/ru/companies/otus/articles/1101918/",
 "https://habr.com/ru/articles/1114604/",
 "https://habr.com/ru/companies/mws/articles/1114542/",
@@ -1857,9 +1859,7 @@
 "https://habr.com/ru/articles/1112898/",
 "https://habr.com/ru/companies/yoomoney/articles/1113494/",
 "https://habr.com/ru/companies/ru_mts/articles/1113154/",
-"https://habr.com/ru/articles/1113492/",
-"https://habr.com/ru/articles/1113490/",
-"https://habr.com/ru/articles/1113488/"
+"https://habr.com/ru/articles/1113492/"
 ],
 "fails": 0
 },
