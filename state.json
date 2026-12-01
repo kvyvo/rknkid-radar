@@ -849,6 +849,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0e192b8ee5762d1930dae1",
 "rssexport.rbc.ru:politics:6b0e29881a6825b7f54666e4",
 "rssexport.rbc.ru:economics:6b0da2018c6f5aa9a3c5fc74",
 "rssexport.rbc.ru:society:6b0da8825940f6dfad838fe8",
@@ -1347,8 +1348,7 @@
 "rssexport.rbc.ru:sport:6b0ac1dd1cd4309a8158fcde",
 "rssexport.rbc.ru:business:6b0ab21f7a9d86199a337b44",
 "rssexport.rbc.ru:politics:6b0ab6257f8bd29225bd76a9",
-"rssexport.rbc.ru:sport:6b0abe4bcb33ba310a31fb88",
-"rssexport.rbc.ru:technology_and_media:6b067569b7d40466d132dc01"
+"rssexport.rbc.ru:sport:6b0abe4bcb33ba310a31fb88"
 ],
 "fails": 0
 },
@@ -1863,6 +1863,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_spros_primorskogo_biznesa",
+"https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapustil_sovremennye",
+"https://www.cnews.ru/news/line/2026-12-01_zhiteli_sela_krasneno_poluchili",
 "https://www.cnews.ru/news/line/2026-12-01_hyperpc_vysokoproizvoditelnye",
 "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
 "https://www.cnews.ru/news/line/2026-11-30_ao_bank_natsionalnyj_standart",
@@ -2359,10 +2362,7 @@
 "https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali",
 "https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej",
 "https://www.cnews.ru/news/top/2026-11-24_rosteh_postavil_lazer",
-"https://www.cnews.ru/news/line/2026-11-24_bilajn_zapuskaet_udvoyajzer",
-"https://www.cnews.ru/news/top/2026-11-18_mir_na_poroge_massovogo_begstva",
-"https://www.cnews.ru/news/line/2026-11-24_krossteh_defitsit_moshchnostej",
-"https://www.cnews.ru/news/line/2026-11-24_mts_zapustila_prodazhi_virtualnoj"
+"https://www.cnews.ru/news/line/2026-11-24_bilajn_zapuskaet_udvoyajzer"
 ],
 "fails": 0
 },
