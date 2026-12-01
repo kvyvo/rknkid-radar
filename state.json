@@ -1358,6 +1358,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113484/",
 "https://habr.com/ru/companies/cosmo-connect/articles/1114298/",
 "https://habr.com/ru/articles/1114332/",
 "https://habr.com/ru/articles/1114326/",
@@ -1856,8 +1857,7 @@
 "https://habr.com/ru/companies/banki/articles/1113050/",
 "https://habr.com/ru/companies/tochka/articles/1112542/",
 "https://habr.com/ru/articles/1113046/",
-"https://habr.com/ru/articles/1113042/",
-"https://habr.com/ru/articles/1113036/"
+"https://habr.com/ru/articles/1113042/"
 ],
 "fails": 0
 },
@@ -3767,6 +3767,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51262",
 "bazabazon/51261",
 "bazabazon/51257",
 "bazabazon/51256",
@@ -4265,13 +4266,13 @@
 "bazabazon/50528",
 "bazabazon/50526",
 "bazabazon/50525",
-"bazabazon/50524",
-"bazabazon/50523"
+"bazabazon/50524"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102626",
 "shot_shot/102625",
 "shot_shot/102624",
 "shot_shot/102619",
@@ -4770,8 +4771,7 @@
 "shot_shot/101844",
 "shot_shot/101843",
 "shot_shot/101841",
-"shot_shot/101839",
-"shot_shot/101837"
+"shot_shot/101839"
 ],
 "fails": 0
 }
