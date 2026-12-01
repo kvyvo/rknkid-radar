@@ -346,6 +346,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146908",
+"https://www.kommersant.ru/doc/9146917",
+"https://www.kommersant.ru/doc/9146030",
 "https://www.kommersant.ru/doc/9146913",
 "https://www.kommersant.ru/doc/9146881",
 "https://www.kommersant.ru/doc/9146883",
@@ -842,10 +845,7 @@
 "https://www.kommersant.ru/doc/9145132",
 "https://www.kommersant.ru/doc/9145082",
 "https://www.kommersant.ru/doc/9144953",
-"https://www.kommersant.ru/doc/9146050",
-"https://www.kommersant.ru/doc/9144952",
-"https://www.kommersant.ru/doc/9144949",
-"https://www.kommersant.ru/doc/9144944"
+"https://www.kommersant.ru/doc/9146050"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 14
+"fails": 15
 },
 "fontanka": {
 "seen": [],
@@ -1865,6 +1865,10 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_mws_cloud_novgorodskaya_oblast",
+"https://www.cnews.ru/news/line/2026-12-01_galeks_perevela_infrastrukturu",
+"https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil",
+"https://www.cnews.ru/news/line/2026-12-01_mango_office_poluchil_premiyu_customer",
 "https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie",
 "https://www.cnews.ru/news/line/2026-12-01_it_task_stal_servisnym_partnerom",
 "https://www.cnews.ru/news/line/2026-12-01_50_ottenkov_vanadiya_uchenye",
@@ -2360,11 +2364,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
 "https://www.cnews.ru/news/line/2026-11-25_tecno_rasshirila_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-25_kazhdaya_desyataya_kompaniya",
-"https://www.cnews.ru/news/top/2026-11-18_tsian_uvelichil_zarplaty",
-"https://www.cnews.ru/news/line/2026-11-25_yandeks_nachal_otsenivat",
-"https://www.cnews.ru/news/line/2026-11-25_ruletka_s_podvohom_laboratoriya",
-"https://www.cnews.ru/news/line/2026-11-25_v_smart_monitor_62_usileny_moduli",
-"https://www.cnews.ru/news/line/2026-11-25_platforma_ofd_pomozhet"
+"https://www.cnews.ru/news/top/2026-11-18_tsian_uvelichil_zarplaty"
 ],
 "fails": 0
 },
@@ -3270,6 +3270,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79784",
 "mash/79781",
 "mash/79780",
 "mash/79779",
@@ -3768,13 +3769,13 @@
 "mash/79092",
 "mash/79091",
 "mash/79090",
-"mash/79089",
-"mash/79087"
+"mash/79089"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51281",
 "bazabazon/51279",
 "bazabazon/51275",
 "bazabazon/51272",
@@ -4273,8 +4274,7 @@
 "bazabazon/50543",
 "bazabazon/50542",
 "bazabazon/50539",
-"bazabazon/50538",
-"bazabazon/50535"
+"bazabazon/50538"
 ],
 "fails": 0
 },
