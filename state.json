@@ -345,6 +345,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146533",
+"https://www.kommersant.ru/doc/9146528",
+"https://www.kommersant.ru/doc/9146378",
 "https://www.kommersant.ru/doc/9146523",
 "https://www.kommersant.ru/doc/9146519",
 "https://www.kommersant.ru/doc/9146518",
@@ -841,10 +844,7 @@
 "https://www.kommersant.ru/doc/9144292",
 "https://www.kommersant.ru/doc/9144297",
 "https://www.kommersant.ru/doc/9144263",
-"https://www.kommersant.ru/doc/9144200",
-"https://www.kommersant.ru/doc/9144222",
-"https://www.kommersant.ru/doc/9144221",
-"https://www.kommersant.ru/doc/9144154"
+"https://www.kommersant.ru/doc/9144200"
 ],
 "fails": 0
 },
@@ -1864,6 +1864,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_doveryayut_i_ne_proveryayut",
 "https://www.cnews.ru/news/line/2026-12-01_kontent_v_kvadrate_vkontakte",
 "https://www.cnews.ru/news/line/2026-12-01_eshche_tri_malyh_naselennyh",
 "https://www.cnews.ru/news/line/2026-12-01_spros_na_oblachnye_resheniya",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_subd_rudb_vklyuchena_v_reestr",
 "https://www.cnews.ru/news/line/2026-11-25_zhivaya_shlyapa_zloumyshlenniki",
 "https://www.cnews.ru/news/line/2026-11-24_moskovskaya_birzha_nachinaet",
-"https://www.cnews.ru/news/line/2026-11-24_flant_vypustil_deckhouse_airlock",
-"https://www.cnews.ru/news/line/2026-11-24_platforma_a4_podtverdila"
+"https://www.cnews.ru/news/line/2026-11-24_flant_vypustil_deckhouse_airlock"
 ],
 "fails": 0
 },
@@ -4274,6 +4274,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102642",
 "shot_shot/102635",
 "shot_shot/102629",
 "shot_shot/102626",
@@ -4772,8 +4773,7 @@
 "shot_shot/101850",
 "shot_shot/101847",
 "shot_shot/101846",
-"shot_shot/101844",
-"shot_shot/101843"
+"shot_shot/101844"
 ],
 "fails": 0
 }
