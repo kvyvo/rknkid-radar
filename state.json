@@ -345,6 +345,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9145891",
+"https://www.kommersant.ru/doc/9145896",
+"https://www.kommersant.ru/doc/9145887",
+"https://www.kommersant.ru/doc/9145881",
+"https://www.kommersant.ru/doc/9145842",
+"https://www.kommersant.ru/doc/9145870",
+"https://www.kommersant.ru/doc/9145841",
 "https://www.kommersant.ru/doc/9146803",
 "https://www.kommersant.ru/doc/9146799",
 "https://www.kommersant.ru/doc/9145858",
@@ -837,14 +844,7 @@
 "https://www.kommersant.ru/doc/9145941",
 "https://www.kommersant.ru/doc/9145943",
 "https://www.kommersant.ru/doc/9145939",
-"https://www.kommersant.ru/doc/9145928",
-"https://www.kommersant.ru/doc/9145934",
-"https://www.kommersant.ru/doc/9145931",
-"https://www.kommersant.ru/doc/9145885",
-"https://www.kommersant.ru/doc/9145925",
-"https://www.kommersant.ru/doc/9145916",
-"https://www.kommersant.ru/doc/9145901",
-"https://www.kommersant.ru/doc/9145900"
+"https://www.kommersant.ru/doc/9145928"
 ],
 "fails": 0
 },
@@ -1351,7 +1351,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 0
+"fails": 1
 },
 "fontanka": {
 "seen": [],
@@ -1359,6 +1359,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/haulmont/articles/1114398/",
+"https://habr.com/ru/articles/1114484/",
 "https://habr.com/ru/articles/1114246/",
 "https://habr.com/ru/articles/1114450/",
 "https://habr.com/ru/articles/1114476/",
@@ -1856,14 +1858,13 @@
 "https://habr.com/ru/articles/1113336/",
 "https://habr.com/ru/companies/pvs-studio/articles/1113334/",
 "https://habr.com/ru/articles/1112948/",
-"https://habr.com/ru/companies/kaspersky/articles/1113108/",
-"https://habr.com/ru/articles/1110670/",
-"https://habr.com/ru/articles/1113324/"
+"https://habr.com/ru/companies/kaspersky/articles/1113108/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_besplatnyj_ubijtsa_photoshop",
 "https://www.cnews.ru/news/line/2026-12-01_mts_zapuskaet_servis_oplaty",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
 "https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_desnol_predpriyatiya_zhdut",
 "https://www.cnews.ru/news/line/2026-11-25_sravni_kazhdyj_vtoroj_rossiyanin",
 "https://www.cnews.ru/news/line/2026-11-25_axiom_jdk_pro_i_integra_podtverdili",
-"https://www.cnews.ru/news/line/2026-11-25_niu_vshe_sdelaet_ii_chastyu",
-"https://www.cnews.ru/news/line/2026-11-25_bazis_prodlil_sertifikat"
+"https://www.cnews.ru/news/line/2026-11-25_niu_vshe_sdelaet_ii_chastyu"
 ],
 "fails": 0
 },
