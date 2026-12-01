@@ -346,6 +346,33 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147301",
+"https://www.kommersant.ru/doc/9147190",
+"https://www.kommersant.ru/doc/9147299",
+"https://www.kommersant.ru/doc/9147194",
+"https://www.kommersant.ru/doc/9146765",
+"https://www.kommersant.ru/doc/9146783",
+"https://www.kommersant.ru/doc/9146776",
+"https://www.kommersant.ru/doc/9145597",
+"https://www.kommersant.ru/doc/9145569",
+"https://www.kommersant.ru/doc/9145570",
+"https://www.kommersant.ru/doc/9145587",
+"https://www.kommersant.ru/doc/9145585",
+"https://www.kommersant.ru/doc/9144534",
+"https://www.kommersant.ru/doc/9144529",
+"https://www.kommersant.ru/doc/9145532",
+"https://www.kommersant.ru/doc/9145571",
+"https://www.kommersant.ru/doc/9145561",
+"https://www.kommersant.ru/doc/9145564",
+"https://www.kommersant.ru/doc/9145562",
+"https://www.kommersant.ru/doc/9145560",
+"https://www.kommersant.ru/doc/9145526",
+"https://www.kommersant.ru/doc/9145549",
+"https://www.kommersant.ru/doc/9145536",
+"https://www.kommersant.ru/doc/9145517",
+"https://www.kommersant.ru/doc/9145606",
+"https://www.kommersant.ru/doc/9145522",
+"https://www.kommersant.ru/doc/9144612",
 "https://www.kommersant.ru/doc/9147290",
 "https://www.kommersant.ru/doc/9147187",
 "https://www.kommersant.ru/doc/9146663",
@@ -818,34 +845,7 @@
 "https://www.kommersant.ru/doc/9145753",
 "https://www.kommersant.ru/doc/9145758",
 "https://www.kommersant.ru/doc/9145757",
-"https://www.kommersant.ru/doc/9145747",
-"https://www.kommersant.ru/doc/9145734",
-"https://www.kommersant.ru/doc/9145700",
-"https://www.kommersant.ru/doc/9145731",
-"https://www.kommersant.ru/doc/9145707",
-"https://www.kommersant.ru/doc/9145712",
-"https://www.kommersant.ru/doc/9145694",
-"https://www.kommersant.ru/doc/9146805",
-"https://www.kommersant.ru/doc/9145698",
-"https://www.kommersant.ru/doc/9145680",
-"https://www.kommersant.ru/doc/9145654",
-"https://www.kommersant.ru/doc/9145661",
-"https://www.kommersant.ru/doc/9145675",
-"https://www.kommersant.ru/doc/9145668",
-"https://www.kommersant.ru/doc/9144611",
-"https://www.kommersant.ru/doc/9145635",
-"https://www.kommersant.ru/doc/9145636",
-"https://www.kommersant.ru/doc/9144594",
-"https://www.kommersant.ru/doc/9144590",
-"https://www.kommersant.ru/doc/9146787",
-"https://www.kommersant.ru/doc/9146797",
-"https://www.kommersant.ru/doc/9146731",
-"https://www.kommersant.ru/doc/9145607",
-"https://www.kommersant.ru/doc/9145624",
-"https://www.kommersant.ru/doc/9145619",
-"https://www.kommersant.ru/doc/9145621",
-"https://www.kommersant.ru/doc/9145601",
-"https://www.kommersant.ru/doc/9145583"
+"https://www.kommersant.ru/doc/9145747"
 ],
 "fails": 0
 },
@@ -1352,7 +1352,7 @@
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed"
 ],
-"fails": 56
+"fails": 57
 },
 "fontanka": {
 "seen": [],
@@ -1360,6 +1360,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114118/",
 "https://habr.com/ru/articles/1114650/",
 "https://habr.com/ru/articles/1114526/",
 "https://habr.com/ru/companies/selectel/articles/1114566/",
@@ -1858,13 +1859,14 @@
 "https://habr.com/ru/articles/1113528/",
 "https://habr.com/ru/articles/1113450/",
 "https://habr.com/ru/articles/1113520/",
-"https://habr.com/ru/companies/bothub/articles/1113526/",
-"https://habr.com/ru/companies/studyai/articles/1113524/"
+"https://habr.com/ru/companies/bothub/articles/1113526/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_novaya_versiya_setere_pdf",
+"https://www.cnews.ru/news/line/2026-12-01_k2teh_sozdal_edinyj_ii-kontur",
 "https://www.cnews.ru/news/line/2026-12-01_servis_id_ot_konturegidy",
 "https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
 "https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
@@ -2362,9 +2364,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_kod_bezopasnosti_podvel",
 "https://www.cnews.ru/news/line/2026-11-25_nek_teh_sozdal_otechestvennuyu",
 "https://www.cnews.ru/news/line/2026-11-25_it-holding_t1_zapuskaet",
-"https://www.cnews.ru/news/line/2026-11-25_masshtabirovanie_bez_granits",
-"https://www.cnews.ru/news/line/2026-11-25_sovet_direktorov_master",
-"https://www.cnews.ru/news/top/2026-11-19_malo_nam_huangavideokarty"
+"https://www.cnews.ru/news/line/2026-11-25_masshtabirovanie_bez_granits"
 ],
 "fails": 0
 },
@@ -3783,6 +3783,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51293",
 "bazabazon/51292",
 "bazabazon/51291",
 "bazabazon/51290",
@@ -4281,13 +4282,13 @@
 "bazabazon/50556",
 "bazabazon/50551",
 "bazabazon/50550",
-"bazabazon/50549",
-"bazabazon/50548"
+"bazabazon/50549"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102668",
 "shot_shot/102667",
 "shot_shot/102666",
 "shot_shot/102665",
@@ -4786,8 +4787,7 @@
 "shot_shot/101876",
 "shot_shot/101875",
 "shot_shot/101874",
-"shot_shot/101871",
-"shot_shot/101866"
+"shot_shot/101871"
 ],
 "fails": 0
 }
