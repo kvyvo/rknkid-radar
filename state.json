@@ -345,6 +345,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146640",
 "https://www.kommersant.ru/doc/9146632",
 "https://www.kommersant.ru/doc/9146622",
 "https://www.kommersant.ru/doc/9146631",
@@ -843,8 +844,7 @@
 "https://www.kommersant.ru/doc/9145130",
 "https://www.kommersant.ru/doc/9145116",
 "https://www.kommersant.ru/doc/9145096",
-"https://www.kommersant.ru/doc/9145070",
-"https://www.kommersant.ru/doc/9145067"
+"https://www.kommersant.ru/doc/9145070"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114406/",
+"https://habr.com/ru/articles/1114404/",
+"https://habr.com/ru/companies/ru_mts/articles/1106970/",
 "https://habr.com/ru/articles/1114402/",
 "https://habr.com/ru/articles/1114126/",
 "https://habr.com/ru/articles/1114400/",
@@ -1855,15 +1858,13 @@
 "https://habr.com/ru/companies/sberbank/articles/1112572/",
 "https://habr.com/ru/companies/amiga_ru/articles/1113098/",
 "https://habr.com/ru/companies/sberbank/articles/1112286/",
-"https://habr.com/ru/companies/selectel/articles/1112020/",
-"https://habr.com/ru/companies/sberbank/articles/1112418/",
-"https://habr.com/ru/articles/1112662/",
-"https://habr.com/ru/companies/studyai/articles/1111888/"
+"https://habr.com/ru/companies/selectel/articles/1112020/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-01_u_peterburgskogo_biznesa",
 "https://www.cnews.ru/news/line/2026-12-01_mts_uluchshila_svyaz_na_stantsiyah",
 "https://www.cnews.ru/news/line/2026-12-01_mts_vklyuchila_skorostnoj",
 "https://www.cnews.ru/news/line/2026-12-01_est_zamechanie_ii_v_ekzon",
@@ -2362,8 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_it-kompaniya_priobrela_chetyre",
 "https://www.cnews.ru/news/line/2026-11-25_corpsoft24_predstavila_kontseptsiyu",
 "https://www.cnews.ru/news/line/2026-11-25_proekty_blagoustrojstva",
-"https://www.cnews.ru/news/top/2026-11-18_ii-modeli_openaianthropic_i_google",
-"https://www.cnews.ru/news/line/2026-11-25_mts_obespechila_mobilnoj"
+"https://www.cnews.ru/news/top/2026-11-18_ii-modeli_openaianthropic_i_google"
 ],
 "fails": 0
 },
