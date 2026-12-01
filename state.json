@@ -345,6 +345,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146664",
+"https://www.kommersant.ru/doc/9146661",
 "https://www.kommersant.ru/doc/9146647",
 "https://www.kommersant.ru/doc/9146640",
 "https://www.kommersant.ru/doc/9146632",
@@ -842,14 +844,14 @@
 "https://www.kommersant.ru/doc/9145474",
 "https://www.kommersant.ru/doc/9145473",
 "https://www.kommersant.ru/doc/9145466",
-"https://www.kommersant.ru/doc/9145130",
-"https://www.kommersant.ru/doc/9145116",
-"https://www.kommersant.ru/doc/9145096"
+"https://www.kommersant.ru/doc/9145130"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b0e7d680509cf11bee09048",
+"rssexport.rbc.ru:society:6b0e744d0509cf11bee0902f",
 "rssexport.rbc.ru:politics:6b0e7233f0bd771d64abc9ad",
 "rssexport.rbc.ru::6b0e7a53e1276171d31a3ae8",
 "rssexport.rbc.ru:sport:6b0e73894647fd0615e7f7e7",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:politics:6b0b0951eeafe661cd57d9f0",
 "rssexport.rbc.ru:technology_and_media:6b0affc9cd1aaca23eb91aaa",
 "rssexport.rbc.ru:politics:6b0af39314224d5892043868",
-"rssexport.rbc.ru:politics:6b0af817790e686f1a085eaf",
-"rssexport.rbc.ru:society:6b0af12a1f36f358c114bc3c",
-"rssexport.rbc.ru:society:6b0afbf4a95d7485953944fc"
+"rssexport.rbc.ru:politics:6b0af817790e686f1a085eaf"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/domclick/articles/1111688/",
+"https://habr.com/ru/companies/selectel/articles/1113052/",
+"https://habr.com/ru/articles/1111664/",
 "https://habr.com/ru/articles/1114412/",
 "https://habr.com/ru/companies/bothub/articles/1114408/",
 "https://habr.com/ru/articles/1114406/",
@@ -1855,10 +1858,7 @@
 "https://habr.com/ru/articles/1113156/",
 "https://habr.com/ru/articles/1113126/",
 "https://habr.com/ru/articles/1113150/",
-"https://habr.com/ru/companies/speshu_ai/articles/1113148/",
-"https://habr.com/ru/companies/sberbank/articles/1112468/",
-"https://habr.com/ru/companies/sberbank/articles/1112572/",
-"https://habr.com/ru/companies/amiga_ru/articles/1113098/"
+"https://habr.com/ru/companies/speshu_ai/articles/1113148/"
 ],
 "fails": 0
 },
