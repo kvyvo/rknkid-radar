@@ -345,6 +345,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146805",
+"https://www.kommersant.ru/doc/9145698",
+"https://www.kommersant.ru/doc/9145680",
+"https://www.kommersant.ru/doc/9145654",
+"https://www.kommersant.ru/doc/9145661",
+"https://www.kommersant.ru/doc/9145675",
+"https://www.kommersant.ru/doc/9145668",
+"https://www.kommersant.ru/doc/9144611",
+"https://www.kommersant.ru/doc/9145635",
+"https://www.kommersant.ru/doc/9145636",
+"https://www.kommersant.ru/doc/9144594",
+"https://www.kommersant.ru/doc/9144590",
 "https://www.kommersant.ru/doc/9146787",
 "https://www.kommersant.ru/doc/9146797",
 "https://www.kommersant.ru/doc/9146731",
@@ -832,24 +844,13 @@
 "https://www.kommersant.ru/doc/9145809",
 "https://www.kommersant.ru/doc/9145781",
 "https://www.kommersant.ru/doc/9145786",
-"https://www.kommersant.ru/doc/9145779",
-"https://www.kommersant.ru/doc/9145759",
-"https://www.kommersant.ru/doc/9145772",
-"https://www.kommersant.ru/doc/9145753",
-"https://www.kommersant.ru/doc/9145758",
-"https://www.kommersant.ru/doc/9145757",
-"https://www.kommersant.ru/doc/9145747",
-"https://www.kommersant.ru/doc/9145734",
-"https://www.kommersant.ru/doc/9145700",
-"https://www.kommersant.ru/doc/9145731",
-"https://www.kommersant.ru/doc/9145707",
-"https://www.kommersant.ru/doc/9145712",
-"https://www.kommersant.ru/doc/9145694"
+"https://www.kommersant.ru/doc/9145779"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b0e7148bfd57de635ab6807",
 "rssexport.rbc.ru:society:6b0e87b98406c85d92152c74",
 "rssexport.rbc.ru:sport:6b0e8d3fbfd57de635ab6858",
 "rssexport.rbc.ru:finances:6b0e74c7537c71b35498bbd0",
@@ -1348,8 +1349,7 @@
 "rssexport.rbc.ru:politics:6b0b684f0155b8c7f1472f9f",
 "rssexport.rbc.ru:politics:6b0b6264a95d74859539450d",
 "rssexport.rbc.ru:politics:6b0b6053d561dba2df866fed",
-"rssexport.rbc.ru:society:6b0b529fa95d74859539450b",
-"rssexport.rbc.ru:society:6b0b57d079399ee29011873a"
+"rssexport.rbc.ru:society:6b0b529fa95d74859539450b"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114472/",
 "https://habr.com/ru/articles/1114272/",
 "https://habr.com/ru/companies/glowbyte/articles/1114112/",
 "https://habr.com/ru/articles/1114440/",
@@ -1857,8 +1858,7 @@
 "https://habr.com/ru/companies/cloud_ru/articles/1113316/",
 "https://habr.com/ru/articles/1113318/",
 "https://habr.com/ru/companies/infostart/articles/1113314/",
-"https://habr.com/ru/companies/selectel/articles/1113062/",
-"https://habr.com/ru/articles/1113312/"
+"https://habr.com/ru/companies/selectel/articles/1113062/"
 ],
 "fails": 0
 },
