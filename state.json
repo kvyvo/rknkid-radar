@@ -850,6 +850,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b0e5bc544f2baef4d4aeb18",
+"rssexport.rbc.ru:finances:6b0daf1017893ac6c93284de",
 "rssexport.rbc.ru:technology_and_media:6b0e60c2d736994127bde07c",
 "rssexport.rbc.ru::6b0e5ea8d736994127bde07a",
 "rssexport.rbc.ru:politics:6b0e5e050509cf11bee08ffc",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:politics:6b0acf207b4ece5d551b89d1",
 "rssexport.rbc.ru:politics:6b0acbcea8b4840659455693",
 "rssexport.rbc.ru:sport:6b0acfc2a684e7a85d1c5698",
-"rssexport.rbc.ru:technology_and_media:6b0ac8d5cb33ba310a31fba1",
-"rssexport.rbc.ru:politics:6b0abce414224d58920437e2",
-"rssexport.rbc.ru:sport:6b0ac98ae45a0d0ed6cdb8bb"
+"rssexport.rbc.ru:technology_and_media:6b0ac8d5cb33ba310a31fba1"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ggsel/articles/1114228/",
 "https://habr.com/ru/companies/productradar/articles/1114184/",
 "https://habr.com/ru/companies/flant/articles/1112566/",
 "https://habr.com/ru/companies/otus/articles/1110884/",
@@ -1857,8 +1858,7 @@
 "https://habr.com/ru/companies/x-com/articles/1113074/",
 "https://habr.com/ru/articles/1113072/",
 "https://habr.com/ru/articles/1113070/",
-"https://habr.com/ru/companies/T1Holding/articles/1112114/",
-"https://habr.com/ru/companies/garda/articles/1108518/"
+"https://habr.com/ru/companies/T1Holding/articles/1112114/"
 ],
 "fails": 0
 },
