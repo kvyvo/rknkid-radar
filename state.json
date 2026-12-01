@@ -345,6 +345,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146592",
 "https://www.kommersant.ru/doc/9146562",
 "https://www.kommersant.ru/doc/9146565",
 "https://www.kommersant.ru/doc/9146572",
@@ -843,13 +844,14 @@
 "https://www.kommersant.ru/doc/9144583",
 "https://www.kommersant.ru/doc/9145464",
 "https://www.kommersant.ru/doc/9144581",
-"https://www.kommersant.ru/doc/9144303",
-"https://www.kommersant.ru/doc/9144348"
+"https://www.kommersant.ru/doc/9144303"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b0e71208c6f5aa9a3c5fc81",
+"rssexport.rbc.ru:quote:6b0e67c3a505aaf88e202d74",
 "rssexport.rbc.ru:technology_and_media:6b0e6176e0d2e19733393319",
 "rssexport.rbc.ru:politics:6b0e6f02090ee97762f6893b",
 "rssexport.rbc.ru:society:6b0e64ecd736994127bde0b0",
@@ -1347,9 +1349,7 @@
 "rssexport.rbc.ru:society:6b0ae26b14224d589204382c",
 "rssexport.rbc.ru:politics:6b0ae9fdd61fbb8b5e4a87cf",
 "rssexport.rbc.ru:society:6b0adf4305dde2eb98a3ff15",
-"rssexport.rbc.ru:politics:6b0ae75cebf1249c67529edd",
-"rssexport.rbc.ru:politics:6b0ad422ce36ca4badca3085",
-"rssexport.rbc.ru:politics:6b0ae13a05dde2eb98a3ff18"
+"rssexport.rbc.ru:politics:6b0ae75cebf1249c67529edd"
 ],
 "fails": 0
 },
@@ -1359,6 +1359,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114388/",
 "https://habr.com/ru/articles/1114384/",
 "https://habr.com/ru/articles/1114374/",
 "https://habr.com/ru/articles/1114164/",
@@ -1857,13 +1858,15 @@
 "https://habr.com/ru/articles/1113102/",
 "https://habr.com/ru/articles/1113110/",
 "https://habr.com/ru/articles/1113100/",
-"https://habr.com/ru/companies/bizone/articles/1112818/",
-"https://habr.com/ru/articles/1113086/"
+"https://habr.com/ru/companies/bizone/articles/1112818/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_na_konferentsii_isp_ran_predstavyat",
+"https://www.cnews.ru/news/line/2026-12-01_infosecurity_moshenniki_predlagayut",
+"https://www.cnews.ru/news/line/2026-12-01_shkolnitsa_iz_detskogo_tehnoparka",
 "https://www.cnews.ru/news/line/2026-12-01_ibs_vnedrila_sistemu_integrirovannogo",
 "https://www.cnews.ru/news/line/2026-12-01_predstavlena_tehnologiya",
 "https://www.cnews.ru/news/line/2026-12-01_ii-assistent_v_serchinform",
@@ -2360,10 +2363,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_novosibirsk_stal_tretim",
 "https://www.cnews.ru/news/line/2026-11-25_skyward_sms_antifraud_v18_filtratsiya",
 "https://www.cnews.ru/news/top/2026-11-18_lyubimye_millionami_programmy",
-"https://www.cnews.ru/news/line/2026-11-25_rynok_upravleniya_dannymi",
-"https://www.cnews.ru/news/line/2026-11-25_evraz_steel_building_zavershil_pervyj",
-"https://www.cnews.ru/news/line/2026-11-25_dve_treti_otso_perehodyat_na",
-"https://www.cnews.ru/news/line/2026-11-25_ksb-soft_otsenil_primenimost"
+"https://www.cnews.ru/news/line/2026-11-25_rynok_upravleniya_dannymi"
 ],
 "fails": 0
 },
@@ -3265,6 +3265,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79773",
 "mash/79770",
 "mash/79769",
 "mash/79768",
@@ -3763,13 +3764,13 @@
 "mash/79083",
 "mash/79082",
 "mash/79081",
-"mash/79080",
-"mash/79079"
+"mash/79080"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51267",
 "bazabazon/51266",
 "bazabazon/51265",
 "bazabazon/51264",
@@ -4268,13 +4269,13 @@
 "bazabazon/50533",
 "bazabazon/50532",
 "bazabazon/50531",
-"bazabazon/50530",
-"bazabazon/50528"
+"bazabazon/50530"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102646",
 "shot_shot/102643",
 "shot_shot/102642",
 "shot_shot/102635",
@@ -4773,8 +4774,7 @@
 "shot_shot/101854",
 "shot_shot/101853",
 "shot_shot/101850",
-"shot_shot/101847",
-"shot_shot/101846"
+"shot_shot/101847"
 ],
 "fails": 0
 }
