@@ -347,6 +347,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147592",
+"https://www.kommersant.ru/doc/9147428",
 "https://www.kommersant.ru/doc/9147589",
 "https://www.kommersant.ru/doc/9147484",
 "https://www.kommersant.ru/doc/9147479",
@@ -844,9 +846,7 @@
 "https://www.kommersant.ru/doc/9145449",
 "https://www.kommersant.ru/doc/9145452",
 "https://www.kommersant.ru/doc/9145444",
-"https://www.kommersant.ru/doc/9145448",
-"https://www.kommersant.ru/doc/9145447",
-"https://www.kommersant.ru/doc/9145446"
+"https://www.kommersant.ru/doc/9145448"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 87
+"fails": 88
 },
 "fontanka": {
 "seen": [],
@@ -2371,6 +2371,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28783",
 "kod_ru/28782",
 "kod_ru/28781",
 "kod_ru/28780",
