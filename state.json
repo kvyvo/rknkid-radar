@@ -347,6 +347,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146247",
+"https://www.kommersant.ru/doc/9146251",
 "https://www.kommersant.ru/doc/9147541",
 "https://www.kommersant.ru/doc/9147542",
 "https://www.kommersant.ru/doc/9147540",
@@ -844,9 +846,7 @@
 "https://www.kommersant.ru/doc/9146277",
 "https://www.kommersant.ru/doc/9146266",
 "https://www.kommersant.ru/doc/9146208",
-"https://www.kommersant.ru/doc/9146270",
-"https://www.kommersant.ru/doc/9146281",
-"https://www.kommersant.ru/doc/9146263"
+"https://www.kommersant.ru/doc/9146270"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 77
+"fails": 78
 },
 "fontanka": {
 "seen": [],
@@ -1866,6 +1866,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_1",
 "https://www.cnews.ru/news/line/2026-12-02_it-rynok_v_novogodnie_prazdniki",
 "https://www.cnews.ru/news/line/2026-12-02_na_zavode_steklovolokna",
 "https://www.cnews.ru/news/line/2026-12-02_permyaki_stali_v_25_raza_chashche",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/top/2026-11-19_menshe_narodu_bolshe_deneg",
 "https://www.cnews.ru/news/line/2026-11-25_arskonsalting_bolee",
 "https://www.cnews.ru/news/line/2026-11-25_mts_privlekla_12_tysuchastnikov",
-"https://www.cnews.ru/news/line/2026-11-25_dit_moskvy_i_skolteh_obedinyat",
-"https://www.cnews.ru/news/line/2026-11-25_ii-modul_ldmaido_uskoryaet_razrabotku"
+"https://www.cnews.ru/news/line/2026-11-25_dit_moskvy_i_skolteh_obedinyat"
 ],
 "fails": 0
 },
