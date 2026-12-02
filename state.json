@@ -347,6 +347,20 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146422",
+"https://www.kommersant.ru/doc/9146421",
+"https://www.kommersant.ru/doc/9146434",
+"https://www.kommersant.ru/doc/9146433",
+"https://www.kommersant.ru/doc/9146427",
+"https://www.kommersant.ru/doc/9146428",
+"https://www.kommersant.ru/doc/9146419",
+"https://www.kommersant.ru/doc/9145521",
+"https://www.kommersant.ru/doc/9145520",
+"https://www.kommersant.ru/doc/9145519",
+"https://www.kommersant.ru/doc/9145518",
+"https://www.kommersant.ru/doc/9145516",
+"https://www.kommersant.ru/doc/9145515",
+"https://www.kommersant.ru/doc/9145514",
 "https://www.kommersant.ru/doc/9147716",
 "https://www.kommersant.ru/doc/9145513",
 "https://www.kommersant.ru/doc/9145511",
@@ -832,21 +846,7 @@
 "https://www.kommersant.ru/doc/9146462",
 "https://www.kommersant.ru/doc/9146460",
 "https://www.kommersant.ru/doc/9146458",
-"https://www.kommersant.ru/doc/9146407",
-"https://www.kommersant.ru/doc/9146410",
-"https://www.kommersant.ru/doc/9146411",
-"https://www.kommersant.ru/doc/9146412",
-"https://www.kommersant.ru/doc/9146429",
-"https://www.kommersant.ru/doc/9146409",
-"https://www.kommersant.ru/doc/9146457",
-"https://www.kommersant.ru/doc/9146406",
-"https://www.kommersant.ru/doc/9146459",
-"https://www.kommersant.ru/doc/9146454",
-"https://www.kommersant.ru/doc/9146451",
-"https://www.kommersant.ru/doc/9146436",
-"https://www.kommersant.ru/doc/9146452",
-"https://www.kommersant.ru/doc/9146380",
-"https://www.kommersant.ru/doc/9146435"
+"https://www.kommersant.ru/doc/9146407"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 111
+"fails": 112
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/mango_telecom/articles/1114594/",
 "https://habr.com/ru/companies/ivi/articles/1114880/",
 "https://habr.com/ru/companies/sberbank/articles/1112666/",
 "https://habr.com/ru/articles/1114876/",
@@ -1859,8 +1860,7 @@
 "https://habr.com/ru/articles/1113776/",
 "https://habr.com/ru/articles/1113364/",
 "https://habr.com/ru/articles/1113780/",
-"https://habr.com/ru/articles/1113778/",
-"https://habr.com/ru/articles/1113740/"
+"https://habr.com/ru/articles/1113778/"
 ],
 "fails": 0
 },
