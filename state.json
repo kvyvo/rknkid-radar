@@ -861,6 +861,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b10969fafa6a40d5b3eafd8",
 "rssexport.rbc.ru:society:6b109010887401b71a88f6fc",
 "rssexport.rbc.ru:politics:6b1085d88b72afc92f49e0f3",
 "rssexport.rbc.ru:politics:6b108d16ed28cf38f591c91d",
@@ -1359,8 +1360,7 @@
 "rssexport.rbc.ru:politics:6b0d2f5d9a9d9a2d8aacbeea",
 "rssexport.rbc.ru::6b0d3a524f0c5e598637958d",
 "rssexport.rbc.ru:society:6b0d3572383137a3f4b21e73",
-"rssexport.rbc.ru:politics:6b0d1e3e3841f28094fde932",
-"rssexport.rbc.ru:sport:6b0d2aad03d258cc9b7bb1e2"
+"rssexport.rbc.ru:politics:6b0d1e3e3841f28094fde932"
 ],
 "fails": 0
 },
