@@ -347,6 +347,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147532",
 "https://www.kommersant.ru/doc/9147531",
 "https://www.kommersant.ru/doc/9147530",
 "https://www.kommersant.ru/doc/9147529",
@@ -845,8 +846,7 @@
 "https://www.kommersant.ru/doc/9145389",
 "https://www.kommersant.ru/doc/9145385",
 "https://www.kommersant.ru/doc/9145386",
-"https://www.kommersant.ru/doc/9145382",
-"https://www.kommersant.ru/doc/9145356"
+"https://www.kommersant.ru/doc/9145382"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 67
+"fails": 68
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114796/",
 "https://habr.com/ru/articles/1114468/",
 "https://habr.com/ru/articles/1114338/",
 "https://habr.com/ru/companies/aenix/articles/1114790/",
@@ -1859,8 +1860,7 @@
 "https://habr.com/ru/articles/1113670/",
 "https://habr.com/ru/articles/1113632/",
 "https://habr.com/ru/articles/1112636/",
-"https://habr.com/ru/articles/1113592/",
-"https://habr.com/ru/articles/1113514/"
+"https://habr.com/ru/articles/1113592/"
 ],
 "fails": 0
 },
