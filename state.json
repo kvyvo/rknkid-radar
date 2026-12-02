@@ -347,6 +347,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147694",
+"https://www.kommersant.ru/doc/9147693",
+"https://www.kommersant.ru/doc/9147436",
+"https://www.kommersant.ru/doc/9147309",
+"https://www.kommersant.ru/doc/9147332",
+"https://www.kommersant.ru/doc/9147306",
+"https://www.kommersant.ru/doc/9147291",
+"https://www.kommersant.ru/doc/9147095",
+"https://www.kommersant.ru/doc/9147027",
+"https://www.kommersant.ru/doc/9147087",
 "https://www.kommersant.ru/doc/9147062",
 "https://www.kommersant.ru/doc/9147043",
 "https://www.kommersant.ru/doc/9147056",
@@ -836,17 +846,7 @@
 "https://www.kommersant.ru/doc/9145502",
 "https://www.kommersant.ru/doc/9145501",
 "https://www.kommersant.ru/doc/9145500",
-"https://www.kommersant.ru/doc/9145499",
-"https://www.kommersant.ru/doc/9145463",
-"https://www.kommersant.ru/doc/9145462",
-"https://www.kommersant.ru/doc/9145461",
-"https://www.kommersant.ru/doc/9145460",
-"https://www.kommersant.ru/doc/9145458",
-"https://www.kommersant.ru/doc/9145453",
-"https://www.kommersant.ru/doc/9145451",
-"https://www.kommersant.ru/doc/9145450",
-"https://www.kommersant.ru/doc/9145498",
-"https://www.kommersant.ru/doc/9145492"
+"https://www.kommersant.ru/doc/9145499"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 108
+"fails": 109
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114876/",
 "https://habr.com/ru/companies/amiga_ru/articles/1114874/",
 "https://habr.com/ru/companies/dalee_group/articles/1111842/",
 "https://habr.com/ru/companies/meta-catalog/articles/1114868/",
@@ -1859,13 +1860,13 @@
 "https://habr.com/ru/articles/1113778/",
 "https://habr.com/ru/articles/1113740/",
 "https://habr.com/ru/articles/1113770/",
-"https://habr.com/ru/articles/1113768/",
-"https://habr.com/ru/articles/1113766/"
+"https://habr.com/ru/articles/1113768/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_mts_razvernula_otechestvennuyu",
 "https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu",
 "https://www.cnews.ru/news/line/2026-12-02_sistemnyj_soft_perevel",
 "https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_peterburgskie_retejlery",
 "https://www.cnews.ru/news/line/2026-11-26_datalens_platform_stala_dostupna",
 "https://www.cnews.ru/news/line/2026-11-26_rossiya_i_vetnam_proverili",
-"https://www.cnews.ru/news/line/2026-11-26_spaceweb_rasshiril_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-26_tsppk_masshtabiruet_skorohod"
+"https://www.cnews.ru/news/line/2026-11-26_spaceweb_rasshiril_vozmozhnosti"
 ],
 "fails": 0
 },
