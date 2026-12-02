@@ -347,6 +347,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147574",
+"https://www.kommersant.ru/doc/9147395",
+"https://www.kommersant.ru/doc/9146978",
+"https://www.kommersant.ru/doc/9146976",
+"https://www.kommersant.ru/doc/9146972",
+"https://www.kommersant.ru/doc/9146292",
+"https://www.kommersant.ru/doc/9146261",
 "https://www.kommersant.ru/doc/9147571",
 "https://www.kommersant.ru/doc/9147553",
 "https://www.kommersant.ru/doc/9146308",
@@ -839,14 +846,7 @@
 "https://www.kommersant.ru/doc/9147036",
 "https://www.kommersant.ru/doc/9147030",
 "https://www.kommersant.ru/doc/9147029",
-"https://www.kommersant.ru/doc/9147022",
-"https://www.kommersant.ru/doc/9146957",
-"https://www.kommersant.ru/doc/9146991",
-"https://www.kommersant.ru/doc/9146965",
-"https://www.kommersant.ru/doc/9147011",
-"https://www.kommersant.ru/doc/9147007",
-"https://www.kommersant.ru/doc/9147002",
-"https://www.kommersant.ru/doc/9146985"
+"https://www.kommersant.ru/doc/9147022"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 83
+"fails": 84
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114826/",
+"https://habr.com/ru/companies/dbraincloud/articles/1114128/",
+"https://habr.com/ru/companies/onlinepatent/articles/1114824/",
+"https://habr.com/ru/articles/1114822/",
 "https://habr.com/ru/articles/1114788/",
 "https://habr.com/ru/companies/getaclass/articles/1114792/",
 "https://habr.com/ru/articles/1114820/",
@@ -1856,11 +1860,7 @@
 "https://habr.com/ru/companies/ru_mts/articles/1113146/",
 "https://habr.com/ru/articles/1113690/",
 "https://habr.com/ru/articles/1113694/",
-"https://habr.com/ru/companies/ruvds/articles/1113044/",
-"https://habr.com/ru/articles/1113692/",
-"https://habr.com/ru/articles/1113648/",
-"https://habr.com/ru/articles/1113568/",
-"https://habr.com/ru/articles/1113686/"
+"https://habr.com/ru/companies/ruvds/articles/1113044/"
 ],
 "fails": 0
 },
@@ -4294,6 +4294,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102678",
 "shot_shot/102677",
 "shot_shot/102676",
 "shot_shot/102675",
@@ -4792,8 +4793,7 @@
 "shot_shot/101897",
 "shot_shot/101888",
 "shot_shot/101887",
-"shot_shot/101886",
-"shot_shot/101884"
+"shot_shot/101886"
 ],
 "fails": 0
 }
