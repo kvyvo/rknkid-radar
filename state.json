@@ -347,6 +347,15 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147582",
+"https://www.kommersant.ru/doc/9147045",
+"https://www.kommersant.ru/doc/9147040",
+"https://www.kommersant.ru/doc/9147035",
+"https://www.kommersant.ru/doc/9147037",
+"https://www.kommersant.ru/doc/9147036",
+"https://www.kommersant.ru/doc/9147030",
+"https://www.kommersant.ru/doc/9147029",
+"https://www.kommersant.ru/doc/9147022",
 "https://www.kommersant.ru/doc/9147576",
 "https://www.kommersant.ru/doc/9146957",
 "https://www.kommersant.ru/doc/9146991",
@@ -837,16 +846,7 @@
 "https://www.kommersant.ru/doc/9145436",
 "https://www.kommersant.ru/doc/9145432",
 "https://www.kommersant.ru/doc/9145430",
-"https://www.kommersant.ru/doc/9145425",
-"https://www.kommersant.ru/doc/9145424",
-"https://www.kommersant.ru/doc/9145417",
-"https://www.kommersant.ru/doc/9147484",
-"https://www.kommersant.ru/doc/9147479",
-"https://www.kommersant.ru/doc/9147462",
-"https://www.kommersant.ru/doc/9147383",
-"https://www.kommersant.ru/doc/9147381",
-"https://www.kommersant.ru/doc/9147319",
-"https://www.kommersant.ru/doc/9147051"
+"https://www.kommersant.ru/doc/9145425"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 85
+"fails": 86
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114830/",
 "https://habr.com/ru/articles/1114828/",
 "https://habr.com/ru/articles/1114826/",
 "https://habr.com/ru/companies/dbraincloud/articles/1114128/",
@@ -1859,13 +1860,13 @@
 "https://habr.com/ru/articles/1113642/",
 "https://habr.com/ru/articles/1113622/",
 "https://habr.com/ru/companies/ru_mts/articles/1113146/",
-"https://habr.com/ru/articles/1113690/",
-"https://habr.com/ru/articles/1113694/"
+"https://habr.com/ru/articles/1113690/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy",
 "https://www.cnews.ru/news/line/2026-12-02_filosoft_obnovila_mazhordom",
 "https://www.cnews.ru/news/line/2026-12-02_d-link_ofitsialno_uvedomil",
 "https://www.cnews.ru/news/line/2026-12-02_eltex_rasshiryaet_vozmozhnosti",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_nejroservis_chad_predstavil",
 "https://www.cnews.ru/news/line/2026-11-25_telfin_sinhroniziroval",
 "https://www.cnews.ru/news/top/2026-11-25_populyarnyj_dns-servis_ushel",
-"https://www.cnews.ru/news/line/2026-11-25_7telekom_obespechivaet",
-"https://www.cnews.ru/news/top/2026-11-25_microsoft_slomaet_bluetooth_v_windows"
+"https://www.cnews.ru/news/line/2026-11-25_7telekom_obespechivaet"
 ],
 "fails": 0
 },
