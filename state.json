@@ -347,6 +347,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147571",
+"https://www.kommersant.ru/doc/9147553",
+"https://www.kommersant.ru/doc/9146308",
+"https://www.kommersant.ru/doc/9146275",
+"https://www.kommersant.ru/doc/9146298",
 "https://www.kommersant.ru/doc/9147565",
 "https://www.kommersant.ru/doc/9146287",
 "https://www.kommersant.ru/doc/9146296",
@@ -841,12 +846,7 @@
 "https://www.kommersant.ru/doc/9147011",
 "https://www.kommersant.ru/doc/9147007",
 "https://www.kommersant.ru/doc/9147002",
-"https://www.kommersant.ru/doc/9146985",
-"https://www.kommersant.ru/doc/9146978",
-"https://www.kommersant.ru/doc/9146976",
-"https://www.kommersant.ru/doc/9146972",
-"https://www.kommersant.ru/doc/9146292",
-"https://www.kommersant.ru/doc/9146261"
+"https://www.kommersant.ru/doc/9146985"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 82
+"fails": 83
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114788/",
+"https://habr.com/ru/companies/getaclass/articles/1114792/",
+"https://habr.com/ru/articles/1114820/",
 "https://habr.com/ru/articles/1114818/",
 "https://habr.com/ru/articles/1114816/",
 "https://habr.com/ru/articles/1114814/",
@@ -1857,15 +1860,13 @@
 "https://habr.com/ru/articles/1113692/",
 "https://habr.com/ru/articles/1113648/",
 "https://habr.com/ru/articles/1113568/",
-"https://habr.com/ru/articles/1113686/",
-"https://habr.com/ru/articles/1113682/",
-"https://habr.com/ru/articles/1113678/",
-"https://habr.com/ru/articles/1113680/"
+"https://habr.com/ru/articles/1113686/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_eltex_rasshiryaet_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-12-02_transportnye_i_torgovye",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_1",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_7telekom_obespechivaet",
 "https://www.cnews.ru/news/top/2026-11-25_microsoft_slomaet_bluetooth_v_windows",
 "https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy",
-"https://www.cnews.ru/news/top/2026-11-19_menshe_narodu_bolshe_deneg",
-"https://www.cnews.ru/news/line/2026-11-25_arskonsalting_bolee"
+"https://www.cnews.ru/news/top/2026-11-19_menshe_narodu_bolshe_deneg"
 ],
 "fails": 0
 },
@@ -3789,6 +3789,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51303",
 "bazabazon/51302",
 "bazabazon/51301",
 "bazabazon/51300",
@@ -4287,8 +4288,7 @@
 "bazabazon/50566",
 "bazabazon/50565",
 "bazabazon/50564",
-"bazabazon/50561",
-"bazabazon/50560"
+"bazabazon/50561"
 ],
 "fails": 0
 },
