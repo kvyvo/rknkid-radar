@@ -347,6 +347,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147552",
+"https://www.kommersant.ru/doc/9147539",
 "https://www.kommersant.ru/doc/9147537",
 "https://www.kommersant.ru/doc/9147532",
 "https://www.kommersant.ru/doc/9147531",
@@ -844,9 +846,7 @@
 "https://www.kommersant.ru/doc/9145402",
 "https://www.kommersant.ru/doc/9145401",
 "https://www.kommersant.ru/doc/9145400",
-"https://www.kommersant.ru/doc/9145389",
-"https://www.kommersant.ru/doc/9145385",
-"https://www.kommersant.ru/doc/9145386"
+"https://www.kommersant.ru/doc/9145389"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 74
+"fails": 75
 },
 "fontanka": {
 "seen": [],
@@ -1866,6 +1866,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_na_zavode_steklovolokna",
+"https://www.cnews.ru/news/line/2026-12-02_permyaki_stali_v_25_raza_chashche",
+"https://www.cnews.ru/news/top/2026-11-25_voditelskie_prava_i_sts",
 "https://www.cnews.ru/news/top/2026-11-25_najdena_besplatnaya_i_otkrytaya",
 "https://www.cnews.ru/news/line/2026-12-02_chislo_kriticheskih_uyazvimostej",
 "https://www.cnews.ru/news/line/2026-12-02_gk_vekus_i_rossijskaya_assotsiatsiya",
@@ -2362,10 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_mts_privlekla_12_tysuchastnikov",
 "https://www.cnews.ru/news/line/2026-11-25_dit_moskvy_i_skolteh_obedinyat",
 "https://www.cnews.ru/news/line/2026-11-25_ii-modul_ldmaido_uskoryaet_razrabotku",
-"https://www.cnews.ru/news/line/2026-11-25_sherpa_robotics_i_irb_family_avtomatizirovali",
-"https://www.cnews.ru/news/line/2026-11-25_sitidrajv_vyvodit_100_novyh",
-"https://www.cnews.ru/news/line/2026-11-25_30_rossiyan_ispolzuyut_ii",
-"https://www.cnews.ru/news/line/2026-11-25_novaya_dolzhnost_novye"
+"https://www.cnews.ru/news/line/2026-11-25_sherpa_robotics_i_irb_family_avtomatizirovali"
 ],
 "fails": 0
 },
