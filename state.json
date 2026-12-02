@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 73
+"fails": 74
 },
 "fontanka": {
 "seen": [],
@@ -1866,6 +1866,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-25_najdena_besplatnaya_i_otkrytaya",
 "https://www.cnews.ru/news/line/2026-12-02_chislo_kriticheskih_uyazvimostej",
 "https://www.cnews.ru/news/line/2026-12-02_gk_vekus_i_rossijskaya_assotsiatsiya",
 "https://www.cnews.ru/news/line/2026-12-02_ryazantsy_stali_v_35_raza_chashche",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_sherpa_robotics_i_irb_family_avtomatizirovali",
 "https://www.cnews.ru/news/line/2026-11-25_sitidrajv_vyvodit_100_novyh",
 "https://www.cnews.ru/news/line/2026-11-25_30_rossiyan_ispolzuyut_ii",
-"https://www.cnews.ru/news/line/2026-11-25_novaya_dolzhnost_novye",
-"https://www.cnews.ru/news/top/2026-11-25_voditelskie_prava_i_sts"
+"https://www.cnews.ru/news/line/2026-11-25_novaya_dolzhnost_novye"
 ],
 "fails": 0
 },
