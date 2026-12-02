@@ -351,6 +351,34 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147738",
+"https://www.kommersant.ru/doc/9147778",
+"https://www.kommersant.ru/doc/9147488",
+"https://www.kommersant.ru/doc/9147489",
+"https://www.kommersant.ru/doc/9147482",
+"https://www.kommersant.ru/doc/9147474",
+"https://www.kommersant.ru/doc/9147453",
+"https://www.kommersant.ru/doc/9147452",
+"https://www.kommersant.ru/doc/9147417",
+"https://www.kommersant.ru/doc/9147366",
+"https://www.kommersant.ru/doc/9147308",
+"https://www.kommersant.ru/doc/9147311",
+"https://www.kommersant.ru/doc/9147301",
+"https://www.kommersant.ru/doc/9147190",
+"https://www.kommersant.ru/doc/9147299",
+"https://www.kommersant.ru/doc/9147194",
+"https://www.kommersant.ru/doc/9146877",
+"https://www.kommersant.ru/doc/9146853",
+"https://www.kommersant.ru/doc/9146852",
+"https://www.kommersant.ru/doc/9146855",
+"https://www.kommersant.ru/doc/9146118",
+"https://www.kommersant.ru/doc/9146108",
+"https://www.kommersant.ru/doc/9146092",
+"https://www.kommersant.ru/doc/9146090",
+"https://www.kommersant.ru/doc/9146077",
+"https://www.kommersant.ru/doc/9146061",
+"https://www.kommersant.ru/doc/9146084",
+"https://www.kommersant.ru/doc/9146071",
 "https://www.kommersant.ru/doc/9147781",
 "https://www.kommersant.ru/doc/9147418",
 "https://www.kommersant.ru/doc/9147405",
@@ -822,35 +850,7 @@
 "https://www.kommersant.ru/doc/9146917",
 "https://www.kommersant.ru/doc/9146913",
 "https://www.kommersant.ru/doc/9146881",
-"https://www.kommersant.ru/doc/9146883",
-"https://www.kommersant.ru/doc/9146880",
-"https://www.kommersant.ru/doc/9146907",
-"https://www.kommersant.ru/doc/9146871",
-"https://www.kommersant.ru/doc/9146876",
-"https://www.kommersant.ru/doc/9146870",
-"https://www.kommersant.ru/doc/9146879",
-"https://www.kommersant.ru/doc/9146248",
-"https://www.kommersant.ru/doc/9146240",
-"https://www.kommersant.ru/doc/9146236",
-"https://www.kommersant.ru/doc/9147510",
-"https://www.kommersant.ru/doc/9146226",
-"https://www.kommersant.ru/doc/9146201",
-"https://www.kommersant.ru/doc/9146189",
-"https://www.kommersant.ru/doc/9146198",
-"https://www.kommersant.ru/doc/9146135",
-"https://www.kommersant.ru/doc/9146193",
-"https://www.kommersant.ru/doc/9146159",
-"https://www.kommersant.ru/doc/9146179",
-"https://www.kommersant.ru/doc/9146169",
-"https://www.kommersant.ru/doc/9146055",
-"https://www.kommersant.ru/doc/9146130",
-"https://www.kommersant.ru/doc/9146107",
-"https://www.kommersant.ru/doc/9146156",
-"https://www.kommersant.ru/doc/9146161",
-"https://www.kommersant.ru/doc/9146035",
-"https://www.kommersant.ru/doc/9146096",
-"https://www.kommersant.ru/doc/9146125",
-"https://www.kommersant.ru/doc/9146117"
+"https://www.kommersant.ru/doc/9146883"
 ],
 "fails": 0
 },
@@ -1357,7 +1357,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 124
+"fails": 125
 },
 "fontanka": {
 "seen": [],
@@ -1365,6 +1365,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/bizone/articles/1113992/",
+"https://habr.com/ru/companies/X5Tech/articles/1114038/",
+"https://habr.com/ru/companies/ua-hosting/articles/1114922/",
+"https://habr.com/ru/companies/hexlet/articles/1114924/",
 "https://habr.com/ru/articles/1114920/",
 "https://habr.com/ru/companies/ruvds/articles/1114328/",
 "https://habr.com/ru/articles/1114914/",
@@ -1860,16 +1864,13 @@
 "https://habr.com/ru/articles/1113832/",
 "https://habr.com/ru/articles/1113828/",
 "https://habr.com/ru/articles/1113818/",
-"https://habr.com/ru/articles/1113796/",
-"https://habr.com/ru/articles/1113816/",
-"https://habr.com/ru/articles/1113814/",
-"https://habr.com/ru/articles/1113792/",
-"https://habr.com/ru/articles/1113808/"
+"https://habr.com/ru/articles/1113796/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_v_darknete_nachinayushchim_zloumyshlennikam",
 "https://www.cnews.ru/news/line/2026-12-02_sravni_zapustil_servis",
 "https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu",
 "https://www.cnews.ru/news/line/2026-12-02_oberon_biznes_prismatrivaetsya",
@@ -2368,8 +2369,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_pilar_provela_rebrending",
 "https://www.cnews.ru/news/line/2026-11-26_rtk-programmnyj_produkt",
 "https://www.cnews.ru/news/line/2026-11-26_kiberpogoda_vklyuchena_v",
-"https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_rossijskie",
-"https://www.cnews.ru/news/line/2026-11-26_svoj_bank_polgoda_s_crafttalk"
+"https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_rossijskie"
 ],
 "fails": 0
 },
