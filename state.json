@@ -347,6 +347,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146353",
+"https://www.kommersant.ru/doc/9146351",
+"https://www.kommersant.ru/doc/9146347",
+"https://www.kommersant.ru/doc/9146328",
+"https://www.kommersant.ru/doc/9146335",
 "https://www.kommersant.ru/doc/9147670",
 "https://www.kommersant.ru/doc/9146326",
 "https://www.kommersant.ru/doc/9146301",
@@ -841,12 +846,7 @@
 "https://www.kommersant.ru/doc/9146395",
 "https://www.kommersant.ru/doc/9146391",
 "https://www.kommersant.ru/doc/9146386",
-"https://www.kommersant.ru/doc/9146357",
-"https://www.kommersant.ru/doc/9146381",
-"https://www.kommersant.ru/doc/9146382",
-"https://www.kommersant.ru/doc/9146364",
-"https://www.kommersant.ru/doc/9146369",
-"https://www.kommersant.ru/doc/9146372"
+"https://www.kommersant.ru/doc/9146357"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 103
+"fails": 104
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114860/",
+"https://habr.com/ru/companies/tbank/articles/1114614/",
+"https://habr.com/ru/companies/yandex/articles/1114438/",
 "https://habr.com/ru/companies/ggsel/articles/1114782/",
 "https://habr.com/ru/companies/sberbank/articles/1110862/",
 "https://habr.com/ru/articles/1114310/",
@@ -1857,15 +1860,15 @@
 "https://habr.com/ru/articles/1113684/",
 "https://habr.com/ru/articles/1113708/",
 "https://habr.com/ru/companies/bothub/articles/1113750/",
-"https://habr.com/ru/articles/1104300/",
-"https://habr.com/ru/articles/1113746/",
-"https://habr.com/ru/articles/1113742/",
-"https://habr.com/ru/articles/1113738/"
+"https://habr.com/ru/articles/1104300/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril",
+"https://www.cnews.ru/news/line/2026-12-02_megafon_rossiyane_stali",
+"https://www.cnews.ru/news/top/2026-12-02_oblaka_bolshe_ne_nuzhnypolzovateli",
 "https://www.cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval",
 "https://www.cnews.ru/news/top/2026-11-25_minpromtorg_suditsya_s_proizvoditelem",
 "https://www.cnews.ru/news/line/2026-12-01_gk_a101_vnedryaet_umnuyu_videoanalitiku",
@@ -2362,10 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_spaceweb_rasshiril_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-26_tsppk_masshtabiruet_skorohod",
 "https://www.cnews.ru/news/line/2026-11-26_yarmarka_masterov_zapustila",
-"https://www.cnews.ru/news/line/2026-11-26_tolko_7_rossiyan_gotovy_poluchat",
-"https://www.cnews.ru/news/line/2026-11-26_megafon_yugorchanam_stali",
-"https://www.cnews.ru/news/line/2026-11-26_megafon_razognal_internet",
-"https://www.cnews.ru/news/line/2026-11-26_mts_uluchshila_set_na_trasse"
+"https://www.cnews.ru/news/line/2026-11-26_tolko_7_rossiyan_gotovy_poluchat"
 ],
 "fails": 0
 },
@@ -4296,6 +4296,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102686",
 "shot_shot/102685",
 "shot_shot/102684",
 "shot_shot/102678",
@@ -4794,8 +4795,7 @@
 "shot_shot/101900",
 "shot_shot/101899",
 "shot_shot/101898",
-"shot_shot/101897",
-"shot_shot/101888"
+"shot_shot/101897"
 ],
 "fails": 0
 }
