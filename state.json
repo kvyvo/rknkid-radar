@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 51
+"fails": 52
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114338/",
 "https://habr.com/ru/companies/aenix/articles/1114790/",
 "https://habr.com/ru/articles/1114786/",
 "https://habr.com/ru/companies/habr/articles/1114736/",
@@ -1859,8 +1860,7 @@
 "https://habr.com/ru/articles/1112636/",
 "https://habr.com/ru/articles/1113592/",
 "https://habr.com/ru/articles/1113514/",
-"https://habr.com/ru/companies/gptunnel/articles/1113662/",
-"https://habr.com/ru/articles/1113660/"
+"https://habr.com/ru/companies/gptunnel/articles/1113662/"
 ],
 "fails": 0
 },
