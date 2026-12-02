@@ -347,6 +347,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147670",
+"https://www.kommersant.ru/doc/9146326",
+"https://www.kommersant.ru/doc/9146301",
+"https://www.kommersant.ru/doc/9145497",
+"https://www.kommersant.ru/doc/9145495",
 "https://www.kommersant.ru/doc/9147662",
 "https://www.kommersant.ru/doc/9145494",
 "https://www.kommersant.ru/doc/9145493",
@@ -841,12 +846,7 @@
 "https://www.kommersant.ru/doc/9146382",
 "https://www.kommersant.ru/doc/9146364",
 "https://www.kommersant.ru/doc/9146369",
-"https://www.kommersant.ru/doc/9146372",
-"https://www.kommersant.ru/doc/9146353",
-"https://www.kommersant.ru/doc/9146351",
-"https://www.kommersant.ru/doc/9146347",
-"https://www.kommersant.ru/doc/9146328",
-"https://www.kommersant.ru/doc/9146335"
+"https://www.kommersant.ru/doc/9146372"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 102
+"fails": 103
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ggsel/articles/1114782/",
+"https://habr.com/ru/companies/sberbank/articles/1110862/",
+"https://habr.com/ru/articles/1114310/",
+"https://habr.com/ru/articles/1111498/",
 "https://habr.com/ru/articles/1114858/",
 "https://habr.com/ru/companies/codescoring/articles/1114854/",
 "https://habr.com/ru/articles/1114794/",
@@ -1856,16 +1860,14 @@
 "https://habr.com/ru/articles/1104300/",
 "https://habr.com/ru/articles/1113746/",
 "https://habr.com/ru/articles/1113742/",
-"https://habr.com/ru/articles/1113738/",
-"https://habr.com/ru/articles/1113668/",
-"https://habr.com/ru/articles/1113734/",
-"https://habr.com/ru/companies/ruvds/articles/1110690/",
-"https://habr.com/ru/articles/1113576/"
+"https://habr.com/ru/articles/1113738/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval",
+"https://www.cnews.ru/news/top/2026-11-25_minpromtorg_suditsya_s_proizvoditelem",
 "https://www.cnews.ru/news/line/2026-12-01_gk_a101_vnedryaet_umnuyu_videoanalitiku",
 "https://www.cnews.ru/news/line/2026-12-02_v_mts_link_poyavilis_zvonki",
 "https://www.cnews.ru/news/line/2026-12-02_ideco_podtverdil_sovmestimost",
@@ -2363,14 +2365,13 @@
 "https://www.cnews.ru/news/line/2026-11-26_tolko_7_rossiyan_gotovy_poluchat",
 "https://www.cnews.ru/news/line/2026-11-26_megafon_yugorchanam_stali",
 "https://www.cnews.ru/news/line/2026-11-26_megafon_razognal_internet",
-"https://www.cnews.ru/news/line/2026-11-26_mts_uluchshila_set_na_trasse",
-"https://www.cnews.ru/news/line/2026-11-26_mts_pervoj_iz_operatorov",
-"https://www.cnews.ru/news/line/2026-11-26_sberbank_predstavil_makroekonomicheskuyu"
+"https://www.cnews.ru/news/line/2026-11-26_mts_uluchshila_set_na_trasse"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28784",
 "kod_ru/28783",
 "kod_ru/28782",
 "kod_ru/28781",
