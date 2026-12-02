@@ -347,6 +347,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146281",
+"https://www.kommersant.ru/doc/9146263",
 "https://www.kommersant.ru/doc/9146247",
 "https://www.kommersant.ru/doc/9146251",
 "https://www.kommersant.ru/doc/9147541",
@@ -844,9 +846,7 @@
 "https://www.kommersant.ru/doc/9146287",
 "https://www.kommersant.ru/doc/9146296",
 "https://www.kommersant.ru/doc/9146277",
-"https://www.kommersant.ru/doc/9146266",
-"https://www.kommersant.ru/doc/9146208",
-"https://www.kommersant.ru/doc/9146270"
+"https://www.kommersant.ru/doc/9146266"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 78
+"fails": 79
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114810/",
 "https://habr.com/ru/articles/1114806/",
 "https://habr.com/ru/articles/1114812/",
 "https://habr.com/ru/articles/1114808/",
@@ -1859,8 +1860,7 @@
 "https://habr.com/ru/articles/1113680/",
 "https://habr.com/ru/articles/1113666/",
 "https://habr.com/ru/companies/selectel/articles/1112724/",
-"https://habr.com/ru/articles/1113676/",
-"https://habr.com/ru/articles/1113674/"
+"https://habr.com/ru/articles/1113676/"
 ],
 "fails": 0
 },
@@ -4294,6 +4294,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102677",
 "shot_shot/102676",
 "shot_shot/102675",
 "shot_shot/102674",
@@ -4792,8 +4793,7 @@
 "shot_shot/101888",
 "shot_shot/101887",
 "shot_shot/101886",
-"shot_shot/101884",
-"shot_shot/101883"
+"shot_shot/101884"
 ],
 "fails": 0
 }
