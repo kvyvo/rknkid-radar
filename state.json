@@ -349,6 +349,26 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147745",
+"https://www.kommersant.ru/doc/9147727",
+"https://www.kommersant.ru/doc/9144594",
+"https://www.kommersant.ru/doc/9144590",
+"https://www.kommersant.ru/doc/9145607",
+"https://www.kommersant.ru/doc/9145624",
+"https://www.kommersant.ru/doc/9145619",
+"https://www.kommersant.ru/doc/9145621",
+"https://www.kommersant.ru/doc/9145601",
+"https://www.kommersant.ru/doc/9145583",
+"https://www.kommersant.ru/doc/9145597",
+"https://www.kommersant.ru/doc/9145569",
+"https://www.kommersant.ru/doc/9145570",
+"https://www.kommersant.ru/doc/9145587",
+"https://www.kommersant.ru/doc/9145585",
+"https://www.kommersant.ru/doc/9144534",
+"https://www.kommersant.ru/doc/9144529",
+"https://www.kommersant.ru/doc/9145532",
+"https://www.kommersant.ru/doc/9145571",
+"https://www.kommersant.ru/doc/9145561",
 "https://www.kommersant.ru/doc/9147739",
 "https://www.kommersant.ru/doc/9147493",
 "https://www.kommersant.ru/doc/9147478",
@@ -828,27 +848,7 @@
 "https://www.kommersant.ru/doc/9146523",
 "https://www.kommersant.ru/doc/9146519",
 "https://www.kommersant.ru/doc/9146518",
-"https://www.kommersant.ru/doc/9146515",
-"https://www.kommersant.ru/doc/9146511",
-"https://www.kommersant.ru/doc/9146371",
-"https://www.kommersant.ru/doc/9146508",
-"https://www.kommersant.ru/doc/9146343",
-"https://www.kommersant.ru/doc/9146337",
-"https://www.kommersant.ru/doc/9146503",
-"https://www.kommersant.ru/doc/9146333",
-"https://www.kommersant.ru/doc/9146499",
-"https://www.kommersant.ru/doc/9146500",
-"https://www.kommersant.ru/doc/9146492",
-"https://www.kommersant.ru/doc/9146489",
-"https://www.kommersant.ru/doc/9146488",
-"https://www.kommersant.ru/doc/9146483",
-"https://www.kommersant.ru/doc/9146480",
-"https://www.kommersant.ru/doc/9146476",
-"https://www.kommersant.ru/doc/9146474",
-"https://www.kommersant.ru/doc/9146471",
-"https://www.kommersant.ru/doc/9144611",
-"https://www.kommersant.ru/doc/9145635",
-"https://www.kommersant.ru/doc/9145636"
+"https://www.kommersant.ru/doc/9146515"
 ],
 "fails": 0
 },
@@ -1355,7 +1355,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 115
+"fails": 116
 },
 "fontanka": {
 "seen": [],
@@ -1868,6 +1868,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_obnovlennyj_ii-assistent",
 "https://www.cnews.ru/news/line/2026-12-02_logisticheskaya_platforma",
 "https://www.cnews.ru/news/line/2026-12-02_rtk-tsod_poluchil_sertifikaty",
 "https://www.cnews.ru/news/line/2026-12-02_mts_i_ozon_bank_obedinili",
@@ -2366,8 +2367,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_svoj_bank_polgoda_s_crafttalk",
 "https://www.cnews.ru/news/top/2026-11-19_soveta_federatsii_rossii",
 "https://www.cnews.ru/news/line/2026-11-26_mts_razvernula_otechestvennuyu",
-"https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_chastnuyu_set",
-"https://www.cnews.ru/news/line/2026-11-26_tsifrovoj_most_k_otdalennym"
+"https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_chastnuyu_set"
 ],
 "fails": 0
 },
