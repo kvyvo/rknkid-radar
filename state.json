@@ -347,6 +347,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147062",
+"https://www.kommersant.ru/doc/9147043",
+"https://www.kommersant.ru/doc/9147056",
+"https://www.kommersant.ru/doc/9147072",
+"https://www.kommersant.ru/doc/9147069",
+"https://www.kommersant.ru/doc/9147070",
+"https://www.kommersant.ru/doc/9147061",
+"https://www.kommersant.ru/doc/9147031",
 "https://www.kommersant.ru/doc/9147692",
 "https://www.kommersant.ru/doc/9146418",
 "https://www.kommersant.ru/doc/9146414",
@@ -838,15 +846,7 @@
 "https://www.kommersant.ru/doc/9145451",
 "https://www.kommersant.ru/doc/9145450",
 "https://www.kommersant.ru/doc/9145498",
-"https://www.kommersant.ru/doc/9145492",
-"https://www.kommersant.ru/doc/9147436",
-"https://www.kommersant.ru/doc/9147309",
-"https://www.kommersant.ru/doc/9147332",
-"https://www.kommersant.ru/doc/9147306",
-"https://www.kommersant.ru/doc/9147291",
-"https://www.kommersant.ru/doc/9147095",
-"https://www.kommersant.ru/doc/9147027",
-"https://www.kommersant.ru/doc/9147087"
+"https://www.kommersant.ru/doc/9145492"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 107
+"fails": 108
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/amiga_ru/articles/1114874/",
 "https://habr.com/ru/companies/dalee_group/articles/1111842/",
 "https://habr.com/ru/companies/meta-catalog/articles/1114868/",
 "https://habr.com/ru/companies/okdesk/articles/1114728/",
@@ -1859,13 +1860,13 @@
 "https://habr.com/ru/articles/1113740/",
 "https://habr.com/ru/articles/1113770/",
 "https://habr.com/ru/articles/1113768/",
-"https://habr.com/ru/articles/1113766/",
-"https://habr.com/ru/articles/1113764/"
+"https://habr.com/ru/articles/1113766/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu",
 "https://www.cnews.ru/news/line/2026-12-02_sistemnyj_soft_perevel",
 "https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril",
 "https://www.cnews.ru/news/line/2026-12-02_megafon_rossiyane_stali",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_datalens_platform_stala_dostupna",
 "https://www.cnews.ru/news/line/2026-11-26_rossiya_i_vetnam_proverili",
 "https://www.cnews.ru/news/line/2026-11-26_spaceweb_rasshiril_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-26_tsppk_masshtabiruet_skorohod",
-"https://www.cnews.ru/news/line/2026-11-26_yarmarka_masterov_zapustila"
+"https://www.cnews.ru/news/line/2026-11-26_tsppk_masshtabiruet_skorohod"
 ],
 "fails": 0
 },
