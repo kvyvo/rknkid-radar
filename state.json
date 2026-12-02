@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 93
+"fails": 94
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/otus/articles/1114464/",
 "https://habr.com/ru/companies/ggsel/articles/1114776/",
 "https://habr.com/ru/articles/1114758/",
 "https://habr.com/ru/articles/1114838/",
@@ -1859,13 +1860,13 @@
 "https://habr.com/ru/articles/1113704/",
 "https://habr.com/ru/companies/timeweb/articles/1113418/",
 "https://habr.com/ru/articles/1112260/",
-"https://habr.com/ru/articles/1112766/",
-"https://habr.com/ru/articles/1113696/"
+"https://habr.com/ru/articles/1112766/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_kirovchane_stali_v_15_raz_chashche",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_razvernut_plavuchij",
 "https://www.cnews.ru/news/line/2026-12-02_xpg_predstavlyaet_operativnuyu",
 "https://www.cnews.ru/news/line/2026-12-02_kuzbassovtsy_stali_v_tri_raza",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_platforma_upravleniya_avrora",
 "https://www.cnews.ru/news/line/2026-11-25_issledovanie_t2_biznes_na",
 "https://www.cnews.ru/news/line/2026-11-25_yadro_rasshirila_funktsionalnye",
-"https://www.cnews.ru/news/line/2026-11-25_rasshiryaem_vozmozhnosti_chteniya",
-"https://www.cnews.ru/news/line/2026-11-25_yurent_raskryvaet_operatsionnye"
+"https://www.cnews.ru/news/line/2026-11-25_rasshiryaem_vozmozhnosti_chteniya"
 ],
 "fails": 0
 },
@@ -4295,6 +4295,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102684",
 "shot_shot/102678",
 "shot_shot/102677",
 "shot_shot/102676",
@@ -4793,8 +4794,7 @@
 "shot_shot/101898",
 "shot_shot/101897",
 "shot_shot/101888",
-"shot_shot/101887",
-"shot_shot/101886"
+"shot_shot/101887"
 ],
 "fails": 0
 }
