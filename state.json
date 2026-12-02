@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 61
+"fails": 62
 },
 "fontanka": {
 "seen": [],
@@ -4294,6 +4294,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102676",
 "shot_shot/102675",
 "shot_shot/102674",
 "shot_shot/102673",
@@ -4792,8 +4793,7 @@
 "shot_shot/101887",
 "shot_shot/101886",
 "shot_shot/101884",
-"shot_shot/101883",
-"shot_shot/101881"
+"shot_shot/101883"
 ],
 "fails": 0
 }
