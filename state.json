@@ -347,6 +347,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147675",
+"https://www.kommersant.ru/doc/9146397",
+"https://www.kommersant.ru/doc/9146344",
+"https://www.kommersant.ru/doc/9146395",
+"https://www.kommersant.ru/doc/9146391",
+"https://www.kommersant.ru/doc/9146386",
+"https://www.kommersant.ru/doc/9146357",
 "https://www.kommersant.ru/doc/9147673",
 "https://www.kommersant.ru/doc/9146381",
 "https://www.kommersant.ru/doc/9146382",
@@ -839,14 +846,7 @@
 "https://www.kommersant.ru/doc/9147069",
 "https://www.kommersant.ru/doc/9147070",
 "https://www.kommersant.ru/doc/9147061",
-"https://www.kommersant.ru/doc/9147031",
-"https://www.kommersant.ru/doc/9146418",
-"https://www.kommersant.ru/doc/9146414",
-"https://www.kommersant.ru/doc/9146403",
-"https://www.kommersant.ru/doc/9146401",
-"https://www.kommersant.ru/doc/9146394",
-"https://www.kommersant.ru/doc/9146402",
-"https://www.kommersant.ru/doc/9146400"
+"https://www.kommersant.ru/doc/9147031"
 ],
 "fails": 0
 },
@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 105
+"fails": 106
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114640/",
+"https://habr.com/ru/articles/1114866/",
+"https://habr.com/ru/companies/pt/articles/1097392/",
 "https://habr.com/ru/companies/w_code/articles/1114864/",
 "https://habr.com/ru/articles/1114862/",
 "https://habr.com/ru/articles/1114860/",
@@ -1857,15 +1860,13 @@
 "https://habr.com/ru/articles/1113764/",
 "https://habr.com/ru/articles/1113762/",
 "https://habr.com/ru/articles/1113756/",
-"https://habr.com/ru/articles/1113752/",
-"https://habr.com/ru/articles/1113754/",
-"https://habr.com/ru/articles/1113684/",
-"https://habr.com/ru/articles/1113708/"
+"https://habr.com/ru/articles/1113752/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_sistemnyj_soft_perevel",
 "https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril",
 "https://www.cnews.ru/news/line/2026-12-02_megafon_rossiyane_stali",
 "https://www.cnews.ru/news/top/2026-12-02_oblaka_bolshe_ne_nuzhnypolzovateli",
@@ -2364,8 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_rossiya_i_vetnam_proverili",
 "https://www.cnews.ru/news/line/2026-11-26_spaceweb_rasshiril_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-26_tsppk_masshtabiruet_skorohod",
-"https://www.cnews.ru/news/line/2026-11-26_yarmarka_masterov_zapustila",
-"https://www.cnews.ru/news/line/2026-11-26_tolko_7_rossiyan_gotovy_poluchat"
+"https://www.cnews.ru/news/line/2026-11-26_yarmarka_masterov_zapustila"
 ],
 "fails": 0
 },
@@ -3791,6 +3791,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51306",
 "bazabazon/51305",
 "bazabazon/51304",
 "bazabazon/51303",
@@ -4289,8 +4290,7 @@
 "bazabazon/50573",
 "bazabazon/50570",
 "bazabazon/50567",
-"bazabazon/50566",
-"bazabazon/50565"
+"bazabazon/50566"
 ],
 "fails": 0
 },
