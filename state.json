@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64628/",
 "http://duma.gov.ru/news/64627/",
 "http://duma.gov.ru/news/64626/",
 "http://duma.gov.ru/news/64625/",
@@ -347,6 +348,21 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147725",
+"https://www.kommersant.ru/doc/9146410",
+"https://www.kommersant.ru/doc/9146411",
+"https://www.kommersant.ru/doc/9146412",
+"https://www.kommersant.ru/doc/9146429",
+"https://www.kommersant.ru/doc/9146409",
+"https://www.kommersant.ru/doc/9146457",
+"https://www.kommersant.ru/doc/9146406",
+"https://www.kommersant.ru/doc/9146459",
+"https://www.kommersant.ru/doc/9146454",
+"https://www.kommersant.ru/doc/9146451",
+"https://www.kommersant.ru/doc/9146436",
+"https://www.kommersant.ru/doc/9146452",
+"https://www.kommersant.ru/doc/9146380",
+"https://www.kommersant.ru/doc/9146435",
 "https://www.kommersant.ru/doc/9146422",
 "https://www.kommersant.ru/doc/9146421",
 "https://www.kommersant.ru/doc/9146434",
@@ -831,22 +847,7 @@
 "https://www.kommersant.ru/doc/9147336",
 "https://www.kommersant.ru/doc/9147107",
 "https://www.kommersant.ru/doc/9147060",
-"https://www.kommersant.ru/doc/9147123",
-"https://www.kommersant.ru/doc/9147124",
-"https://www.kommersant.ru/doc/9147114",
-"https://www.kommersant.ru/doc/9147092",
-"https://www.kommersant.ru/doc/9147068",
-"https://www.kommersant.ru/doc/9147096",
-"https://www.kommersant.ru/doc/9146469",
-"https://www.kommersant.ru/doc/9146470",
-"https://www.kommersant.ru/doc/9146467",
-"https://www.kommersant.ru/doc/9146466",
-"https://www.kommersant.ru/doc/9146464",
-"https://www.kommersant.ru/doc/9146463",
-"https://www.kommersant.ru/doc/9146462",
-"https://www.kommersant.ru/doc/9146460",
-"https://www.kommersant.ru/doc/9146458",
-"https://www.kommersant.ru/doc/9146407"
+"https://www.kommersant.ru/doc/9147123"
 ],
 "fails": 0
 },
@@ -1353,7 +1354,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 112
+"fails": 113
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1362,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114892/",
 "https://habr.com/ru/companies/mango_telecom/articles/1114594/",
 "https://habr.com/ru/companies/ivi/articles/1114880/",
 "https://habr.com/ru/companies/sberbank/articles/1112666/",
@@ -1859,13 +1861,14 @@
 "https://habr.com/ru/articles/1113782/",
 "https://habr.com/ru/articles/1113776/",
 "https://habr.com/ru/articles/1113364/",
-"https://habr.com/ru/articles/1113780/",
-"https://habr.com/ru/articles/1113778/"
+"https://habr.com/ru/articles/1113780/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_mts_i_ozon_bank_obedinili",
+"https://www.cnews.ru/news/line/2026-12-02_sberinvestitsii_vernulis",
 "https://www.cnews.ru/news/line/2026-12-02_akademiya_ajti_podgotovila",
 "https://www.cnews.ru/news/line/2026-12-02_mts_razvernula_otechestvennuyu",
 "https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu",
@@ -2363,14 +2366,13 @@
 "https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_chastnuyu_set",
 "https://www.cnews.ru/news/line/2026-11-26_tsifrovoj_most_k_otdalennym",
 "https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_5g_v_tyumeni",
-"https://www.cnews.ru/news/line/2026-11-26_peterburgskie_retejlery",
-"https://www.cnews.ru/news/line/2026-11-26_datalens_platform_stala_dostupna",
-"https://www.cnews.ru/news/line/2026-11-26_rossiya_i_vetnam_proverili"
+"https://www.cnews.ru/news/line/2026-11-26_peterburgskie_retejlery"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28785",
 "kod_ru/28784",
 "kod_ru/28783",
 "kod_ru/28782",
