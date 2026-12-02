@@ -349,6 +349,29 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147509",
+"https://www.kommersant.ru/doc/9147487",
+"https://www.kommersant.ru/doc/9147471",
+"https://www.kommersant.ru/doc/9147337",
+"https://www.kommersant.ru/doc/9147351",
+"https://www.kommersant.ru/doc/9147174",
+"https://www.kommersant.ru/doc/9147138",
+"https://www.kommersant.ru/doc/9146658",
+"https://www.kommersant.ru/doc/9146688",
+"https://www.kommersant.ru/doc/9146680",
+"https://www.kommersant.ru/doc/9146668",
+"https://www.kommersant.ru/doc/9146664",
+"https://www.kommersant.ru/doc/9146661",
+"https://www.kommersant.ru/doc/9146647",
+"https://www.kommersant.ru/doc/9146640",
+"https://www.kommersant.ru/doc/9146632",
+"https://www.kommersant.ru/doc/9146622",
+"https://www.kommersant.ru/doc/9146631",
+"https://www.kommersant.ru/doc/9145925",
+"https://www.kommersant.ru/doc/9145916",
+"https://www.kommersant.ru/doc/9145901",
+"https://www.kommersant.ru/doc/9145900",
+"https://www.kommersant.ru/doc/9145891",
 "https://www.kommersant.ru/doc/9146618",
 "https://www.kommersant.ru/doc/9146607",
 "https://www.kommersant.ru/doc/9146608",
@@ -825,30 +848,7 @@
 "https://www.kommersant.ru/doc/9146762",
 "https://www.kommersant.ru/doc/9146749",
 "https://www.kommersant.ru/doc/9146725",
-"https://www.kommersant.ru/doc/9146752",
-"https://www.kommersant.ru/doc/9146745",
-"https://www.kommersant.ru/doc/9146740",
-"https://www.kommersant.ru/doc/9146738",
-"https://www.kommersant.ru/doc/9146695",
-"https://www.kommersant.ru/doc/9145999",
-"https://www.kommersant.ru/doc/9146004",
-"https://www.kommersant.ru/doc/9145995",
-"https://www.kommersant.ru/doc/9145988",
-"https://www.kommersant.ru/doc/9145989",
-"https://www.kommersant.ru/doc/9145987",
-"https://www.kommersant.ru/doc/9145974",
-"https://www.kommersant.ru/doc/9145963",
-"https://www.kommersant.ru/doc/9145952",
-"https://www.kommersant.ru/doc/9145957",
-"https://www.kommersant.ru/doc/9145956",
-"https://www.kommersant.ru/doc/9145935",
-"https://www.kommersant.ru/doc/9145941",
-"https://www.kommersant.ru/doc/9145943",
-"https://www.kommersant.ru/doc/9145939",
-"https://www.kommersant.ru/doc/9145928",
-"https://www.kommersant.ru/doc/9145934",
-"https://www.kommersant.ru/doc/9145931",
-"https://www.kommersant.ru/doc/9145885"
+"https://www.kommersant.ru/doc/9146752"
 ],
 "fails": 0
 },
@@ -1355,7 +1355,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 120
+"fails": 121
 },
 "fontanka": {
 "seen": [],
@@ -1363,6 +1363,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114744/",
 "https://habr.com/ru/articles/1114898/",
 "https://habr.com/ru/companies/ru_mts/articles/1112138/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1112692/",
@@ -1861,13 +1862,14 @@
 "https://habr.com/ru/articles/1113804/",
 "https://habr.com/ru/articles/1113470/",
 "https://habr.com/ru/articles/1113802/",
-"https://habr.com/ru/articles/1112324/",
-"https://habr.com/ru/articles/1113794/"
+"https://habr.com/ru/articles/1112324/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_sravni_zapustil_servis",
+"https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu",
 "https://www.cnews.ru/news/line/2026-12-02_oberon_biznes_prismatrivaetsya",
 "https://www.cnews.ru/news/line/2026-12-02_obnovlennyj_ii-assistent",
 "https://www.cnews.ru/news/line/2026-12-02_logisticheskaya_platforma",
@@ -2365,9 +2367,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_rtk-programmnyj_produkt",
 "https://www.cnews.ru/news/line/2026-11-26_kiberpogoda_vklyuchena_v",
 "https://www.cnews.ru/news/line/2026-11-26_mts_zapustila_rossijskie",
-"https://www.cnews.ru/news/line/2026-11-26_svoj_bank_polgoda_s_crafttalk",
-"https://www.cnews.ru/news/top/2026-11-19_soveta_federatsii_rossii",
-"https://www.cnews.ru/news/line/2026-11-26_mts_razvernula_otechestvennuyu"
+"https://www.cnews.ru/news/line/2026-11-26_svoj_bank_polgoda_s_crafttalk"
 ],
 "fails": 0
 },
@@ -3289,6 +3289,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79808",
 "mash/79807",
 "mash/79806",
 "mash/79805",
@@ -3787,8 +3788,7 @@
 "mash/79117",
 "mash/79116",
 "mash/79115",
-"mash/79105",
-"mash/79106"
+"mash/79105"
 ],
 "fails": 0
 },
@@ -4299,6 +4299,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102689",
 "shot_shot/102686",
 "shot_shot/102685",
 "shot_shot/102684",
@@ -4797,8 +4798,7 @@
 "shot_shot/101901",
 "shot_shot/101900",
 "shot_shot/101899",
-"shot_shot/101898",
-"shot_shot/101897"
+"shot_shot/101898"
 ],
 "fails": 0
 }
