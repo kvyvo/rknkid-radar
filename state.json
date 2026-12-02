@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 89
+"fails": 90
 },
 "fontanka": {
 "seen": [],
@@ -1866,6 +1866,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_kuzbassovtsy_stali_v_tri_raza",
+"https://www.cnews.ru/news/top/2026-11-25_populyarnyj_dns-servis_ushel",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_2",
 "https://www.cnews.ru/news/top/2026-11-25_microsoft_slomaet_bluetooth_v_windows",
 "https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy",
@@ -2363,9 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_rasshiryaem_vozmozhnosti_chteniya",
 "https://www.cnews.ru/news/line/2026-11-25_yurent_raskryvaet_operatsionnye",
 "https://www.cnews.ru/news/line/2026-11-25_poscenter_podtverdila_sovmestimost",
-"https://www.cnews.ru/news/top/2026-11-25_v_rossii_razvernut_plavuchij",
-"https://www.cnews.ru/news/line/2026-11-25_nejroservis_chad_predstavil",
-"https://www.cnews.ru/news/line/2026-11-25_telfin_sinhroniziroval"
+"https://www.cnews.ru/news/top/2026-11-25_v_rossii_razvernut_plavuchij"
 ],
 "fails": 0
 },
