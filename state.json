@@ -1353,7 +1353,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0c2fc270918e428d573e19",
 "rssexport.rbc.ru:politics:6b0c0ddf9103e35e4b256f89"
 ],
-"fails": 69
+"fails": 70
 },
 "fontanka": {
 "seen": [],
@@ -1361,6 +1361,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114802/",
+"https://habr.com/ru/articles/1114800/",
+"https://habr.com/ru/articles/1114798/",
 "https://habr.com/ru/articles/1114796/",
 "https://habr.com/ru/articles/1114468/",
 "https://habr.com/ru/articles/1114338/",
@@ -1857,15 +1860,14 @@
 "https://habr.com/ru/articles/1113652/",
 "https://habr.com/ru/articles/1113672/",
 "https://habr.com/ru/articles/1113650/",
-"https://habr.com/ru/articles/1113670/",
-"https://habr.com/ru/articles/1113632/",
-"https://habr.com/ru/articles/1112636/",
-"https://habr.com/ru/articles/1113592/"
+"https://habr.com/ru/articles/1113670/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-02_ryazantsy_stali_v_35_raza_chashche",
+"https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii",
 "https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj",
 "https://www.cnews.ru/news/line/2026-12-01_medtech_vyros_pochti_na_chetvert",
 "https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut",
@@ -2363,9 +2365,7 @@
 "https://www.cnews.ru/news/line/2026-11-25_novaya_dolzhnost_novye",
 "https://www.cnews.ru/news/top/2026-11-25_voditelskie_prava_i_sts",
 "https://www.cnews.ru/news/top/2026-11-25_najdena_besplatnaya_i_otkrytaya",
-"https://www.cnews.ru/news/line/2026-11-25_platforma_virtualizatsii",
-"https://www.cnews.ru/news/line/2026-11-25_1s-rarus_tsentralizovala",
-"https://www.cnews.ru/news/line/2026-11-25_ivideon_integriroval_oblachnoe"
+"https://www.cnews.ru/news/line/2026-11-25_platforma_virtualizatsii"
 ],
 "fails": 0
 },
