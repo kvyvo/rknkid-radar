@@ -356,6 +356,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9148507",
+"https://www.kommersant.ru/doc/9146825",
 "https://www.kommersant.ru/doc/9146815",
 "https://www.kommersant.ru/doc/9148473",
 "https://www.kommersant.ru/doc/9148494",
@@ -853,9 +855,7 @@
 "https://www.kommersant.ru/doc/9146843",
 "https://www.kommersant.ru/doc/9146830",
 "https://www.kommersant.ru/doc/9146831",
-"https://www.kommersant.ru/doc/9146826",
-"https://www.kommersant.ru/doc/9146829",
-"https://www.kommersant.ru/doc/9146827"
+"https://www.kommersant.ru/doc/9146826"
 ],
 "fails": 0
 },
@@ -1370,6 +1370,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115312/",
 "https://habr.com/ru/articles/1115310/",
 "https://habr.com/ru/companies/okdesk/articles/1114738/",
 "https://habr.com/ru/articles/1115308/",
@@ -1868,8 +1869,7 @@
 "https://habr.com/ru/articles/1114078/",
 "https://habr.com/ru/companies/timeweb/articles/1109108/",
 "https://habr.com/ru/companies/habr/articles/1114034/",
-"https://habr.com/ru/articles/1114076/",
-"https://habr.com/ru/companies/beeline_tech/articles/1113946/"
+"https://habr.com/ru/articles/1114076/"
 ],
 "fails": 0
 },
@@ -2380,6 +2380,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28795",
 "kod_ru/28794",
 "kod_ru/28793",
 "kod_ru/28792",
