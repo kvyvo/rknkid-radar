@@ -1370,6 +1370,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115300/",
 "https://habr.com/ru/articles/1114856/",
 "https://habr.com/ru/articles/1114520/",
 "https://habr.com/ru/companies/aenix/articles/1115298/",
@@ -1868,8 +1869,7 @@
 "https://habr.com/ru/companies/infowatch/articles/1114072/",
 "https://habr.com/ru/articles/1114070/",
 "https://habr.com/ru/companies/cloud4y/articles/1114068/",
-"https://habr.com/ru/articles/1114064/",
-"https://habr.com/ru/companies/nanosoft/articles/1114062/"
+"https://habr.com/ru/articles/1114064/"
 ],
 "fails": 0
 },
