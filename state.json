@@ -357,6 +357,29 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9148550",
+"https://www.kommersant.ru/doc/9148245",
+"https://www.kommersant.ru/doc/9148240",
+"https://www.kommersant.ru/doc/9148231",
+"https://www.kommersant.ru/doc/9148227",
+"https://www.kommersant.ru/doc/9148168",
+"https://www.kommersant.ru/doc/9148093",
+"https://www.kommersant.ru/doc/9148090",
+"https://www.kommersant.ru/doc/9148057",
+"https://www.kommersant.ru/doc/9148059",
+"https://www.kommersant.ru/doc/9148049",
+"https://www.kommersant.ru/doc/9148033",
+"https://www.kommersant.ru/doc/9148031",
+"https://www.kommersant.ru/doc/9148038",
+"https://www.kommersant.ru/doc/9147977",
+"https://www.kommersant.ru/doc/9148020",
+"https://www.kommersant.ru/doc/9148017",
+"https://www.kommersant.ru/doc/9148004",
+"https://www.kommersant.ru/doc/9148000",
+"https://www.kommersant.ru/doc/9147974",
+"https://www.kommersant.ru/doc/9147990",
+"https://www.kommersant.ru/doc/9147959",
+"https://www.kommersant.ru/doc/9147985",
 "https://www.kommersant.ru/doc/9148484",
 "https://www.kommersant.ru/doc/9147976",
 "https://www.kommersant.ru/doc/9147933",
@@ -833,30 +856,7 @@
 "https://www.kommersant.ru/doc/9146406",
 "https://www.kommersant.ru/doc/9146459",
 "https://www.kommersant.ru/doc/9146454",
-"https://www.kommersant.ru/doc/9146451",
-"https://www.kommersant.ru/doc/9146436",
-"https://www.kommersant.ru/doc/9146452",
-"https://www.kommersant.ru/doc/9146380",
-"https://www.kommersant.ru/doc/9146435",
-"https://www.kommersant.ru/doc/9146422",
-"https://www.kommersant.ru/doc/9146421",
-"https://www.kommersant.ru/doc/9148433",
-"https://www.kommersant.ru/doc/9148431",
-"https://www.kommersant.ru/doc/9148417",
-"https://www.kommersant.ru/doc/9148410",
-"https://www.kommersant.ru/doc/9148390",
-"https://www.kommersant.ru/doc/9148387",
-"https://www.kommersant.ru/doc/9148363",
-"https://www.kommersant.ru/doc/9148342",
-"https://www.kommersant.ru/doc/9148340",
-"https://www.kommersant.ru/doc/9148352",
-"https://www.kommersant.ru/doc/9148313",
-"https://www.kommersant.ru/doc/9148302",
-"https://www.kommersant.ru/doc/9148303",
-"https://www.kommersant.ru/doc/9148300",
-"https://www.kommersant.ru/doc/9148258",
-"https://www.kommersant.ru/doc/9148299",
-"https://www.kommersant.ru/doc/9148280"
+"https://www.kommersant.ru/doc/9146451"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115334/",
 "https://habr.com/ru/companies/avito/articles/1113184/",
 "https://habr.com/ru/articles/1115330/",
 "https://habr.com/ru/articles/1115328/",
@@ -1869,13 +1870,13 @@
 "https://habr.com/ru/companies/contentai/articles/1114110/",
 "https://habr.com/ru/companies/kaspersky/articles/1114026/",
 "https://habr.com/ru/articles/1114106/",
-"https://habr.com/ru/companies/cloud_ru/articles/1113978/",
-"https://habr.com/ru/articles/1114098/"
+"https://habr.com/ru/companies/cloud_ru/articles/1113978/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_gruppa_t-tehnologii_predstavila",
 "https://www.cnews.ru/news/top/2026-11-26_rabotniki_vsemirno_izvestnogo",
 "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij",
 "https://www.cnews.ru/news/line/2026-12-03_mts_obespechila_lte_eshche_odin",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_media-telekom_i_bubble_zapustili",
 "https://www.cnews.ru/news/line/2026-11-26_media-telekom_i_bubble_zapustili_1",
 "https://www.cnews.ru/news/line/2026-11-26_psb_perevel_produktovuyu",
-"https://www.cnews.ru/news/line/2026-11-26_v_niyau_mifi_zakonchena_seriya",
-"https://www.cnews.ru/news/line/2026-11-26_analitikausilennaya_iskusstvennym"
+"https://www.cnews.ru/news/line/2026-11-26_v_niyau_mifi_zakonchena_seriya"
 ],
 "fails": 0
 },
