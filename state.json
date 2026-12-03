@@ -356,6 +356,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146815",
 "https://www.kommersant.ru/doc/9148473",
 "https://www.kommersant.ru/doc/9148494",
 "https://www.kommersant.ru/doc/9148474",
@@ -854,13 +855,13 @@
 "https://www.kommersant.ru/doc/9146831",
 "https://www.kommersant.ru/doc/9146826",
 "https://www.kommersant.ru/doc/9146829",
-"https://www.kommersant.ru/doc/9146827",
-"https://www.kommersant.ru/doc/9146825"
+"https://www.kommersant.ru/doc/9146827"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b10f51c62dcf292fc0ade2d",
 "rssexport.rbc.ru:politics:6b10e6245940f6dfad839020",
 "rssexport.rbc.ru:politics:6b10e70a9f585f054f56d667",
 "rssexport.rbc.ru:politics:6b10e3567438beb7d8593e33",
@@ -1359,8 +1360,7 @@
 "rssexport.rbc.ru:business:6b0d47c80388c2b3e9bad9f4",
 "rssexport.rbc.ru:sport:6b0d4b4ab5b3ee6b95f2d183",
 "rssexport.rbc.ru:sport:6b0d4770b5b3ee6b95f2d162",
-"rssexport.rbc.ru:society:6b0d39024f0c5e5986379580",
-"rssexport.rbc.ru:politics:6b0d45d6b5b3ee6b95f2d156"
+"rssexport.rbc.ru:society:6b0d39024f0c5e5986379580"
 ],
 "fails": 0
 },
@@ -1875,6 +1875,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_evrohim_povyshaet_effektivnost",
 "https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
 "https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv",
 "https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij",
@@ -2373,8 +2374,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_it-ekosistema_lukomore",
 "https://www.cnews.ru/news/line/2026-11-26_rodnaya_rech_otkryla_demodostup",
 "https://www.cnews.ru/news/line/2026-11-26_graviton_osnastil_mobilnyj",
-"https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili",
-"https://www.cnews.ru/news/line/2026-11-26_eksperty_stormwall_obnaruzhili"
+"https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili"
 ],
 "fails": 0
 },
@@ -4327,6 +4327,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102714",
 "shot_shot/102713",
 "shot_shot/102712",
 "shot_shot/102711",
@@ -4825,8 +4826,7 @@
 "shot_shot/101930",
 "shot_shot/101929",
 "shot_shot/101926",
-"shot_shot/101925",
-"shot_shot/101923"
+"shot_shot/101925"
 ],
 "fails": 0
 }
