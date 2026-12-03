@@ -357,6 +357,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9148514",
+"https://www.kommersant.ru/doc/9146928",
+"https://www.kommersant.ru/doc/9146921",
+"https://www.kommersant.ru/doc/9146885",
+"https://www.kommersant.ru/doc/9146908",
+"https://www.kommersant.ru/doc/9146917",
+"https://www.kommersant.ru/doc/9146913",
+"https://www.kommersant.ru/doc/9146881",
+"https://www.kommersant.ru/doc/9146883",
+"https://www.kommersant.ru/doc/9146880",
+"https://www.kommersant.ru/doc/9146907",
+"https://www.kommersant.ru/doc/9146871",
 "https://www.kommersant.ru/doc/9146876",
 "https://www.kommersant.ru/doc/9146870",
 "https://www.kommersant.ru/doc/9146879",
@@ -844,19 +856,7 @@
 "https://www.kommersant.ru/doc/9146965",
 "https://www.kommersant.ru/doc/9147011",
 "https://www.kommersant.ru/doc/9147007",
-"https://www.kommersant.ru/doc/9147002",
-"https://www.kommersant.ru/doc/9146985",
-"https://www.kommersant.ru/doc/9146978",
-"https://www.kommersant.ru/doc/9146976",
-"https://www.kommersant.ru/doc/9146972",
-"https://www.kommersant.ru/doc/9146939",
-"https://www.kommersant.ru/doc/9146947",
-"https://www.kommersant.ru/doc/9146951",
-"https://www.kommersant.ru/doc/9146948",
-"https://www.kommersant.ru/doc/9146922",
-"https://www.kommersant.ru/doc/9146940",
-"https://www.kommersant.ru/doc/9146935",
-"https://www.kommersant.ru/doc/9146932"
+"https://www.kommersant.ru/doc/9147002"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115316/",
+"https://habr.com/ru/articles/1115314/",
 "https://habr.com/ru/articles/1115312/",
 "https://habr.com/ru/articles/1115310/",
 "https://habr.com/ru/companies/okdesk/articles/1114738/",
@@ -1868,9 +1870,7 @@
 "https://habr.com/ru/companies/studyai/articles/1114084/",
 "https://habr.com/ru/articles/1114082/",
 "https://habr.com/ru/articles/1114078/",
-"https://habr.com/ru/companies/timeweb/articles/1109108/",
-"https://habr.com/ru/companies/habr/articles/1114034/",
-"https://habr.com/ru/articles/1114076/"
+"https://habr.com/ru/companies/timeweb/articles/1109108/"
 ],
 "fails": 0
 },
