@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64639/",
 "http://duma.gov.ru/news/64640/",
 "http://duma.gov.ru/news/64638/",
 "http://duma.gov.ru/news/64636/",
@@ -356,6 +357,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9148483",
+"https://www.kommersant.ru/doc/9148420",
+"https://www.kommersant.ru/doc/9148481",
+"https://www.kommersant.ru/doc/9148477",
+"https://www.kommersant.ru/doc/9148309",
+"https://www.kommersant.ru/doc/9148472",
+"https://www.kommersant.ru/doc/9148456",
+"https://www.kommersant.ru/doc/9148381",
+"https://www.kommersant.ru/doc/9148375",
+"https://www.kommersant.ru/doc/9146829",
+"https://www.kommersant.ru/doc/9146827",
 "https://www.kommersant.ru/doc/9148507",
 "https://www.kommersant.ru/doc/9146825",
 "https://www.kommersant.ru/doc/9146815",
@@ -844,23 +856,13 @@
 "https://www.kommersant.ru/doc/9146883",
 "https://www.kommersant.ru/doc/9146880",
 "https://www.kommersant.ru/doc/9146907",
-"https://www.kommersant.ru/doc/9146871",
-"https://www.kommersant.ru/doc/9146876",
-"https://www.kommersant.ru/doc/9146870",
-"https://www.kommersant.ru/doc/9146879",
-"https://www.kommersant.ru/doc/9146877",
-"https://www.kommersant.ru/doc/9146853",
-"https://www.kommersant.ru/doc/9146852",
-"https://www.kommersant.ru/doc/9146855",
-"https://www.kommersant.ru/doc/9146843",
-"https://www.kommersant.ru/doc/9146830",
-"https://www.kommersant.ru/doc/9146831",
-"https://www.kommersant.ru/doc/9146826"
+"https://www.kommersant.ru/doc/9146871"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b10f5b9db3b9248e34b62f7",
 "rssexport.rbc.ru:politics:6b10f51c62dcf292fc0ade2d",
 "rssexport.rbc.ru:politics:6b10e6245940f6dfad839020",
 "rssexport.rbc.ru:politics:6b10e70a9f585f054f56d667",
@@ -1359,8 +1361,7 @@
 "rssexport.rbc.ru:politics:6b0d4fdc429a6cdbd0060c63",
 "rssexport.rbc.ru:business:6b0d47c80388c2b3e9bad9f4",
 "rssexport.rbc.ru:sport:6b0d4b4ab5b3ee6b95f2d183",
-"rssexport.rbc.ru:sport:6b0d4770b5b3ee6b95f2d162",
-"rssexport.rbc.ru:society:6b0d39024f0c5e5986379580"
+"rssexport.rbc.ru:sport:6b0d4770b5b3ee6b95f2d162"
 ],
 "fails": 0
 },
@@ -1875,6 +1876,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_turisty_na_altajskoj_ekotrope",
+"https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye",
 "https://www.cnews.ru/news/line/2026-12-03_evrohim_povyshaet_effektivnost",
 "https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
 "https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv",
@@ -2372,9 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_mts_sozdala_s_nulya_ii-model",
 "https://www.cnews.ru/news/line/2026-11-26_spros_na_obuchenie_kibergramotnosti",
 "https://www.cnews.ru/news/line/2026-11-26_it-ekosistema_lukomore",
-"https://www.cnews.ru/news/line/2026-11-26_rodnaya_rech_otkryla_demodostup",
-"https://www.cnews.ru/news/line/2026-11-26_graviton_osnastil_mobilnyj",
-"https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili"
+"https://www.cnews.ru/news/line/2026-11-26_rodnaya_rech_otkryla_demodostup"
 ],
 "fails": 0
 },
