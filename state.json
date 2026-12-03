@@ -357,6 +357,20 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9148525",
+"https://www.kommersant.ru/doc/9148526",
+"https://www.kommersant.ru/doc/9147087",
+"https://www.kommersant.ru/doc/9147062",
+"https://www.kommersant.ru/doc/9147043",
+"https://www.kommersant.ru/doc/9147056",
+"https://www.kommersant.ru/doc/9147072",
+"https://www.kommersant.ru/doc/9147022",
+"https://www.kommersant.ru/doc/9146957",
+"https://www.kommersant.ru/doc/9146991",
+"https://www.kommersant.ru/doc/9146965",
+"https://www.kommersant.ru/doc/9147011",
+"https://www.kommersant.ru/doc/9147007",
+"https://www.kommersant.ru/doc/9147002",
 "https://www.kommersant.ru/doc/9146985",
 "https://www.kommersant.ru/doc/9146978",
 "https://www.kommersant.ru/doc/9146976",
@@ -842,21 +856,7 @@
 "https://www.kommersant.ru/doc/9147634",
 "https://www.kommersant.ru/doc/9147622",
 "https://www.kommersant.ru/doc/9147624",
-"https://www.kommersant.ru/doc/9147618",
-"https://www.kommersant.ru/doc/9147619",
-"https://www.kommersant.ru/doc/9147612",
-"https://www.kommersant.ru/doc/9147353",
-"https://www.kommersant.ru/doc/9147306",
-"https://www.kommersant.ru/doc/9147291",
-"https://www.kommersant.ru/doc/9147060",
-"https://www.kommersant.ru/doc/9147123",
-"https://www.kommersant.ru/doc/9147124",
-"https://www.kommersant.ru/doc/9147114",
-"https://www.kommersant.ru/doc/9147092",
-"https://www.kommersant.ru/doc/9147068",
-"https://www.kommersant.ru/doc/9147096",
-"https://www.kommersant.ru/doc/9147095",
-"https://www.kommersant.ru/doc/9147027"
+"https://www.kommersant.ru/doc/9147618"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115320/",
+"https://habr.com/ru/articles/1115318/",
 "https://habr.com/ru/articles/1115316/",
 "https://habr.com/ru/articles/1115314/",
 "https://habr.com/ru/articles/1115312/",
@@ -1868,9 +1870,7 @@
 "https://habr.com/ru/companies/clearway/articles/1114088/",
 "https://habr.com/ru/companies/ru_mts/articles/1113328/",
 "https://habr.com/ru/companies/studyai/articles/1114084/",
-"https://habr.com/ru/articles/1114082/",
-"https://habr.com/ru/articles/1114078/",
-"https://habr.com/ru/companies/timeweb/articles/1109108/"
+"https://habr.com/ru/articles/1114082/"
 ],
 "fails": 0
 },
@@ -3319,6 +3319,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79822",
 "mash/79821",
 "mash/79820",
 "mash/79819",
@@ -3817,8 +3818,7 @@
 "mash/79137",
 "mash/79134",
 "mash/79133",
-"mash/79132",
-"mash/79131"
+"mash/79132"
 ],
 "fails": 0
 },
