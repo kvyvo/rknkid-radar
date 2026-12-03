@@ -861,6 +861,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b10d287fda2de1787e78501",
 "rssexport.rbc.ru:politics:6b10d04eb0e5fe4618f3d950",
 "rssexport.rbc.ru:business:6b101477bb1f3a0af1efeddb",
 "rssexport.rbc.ru:society:6b10c8a7424091f23b326ec6",
@@ -1359,8 +1360,7 @@
 "rssexport.rbc.ru:society:6b0d3c54ce36ca4badca3097",
 "rssexport.rbc.ru:society:6b0d34309a9d9a2d8aacbeee",
 "rssexport.rbc.ru:sport:6b0d405c1aa0fb91ca5d3e2d",
-"rssexport.rbc.ru:society:6b0d408781da8e061c0444ac",
-"rssexport.rbc.ru:politics:6b0d430b0ab748143ace2a6e"
+"rssexport.rbc.ru:society:6b0d408781da8e061c0444ac"
 ],
 "fails": 0
 },
@@ -1370,6 +1370,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1114856/",
 "https://habr.com/ru/articles/1114520/",
 "https://habr.com/ru/companies/aenix/articles/1115298/",
 "https://habr.com/ru/articles/1113826/",
@@ -1868,8 +1869,7 @@
 "https://habr.com/ru/articles/1114070/",
 "https://habr.com/ru/companies/cloud4y/articles/1114068/",
 "https://habr.com/ru/articles/1114064/",
-"https://habr.com/ru/companies/nanosoft/articles/1114062/",
-"https://habr.com/ru/companies/yougile/articles/1114060/"
+"https://habr.com/ru/companies/nanosoft/articles/1114062/"
 ],
 "fails": 0
 },
