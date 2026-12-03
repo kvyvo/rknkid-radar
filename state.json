@@ -357,6 +357,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146985",
+"https://www.kommersant.ru/doc/9146978",
+"https://www.kommersant.ru/doc/9146976",
+"https://www.kommersant.ru/doc/9146972",
+"https://www.kommersant.ru/doc/9146939",
+"https://www.kommersant.ru/doc/9146947",
+"https://www.kommersant.ru/doc/9146951",
+"https://www.kommersant.ru/doc/9146948",
+"https://www.kommersant.ru/doc/9146922",
+"https://www.kommersant.ru/doc/9146940",
+"https://www.kommersant.ru/doc/9146935",
+"https://www.kommersant.ru/doc/9146932",
 "https://www.kommersant.ru/doc/9148514",
 "https://www.kommersant.ru/doc/9146928",
 "https://www.kommersant.ru/doc/9146921",
@@ -844,19 +856,7 @@
 "https://www.kommersant.ru/doc/9147068",
 "https://www.kommersant.ru/doc/9147096",
 "https://www.kommersant.ru/doc/9147095",
-"https://www.kommersant.ru/doc/9147027",
-"https://www.kommersant.ru/doc/9147087",
-"https://www.kommersant.ru/doc/9147062",
-"https://www.kommersant.ru/doc/9147043",
-"https://www.kommersant.ru/doc/9147056",
-"https://www.kommersant.ru/doc/9147072",
-"https://www.kommersant.ru/doc/9147022",
-"https://www.kommersant.ru/doc/9146957",
-"https://www.kommersant.ru/doc/9146991",
-"https://www.kommersant.ru/doc/9146965",
-"https://www.kommersant.ru/doc/9147011",
-"https://www.kommersant.ru/doc/9147007",
-"https://www.kommersant.ru/doc/9147002"
+"https://www.kommersant.ru/doc/9147027"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_mniirs_razrabotal_aviatsionnuyu",
 "https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili",
 "https://www.cnews.ru/news/line/2026-12-03_turisty_na_altajskoj_ekotrope",
 "https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_rtu_mirea_zavershaet_finalnyj",
 "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij",
 "https://www.cnews.ru/news/line/2026-11-26_mts_sozdala_s_nulya_ii-model",
-"https://www.cnews.ru/news/line/2026-11-26_spros_na_obuchenie_kibergramotnosti",
-"https://www.cnews.ru/news/line/2026-11-26_it-ekosistema_lukomore"
+"https://www.cnews.ru/news/line/2026-11-26_spros_na_obuchenie_kibergramotnosti"
 ],
 "fails": 0
 },
