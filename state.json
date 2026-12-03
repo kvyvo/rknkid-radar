@@ -1370,6 +1370,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115308/",
 "https://habr.com/ru/articles/1114978/",
 "https://habr.com/ru/articles/1115304/",
 "https://habr.com/ru/articles/1115302/",
@@ -1868,13 +1869,14 @@
 "https://habr.com/ru/articles/1114076/",
 "https://habr.com/ru/companies/beeline_tech/articles/1113946/",
 "https://habr.com/ru/companies/ruvds/articles/1112868/",
-"https://habr.com/ru/companies/aquarius/articles/1113186/",
-"https://habr.com/ru/companies/infowatch/articles/1114072/"
+"https://habr.com/ru/companies/aquarius/articles/1113186/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_niu_vshe_sovmestno_s_yandeksom",
+"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov",
 "https://www.cnews.ru/news/line/2026-12-03_orion_soft_zapuskaet_tehnologicheskoe",
 "https://www.cnews.ru/news/top/2026-11-26_microsoft_rasprostranyaet_uyazvimyj",
 "https://www.cnews.ru/news/top/2026-11-26_vo_frantsii_arestovali_aktivy",
@@ -2372,9 +2374,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_samarskij_miats_perevel_meditsinskuyu",
 "https://www.cnews.ru/news/top/2026-11-20_sotovaya_svyaz_teper_v_kredit",
 "https://www.cnews.ru/news/line/2026-11-26_aa_eksist-info_pereshla",
-"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij",
-"https://www.cnews.ru/news/line/2026-11-26_megafon_uluchshil_pokrytie",
-"https://www.cnews.ru/news/line/2026-11-26_v_gpt_model_hub_ot_mws_cloud_stala_dostupna"
+"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij"
 ],
 "fails": 0
 },
