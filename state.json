@@ -357,6 +357,32 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9146488",
+"https://www.kommersant.ru/doc/9146483",
+"https://www.kommersant.ru/doc/9146480",
+"https://www.kommersant.ru/doc/9146476",
+"https://www.kommersant.ru/doc/9146474",
+"https://www.kommersant.ru/doc/9146471",
+"https://www.kommersant.ru/doc/9146469",
+"https://www.kommersant.ru/doc/9146470",
+"https://www.kommersant.ru/doc/9146467",
+"https://www.kommersant.ru/doc/9146466",
+"https://www.kommersant.ru/doc/9146464",
+"https://www.kommersant.ru/doc/9146463",
+"https://www.kommersant.ru/doc/9146462",
+"https://www.kommersant.ru/doc/9146460",
+"https://www.kommersant.ru/doc/9146458",
+"https://www.kommersant.ru/doc/9146407",
+"https://www.kommersant.ru/doc/9146410",
+"https://www.kommersant.ru/doc/9146411",
+"https://www.kommersant.ru/doc/9146412",
+"https://www.kommersant.ru/doc/9146429",
+"https://www.kommersant.ru/doc/9146409",
+"https://www.kommersant.ru/doc/9146457",
+"https://www.kommersant.ru/doc/9146406",
+"https://www.kommersant.ru/doc/9146459",
+"https://www.kommersant.ru/doc/9146454",
+"https://www.kommersant.ru/doc/9146451",
 "https://www.kommersant.ru/doc/9148548",
 "https://www.kommersant.ru/doc/9148557",
 "https://www.kommersant.ru/doc/9148534",
@@ -830,33 +856,7 @@
 "https://www.kommersant.ru/doc/9147456",
 "https://www.kommersant.ru/doc/9147453",
 "https://www.kommersant.ru/doc/9147452",
-"https://www.kommersant.ru/doc/9147445",
-"https://www.kommersant.ru/doc/9147427",
-"https://www.kommersant.ru/doc/9147417",
-"https://www.kommersant.ru/doc/9147418",
-"https://www.kommersant.ru/doc/9147405",
-"https://www.kommersant.ru/doc/9147415",
-"https://www.kommersant.ru/doc/9147386",
-"https://www.kommersant.ru/doc/9147403",
-"https://www.kommersant.ru/doc/9147400",
-"https://www.kommersant.ru/doc/9147383",
-"https://www.kommersant.ru/doc/9147381",
-"https://www.kommersant.ru/doc/9146378",
-"https://www.kommersant.ru/doc/9146523",
-"https://www.kommersant.ru/doc/9146519",
-"https://www.kommersant.ru/doc/9146518",
-"https://www.kommersant.ru/doc/9146515",
-"https://www.kommersant.ru/doc/9146511",
-"https://www.kommersant.ru/doc/9146371",
-"https://www.kommersant.ru/doc/9146508",
-"https://www.kommersant.ru/doc/9146343",
-"https://www.kommersant.ru/doc/9146337",
-"https://www.kommersant.ru/doc/9146503",
-"https://www.kommersant.ru/doc/9146333",
-"https://www.kommersant.ru/doc/9146499",
-"https://www.kommersant.ru/doc/9146500",
-"https://www.kommersant.ru/doc/9146492",
-"https://www.kommersant.ru/doc/9146489"
+"https://www.kommersant.ru/doc/9147445"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115332/",
 "https://habr.com/ru/companies/otus/articles/1111452/",
 "https://habr.com/ru/articles/1115334/",
 "https://habr.com/ru/companies/avito/articles/1113184/",
@@ -1869,13 +1870,14 @@
 "https://habr.com/ru/articles/1114130/",
 "https://habr.com/ru/articles/1113812/",
 "https://habr.com/ru/companies/contentai/articles/1114110/",
-"https://habr.com/ru/companies/kaspersky/articles/1114026/",
-"https://habr.com/ru/articles/1114106/"
+"https://habr.com/ru/companies/kaspersky/articles/1114026/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_mws_cloud_zapustila_decision-model",
+"https://www.cnews.ru/news/line/2026-12-03_b2b-center_61_rossijskih_kompanij",
 "https://www.cnews.ru/news/line/2026-12-03_gruppa_t-tehnologii_predstavila",
 "https://www.cnews.ru/news/top/2026-11-26_rabotniki_vsemirno_izvestnogo",
 "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/top/2026-11-20_microsoft_ne_smoglaa_domoroshchennye",
 "https://www.cnews.ru/news/top/2026-11-20_hakery_slili_dannye_tysyach",
 "https://www.cnews.ru/news/line/2026-11-26_media-telekom_i_bubble_zapustili",
-"https://www.cnews.ru/news/line/2026-11-26_media-telekom_i_bubble_zapustili_1",
-"https://www.cnews.ru/news/line/2026-11-26_psb_perevel_produktovuyu",
-"https://www.cnews.ru/news/line/2026-11-26_v_niyau_mifi_zakonchena_seriya"
+"https://www.cnews.ru/news/line/2026-11-26_media-telekom_i_bubble_zapustili_1"
 ],
 "fails": 0
 },
