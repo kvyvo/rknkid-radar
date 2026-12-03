@@ -356,6 +356,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9148494",
 "https://www.kommersant.ru/doc/9148474",
 "https://www.kommersant.ru/doc/9148488",
 "https://www.kommersant.ru/doc/9148478",
@@ -854,8 +855,7 @@
 "https://www.kommersant.ru/doc/9146829",
 "https://www.kommersant.ru/doc/9146827",
 "https://www.kommersant.ru/doc/9146825",
-"https://www.kommersant.ru/doc/9146815",
-"https://www.kommersant.ru/doc/9146382"
+"https://www.kommersant.ru/doc/9146815"
 ],
 "fails": 0
 },
@@ -1875,6 +1875,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-03_kompaniya_armtek_rasschitala",
+"https://www.cnews.ru/news/line/2026-12-03_megafon_i_minekologii",
+"https://www.cnews.ru/news/line/2026-12-03_v_treh_selah_primorya_poyavilas",
 "https://www.cnews.ru/news/line/2026-12-03_niu_vshe_sovmestno_s_yandeksom",
 "https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov",
 "https://www.cnews.ru/news/line/2026-12-03_orion_soft_zapuskaet_tehnologicheskoe",
@@ -2371,10 +2374,7 @@
 "https://www.cnews.ru/news/line/2026-11-26_eksperty_stormwall_obnaruzhili",
 "https://www.cnews.ru/news/line/2026-11-26_it-holding_t1_zashchitit_sajty",
 "https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
-"https://www.cnews.ru/news/line/2026-11-26_samarskij_miats_perevel_meditsinskuyu",
-"https://www.cnews.ru/news/top/2026-11-20_sotovaya_svyaz_teper_v_kredit",
-"https://www.cnews.ru/news/line/2026-11-26_aa_eksist-info_pereshla",
-"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij"
+"https://www.cnews.ru/news/line/2026-11-26_samarskij_miats_perevel_meditsinskuyu"
 ],
 "fails": 0
 },
