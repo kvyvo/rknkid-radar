@@ -1370,6 +1370,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115296/",
+"https://habr.com/ru/articles/1115294/",
 "https://habr.com/ru/articles/1115286/",
 "https://habr.com/ru/articles/1115284/",
 "https://habr.com/ru/articles/1115274/",
@@ -1867,9 +1869,7 @@
 "https://habr.com/ru/companies/yougile/articles/1114060/",
 "https://habr.com/ru/companies/infostart/articles/1114058/",
 "https://habr.com/ru/companies/yadro/articles/1113938/",
-"https://habr.com/ru/articles/1114056/",
-"https://habr.com/ru/companies/avito/articles/1114052/",
-"https://habr.com/ru/companies/severstal/articles/1114046/"
+"https://habr.com/ru/articles/1114056/"
 ],
 "fails": 0
 },
