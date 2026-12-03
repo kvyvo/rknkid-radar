@@ -1370,6 +1370,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115310/",
 "https://habr.com/ru/companies/okdesk/articles/1114738/",
 "https://habr.com/ru/articles/1115308/",
 "https://habr.com/ru/articles/1114978/",
@@ -1868,13 +1869,13 @@
 "https://habr.com/ru/companies/timeweb/articles/1109108/",
 "https://habr.com/ru/companies/habr/articles/1114034/",
 "https://habr.com/ru/articles/1114076/",
-"https://habr.com/ru/companies/beeline_tech/articles/1113946/",
-"https://habr.com/ru/companies/ruvds/articles/1112868/"
+"https://habr.com/ru/companies/beeline_tech/articles/1113946/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij",
 "https://www.cnews.ru/news/line/2026-12-03_kompaniya_armtek_rasschitala",
 "https://www.cnews.ru/news/line/2026-12-03_megafon_i_minekologii",
 "https://www.cnews.ru/news/line/2026-12-03_v_treh_selah_primorya_poyavilas",
@@ -2373,8 +2374,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili",
 "https://www.cnews.ru/news/line/2026-11-26_eksperty_stormwall_obnaruzhili",
 "https://www.cnews.ru/news/line/2026-11-26_it-holding_t1_zashchitit_sajty",
-"https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
-"https://www.cnews.ru/news/line/2026-11-26_samarskij_miats_perevel_meditsinskuyu"
+"https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire"
 ],
 "fails": 0
 },
