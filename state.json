@@ -357,6 +357,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149578",
+"https://www.kommersant.ru/doc/9149579",
 "https://www.kommersant.ru/doc/9149567",
 "https://www.kommersant.ru/doc/9149561",
 "https://www.kommersant.ru/doc/9149562",
@@ -854,9 +856,7 @@
 "https://www.kommersant.ru/doc/9147675",
 "https://www.kommersant.ru/doc/9147673",
 "https://www.kommersant.ru/doc/9147670",
-"https://www.kommersant.ru/doc/9147493",
-"https://www.kommersant.ru/doc/9147490",
-"https://www.kommersant.ru/doc/9147487"
+"https://www.kommersant.ru/doc/9147493"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/timeweb/articles/1113428/",
+"https://habr.com/ru/companies/ru_mts/articles/1108900/",
 "https://habr.com/ru/companies/nanosoft/articles/1115788/",
 "https://habr.com/ru/companies/domate/articles/1115684/",
 "https://habr.com/ru/companies/selectel/articles/1112376/",
@@ -1868,14 +1870,14 @@
 "https://habr.com/ru/articles/1114546/",
 "https://habr.com/ru/companies/selectel/articles/1114572/",
 "https://habr.com/ru/articles/1114656/",
-"https://habr.com/ru/articles/1114118/",
-"https://habr.com/ru/articles/1114650/",
-"https://habr.com/ru/articles/1114526/"
+"https://habr.com/ru/articles/1114118/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_alfastrahovanie_zastrahovala",
+"https://www.cnews.ru/news/top/2026-12-04_evropejskij_alyans_airbusbmw",
 "https://www.cnews.ru/news/line/2026-12-04_hajtek_i_k2_nejroteh",
 "https://www.cnews.ru/news/line/2026-12-04_megafon_obespechil_svyazyu",
 "https://www.cnews.ru/news/line/2026-12-04_polzovateli_odnoklassnikov",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_axenix_pomogut_biznesu",
 "https://www.cnews.ru/news/line/2026-11-30_moskovskij_innovatsionnyj",
 "https://www.cnews.ru/news/line/2026-11-30_usergate_zanyal_pervoe_mesto_na",
-"https://www.cnews.ru/news/line/2026-11-30_developery_perehodyat_k_avtomatizatsii",
-"https://www.cnews.ru/news/line/2026-11-30_iva_technologies_predstavila_funktsiyu",
-"https://www.cnews.ru/news/line/2026-11-30_kiberucheniya_v_gk_severles"
+"https://www.cnews.ru/news/line/2026-11-30_developery_perehodyat_k_avtomatizatsii"
 ],
 "fails": 0
 },
