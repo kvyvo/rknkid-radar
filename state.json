@@ -357,6 +357,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149591",
 "https://www.kommersant.ru/doc/9149583",
 "https://www.kommersant.ru/doc/9149578",
 "https://www.kommersant.ru/doc/9149579",
@@ -855,13 +856,14 @@
 "https://www.kommersant.ru/doc/9147693",
 "https://www.kommersant.ru/doc/9147692",
 "https://www.kommersant.ru/doc/9147675",
-"https://www.kommersant.ru/doc/9147673",
-"https://www.kommersant.ru/doc/9147670"
+"https://www.kommersant.ru/doc/9147673"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1277cb0591e44cfe015c78",
+"rssexport.rbc.ru:technology_and_media:6b12733b3b68225bd6815994",
 "rssexport.rbc.ru:sport:6b1273f4b2bfe1aa3cbcdfac",
 "rssexport.rbc.ru:society:6b12771d30c1b69508af79d2",
 "rssexport.rbc.ru:politics:6b1271196282961f9fefa3b8",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:economics:6b0edf7e7ed6e1bdd751db3c",
 "rssexport.rbc.ru:politics:6b0ee8e6fa53ee4560abb0be",
 "rssexport.rbc.ru:business:6b0ee76506bebc54f2414092",
-"rssexport.rbc.ru:quote:6b0eccbb537c71b35498bbde",
-"rssexport.rbc.ru:finances:6b0edec63266fe99d09fdfc8",
-"rssexport.rbc.ru:sport:6b0ee8bb4c27f94687bc3845"
+"rssexport.rbc.ru:quote:6b0eccbb537c71b35498bbde"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_megafon_i_gornozavodsktsement",
+"https://www.cnews.ru/news/top/2026-12-04_sanktsii_pobokupo_vsej_rossii",
+"https://www.cnews.ru/news/line/2026-12-04_gk_softline_riski_postavshchikov",
 "https://www.cnews.ru/news/line/2026-12-04_alfastrahovanie_zastrahovala",
 "https://www.cnews.ru/news/top/2026-12-04_evropejskij_alyans_airbusbmw",
 "https://www.cnews.ru/news/line/2026-12-04_hajtek_i_k2_nejroteh",
@@ -2372,10 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_mar_consult_48_polozhitelno_otnosyatsya",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_predstavil_novye_instrumenty",
 "https://www.cnews.ru/news/line/2026-11-30_sberteh_vnedril_ii-sovetnika",
-"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_axenix_pomogut_biznesu",
-"https://www.cnews.ru/news/line/2026-11-30_moskovskij_innovatsionnyj",
-"https://www.cnews.ru/news/line/2026-11-30_usergate_zanyal_pervoe_mesto_na",
-"https://www.cnews.ru/news/line/2026-11-30_developery_perehodyat_k_avtomatizatsii"
+"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_axenix_pomogut_biznesu"
 ],
 "fails": 0
 },
@@ -3327,6 +3327,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79841",
 "mash/79840",
 "mash/79839",
 "mash/79837",
@@ -3825,13 +3826,13 @@
 "mash/79152",
 "mash/79151",
 "mash/79150",
-"mash/79148",
-"mash/79143"
+"mash/79148"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51362",
 "bazabazon/51361",
 "bazabazon/51357",
 "bazabazon/51354",
@@ -4330,13 +4331,13 @@
 "bazabazon/50637",
 "bazabazon/50635",
 "bazabazon/50634",
-"bazabazon/50633",
-"bazabazon/50631"
+"bazabazon/50633"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102750",
 "shot_shot/102747",
 "shot_shot/102745",
 "shot_shot/102742",
@@ -4835,8 +4836,7 @@
 "shot_shot/101956",
 "shot_shot/101955",
 "shot_shot/101954",
-"shot_shot/101952",
-"shot_shot/101951"
+"shot_shot/101952"
 ],
 "fails": 0
 }
