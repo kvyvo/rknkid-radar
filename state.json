@@ -357,6 +357,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9147670",
 "https://www.kommersant.ru/doc/9149591",
 "https://www.kommersant.ru/doc/9149583",
 "https://www.kommersant.ru/doc/9149578",
@@ -855,13 +856,13 @@
 "https://www.kommersant.ru/doc/9147775",
 "https://www.kommersant.ru/doc/9147693",
 "https://www.kommersant.ru/doc/9147692",
-"https://www.kommersant.ru/doc/9147675",
-"https://www.kommersant.ru/doc/9147673"
+"https://www.kommersant.ru/doc/9147675"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b126b1056e115219147b108",
 "rssexport.rbc.ru:politics:6b1277cb0591e44cfe015c78",
 "rssexport.rbc.ru:technology_and_media:6b12733b3b68225bd6815994",
 "rssexport.rbc.ru:sport:6b1273f4b2bfe1aa3cbcdfac",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:quote:6b0ec2b0e92e796d35a37912",
 "rssexport.rbc.ru:economics:6b0edf7e7ed6e1bdd751db3c",
 "rssexport.rbc.ru:politics:6b0ee8e6fa53ee4560abb0be",
-"rssexport.rbc.ru:business:6b0ee76506bebc54f2414092",
-"rssexport.rbc.ru:quote:6b0eccbb537c71b35498bbde"
+"rssexport.rbc.ru:business:6b0ee76506bebc54f2414092"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/oleg-bunin/articles/1115798/",
+"https://habr.com/ru/articles/1115796/",
 "https://habr.com/ru/articles/1115794/",
 "https://habr.com/ru/companies/astralinux/articles/1115792/",
 "https://habr.com/ru/companies/bothub/articles/1115790/",
@@ -1868,9 +1870,7 @@
 "https://habr.com/ru/articles/1114672/",
 "https://habr.com/ru/articles/1114668/",
 "https://habr.com/ru/articles/1114662/",
-"https://habr.com/ru/articles/1114660/",
-"https://habr.com/ru/articles/1114652/",
-"https://habr.com/ru/articles/1114642/"
+"https://habr.com/ru/articles/1114660/"
 ],
 "fails": 0
 },
@@ -4337,6 +4337,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102751",
 "shot_shot/102750",
 "shot_shot/102747",
 "shot_shot/102745",
@@ -4835,8 +4836,7 @@
 "shot_shot/101957",
 "shot_shot/101956",
 "shot_shot/101955",
-"shot_shot/101954",
-"shot_shot/101952"
+"shot_shot/101954"
 ],
 "fails": 0
 }
