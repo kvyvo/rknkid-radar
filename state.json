@@ -357,6 +357,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149427",
+"https://www.kommersant.ru/doc/9149424",
+"https://www.kommersant.ru/doc/9149401",
+"https://www.kommersant.ru/doc/9149398",
+"https://www.kommersant.ru/doc/9149390",
 "https://www.kommersant.ru/doc/9149388",
 "https://www.kommersant.ru/doc/9149368",
 "https://www.kommersant.ru/doc/9149407",
@@ -851,12 +856,7 @@
 "https://www.kommersant.ru/doc/9147060",
 "https://www.kommersant.ru/doc/9147123",
 "https://www.kommersant.ru/doc/9147124",
-"https://www.kommersant.ru/doc/9147114",
-"https://www.kommersant.ru/doc/9147092",
-"https://www.kommersant.ru/doc/9147068",
-"https://www.kommersant.ru/doc/9147096",
-"https://www.kommersant.ru/doc/9147095",
-"https://www.kommersant.ru/doc/9147027"
+"https://www.kommersant.ru/doc/9147114"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115742/",
 "https://habr.com/ru/articles/1115740/",
 "https://habr.com/ru/articles/1115738/",
 "https://habr.com/ru/articles/1115718/",
@@ -1869,8 +1870,7 @@
 "https://habr.com/ru/companies/ruvds/articles/1112016/",
 "https://habr.com/ru/articles/1114596/",
 "https://habr.com/ru/articles/1114592/",
-"https://habr.com/ru/companies/amiga_ru/articles/1114590/",
-"https://habr.com/ru/companies/astralinux/articles/1114586/"
+"https://habr.com/ru/companies/amiga_ru/articles/1114590/"
 ],
 "fails": 0
 },
@@ -3832,6 +3832,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51353",
 "bazabazon/51351",
 "bazabazon/51350",
 "bazabazon/51349",
@@ -4330,8 +4331,7 @@
 "bazabazon/50631",
 "bazabazon/50630",
 "bazabazon/50628",
-"bazabazon/50627",
-"bazabazon/50626"
+"bazabazon/50627"
 ],
 "fails": 0
 },
