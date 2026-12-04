@@ -357,6 +357,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149627",
+"https://www.kommersant.ru/doc/9147926",
+"https://www.kommersant.ru/doc/9147901",
+"https://www.kommersant.ru/doc/9147876",
+"https://www.kommersant.ru/doc/9147893",
+"https://www.kommersant.ru/doc/9147900",
+"https://www.kommersant.ru/doc/9147897",
+"https://www.kommersant.ru/doc/9147874",
 "https://www.kommersant.ru/doc/9149597",
 "https://www.kommersant.ru/doc/9149622",
 "https://www.kommersant.ru/doc/9149621",
@@ -848,20 +856,14 @@
 "https://www.kommersant.ru/doc/9148169",
 "https://www.kommersant.ru/doc/9148184",
 "https://www.kommersant.ru/doc/9148178",
-"https://www.kommersant.ru/doc/9148176",
-"https://www.kommersant.ru/doc/9148171",
-"https://www.kommersant.ru/doc/9148142",
-"https://www.kommersant.ru/doc/9148130",
-"https://www.kommersant.ru/doc/9148131",
-"https://www.kommersant.ru/doc/9148106",
-"https://www.kommersant.ru/doc/9148127",
-"https://www.kommersant.ru/doc/9148134",
-"https://www.kommersant.ru/doc/9148065"
+"https://www.kommersant.ru/doc/9148176"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b127fd0a5e9ce1616759d39",
+"rssexport.rbc.ru:society:6b124bb7e2c3b6bfb73ab081",
 "rssexport.rbc.ru:politics:6b12762b57e9b7000e325c98",
 "rssexport.rbc.ru:sport:6b1279d26282961f9fefa3ea",
 "rssexport.rbc.ru:technology_and_media:6b126c19c82362ce3a7837d7",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:politics:6b0eefb0a573f5c0cf255c0c",
 "rssexport.rbc.ru:politics:6b0ef761bd842d78aac99154",
 "rssexport.rbc.ru:quote:6b0ef351e3091081a4fe21ce",
-"rssexport.rbc.ru:economics:6b0ed21eeb48bf714ab44625",
-"rssexport.rbc.ru:politics:6b0ef485fa53ee4560abb0cb",
-"rssexport.rbc.ru:business:6b0eec7e4e607a0871593bec"
+"rssexport.rbc.ru:economics:6b0ed21eeb48bf714ab44625"
 ],
 "fails": 0
 },
@@ -3327,6 +3327,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79843",
 "mash/79842",
 "mash/79841",
 "mash/79840",
@@ -3825,8 +3826,7 @@
 "mash/79154",
 "mash/79153",
 "mash/79152",
-"mash/79151",
-"mash/79150"
+"mash/79151"
 ],
 "fails": 0
 },
