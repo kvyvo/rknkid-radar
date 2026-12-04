@@ -357,6 +357,28 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9159947",
+"https://www.kommersant.ru/doc/9159893",
+"https://www.kommersant.ru/doc/9148059",
+"https://www.kommersant.ru/doc/9148049",
+"https://www.kommersant.ru/doc/9148033",
+"https://www.kommersant.ru/doc/9148031",
+"https://www.kommersant.ru/doc/9148038",
+"https://www.kommersant.ru/doc/9147997",
+"https://www.kommersant.ru/doc/9147977",
+"https://www.kommersant.ru/doc/9148020",
+"https://www.kommersant.ru/doc/9148017",
+"https://www.kommersant.ru/doc/9148004",
+"https://www.kommersant.ru/doc/9148000",
+"https://www.kommersant.ru/doc/9147974",
+"https://www.kommersant.ru/doc/9147990",
+"https://www.kommersant.ru/doc/9147959",
+"https://www.kommersant.ru/doc/9147985",
+"https://www.kommersant.ru/doc/9147976",
+"https://www.kommersant.ru/doc/9147967",
+"https://www.kommersant.ru/doc/9147957",
+"https://www.kommersant.ru/doc/9147960",
+"https://www.kommersant.ru/doc/9147961",
 "https://www.kommersant.ru/doc/9156473",
 "https://www.kommersant.ru/doc/9158985",
 "https://www.kommersant.ru/doc/9158112",
@@ -834,34 +856,13 @@
 "https://www.kommersant.ru/doc/9148387",
 "https://www.kommersant.ru/doc/9148368",
 "https://www.kommersant.ru/doc/9148371",
-"https://www.kommersant.ru/doc/9148363",
-"https://www.kommersant.ru/doc/9148326",
-"https://www.kommersant.ru/doc/9148356",
-"https://www.kommersant.ru/doc/9148342",
-"https://www.kommersant.ru/doc/9148340",
-"https://www.kommersant.ru/doc/9148352",
-"https://www.kommersant.ru/doc/9148331",
-"https://www.kommersant.ru/doc/9148315",
-"https://www.kommersant.ru/doc/9148314",
-"https://www.kommersant.ru/doc/9148307",
-"https://www.kommersant.ru/doc/9148313",
-"https://www.kommersant.ru/doc/9148302",
-"https://www.kommersant.ru/doc/9148303",
-"https://www.kommersant.ru/doc/9148300",
-"https://www.kommersant.ru/doc/9148290",
-"https://www.kommersant.ru/doc/9148287",
-"https://www.kommersant.ru/doc/9148268",
-"https://www.kommersant.ru/doc/9148269",
-"https://www.kommersant.ru/doc/9148266",
-"https://www.kommersant.ru/doc/9148246",
-"https://www.kommersant.ru/doc/9148241",
-"https://www.kommersant.ru/doc/9148078",
-"https://www.kommersant.ru/doc/9148057"
+"https://www.kommersant.ru/doc/9148363"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b128b923cded50a608f0cf4",
 "rssexport.rbc.ru:sport:6b1287306b346700c75555cf",
 "rssexport.rbc.ru:politics:6b1283b3aa1e9e62ab8a4eb2",
 "rssexport.rbc.ru:politics:6b12691fd72dddaf613e2bc4",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:society:6b0f0410bd842d78aac99166",
 "rssexport.rbc.ru:society:6b0f02a5fa53ee4560abb0d6",
 "rssexport.rbc.ru:sport:6b0f01dbf7f6f7026018c486",
-"rssexport.rbc.ru:politics:6b0f055f740bcd7afdc1938d",
-"rssexport.rbc.ru:politics:6b0efee0f7f6f7026018c480"
+"rssexport.rbc.ru:politics:6b0f055f740bcd7afdc1938d"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115834/",
 "https://habr.com/ru/companies/ppr/articles/1115784/",
 "https://habr.com/ru/articles/1115830/",
 "https://habr.com/ru/companies/stc_spb/articles/1115826/",
@@ -1869,13 +1870,13 @@
 "https://habr.com/ru/articles/1114294/",
 "https://habr.com/ru/articles/1114730/",
 "https://habr.com/ru/articles/1114710/",
-"https://habr.com/ru/articles/1114722/",
-"https://habr.com/ru/articles/1114720/"
+"https://habr.com/ru/articles/1114722/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_effekt_ot_tsifrovoj_transformatsii",
 "https://www.cnews.ru/news/line/2026-12-04_lanit_predstavil_opyt",
 "https://www.cnews.ru/news/line/2026-12-04_na_yuzhnom_urale_vyroslo_chislo",
 "https://www.cnews.ru/news/line/2026-12-04_rostelekom_razrabotal",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_k2_nejroteh_i_yadro_sozdayut",
 "https://www.cnews.ru/news/line/2026-11-30_f6_i_mgimo_zaklyuchili_soglashenie",
 "https://www.cnews.ru/news/line/2026-11-30_zamedlenie_najma_tolko",
-"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_askona_obedinyayut",
-"https://www.cnews.ru/news/line/2026-11-30_wink_vnedril_rossijskuyu_sistemu"
+"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_askona_obedinyayut"
 ],
 "fails": 0
 },
