@@ -357,6 +357,30 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149298",
+"https://www.kommersant.ru/doc/9149252",
+"https://www.kommersant.ru/doc/9149282",
+"https://www.kommersant.ru/doc/9149241",
+"https://www.kommersant.ru/doc/9149187",
+"https://www.kommersant.ru/doc/9149195",
+"https://www.kommersant.ru/doc/9149181",
+"https://www.kommersant.ru/doc/9149176",
+"https://www.kommersant.ru/doc/9149153",
+"https://www.kommersant.ru/doc/9149130",
+"https://www.kommersant.ru/doc/9149147",
+"https://www.kommersant.ru/doc/9149144",
+"https://www.kommersant.ru/doc/9149143",
+"https://www.kommersant.ru/doc/9149051",
+"https://www.kommersant.ru/doc/9149062",
+"https://www.kommersant.ru/doc/9148978",
+"https://www.kommersant.ru/doc/9148957",
+"https://www.kommersant.ru/doc/9148955",
+"https://www.kommersant.ru/doc/9148919",
+"https://www.kommersant.ru/doc/9148933",
+"https://www.kommersant.ru/doc/9148871",
+"https://www.kommersant.ru/doc/9148900",
+"https://www.kommersant.ru/doc/9147535",
+"https://www.kommersant.ru/doc/9147531",
 "https://www.kommersant.ru/doc/9163398",
 "https://www.kommersant.ru/doc/9148901",
 "https://www.kommersant.ru/doc/9148890",
@@ -832,36 +856,13 @@
 "https://www.kommersant.ru/doc/9147725",
 "https://www.kommersant.ru/doc/9147716",
 "https://www.kommersant.ru/doc/9147711",
-"https://www.kommersant.ru/doc/9147703",
-"https://www.kommersant.ru/doc/9147705",
-"https://www.kommersant.ru/doc/9147694",
-"https://www.kommersant.ru/doc/9147557",
-"https://www.kommersant.ru/doc/9147600",
-"https://www.kommersant.ru/doc/9147604",
-"https://www.kommersant.ru/doc/9147390",
-"https://www.kommersant.ru/doc/9147602",
-"https://www.kommersant.ru/doc/9147592",
-"https://www.kommersant.ru/doc/9147428",
-"https://www.kommersant.ru/doc/9147589",
-"https://www.kommersant.ru/doc/9147582",
-"https://www.kommersant.ru/doc/9147576",
-"https://www.kommersant.ru/doc/9147574",
-"https://www.kommersant.ru/doc/9147395",
-"https://www.kommersant.ru/doc/9147571",
-"https://www.kommersant.ru/doc/9147553",
-"https://www.kommersant.ru/doc/9147565",
-"https://www.kommersant.ru/doc/9147541",
-"https://www.kommersant.ru/doc/9147552",
-"https://www.kommersant.ru/doc/9147539",
-"https://www.kommersant.ru/doc/9147542",
-"https://www.kommersant.ru/doc/9147540",
-"https://www.kommersant.ru/doc/9147537",
-"https://www.kommersant.ru/doc/9147532"
+"https://www.kommersant.ru/doc/9147703"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b127c153b68225bd68159c0",
 "rssexport.rbc.ru:politics:6b128a446e478a6dfee30806",
 "rssexport.rbc.ru:society:6b128cf549f2aedfc11d68f7",
 "rssexport.rbc.ru:politics:6b12839d87c1ad1460c68847",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:radio:6b0ece9ad10e7a435f2ac699",
 "rssexport.rbc.ru:politics:6b0f0914257d22cc100d4ece",
 "rssexport.rbc.ru:sport:6b0f06df740bcd7afdc19393",
-"rssexport.rbc.ru:radio:6b0ef6b459ac0cf136a4a51a",
-"rssexport.rbc.ru:politics:6b0ef1b64e607a0871593bf7"
+"rssexport.rbc.ru:radio:6b0ef6b459ac0cf136a4a51a"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115844/",
 "https://habr.com/ru/articles/1115834/",
 "https://habr.com/ru/companies/ppr/articles/1115784/",
 "https://habr.com/ru/articles/1115830/",
@@ -1869,13 +1870,14 @@
 "https://habr.com/ru/articles/1114732/",
 "https://habr.com/ru/articles/1114294/",
 "https://habr.com/ru/articles/1114730/",
-"https://habr.com/ru/articles/1114710/",
-"https://habr.com/ru/articles/1114722/"
+"https://habr.com/ru/articles/1114710/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_megafon_uluchshil_uchastok",
+"https://www.cnews.ru/news/line/2026-12-04_ekosistema_ready_for_astra_popolnilas",
 "https://www.cnews.ru/news/line/2026-12-04_smartis_obyavil_o_post-view_integratsii",
 "https://www.cnews.ru/news/line/2026-12-04_filum_vypustil_novuyu_linejku",
 "https://www.cnews.ru/news/top/2026-11-30_effekt_ot_tsifrovoj_transformatsii",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_banki_evropy_i_azii_rezko",
 "https://www.cnews.ru/news/line/2026-11-30_povyshenie_bezopasnosti_upravleniya",
 "https://www.cnews.ru/news/line/2026-11-30_uchenye_sozdali_sistemu_kompyuternogo",
-"https://www.cnews.ru/news/line/2026-11-30_kaluzhskij_merkator_i_sberbank",
-"https://www.cnews.ru/news/line/2026-11-30_k2_nejroteh_i_yadro_sozdayut",
-"https://www.cnews.ru/news/line/2026-11-30_f6_i_mgimo_zaklyuchili_soglashenie"
+"https://www.cnews.ru/news/line/2026-11-30_kaluzhskij_merkator_i_sberbank"
 ],
 "fails": 0
 },
@@ -4338,6 +4338,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102754",
 "shot_shot/102753",
 "shot_shot/102752",
 "shot_shot/102751",
@@ -4836,8 +4837,7 @@
 "shot_shot/101960",
 "shot_shot/101959",
 "shot_shot/101958",
-"shot_shot/101957",
-"shot_shot/101956"
+"shot_shot/101957"
 ],
 "fails": 0
 }
