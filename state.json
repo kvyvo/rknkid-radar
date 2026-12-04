@@ -357,6 +357,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149436",
+"https://www.kommersant.ru/doc/9149440",
 "https://www.kommersant.ru/doc/9149430",
 "https://www.kommersant.ru/doc/9149427",
 "https://www.kommersant.ru/doc/9149424",
@@ -854,9 +856,7 @@
 "https://www.kommersant.ru/doc/9147140",
 "https://www.kommersant.ru/doc/9147118",
 "https://www.kommersant.ru/doc/9147107",
-"https://www.kommersant.ru/doc/9147060",
-"https://www.kommersant.ru/doc/9147123",
-"https://www.kommersant.ru/doc/9147124"
+"https://www.kommersant.ru/doc/9147060"
 ],
 "fails": 0
 },
@@ -2381,6 +2381,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28808",
 "kod_ru/28807",
 "kod_ru/28806",
 "kod_ru/28805",
@@ -2879,8 +2880,7 @@
 "kod_ru/28298",
 "kod_ru/28299",
 "kod_ru/28300",
-"kod_ru/28301",
-"kod_ru/28302"
+"kod_ru/28301"
 ],
 "fails": 0
 },
