@@ -862,6 +862,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1239ac285c74fa763e5407",
+"rssexport.rbc.ru:radio:6b11977660e9d6523c4383b2",
 "rssexport.rbc.ru:technology_and_media:6b1230e39b8178dee08908a2",
 "rssexport.rbc.ru:politics:6b123ea830c1b69508af7934",
 "rssexport.rbc.ru:politics:6b12362f285c74fa763e5405",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:society:6b0e87b98406c85d92152c74",
 "rssexport.rbc.ru:sport:6b0e8d3fbfd57de635ab6858",
 "rssexport.rbc.ru:finances:6b0e74c7537c71b35498bbd0",
-"rssexport.rbc.ru:economics:6b0e87ced0ea076bb56e4e8c",
-"rssexport.rbc.ru:finances:6b0e8ad0e1276171d31a3b7d",
-"rssexport.rbc.ru:politics:6b0e8df1d736994127bde147"
+"rssexport.rbc.ru:economics:6b0e87ced0ea076bb56e4e8c"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115718/",
 "https://habr.com/ru/articles/1115736/",
 "https://habr.com/ru/articles/1115348/",
 "https://habr.com/ru/articles/1115732/",
@@ -1869,13 +1870,14 @@
 "https://habr.com/ru/companies/amiga_ru/articles/1114590/",
 "https://habr.com/ru/companies/astralinux/articles/1114586/",
 "https://habr.com/ru/articles/1114584/",
-"https://habr.com/ru/articles/1114582/",
-"https://habr.com/ru/articles/1114580/"
+"https://habr.com/ru/articles/1114582/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih_2",
+"https://www.cnews.ru/news/line/2026-12-04_irkutyane_stali_vtroe_chashche",
 "https://www.cnews.ru/news/top/2026-11-30_google_massovo_banit_rossiyan",
 "https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih_1",
 "https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-11-30_wildberries_zapustila_spetsialnyj",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_niu_vshe_budut_gotovit",
-"https://www.cnews.ru/news/line/2026-11-30_megafon_perevel_odnu_iz",
-"https://www.cnews.ru/news/line/2026-11-30_gk_softline_i_rr-teh_rasshiryayut",
-"https://www.cnews.ru/news/line/2026-11-30_vernyj_i_kontur_zapustili"
+"https://www.cnews.ru/news/line/2026-11-30_megafon_perevel_odnu_iz"
 ],
 "fails": 0
 },
