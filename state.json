@@ -862,6 +862,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b124c3c154697070bc03069",
+"rssexport.rbc.ru:politics:6b125d8b486b1944048c43ba",
 "rssexport.rbc.ru:politics:6b125258154697070bc03074",
 "rssexport.rbc.ru:politics:6b125d17a5e9ce1616759cfa",
 "rssexport.rbc.ru:politics:6b1254556282961f9fefa312",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:technology_and_media:6b0ece002be3807501bc7d17",
 "rssexport.rbc.ru:politics:6b0eda10db3b9248e34b62e2",
 "rssexport.rbc.ru::6b0ed9c7d10e7a435f2ac6da",
-"rssexport.rbc.ru:politics:6b0ed8f4d10e7a435f2ac6d1",
-"rssexport.rbc.ru:radio:6b0ec8741549ffdf30d37df8",
-"rssexport.rbc.ru:politics:6b0eca83bd842d78aac990ed"
+"rssexport.rbc.ru:politics:6b0ed8f4d10e7a435f2ac6d1"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_sovet_po_generativnoj_razrabotke",
 "https://www.cnews.ru/news/line/2026-12-04_mts_razvernula_gigabitnuyu",
 "https://www.cnews.ru/news/line/2026-12-04_niu_vshe_i_positive_technologies_predstavili",
 "https://www.cnews.ru/news/line/2026-12-04_mts_vklyuchila_5g_na_glavnyh",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/top/2026-11-23_ataki_bpla_razognali_spros",
 "https://www.cnews.ru/news/line/2026-11-30_v_2026_gkibershpiony_rare_werewolf",
 "https://www.cnews.ru/news/line/2026-11-30_yandeks_pogoda_vnedrila",
-"https://www.cnews.ru/news/line/2026-11-30_analitika_mts_smartfony",
-"https://www.cnews.ru/news/line/2026-11-30_stolichnyj_3d-printer_dlya_pechati"
+"https://www.cnews.ru/news/line/2026-11-30_analitika_mts_smartfony"
 ],
 "fails": 0
 },
@@ -4337,6 +4337,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102747",
 "shot_shot/102745",
 "shot_shot/102742",
 "shot_shot/102739",
@@ -4835,8 +4836,7 @@
 "shot_shot/101955",
 "shot_shot/101954",
 "shot_shot/101952",
-"shot_shot/101951",
-"shot_shot/101950"
+"shot_shot/101951"
 ],
 "fails": 0
 }
