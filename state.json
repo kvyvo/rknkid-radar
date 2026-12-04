@@ -357,6 +357,21 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9152099",
+"https://www.kommersant.ru/doc/9152298",
+"https://www.kommersant.ru/doc/9149640",
+"https://www.kommersant.ru/doc/9148375",
+"https://www.kommersant.ru/doc/9148432",
+"https://www.kommersant.ru/doc/9148414",
+"https://www.kommersant.ru/doc/9148400",
+"https://www.kommersant.ru/doc/9148256",
+"https://www.kommersant.ru/doc/9148239",
+"https://www.kommersant.ru/doc/9148242",
+"https://www.kommersant.ru/doc/9148196",
+"https://www.kommersant.ru/doc/9148233",
+"https://www.kommersant.ru/doc/9148223",
+"https://www.kommersant.ru/doc/9148226",
+"https://www.kommersant.ru/doc/9148214",
 "https://www.kommersant.ru/doc/9149626",
 "https://www.kommersant.ru/doc/9149642",
 "https://www.kommersant.ru/doc/9149641",
@@ -841,27 +856,14 @@
 "https://www.kommersant.ru/doc/9148778",
 "https://www.kommersant.ru/doc/9148791",
 "https://www.kommersant.ru/doc/9148481",
-"https://www.kommersant.ru/doc/9148494",
-"https://www.kommersant.ru/doc/9148474",
-"https://www.kommersant.ru/doc/9148488",
-"https://www.kommersant.ru/doc/9148477",
-"https://www.kommersant.ru/doc/9148478",
-"https://www.kommersant.ru/doc/9148309",
-"https://www.kommersant.ru/doc/9148475",
-"https://www.kommersant.ru/doc/9148476",
-"https://www.kommersant.ru/doc/9148471",
-"https://www.kommersant.ru/doc/9148472",
-"https://www.kommersant.ru/doc/9148470",
-"https://www.kommersant.ru/doc/9148469",
-"https://www.kommersant.ru/doc/9148468",
-"https://www.kommersant.ru/doc/9148461",
-"https://www.kommersant.ru/doc/9148456",
-"https://www.kommersant.ru/doc/9148381"
+"https://www.kommersant.ru/doc/9148494"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b116ae24e0ca2679db4a1c6",
+"rssexport.rbc.ru:quote:6b127eb1c97181495d40cf38",
 "rssexport.rbc.ru:economics:6b12708f7146d7e137c59e12",
 "rssexport.rbc.ru:society:6b12707f6d04bdbf76a7093f",
 "rssexport.rbc.ru:society:6b12805a6e478a6dfee307e1",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:quote:6b0d73e24726b2d7de0cd540",
 "rssexport.rbc.ru:society:6b0efdd5b2015af737582ce9",
 "rssexport.rbc.ru:society:6b0efcc9f62b105c7cd6e254",
-"rssexport.rbc.ru:technology_and_media:6b0ef6663266fe99d09fe03c",
-"rssexport.rbc.ru:politics:6b0ed9e57493f1f2e354a823",
-"rssexport.rbc.ru:sport:6b0ef8a8740bcd7afdc19361"
+"rssexport.rbc.ru:technology_and_media:6b0ef6663266fe99d09fe03c"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115812/",
+"https://habr.com/ru/articles/1115488/",
+"https://habr.com/ru/articles/1115810/",
 "https://habr.com/ru/companies/ruvds/articles/1115636/",
 "https://habr.com/ru/articles/1115806/",
 "https://habr.com/ru/articles/1115778/",
@@ -1867,15 +1870,14 @@
 "https://habr.com/ru/companies/raketa_pay/articles/1114700/",
 "https://habr.com/ru/articles/1114702/",
 "https://habr.com/ru/companies/postgrespro/articles/1114154/",
-"https://habr.com/ru/articles/1114698/",
-"https://habr.com/ru/articles/1114692/",
-"https://habr.com/ru/articles/1114694/",
-"https://habr.com/ru/articles/1114690/"
+"https://habr.com/ru/articles/1114698/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_issledovanie_bolee_60_kompanij",
+"https://www.cnews.ru/news/top/2026-12-04_novoe_krivoe_obnovlenie",
 "https://www.cnews.ru/news/line/2026-12-04_opros_vk_education_63_studentov",
 "https://www.cnews.ru/news/line/2026-12-04_krasnoyarskij_kraj_usilil",
 "https://www.cnews.ru/news/line/2026-12-04_akademiya_it-obrazovaniya",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_effekt_ot_tsifrovoj_transformatsii",
 "https://www.cnews.ru/news/line/2026-11-30_kartochnye_printery_tretego",
 "https://www.cnews.ru/news/line/2026-11-30_solar_chislo_zablokirovannyh",
-"https://www.cnews.ru/news/line/2026-11-30_vypushchena_subd_tantor_postgres_18",
-"https://www.cnews.ru/news/line/2026-11-30_krasnoyarskij_kraj_popal",
-"https://www.cnews.ru/news/line/2026-11-30_mar_consult_48_polozhitelno_otnosyatsya"
+"https://www.cnews.ru/news/line/2026-11-30_vypushchena_subd_tantor_postgres_18"
 ],
 "fails": 0
 },
