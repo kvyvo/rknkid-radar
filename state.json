@@ -860,7 +860,7 @@
 "https://www.kommersant.ru/doc/9148488",
 "https://www.kommersant.ru/doc/9148477"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
@@ -1373,6 +1373,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/speshu_ai/articles/1115886/",
+"https://habr.com/ru/articles/1115880/",
 "https://habr.com/ru/articles/1115878/",
 "https://habr.com/ru/companies/ibs/articles/1115868/",
 "https://habr.com/ru/companies/pt/articles/1115508/",
@@ -1870,14 +1872,13 @@
 "https://habr.com/ru/articles/1114786/",
 "https://habr.com/ru/companies/habr/articles/1114736/",
 "https://habr.com/ru/articles/1114784/",
-"https://habr.com/ru/articles/1114602/",
-"https://habr.com/ru/articles/1114770/",
-"https://habr.com/ru/articles/1114764/"
+"https://habr.com/ru/articles/1114602/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_sitroniks_kt_i_rut_zaklyuchili",
 "https://www.cnews.ru/news/line/2026-12-04_sber_otkryvaet_ekosistemu",
 "https://www.cnews.ru/news/line/2026-12-04_novaya_audiosistema_hyundai_h-mc1238",
 "https://www.cnews.ru/news/top/2026-12-04_dnem_shkolniknochyu_groza",
@@ -2376,8 +2377,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_bolee_41_tysvideokonsultatsij",
 "https://www.cnews.ru/news/line/2026-11-30_tatarstan_voshel_v_top-5_regionov",
 "https://www.cnews.ru/news/line/2026-11-30_yandeks_rasshiril_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-30_astra_cloud_i_mont_otkryvayut_partneram",
-"https://www.cnews.ru/news/line/2026-11-30_hajtek_i_sguib_budut_vmeste"
+"https://www.cnews.ru/news/line/2026-11-30_astra_cloud_i_mont_otkryvayut_partneram"
 ],
 "fails": 0
 },
@@ -3837,6 +3837,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51368",
 "bazabazon/51367",
 "bazabazon/51365",
 "bazabazon/51364",
@@ -4335,13 +4336,13 @@
 "bazabazon/50647",
 "bazabazon/50646",
 "bazabazon/50642",
-"bazabazon/50640",
-"bazabazon/50638"
+"bazabazon/50640"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102764",
 "shot_shot/102763",
 "shot_shot/102754",
 "shot_shot/102753",
@@ -4840,8 +4841,7 @@
 "shot_shot/101964",
 "shot_shot/101963",
 "shot_shot/101960",
-"shot_shot/101959",
-"shot_shot/101958"
+"shot_shot/101959"
 ],
 "fails": 0
 }
