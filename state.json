@@ -357,6 +357,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149561",
+"https://www.kommersant.ru/doc/9149562",
 "https://www.kommersant.ru/doc/9149557",
 "https://www.kommersant.ru/doc/9149518",
 "https://www.kommersant.ru/doc/9149547",
@@ -854,14 +856,16 @@
 "https://www.kommersant.ru/doc/9147493",
 "https://www.kommersant.ru/doc/9147490",
 "https://www.kommersant.ru/doc/9147487",
-"https://www.kommersant.ru/doc/9147484",
-"https://www.kommersant.ru/doc/9147482",
-"https://www.kommersant.ru/doc/9147478"
+"https://www.kommersant.ru/doc/9147484"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b118cf08d828e856204c9fd",
+"rssexport.rbc.ru:sport:6b126f19b2bfe1aa3cbcdf97",
+"rssexport.rbc.ru:politics:6b127216b78216f6dda66613",
+"rssexport.rbc.ru:business:6b126444e58d66652f3f3d5e",
 "rssexport.rbc.ru:society:6b126add2519ba11d5739d8d",
 "rssexport.rbc.ru:society:6b12638f2519ba11d5739d85",
 "rssexport.rbc.ru:sport:6b126993eef991bb2b7e89c9",
@@ -1357,11 +1361,7 @@
 "rssexport.rbc.ru:politics:6b0ee6e4d10e7a435f2ac73d",
 "rssexport.rbc.ru:politics:6b0ee565ebb317d1d2607df4",
 "rssexport.rbc.ru:society:6b0ee3f47ed6e1bdd751db4e",
-"rssexport.rbc.ru:economics:6b0ecc1d1549ffdf30d37e0a",
-"rssexport.rbc.ru:politics:6b0ed8c42be3807501bc7d47",
-"rssexport.rbc.ru:politics:6b0edb854e607a0871593bae",
-"rssexport.rbc.ru:finances:6b0ede8063beb1c2537bbede",
-"rssexport.rbc.ru:politics:6b0edf26ebb317d1d2607dde"
+"rssexport.rbc.ru:economics:6b0ecc1d1549ffdf30d37e0a"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_hajtek_i_k2_nejroteh",
+"https://www.cnews.ru/news/line/2026-12-04_megafon_obespechil_svyazyu",
+"https://www.cnews.ru/news/line/2026-12-04_polzovateli_odnoklassnikov",
 "https://www.cnews.ru/news/line/2026-12-04_v_kolledzhe_itmoskva_nachali",
 "https://www.cnews.ru/news/line/2026-12-04_sberbank_vernul_beskontaktnuyu",
 "https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
@@ -2372,10 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_usergate_zanyal_pervoe_mesto_na",
 "https://www.cnews.ru/news/line/2026-11-30_developery_perehodyat_k_avtomatizatsii",
 "https://www.cnews.ru/news/line/2026-11-30_iva_technologies_predstavila_funktsiyu",
-"https://www.cnews.ru/news/line/2026-11-30_kiberucheniya_v_gk_severles",
-"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_gk_fsk_budut_razvivat",
-"https://www.cnews.ru/news/line/2026-11-30_tret_rossiyan_v_2026_goformili",
-"https://www.cnews.ru/news/line/2026-11-30_tolko_4_iz_10_rossiyan_ne_somnevayutsya"
+"https://www.cnews.ru/news/line/2026-11-30_kiberucheniya_v_gk_severles"
 ],
 "fails": 0
 },
