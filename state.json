@@ -862,6 +862,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b123946def98d5dbef11583",
 "rssexport.rbc.ru:economics:6b1227276512ffc01b426f0b",
 "rssexport.rbc.ru:technology_and_media:6b122f9d4f1c6b58f2e038a6",
 "rssexport.rbc.ru:society:6b120f4d2519ba11d5739d64",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:politics:6b0e8df1d736994127bde147",
 "rssexport.rbc.ru:economics:6b0e8aa2e1276171d31a3b79",
 "rssexport.rbc.ru:society:6b0e8c3dbfd57de635ab6853",
-"rssexport.rbc.ru:economics:6b097764965e275022b2ab13",
-"rssexport.rbc.ru:quote:6b0e897126bbcea2083d3e57"
+"rssexport.rbc.ru:economics:6b097764965e275022b2ab13"
 ],
 "fails": 0
 },
