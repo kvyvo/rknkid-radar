@@ -357,6 +357,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149557",
 "https://www.kommersant.ru/doc/9149518",
 "https://www.kommersant.ru/doc/9149547",
 "https://www.kommersant.ru/doc/9149535",
@@ -855,13 +856,13 @@
 "https://www.kommersant.ru/doc/9147487",
 "https://www.kommersant.ru/doc/9147484",
 "https://www.kommersant.ru/doc/9147482",
-"https://www.kommersant.ru/doc/9147478",
-"https://www.kommersant.ru/doc/9147479"
+"https://www.kommersant.ru/doc/9147478"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b12638f2519ba11d5739d85",
 "rssexport.rbc.ru:sport:6b126993eef991bb2b7e89c9",
 "rssexport.rbc.ru:society:6b12636b7146d7e137c59dd8",
 "rssexport.rbc.ru:politics:6b1266757070c6bd295e1c82",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:politics:6b0edb854e607a0871593bae",
 "rssexport.rbc.ru:finances:6b0ede8063beb1c2537bbede",
 "rssexport.rbc.ru:politics:6b0edf26ebb317d1d2607dde",
-"rssexport.rbc.ru:quote:6b0e793bbbf41230622cdeee",
-"rssexport.rbc.ru:politics:6b086964a96e79184186b56e"
+"rssexport.rbc.ru:quote:6b0e793bbbf41230622cdeee"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115782/",
+"https://habr.com/ru/companies/megafon/articles/1115586/",
+"https://habr.com/ru/companies/speshu_ai/articles/1115780/",
 "https://habr.com/ru/companies/otus/articles/1113330/",
 "https://habr.com/ru/articles/1115772/",
 "https://habr.com/ru/articles/1115768/",
@@ -1867,15 +1870,14 @@
 "https://habr.com/ru/companies/selectel/articles/1114566/",
 "https://habr.com/ru/articles/1114646/",
 "https://habr.com/ru/companies/gptunnel/articles/1114644/",
-"https://habr.com/ru/articles/1114550/",
-"https://habr.com/ru/companies/betboom/articles/1114630/",
-"https://habr.com/ru/articles/1114636/",
-"https://habr.com/ru/articles/1114634/"
+"https://habr.com/ru/articles/1114550/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_v_kolledzhe_itmoskva_nachali",
+"https://www.cnews.ru/news/line/2026-12-04_sberbank_vernul_beskontaktnuyu",
 "https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
 "https://www.cnews.ru/news/line/2026-12-04_sochineniya_ege_vpervye_v_rossii",
 "https://www.cnews.ru/news/line/2026-12-04_veryat_iino_otvetstvennost",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_kiberucheniya_v_gk_severles",
 "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_gk_fsk_budut_razvivat",
 "https://www.cnews.ru/news/line/2026-11-30_tret_rossiyan_v_2026_goformili",
-"https://www.cnews.ru/news/line/2026-11-30_tolko_4_iz_10_rossiyan_ne_somnevayutsya",
-"https://www.cnews.ru/news/line/2026-11-30_infosistemy_dzhet_zaprosy",
-"https://www.cnews.ru/news/line/2026-11-30_polzovateli_mts_link"
+"https://www.cnews.ru/news/line/2026-11-30_tolko_4_iz_10_rossiyan_ne_somnevayutsya"
 ],
 "fails": 0
 },
