@@ -357,6 +357,29 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9159946",
+"https://www.kommersant.ru/doc/9148326",
+"https://www.kommersant.ru/doc/9148356",
+"https://www.kommersant.ru/doc/9148342",
+"https://www.kommersant.ru/doc/9148340",
+"https://www.kommersant.ru/doc/9148352",
+"https://www.kommersant.ru/doc/9148331",
+"https://www.kommersant.ru/doc/9148315",
+"https://www.kommersant.ru/doc/9148314",
+"https://www.kommersant.ru/doc/9148307",
+"https://www.kommersant.ru/doc/9148313",
+"https://www.kommersant.ru/doc/9148302",
+"https://www.kommersant.ru/doc/9148303",
+"https://www.kommersant.ru/doc/9148300",
+"https://www.kommersant.ru/doc/9148290",
+"https://www.kommersant.ru/doc/9148287",
+"https://www.kommersant.ru/doc/9148268",
+"https://www.kommersant.ru/doc/9148269",
+"https://www.kommersant.ru/doc/9148266",
+"https://www.kommersant.ru/doc/9148246",
+"https://www.kommersant.ru/doc/9148241",
+"https://www.kommersant.ru/doc/9148078",
+"https://www.kommersant.ru/doc/9148057",
 "https://www.kommersant.ru/doc/9159947",
 "https://www.kommersant.ru/doc/9159893",
 "https://www.kommersant.ru/doc/9148059",
@@ -833,35 +856,15 @@
 "https://www.kommersant.ru/doc/9148919",
 "https://www.kommersant.ru/doc/9148933",
 "https://www.kommersant.ru/doc/9148871",
-"https://www.kommersant.ru/doc/9148900",
-"https://www.kommersant.ru/doc/9148901",
-"https://www.kommersant.ru/doc/9148890",
-"https://www.kommersant.ru/doc/9148691",
-"https://www.kommersant.ru/doc/9148687",
-"https://www.kommersant.ru/doc/9148682",
-"https://www.kommersant.ru/doc/9148660",
-"https://www.kommersant.ru/doc/9148585",
-"https://www.kommersant.ru/doc/9148588",
-"https://www.kommersant.ru/doc/9148541",
-"https://www.kommersant.ru/doc/9148540",
-"https://www.kommersant.ru/doc/9148520",
-"https://www.kommersant.ru/doc/9148530",
-"https://www.kommersant.ru/doc/9148525",
-"https://www.kommersant.ru/doc/9148526",
-"https://www.kommersant.ru/doc/9148514",
-"https://www.kommersant.ru/doc/9148483",
-"https://www.kommersant.ru/doc/9148420",
-"https://www.kommersant.ru/doc/9148507",
-"https://www.kommersant.ru/doc/9148473",
-"https://www.kommersant.ru/doc/9148387",
-"https://www.kommersant.ru/doc/9148368",
-"https://www.kommersant.ru/doc/9148371",
-"https://www.kommersant.ru/doc/9148363"
+"https://www.kommersant.ru/doc/9148900"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b128cf549f2aedfc11d68f7",
+"rssexport.rbc.ru:politics:6b12839d87c1ad1460c68847",
+"rssexport.rbc.ru::6b128b8f57e9b7000e325d4c",
 "rssexport.rbc.ru:society:6b128b923cded50a608f0cf4",
 "rssexport.rbc.ru:sport:6b1287306b346700c75555cf",
 "rssexport.rbc.ru:politics:6b1283b3aa1e9e62ab8a4eb2",
@@ -1358,10 +1361,7 @@
 "rssexport.rbc.ru:sport:6b0f06df740bcd7afdc19393",
 "rssexport.rbc.ru:radio:6b0ef6b459ac0cf136a4a51a",
 "rssexport.rbc.ru:politics:6b0ef1b64e607a0871593bf7",
-"rssexport.rbc.ru:society:6b0f0410bd842d78aac99166",
-"rssexport.rbc.ru:society:6b0f02a5fa53ee4560abb0d6",
-"rssexport.rbc.ru:sport:6b0f01dbf7f6f7026018c486",
-"rssexport.rbc.ru:politics:6b0f055f740bcd7afdc1938d"
+"rssexport.rbc.ru:society:6b0f0410bd842d78aac99166"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_smartis_obyavil_o_post-view_integratsii",
+"https://www.cnews.ru/news/line/2026-12-04_filum_vypustil_novuyu_linejku",
 "https://www.cnews.ru/news/top/2026-11-30_effekt_ot_tsifrovoj_transformatsii",
 "https://www.cnews.ru/news/line/2026-12-04_lanit_predstavil_opyt",
 "https://www.cnews.ru/news/line/2026-12-04_na_yuzhnom_urale_vyroslo_chislo",
@@ -2373,9 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_uchenye_sozdali_sistemu_kompyuternogo",
 "https://www.cnews.ru/news/line/2026-11-30_kaluzhskij_merkator_i_sberbank",
 "https://www.cnews.ru/news/line/2026-11-30_k2_nejroteh_i_yadro_sozdayut",
-"https://www.cnews.ru/news/line/2026-11-30_f6_i_mgimo_zaklyuchili_soglashenie",
-"https://www.cnews.ru/news/line/2026-11-30_zamedlenie_najma_tolko",
-"https://www.cnews.ru/news/line/2026-11-30_cloudru_i_askona_obedinyayut"
+"https://www.cnews.ru/news/line/2026-11-30_f6_i_mgimo_zaklyuchili_soglashenie"
 ],
 "fails": 0
 },
@@ -3328,6 +3328,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79844",
 "mash/79843",
 "mash/79842",
 "mash/79841",
@@ -3826,8 +3827,7 @@
 "mash/79155",
 "mash/79154",
 "mash/79153",
-"mash/79152",
-"mash/79151"
+"mash/79152"
 ],
 "fails": 0
 },
@@ -4338,6 +4338,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102753",
 "shot_shot/102752",
 "shot_shot/102751",
 "shot_shot/102750",
@@ -4836,8 +4837,7 @@
 "shot_shot/101959",
 "shot_shot/101958",
 "shot_shot/101957",
-"shot_shot/101956",
-"shot_shot/101955"
+"shot_shot/101956"
 ],
 "fails": 0
 }
