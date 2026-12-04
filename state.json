@@ -862,6 +862,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b12173ca61a21a05e7bbc9d",
 "rssexport.rbc.ru:business:6b1181f3851a9498093e4a77",
 "rssexport.rbc.ru:politics:6b121bc387be97ef99aa6b30",
 "rssexport.rbc.ru:society:6b120a19285c74fa763e53f7",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:sport:6b0e707fd0ea076bb56e4e6e",
 "rssexport.rbc.ru:radio:6b0e8c0211c2710f29ea6dd3",
 "rssexport.rbc.ru:business:6b0e7619d0ea076bb56e4e73",
-"rssexport.rbc.ru:society:6b0e84afa98d6df01b0dca82",
-"rssexport.rbc.ru:society:6b0e7d8d927237f2130bd0ef"
+"rssexport.rbc.ru:society:6b0e84afa98d6df01b0dca82"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115086/",
 "https://habr.com/ru/articles/1115724/",
 "https://habr.com/ru/articles/1115722/",
 "https://habr.com/ru/companies/ispsystem/articles/1115720/",
@@ -1869,8 +1870,7 @@
 "https://habr.com/ru/articles/1114570/",
 "https://habr.com/ru/companies/selectel/articles/1113920/",
 "https://habr.com/ru/companies/aurorium/articles/1105258/",
-"https://habr.com/ru/articles/1114564/",
-"https://habr.com/ru/articles/1114562/"
+"https://habr.com/ru/articles/1114564/"
 ],
 "fails": 0
 },
