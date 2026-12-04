@@ -357,6 +357,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149538",
+"https://www.kommersant.ru/doc/9149537",
 "https://www.kommersant.ru/doc/9149498",
 "https://www.kommersant.ru/doc/9149530",
 "https://www.kommersant.ru/doc/9149524",
@@ -854,14 +856,14 @@
 "https://www.kommersant.ru/doc/9147474",
 "https://www.kommersant.ru/doc/9147471",
 "https://www.kommersant.ru/doc/9147462",
-"https://www.kommersant.ru/doc/9147456",
-"https://www.kommersant.ru/doc/9147453",
-"https://www.kommersant.ru/doc/9147452"
+"https://www.kommersant.ru/doc/9147456"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b126702778b710c89053890",
+"rssexport.rbc.ru:quote:6b1262107146d7e137c59dce",
 "rssexport.rbc.ru:society:6b12679617bdb1acae0e2bf1",
 "rssexport.rbc.ru:society:6b125b63778b710c89053878",
 "rssexport.rbc.ru:politics:6b1266237070c6bd295e1c7e",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:sport:6b0ede33d10e7a435f2ac700",
 "rssexport.rbc.ru:society:6b0edf7e7ed6e1bdd751db3e",
 "rssexport.rbc.ru:politics:6b0ed9db180793c9ee4eff72",
-"rssexport.rbc.ru:sport:6b0ed63606bebc54f2414067",
-"rssexport.rbc.ru:economics:6b0eb0d9bf44fef3f95cadb9",
-"rssexport.rbc.ru:business:6b0ed598d10e7a435f2ac6c4"
+"rssexport.rbc.ru:sport:6b0ed63606bebc54f2414067"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_gptunnel_razrabotala_ii-agenta",
 "https://www.cnews.ru/news/line/2026-12-04_dpd_sokratila_put_klienta",
 "https://www.cnews.ru/news/line/2026-12-04_kompaniya_smartdev_otkryla_dostup",
 "https://www.cnews.ru/news/line/2026-12-04_yakutskij_gaz_mozhet_stat",
@@ -2374,13 +2375,13 @@
 "https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
 "https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu",
 "https://www.cnews.ru/news/line/2026-11-30_t-bank_zapustil_kriptokoshelek",
-"https://www.cnews.ru/news/line/2026-11-30_yandeks_nedvizhimost_zapustila",
-"https://www.cnews.ru/news/line/2026-11-30_vgate_52_ot_koda_bezopasnosti"
+"https://www.cnews.ru/news/line/2026-11-30_yandeks_nedvizhimost_zapustila"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28809",
 "kod_ru/28808",
 "kod_ru/28807",
 "kod_ru/28806",
@@ -2879,8 +2880,7 @@
 "kod_ru/28297",
 "kod_ru/28298",
 "kod_ru/28299",
-"kod_ru/28300",
-"kod_ru/28301"
+"kod_ru/28300"
 ],
 "fails": 0
 },
