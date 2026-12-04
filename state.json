@@ -862,6 +862,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b12636b7146d7e137c59dd8",
+"rssexport.rbc.ru:politics:6b1266757070c6bd295e1c82",
+"rssexport.rbc.ru:politics:6b126cc8b2bfe1aa3cbcdf74",
 "rssexport.rbc.ru:politics:6b125d4f6b346700c75555b9",
 "rssexport.rbc.ru:technology_and_media:6b11895e8d828e856204c9f4",
 "rssexport.rbc.ru:politics:6b1261d64e3d4080f84dc35e",
@@ -1358,10 +1361,7 @@
 "rssexport.rbc.ru:politics:6b0edf26ebb317d1d2607dde",
 "rssexport.rbc.ru:quote:6b0e793bbbf41230622cdeee",
 "rssexport.rbc.ru:politics:6b086964a96e79184186b56e",
-"rssexport.rbc.ru:sport:6b0edea92be3807501bc7d56",
-"rssexport.rbc.ru:finances:6b0eda2c9100213a9c31eb69",
-"rssexport.rbc.ru:politics:6b0ee05e8f081963fc96fac2",
-"rssexport.rbc.ru:sport:6b0ede33d10e7a435f2ac700"
+"rssexport.rbc.ru:sport:6b0edea92be3807501bc7d56"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_sochineniya_ege_vpervye_v_rossii",
+"https://www.cnews.ru/news/line/2026-12-04_veryat_iino_otvetstvennost",
+"https://www.cnews.ru/news/line/2026-12-04_rossiyane_rasskazalikakie",
 "https://www.cnews.ru/news/line/2026-12-04_vdnh_otkryla_sezon_katka",
 "https://www.cnews.ru/news/line/2026-12-04_greenmdc_i_ministerstvo_innovatsij",
 "https://www.cnews.ru/news/line/2026-12-04_gptunnel_razrabotala_ii-agenta",
@@ -2372,10 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_tolko_4_iz_10_rossiyan_ne_somnevayutsya",
 "https://www.cnews.ru/news/line/2026-11-30_infosistemy_dzhet_zaprosy",
 "https://www.cnews.ru/news/line/2026-11-30_polzovateli_mts_link",
-"https://www.cnews.ru/news/line/2026-11-30_mvideo_vyhodit_na_rynok",
-"https://www.cnews.ru/news/line/2026-11-30_smart_monitor_obnovila_povedencheskuyu",
-"https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
-"https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu"
+"https://www.cnews.ru/news/line/2026-11-30_mvideo_vyhodit_na_rynok"
 ],
 "fails": 0
 },
