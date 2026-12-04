@@ -862,6 +862,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b12362f285c74fa763e5405",
 "rssexport.rbc.ru:society:6b123946def98d5dbef11583",
 "rssexport.rbc.ru:economics:6b1227276512ffc01b426f0b",
 "rssexport.rbc.ru:technology_and_media:6b122f9d4f1c6b58f2e038a6",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:finances:6b0e8ad0e1276171d31a3b7d",
 "rssexport.rbc.ru:politics:6b0e8df1d736994127bde147",
 "rssexport.rbc.ru:economics:6b0e8aa2e1276171d31a3b79",
-"rssexport.rbc.ru:society:6b0e8c3dbfd57de635ab6853",
-"rssexport.rbc.ru:economics:6b097764965e275022b2ab13"
+"rssexport.rbc.ru:society:6b0e8c3dbfd57de635ab6853"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih",
 "https://www.cnews.ru/news/line/2026-12-04_zhiteli_habarovskogo_kraya",
 "https://www.cnews.ru/news/line/2026-12-04_mts_usilila_set_lte_v_kazachem",
 "https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_gk_softline_i_rr-teh_rasshiryayut",
 "https://www.cnews.ru/news/line/2026-11-30_vernyj_i_kontur_zapustili",
 "https://www.cnews.ru/news/top/2026-11-23_sdelat_windows_11_snova_velikoj",
-"https://www.cnews.ru/news/top/2026-11-30_google_massovo_banit_rossiyan",
-"https://www.cnews.ru/news/line/2026-11-30_poe_do_90_vt_na_port_telekommunikatsionnye"
+"https://www.cnews.ru/news/top/2026-11-30_google_massovo_banit_rossiyan"
 ],
 "fails": 0
 },
