@@ -862,6 +862,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b11723274eac375fd2f2810",
 "rssexport.rbc.ru:politics:6b12542a2519ba11d5739d70",
 "rssexport.rbc.ru:politics:6b124b6d30c1b69508af7941",
 "rssexport.rbc.ru:politics:6b124350063cb40333a674a2",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:society:6b0ed04a8f081963fc96fa6f",
 "rssexport.rbc.ru::6b0ed66006bebc54f2414069",
 "rssexport.rbc.ru:politics:6b0e8d00bfd57de635ab6856",
-"rssexport.rbc.ru:society:6b0ed34e06bebc54f2414062",
-"rssexport.rbc.ru:economics:6b0ead0ce1276171d31a3bf5"
+"rssexport.rbc.ru:society:6b0ed34e06bebc54f2414062"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_zhiteli_ekaterinburga_protestirovali",
 "https://www.cnews.ru/news/line/2026-12-04_megafon_dobavil_4g-skorosti",
 "https://www.cnews.ru/news/line/2026-12-04_pochti_60_ofisnyh_sotrudnikov",
 "https://www.cnews.ru/news/line/2026-12-04_sfery_gostepriimstva_i_transporta",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_stolichnyj_3d-printer_dlya_pechati",
 "https://www.cnews.ru/news/top/2026-11-23_softlajn_rezko_sokratil",
 "https://www.cnews.ru/news/top/2026-11-23_sovladeltsu_gigantskogo",
-"https://www.cnews.ru/news/top/2026-11-23_iz-za_ii_gosvedomstva_i_kompanii",
-"https://www.cnews.ru/news/line/2026-11-30_bftholding_integriroval"
+"https://www.cnews.ru/news/top/2026-11-23_iz-za_ii_gosvedomstva_i_kompanii"
 ],
 "fails": 0
 },
@@ -3832,6 +3832,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51354",
 "bazabazon/51353",
 "bazabazon/51351",
 "bazabazon/51350",
@@ -4330,8 +4331,7 @@
 "bazabazon/50633",
 "bazabazon/50631",
 "bazabazon/50630",
-"bazabazon/50628",
-"bazabazon/50627"
+"bazabazon/50628"
 ],
 "fails": 0
 },
