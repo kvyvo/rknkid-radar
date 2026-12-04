@@ -862,6 +862,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b125b63778b710c89053878",
+"rssexport.rbc.ru:politics:6b1266237070c6bd295e1c7e",
 "rssexport.rbc.ru:technology_and_media:6b125d1f778b710c8905387c",
 "rssexport.rbc.ru:politics:6b124c3c154697070bc03069",
 "rssexport.rbc.ru:politics:6b125d8b486b1944048c43ba",
@@ -1359,9 +1361,7 @@
 "rssexport.rbc.ru:sport:6b0ed63606bebc54f2414067",
 "rssexport.rbc.ru:economics:6b0eb0d9bf44fef3f95cadb9",
 "rssexport.rbc.ru:business:6b0ed598d10e7a435f2ac6c4",
-"rssexport.rbc.ru:technology_and_media:6b0ece002be3807501bc7d17",
-"rssexport.rbc.ru:politics:6b0eda10db3b9248e34b62e2",
-"rssexport.rbc.ru::6b0ed9c7d10e7a435f2ac6da"
+"rssexport.rbc.ru:technology_and_media:6b0ece002be3807501bc7d17"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115768/",
+"https://habr.com/ru/companies/yandex/articles/1115528/",
 "https://habr.com/ru/articles/1115766/",
 "https://habr.com/ru/companies/ruvds/articles/1109210/",
 "https://habr.com/ru/articles/1115044/",
@@ -1868,14 +1870,16 @@
 "https://habr.com/ru/articles/1114636/",
 "https://habr.com/ru/articles/1114634/",
 "https://habr.com/ru/articles/1114628/",
-"https://habr.com/ru/companies/finam_broker/articles/1114608/",
-"https://habr.com/ru/articles/1114624/",
-"https://habr.com/ru/companies/orion_soft/articles/1114622/"
+"https://habr.com/ru/companies/finam_broker/articles/1114608/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_dpd_sokratila_put_klienta",
+"https://www.cnews.ru/news/line/2026-12-04_kompaniya_smartdev_otkryla_dostup",
+"https://www.cnews.ru/news/line/2026-12-04_yakutskij_gaz_mozhet_stat",
+"https://www.cnews.ru/news/top/2026-12-04_tormozit_internet_vinovata",
 "https://www.cnews.ru/news/line/2026-12-04_yandex_b2b_tech_predstavila_ii-pentestera",
 "https://www.cnews.ru/news/line/2026-12-04_korus_konsalting_obedinil",
 "https://www.cnews.ru/news/line/2026-12-04_uchenye_pnipu_sozdali_programmu",
@@ -2371,11 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu",
 "https://www.cnews.ru/news/line/2026-11-30_t-bank_zapustil_kriptokoshelek",
 "https://www.cnews.ru/news/line/2026-11-30_yandeks_nedvizhimost_zapustila",
-"https://www.cnews.ru/news/line/2026-11-30_vgate_52_ot_koda_bezopasnosti",
-"https://www.cnews.ru/news/line/2026-11-30_tsentr_sertifikatsii_aladdin_enterprise",
-"https://www.cnews.ru/news/line/2026-11-30_corpsoft24_zapustil_novoe_napravlenie",
-"https://www.cnews.ru/news/top/2026-11-23_iz_litsenzionnogo_soglasheniya",
-"https://www.cnews.ru/news/top/2026-11-23_ataki_bpla_razognali_spros"
+"https://www.cnews.ru/news/line/2026-11-30_vgate_52_ot_koda_bezopasnosti"
 ],
 "fails": 0
 },
@@ -3327,6 +3327,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79839",
 "mash/79837",
 "mash/79836",
 "mash/79834",
@@ -3825,8 +3826,7 @@
 "mash/79150",
 "mash/79148",
 "mash/79143",
-"mash/79144",
-"mash/79145"
+"mash/79144"
 ],
 "fails": 0
 },
