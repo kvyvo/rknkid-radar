@@ -357,6 +357,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149388",
+"https://www.kommersant.ru/doc/9149368",
 "https://www.kommersant.ru/doc/9149407",
 "https://www.kommersant.ru/doc/9149420",
 "https://www.kommersant.ru/doc/9149412",
@@ -854,9 +856,7 @@
 "https://www.kommersant.ru/doc/9147068",
 "https://www.kommersant.ru/doc/9147096",
 "https://www.kommersant.ru/doc/9147095",
-"https://www.kommersant.ru/doc/9147027",
-"https://www.kommersant.ru/doc/9147087",
-"https://www.kommersant.ru/doc/9147062"
+"https://www.kommersant.ru/doc/9147027"
 ],
 "fails": 0
 },
@@ -1876,6 +1876,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-04_hhru_dolya_priglashenij_soiskatelyam",
 "https://www.cnews.ru/news/line/2026-12-04_podklyuchit_sberbiznes",
 "https://www.cnews.ru/news/line/2026-12-04_arktiktelekom_i_megafon",
 "https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih_2",
@@ -2374,8 +2375,7 @@
 "https://www.cnews.ru/news/line/2026-11-30_ao_oek_uskorilo_podgotovku",
 "https://www.cnews.ru/news/line/2026-11-30_marketplejs_gruzoperevozok",
 "https://www.cnews.ru/news/top/2026-11-23_golografiya_sverhvysokogo",
-"https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-11-30_wildberries_zapustila_spetsialnyj"
+"https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti"
 ],
 "fails": 0
 },
