@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115738/",
 "https://habr.com/ru/articles/1115718/",
 "https://habr.com/ru/articles/1115736/",
 "https://habr.com/ru/articles/1115348/",
@@ -1869,8 +1870,7 @@
 "https://habr.com/ru/articles/1114592/",
 "https://habr.com/ru/companies/amiga_ru/articles/1114590/",
 "https://habr.com/ru/companies/astralinux/articles/1114586/",
-"https://habr.com/ru/articles/1114584/",
-"https://habr.com/ru/articles/1114582/"
+"https://habr.com/ru/articles/1114584/"
 ],
 "fails": 0
 },
@@ -4337,6 +4337,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102739",
 "shot_shot/102738",
 "shot_shot/102737",
 "shot_shot/102736",
@@ -4835,8 +4836,7 @@
 "shot_shot/101951",
 "shot_shot/101950",
 "shot_shot/101949",
-"shot_shot/101945",
-"shot_shot/101944"
+"shot_shot/101945"
 ],
 "fails": 0
 }
