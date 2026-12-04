@@ -862,6 +862,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b11f968def98d5dbef11578",
 "rssexport.rbc.ru:business:6b12082a30c1b69508af7915",
 "rssexport.rbc.ru:politics:6b12018c778b710c8905383f",
 "rssexport.rbc.ru:politics:6b120127dfa7cc16ede8d5f1",
@@ -1360,8 +1361,7 @@
 "rssexport.rbc.ru:economics:6b0e870139b43001a0d00f84",
 "rssexport.rbc.ru:quote:6adb4a5f9a79473f2c3a3bfd",
 "rssexport.rbc.ru:politics:6b0e7d878406c85d92152c3d",
-"rssexport.rbc.ru:sport:6b0e7f95a066fb34f0ee943f",
-"rssexport.rbc.ru:society:6b0e876fe1276171d31a3b5a"
+"rssexport.rbc.ru:sport:6b0e7f95a066fb34f0ee943f"
 ],
 "fails": 0
 },
@@ -1371,6 +1371,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ispsystem/articles/1115720/",
 "https://habr.com/ru/articles/1115716/",
 "https://habr.com/ru/articles/1115714/",
 "https://habr.com/ru/articles/1115708/",
@@ -1869,8 +1870,7 @@
 "https://habr.com/ru/articles/1114564/",
 "https://habr.com/ru/articles/1114562/",
 "https://habr.com/ru/companies/avitoads/articles/1114560/",
-"https://habr.com/ru/companies/T1Holding/articles/1114120/",
-"https://habr.com/ru/articles/1114558/"
+"https://habr.com/ru/companies/T1Holding/articles/1114120/"
 ],
 "fails": 0
 },
