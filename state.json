@@ -365,6 +365,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164470",
 "https://www.kommersant.ru/doc/9164468",
 "https://www.kommersant.ru/doc/9164467",
 "https://www.kommersant.ru/doc/9164464",
@@ -863,8 +864,7 @@
 "https://www.kommersant.ru/doc/9148214",
 "https://www.kommersant.ru/doc/9148190",
 "https://www.kommersant.ru/doc/9148188",
-"https://www.kommersant.ru/doc/9147957",
-"https://www.kommersant.ru/doc/9147960"
+"https://www.kommersant.ru/doc/9147957"
 ],
 "fails": 0
 },
@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 105
+"fails": 106
 },
 "fontanka": {
 "seen": [],
@@ -3848,6 +3848,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51404",
 "bazabazon/51403",
 "bazabazon/51400",
 "bazabazon/51398",
@@ -4346,8 +4347,7 @@
 "bazabazon/50671",
 "bazabazon/50670",
 "bazabazon/50669",
-"bazabazon/50668",
-"bazabazon/50667"
+"bazabazon/50668"
 ],
 "fails": 0
 },
