@@ -1370,7 +1370,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 21
+"fails": 22
 },
 "fontanka": {
 "seen": [],
@@ -1378,6 +1378,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115750/",
 "https://habr.com/ru/companies/yadro/articles/1115940/",
 "https://habr.com/ru/articles/1116170/",
 "https://habr.com/ru/companies/selectel/articles/1113700/",
@@ -1876,8 +1877,7 @@
 "https://habr.com/ru/articles/1115054/",
 "https://habr.com/ru/articles/1115052/",
 "https://habr.com/ru/companies/runity/articles/1115048/",
-"https://habr.com/ru/articles/1114990/",
-"https://habr.com/ru/articles/1115040/"
+"https://habr.com/ru/articles/1114990/"
 ],
 "fails": 0
 },
