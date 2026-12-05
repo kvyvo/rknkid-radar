@@ -363,6 +363,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164306",
 "https://www.kommersant.ru/doc/9164304",
 "https://www.kommersant.ru/doc/9164303",
 "https://www.kommersant.ru/doc/9164302",
@@ -861,8 +862,7 @@
 "https://www.kommersant.ru/doc/9148168",
 "https://www.kommersant.ru/doc/9148157",
 "https://www.kommersant.ru/doc/9148133",
-"https://www.kommersant.ru/doc/9148136",
-"https://www.kommersant.ru/doc/9148093"
+"https://www.kommersant.ru/doc/9148136"
 ],
 "fails": 0
 },
@@ -1377,6 +1377,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115756/",
 "https://habr.com/ru/articles/1116186/",
 "https://habr.com/ru/articles/1116184/",
 "https://habr.com/ru/articles/1115882/",
@@ -1875,8 +1876,7 @@
 "https://habr.com/ru/articles/1114960/",
 "https://habr.com/ru/companies/vkusvill/articles/1114964/",
 "https://habr.com/ru/articles/1114958/",
-"https://habr.com/ru/articles/1114956/",
-"https://habr.com/ru/articles/1114952/"
+"https://habr.com/ru/articles/1114956/"
 ],
 "fails": 0
 },
