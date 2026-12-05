@@ -365,6 +365,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164428",
 "https://www.kommersant.ru/doc/9164424",
 "https://www.kommersant.ru/doc/9164420",
 "https://www.kommersant.ru/doc/9164413",
@@ -863,8 +864,7 @@
 "https://www.kommersant.ru/doc/9147733",
 "https://www.kommersant.ru/doc/9147364",
 "https://www.kommersant.ru/doc/9147725",
-"https://www.kommersant.ru/doc/9147716",
-"https://www.kommersant.ru/doc/9147711"
+"https://www.kommersant.ru/doc/9147716"
 ],
 "fails": 0
 },
@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 70
+"fails": 71
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116306/",
+"https://habr.com/ru/companies/ruvds/articles/1100868/",
+"https://habr.com/ru/articles/1115512/",
 "https://habr.com/ru/articles/1116304/",
 "https://habr.com/ru/companies/aenix/articles/1116300/",
 "https://habr.com/ru/companies/ru_mts/articles/1115938/",
@@ -1875,10 +1878,7 @@
 "https://habr.com/ru/articles/1114380/",
 "https://habr.com/ru/articles/1115140/",
 "https://habr.com/ru/articles/1115138/",
-"https://habr.com/ru/articles/1115134/",
-"https://habr.com/ru/companies/aktiv-company/articles/1115132/",
-"https://habr.com/ru/companies/selectel/articles/1115130/",
-"https://habr.com/ru/companies/spring_aio/articles/1115126/"
+"https://habr.com/ru/articles/1115134/"
 ],
 "fails": 0
 },
@@ -3342,6 +3342,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79881",
 "mash/79880",
 "mash/79879",
 "mash/79878",
@@ -3840,8 +3841,7 @@
 "mash/79199",
 "mash/79197",
 "mash/79195",
-"mash/79193",
-"mash/79192"
+"mash/79193"
 ],
 "fails": 0
 },
