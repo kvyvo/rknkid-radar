@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 113
+"fails": 114
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115278/",
+"https://habr.com/ru/articles/1116362/",
+"https://habr.com/ru/articles/1116364/",
 "https://habr.com/ru/articles/1116128/",
 "https://habr.com/ru/articles/1115046/",
 "https://habr.com/ru/companies/bothub/articles/1116350/",
@@ -1875,10 +1878,7 @@
 "https://habr.com/ru/companies/yadro/articles/1115148/",
 "https://habr.com/ru/companies/cloud_ru/articles/1115192/",
 "https://habr.com/ru/articles/1115188/",
-"https://habr.com/ru/articles/1115186/",
-"https://habr.com/ru/articles/1115144/",
-"https://habr.com/ru/articles/1115180/",
-"https://habr.com/ru/articles/1115178/"
+"https://habr.com/ru/articles/1115186/"
 ],
 "fails": 0
 },
@@ -3343,6 +3343,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79892",
 "mash/79888",
 "mash/79883",
 "mash/79882",
@@ -3841,8 +3842,7 @@
 "mash/79204",
 "mash/79203",
 "mash/79202",
-"mash/79200",
-"mash/79199"
+"mash/79200"
 ],
 "fails": 0
 },
