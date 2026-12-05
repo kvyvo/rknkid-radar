@@ -365,6 +365,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164403",
+"https://www.kommersant.ru/doc/9149424",
+"https://www.kommersant.ru/doc/9149407",
+"https://www.kommersant.ru/doc/9149420",
+"https://www.kommersant.ru/doc/9149412",
+"https://www.kommersant.ru/doc/9149401",
+"https://www.kommersant.ru/doc/9149405",
+"https://www.kommersant.ru/doc/9149403",
 "https://www.kommersant.ru/doc/9149398",
 "https://www.kommersant.ru/doc/9149397",
 "https://www.kommersant.ru/doc/9149394",
@@ -856,15 +864,7 @@
 "https://www.kommersant.ru/doc/9163616",
 "https://www.kommersant.ru/doc/9163611",
 "https://www.kommersant.ru/doc/9163591",
-"https://www.kommersant.ru/doc/9163604",
-"https://www.kommersant.ru/doc/9163590",
-"https://www.kommersant.ru/doc/9163574",
-"https://www.kommersant.ru/doc/9163514",
-"https://www.kommersant.ru/doc/9163506",
-"https://www.kommersant.ru/doc/9149436",
-"https://www.kommersant.ru/doc/9149440",
-"https://www.kommersant.ru/doc/9149430",
-"https://www.kommersant.ru/doc/9149427"
+"https://www.kommersant.ru/doc/9163604"
 ],
 "fails": 0
 },
@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 56
+"fails": 57
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116264/",
 "https://habr.com/ru/articles/1116262/",
 "https://habr.com/ru/articles/1116260/",
 "https://habr.com/ru/articles/1116258/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/companies/studyai/articles/1114632/",
 "https://habr.com/ru/articles/1112100/",
 "https://habr.com/ru/companies/severstal/articles/1115110/",
-"https://habr.com/ru/articles/1115108/",
-"https://habr.com/ru/articles/1115106/"
+"https://habr.com/ru/articles/1115108/"
 ],
 "fails": 0
 },
