@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 65
+"fails": 66
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/aenix/articles/1116300/",
 "https://habr.com/ru/companies/ru_mts/articles/1115938/",
 "https://habr.com/ru/articles/1116290/",
 "https://habr.com/ru/articles/1116280/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/companies/aktiv-company/articles/1115132/",
 "https://habr.com/ru/companies/selectel/articles/1115130/",
 "https://habr.com/ru/companies/spring_aio/articles/1115126/",
-"https://habr.com/ru/articles/1113848/",
-"https://habr.com/ru/articles/1115116/"
+"https://habr.com/ru/articles/1113848/"
 ],
 "fails": 0
 },
@@ -2389,6 +2389,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28823",
 "kod_ru/28822",
 "kod_ru/28821",
 "kod_ru/28820",
@@ -2887,8 +2888,7 @@
 "kod_ru/28316",
 "kod_ru/28315",
 "kod_ru/28314",
-"kod_ru/28313",
-"kod_ru/28312"
+"kod_ru/28313"
 ],
 "fails": 0
 },
