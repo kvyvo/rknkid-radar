@@ -355,7 +355,7 @@
 "ec5e18f75a17f0bc",
 "5b768f89f8ac81a4"
 ],
-"fails": 1
+"fails": 0
 },
 "ya_music_transparency": {
 "seen": [],
@@ -868,6 +868,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b138eb9bc7c7789581b78df",
 "rssexport.rbc.ru:politics:6b13875a17aba827a26bb092",
 "rssexport.rbc.ru:politics:6b1381cb18e55a768075b67e",
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
@@ -1366,8 +1367,7 @@
 "rssexport.rbc.ru:politics:6b1077073e3f089c5992f665",
 "rssexport.rbc.ru:society:6b107d666835f2842b8e87cb",
 "rssexport.rbc.ru:sport:6b1082ba3e3f089c5992f67a",
-"rssexport.rbc.ru:sport:6b1079384810c0e530828658",
-"rssexport.rbc.ru:politics:6b1076c0afa6a40d5b3eafd0"
+"rssexport.rbc.ru:sport:6b1079384810c0e530828658"
 ],
 "fails": 0
 },
