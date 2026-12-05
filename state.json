@@ -365,6 +365,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164368",
+"https://www.kommersant.ru/doc/9164366",
 "https://www.kommersant.ru/doc/9164363",
 "https://www.kommersant.ru/doc/9164358",
 "https://www.kommersant.ru/doc/9164354",
@@ -862,9 +864,7 @@
 "https://www.kommersant.ru/doc/9148424",
 "https://www.kommersant.ru/doc/9148383",
 "https://www.kommersant.ru/doc/9148417",
-"https://www.kommersant.ru/doc/9148415",
-"https://www.kommersant.ru/doc/9148410",
-"https://www.kommersant.ru/doc/9148407"
+"https://www.kommersant.ru/doc/9148415"
 ],
 "fails": 0
 },
@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 30
+"fails": 31
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116240/",
+"https://habr.com/ru/articles/1116238/",
 "https://habr.com/ru/companies/ru_mts/articles/1116000/",
 "https://habr.com/ru/companies/ruvds/articles/1116008/",
 "https://habr.com/ru/companies/selectel/articles/1116026/",
@@ -1876,9 +1878,7 @@
 "https://habr.com/ru/companies/rvision/articles/1115082/",
 "https://habr.com/ru/articles/1115080/",
 "https://habr.com/ru/companies/kaspersky/articles/1114916/",
-"https://habr.com/ru/articles/1114502/",
-"https://habr.com/ru/companies/x-com/articles/1115076/",
-"https://habr.com/ru/articles/1115074/"
+"https://habr.com/ru/articles/1114502/"
 ],
 "fails": 0
 },
