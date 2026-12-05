@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 106
+"fails": 107
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/bothub/articles/1116350/",
 "https://habr.com/ru/articles/1116338/",
 "https://habr.com/ru/articles/1116336/",
 "https://habr.com/ru/companies/timeweb/articles/1116230/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/articles/1115180/",
 "https://habr.com/ru/articles/1115178/",
 "https://habr.com/ru/articles/1115176/",
-"https://habr.com/ru/articles/1115174/",
-"https://habr.com/ru/companies/naumen/articles/1115168/"
+"https://habr.com/ru/articles/1115174/"
 ],
 "fails": 0
 },
