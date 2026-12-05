@@ -868,6 +868,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1393aa093c571b4d73c0bc",
 "rssexport.rbc.ru:politics:6b137854f405eb05850229b1",
 "rssexport.rbc.ru:politics:6b1350eaf793fad6eb8ba358",
 "rssexport.rbc.ru:politics:6b1391a779a9918193a6ef42",
@@ -1366,8 +1367,7 @@
 "rssexport.rbc.ru:politics:6b10969fafa6a40d5b3eafd8",
 "rssexport.rbc.ru:society:6b109010887401b71a88f6fc",
 "rssexport.rbc.ru:politics:6b1085d88b72afc92f49e0f3",
-"rssexport.rbc.ru:politics:6b108d16ed28cf38f591c91d",
-"rssexport.rbc.ru:politics:6b1077073e3f089c5992f665"
+"rssexport.rbc.ru:politics:6b108d16ed28cf38f591c91d"
 ],
 "fails": 0
 },
@@ -1377,6 +1377,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115964/",
 "https://habr.com/ru/articles/1115756/",
 "https://habr.com/ru/articles/1116186/",
 "https://habr.com/ru/articles/1116184/",
@@ -1875,8 +1876,7 @@
 "https://habr.com/ru/companies/syntx_ai/articles/1114910/",
 "https://habr.com/ru/articles/1114960/",
 "https://habr.com/ru/companies/vkusvill/articles/1114964/",
-"https://habr.com/ru/articles/1114958/",
-"https://habr.com/ru/articles/1114956/"
+"https://habr.com/ru/articles/1114958/"
 ],
 "fails": 0
 },
