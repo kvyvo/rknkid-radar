@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 116
+"fails": 117
 },
 "fontanka": {
 "seen": [],
@@ -3343,6 +3343,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79893",
 "mash/79892",
 "mash/79888",
 "mash/79883",
@@ -3841,8 +3842,7 @@
 "mash/79205",
 "mash/79204",
 "mash/79203",
-"mash/79202",
-"mash/79200"
+"mash/79202"
 ],
 "fails": 0
 },
