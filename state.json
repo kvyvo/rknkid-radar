@@ -365,6 +365,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164409",
+"https://www.kommersant.ru/doc/9163867",
+"https://www.kommersant.ru/doc/9163854",
+"https://www.kommersant.ru/doc/9163846",
+"https://www.kommersant.ru/doc/9163793",
+"https://www.kommersant.ru/doc/9163823",
+"https://www.kommersant.ru/doc/9163824",
+"https://www.kommersant.ru/doc/9163787",
+"https://www.kommersant.ru/doc/9163717",
+"https://www.kommersant.ru/doc/9163712",
+"https://www.kommersant.ru/doc/9163680",
 "https://www.kommersant.ru/doc/9164408",
 "https://www.kommersant.ru/doc/9163687",
 "https://www.kommersant.ru/doc/9163673",
@@ -853,18 +864,7 @@
 "https://www.kommersant.ru/doc/9147648",
 "https://www.kommersant.ru/doc/9147621",
 "https://www.kommersant.ru/doc/9147634",
-"https://www.kommersant.ru/doc/9147622",
-"https://www.kommersant.ru/doc/9147624",
-"https://www.kommersant.ru/doc/9147618",
-"https://www.kommersant.ru/doc/9147619",
-"https://www.kommersant.ru/doc/9147612",
-"https://www.kommersant.ru/doc/9147353",
-"https://www.kommersant.ru/doc/9147557",
-"https://www.kommersant.ru/doc/9147600",
-"https://www.kommersant.ru/doc/9163974",
-"https://www.kommersant.ru/doc/9163920",
-"https://www.kommersant.ru/doc/9163893",
-"https://www.kommersant.ru/doc/9163859"
+"https://www.kommersant.ru/doc/9147622"
 ],
 "fails": 0
 },
@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 59
+"fails": 60
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116270/",
+"https://habr.com/ru/articles/1116268/",
 "https://habr.com/ru/articles/1116266/",
 "https://habr.com/ru/articles/1116264/",
 "https://habr.com/ru/articles/1116262/",
@@ -1876,9 +1878,7 @@
 "https://habr.com/ru/articles/1115116/",
 "https://habr.com/ru/articles/1114884/",
 "https://habr.com/ru/companies/ruvds/articles/1108018/",
-"https://habr.com/ru/companies/studyai/articles/1114632/",
-"https://habr.com/ru/articles/1112100/",
-"https://habr.com/ru/companies/severstal/articles/1115110/"
+"https://habr.com/ru/companies/studyai/articles/1114632/"
 ],
 "fails": 0
 },
@@ -3342,6 +3342,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79880",
 "mash/79879",
 "mash/79878",
 "mash/79877",
@@ -3840,8 +3841,7 @@
 "mash/79197",
 "mash/79195",
 "mash/79193",
-"mash/79192",
-"mash/79188"
+"mash/79192"
 ],
 "fails": 0
 },
