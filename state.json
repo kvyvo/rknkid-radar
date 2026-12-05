@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 115
+"fails": 116
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116366/",
 "https://habr.com/ru/articles/1115278/",
 "https://habr.com/ru/articles/1116362/",
 "https://habr.com/ru/articles/1116364/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/companies/otus/articles/1101922/",
 "https://habr.com/ru/companies/yadro/articles/1115148/",
 "https://habr.com/ru/companies/cloud_ru/articles/1115192/",
-"https://habr.com/ru/articles/1115188/",
-"https://habr.com/ru/articles/1115186/"
+"https://habr.com/ru/articles/1115188/"
 ],
 "fails": 0
 },
