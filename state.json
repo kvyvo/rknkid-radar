@@ -365,6 +365,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164380",
 "https://www.kommersant.ru/doc/9164378",
 "https://www.kommersant.ru/doc/9164376",
 "https://www.kommersant.ru/doc/9164372",
@@ -863,8 +864,7 @@
 "https://www.kommersant.ru/doc/9148469",
 "https://www.kommersant.ru/doc/9148468",
 "https://www.kommersant.ru/doc/9148461",
-"https://www.kommersant.ru/doc/9148456",
-"https://www.kommersant.ru/doc/9148381"
+"https://www.kommersant.ru/doc/9148456"
 ],
 "fails": 0
 },
@@ -1371,7 +1371,7 @@
 "rssexport.rbc.ru:technology_and_media:6b10b55b424091f23b326eba",
 "rssexport.rbc.ru:society:6b10a97ff4e09c5b7a12d92c"
 ],
-"fails": 41
+"fails": 42
 },
 "fontanka": {
 "seen": [],
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116246/",
 "https://habr.com/ru/articles/1116242/",
 "https://habr.com/ru/articles/1116240/",
 "https://habr.com/ru/articles/1116238/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/articles/1115090/",
 "https://habr.com/ru/companies/yougile/articles/1115084/",
 "https://habr.com/ru/companies/rvision/articles/1115082/",
-"https://habr.com/ru/articles/1115080/",
-"https://habr.com/ru/companies/kaspersky/articles/1114916/"
+"https://habr.com/ru/articles/1115080/"
 ],
 "fails": 0
 },
