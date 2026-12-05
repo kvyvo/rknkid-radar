@@ -1377,6 +1377,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116168/",
 "https://habr.com/ru/articles/1115964/",
 "https://habr.com/ru/articles/1115756/",
 "https://habr.com/ru/articles/1116186/",
@@ -1875,8 +1876,7 @@
 "https://habr.com/ru/articles/1114966/",
 "https://habr.com/ru/companies/syntx_ai/articles/1114910/",
 "https://habr.com/ru/articles/1114960/",
-"https://habr.com/ru/companies/vkusvill/articles/1114964/",
-"https://habr.com/ru/articles/1114958/"
+"https://habr.com/ru/companies/vkusvill/articles/1114964/"
 ],
 "fails": 0
 },
@@ -3340,6 +3340,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79873",
 "mash/79872",
 "mash/79871",
 "mash/79870",
@@ -3838,8 +3839,7 @@
 "mash/79185",
 "mash/79182",
 "mash/79181",
-"mash/79180",
-"mash/79174"
+"mash/79180"
 ],
 "fails": 0
 },
