@@ -1383,6 +1383,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116636/",
+"https://habr.com/ru/articles/1116632/",
 "https://habr.com/ru/articles/1116402/",
 "https://habr.com/ru/articles/1116634/",
 "https://habr.com/ru/articles/1116628/",
@@ -1880,9 +1882,7 @@
 "https://habr.com/ru/companies/ozonbank/articles/1115136/",
 "https://habr.com/ru/companies/selectel/articles/1115142/",
 "https://habr.com/ru/companies/vktech/articles/1114996/",
-"https://habr.com/ru/articles/1115370/",
-"https://habr.com/ru/companies/F6/articles/1114870/",
-"https://habr.com/ru/companies/ru_mts/articles/1114224/"
+"https://habr.com/ru/articles/1115370/"
 ],
 "fails": 0
 },
