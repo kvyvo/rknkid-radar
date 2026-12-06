@@ -369,6 +369,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164701",
+"https://www.kommersant.ru/doc/9164702",
 "https://www.kommersant.ru/doc/9164693",
 "https://www.kommersant.ru/doc/9164694",
 "https://www.kommersant.ru/doc/9164686",
@@ -866,14 +868,13 @@
 "https://www.kommersant.ru/doc/9148901",
 "https://www.kommersant.ru/doc/9148890",
 "https://www.kommersant.ru/doc/9148877",
-"https://www.kommersant.ru/doc/9148870",
-"https://www.kommersant.ru/doc/9148865",
-"https://www.kommersant.ru/doc/9148830"
+"https://www.kommersant.ru/doc/9148870"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b15653c1d2eea77cd20a1a1",
 "rssexport.rbc.ru:politics:6b155a610a2388cc639708fc",
 "rssexport.rbc.ru:sport:6b15556b400dc11a726609a0",
 "rssexport.rbc.ru:sport:6b1561530079384f4b86662a",
@@ -1372,8 +1373,7 @@
 "rssexport.rbc.ru:sport:6b1172d48c6f5aa9a3c5fd49",
 "rssexport.rbc.ru:base:689dbb5b9a79470149b672b4",
 "rssexport.rbc.ru:sport:6b117578dc5d3629758367cf",
-"rssexport.rbc.ru:base:66e295a99a79473bd1ea9456",
-"rssexport.rbc.ru:quote:6b116feb5fa218c63782ba32"
+"rssexport.rbc.ru:base:66e295a99a79473bd1ea9456"
 ],
 "fails": 0
 },
@@ -2393,6 +2393,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28835",
 "kod_ru/28834",
 "kod_ru/28833",
 "kod_ru/28832",
@@ -2891,8 +2892,7 @@
 "kod_ru/28320",
 "kod_ru/28321",
 "kod_ru/28322",
-"kod_ru/28323",
-"kod_ru/28324"
+"kod_ru/28323"
 ],
 "fails": 0
 },
