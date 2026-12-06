@@ -874,6 +874,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b155a610a2388cc639708fc",
 "rssexport.rbc.ru:sport:6b15556b400dc11a726609a0",
 "rssexport.rbc.ru:sport:6b1561530079384f4b86662a",
 "rssexport.rbc.ru:politics:6b15540c400dc11a7266099b",
@@ -1372,8 +1373,7 @@
 "rssexport.rbc.ru:base:689dbb5b9a79470149b672b4",
 "rssexport.rbc.ru:sport:6b117578dc5d3629758367cf",
 "rssexport.rbc.ru:base:66e295a99a79473bd1ea9456",
-"rssexport.rbc.ru:quote:6b116feb5fa218c63782ba32",
-"rssexport.rbc.ru:politics:6b11759391a9de62ad87b723"
+"rssexport.rbc.ru:quote:6b116feb5fa218c63782ba32"
 ],
 "fails": 0
 },
@@ -1383,6 +1383,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116582/",
+"https://habr.com/ru/articles/1116580/",
 "https://habr.com/ru/articles/1116566/",
 "https://habr.com/ru/articles/1116440/",
 "https://habr.com/ru/articles/1116562/",
@@ -1880,9 +1882,7 @@
 "https://habr.com/ru/articles/1115340/",
 "https://habr.com/ru/companies/ssp-soft/articles/1114878/",
 "https://habr.com/ru/companies/geltek/articles/1115064/",
-"https://habr.com/ru/articles/1115196/",
-"https://habr.com/ru/companies/ruvds/articles/1113698/",
-"https://habr.com/ru/articles/1115344/"
+"https://habr.com/ru/articles/1115196/"
 ],
 "fails": 0
 },
