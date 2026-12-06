@@ -366,6 +366,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164609",
 "https://www.kommersant.ru/doc/9164602",
 "https://www.kommersant.ru/doc/9164605",
 "https://www.kommersant.ru/doc/9164606",
@@ -864,13 +865,14 @@
 "https://www.kommersant.ru/doc/9148827",
 "https://www.kommersant.ru/doc/9148780",
 "https://www.kommersant.ru/doc/9148803",
-"https://www.kommersant.ru/doc/9148797",
-"https://www.kommersant.ru/doc/9148778"
+"https://www.kommersant.ru/doc/9148797"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1528a6a51b8cda62c7e699",
+"rssexport.rbc.ru:politics:6b15214e73432ad43d003931",
 "rssexport.rbc.ru:society:6b15187c6e2158d91796a478",
 "rssexport.rbc.ru:politics:6b1522a90d2d921555b656a3",
 "rssexport.rbc.ru:technology_and_media:6b130ac9d990692e890d909c",
@@ -1368,9 +1370,7 @@
 "rssexport.rbc.ru:finances:6b1151798ec7199bebe79434",
 "rssexport.rbc.ru:sport:6b11533bb92a2c5f4e66e83e",
 "rssexport.rbc.ru:politics:6b113d89495c7f905b950d04",
-"rssexport.rbc.ru:sport:6b114e782e069c8d6baf1cfa",
-"rssexport.rbc.ru:economics:6b114f9d646c27adcf301846",
-"rssexport.rbc.ru:sport:6b114fdde5d4c80f1aff59f4"
+"rssexport.rbc.ru:sport:6b114e782e069c8d6baf1cfa"
 ],
 "fails": 0
 },
@@ -1380,6 +1380,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116482/",
 "https://habr.com/ru/articles/1116478/",
 "https://habr.com/ru/articles/1116480/",
 "https://habr.com/ru/companies/profi_ru/articles/1116466/",
@@ -1878,8 +1879,7 @@
 "https://habr.com/ru/articles/1115312/",
 "https://habr.com/ru/articles/1115310/",
 "https://habr.com/ru/companies/okdesk/articles/1114738/",
-"https://habr.com/ru/articles/1115308/",
-"https://habr.com/ru/articles/1114978/"
+"https://habr.com/ru/articles/1115308/"
 ],
 "fails": 0
 },
@@ -4356,6 +4356,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102804",
 "shot_shot/102803",
 "shot_shot/102798",
 "shot_shot/102797",
@@ -4854,8 +4855,7 @@
 "shot_shot/102005",
 "shot_shot/102004",
 "shot_shot/101998",
-"shot_shot/101997",
-"shot_shot/101996"
+"shot_shot/101997"
 ],
 "fails": 0
 }
