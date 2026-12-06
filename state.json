@@ -3350,6 +3350,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79900",
 "mash/79899",
 "mash/79898",
 "mash/79897",
@@ -3848,8 +3849,7 @@
 "mash/79212",
 "mash/79211",
 "mash/79210",
-"mash/79209",
-"mash/79208"
+"mash/79209"
 ],
 "fails": 0
 },
@@ -4360,6 +4360,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102816",
 "shot_shot/102815",
 "shot_shot/102811",
 "shot_shot/102805",
@@ -4858,8 +4859,7 @@
 "shot_shot/102010",
 "shot_shot/102009",
 "shot_shot/102008",
-"shot_shot/102006",
-"shot_shot/102005"
+"shot_shot/102006"
 ],
 "fails": 0
 }
