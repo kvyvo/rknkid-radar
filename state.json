@@ -368,6 +368,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149450",
+"https://www.kommersant.ru/doc/9149444",
 "https://www.kommersant.ru/doc/9164639",
 "https://www.kommersant.ru/doc/9149447",
 "https://www.kommersant.ru/doc/9149448",
@@ -865,14 +867,15 @@
 "https://www.kommersant.ru/doc/9149514",
 "https://www.kommersant.ru/doc/9149494",
 "https://www.kommersant.ru/doc/9149484",
-"https://www.kommersant.ru/doc/9149475",
-"https://www.kommersant.ru/doc/9149472",
-"https://www.kommersant.ru/doc/9149454"
+"https://www.kommersant.ru/doc/9149475"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b15463563dd85c73c53b83f",
+"rssexport.rbc.ru:technology_and_media:6b15426c8f83e49bf525e0b8",
+"rssexport.rbc.ru:politics:6b153ee9ada81f285da98e11",
 "rssexport.rbc.ru:politics:6b153e4fe15de6eb26b17e65",
 "rssexport.rbc.ru:society:6b153d9dada81f285da98e0c",
 "rssexport.rbc.ru:sport:6b15407f96bd1e34d0151c1b",
@@ -1369,10 +1372,7 @@
 "rssexport.rbc.ru:technology_and_media:6b113ee856dafbfe9dc3c767",
 "rssexport.rbc.ru:politics:6b1164d29594cd0b5678aaba",
 "rssexport.rbc.ru:sport:6b115f6774eac375fd2f2795",
-"rssexport.rbc.ru:technology_and_media:6b11538989c3fed60a698480",
-"rssexport.rbc.ru:society:6b115da791a9de62ad87b710",
-"rssexport.rbc.ru:politics:6b1162bc37aa8c77c0762688",
-"rssexport.rbc.ru:politics:6b1160fd851a9498093e499e"
+"rssexport.rbc.ru:technology_and_media:6b11538989c3fed60a698480"
 ],
 "fails": 0
 },
@@ -1382,6 +1382,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116524/",
+"https://habr.com/ru/articles/1116520/",
 "https://habr.com/ru/articles/1116518/",
 "https://habr.com/ru/articles/1116516/",
 "https://habr.com/ru/articles/1116504/",
@@ -1879,9 +1881,7 @@
 "https://habr.com/ru/articles/1115328/",
 "https://habr.com/ru/articles/1115326/",
 "https://habr.com/ru/companies/alfa/articles/1112856/",
-"https://habr.com/ru/articles/1115324/",
-"https://habr.com/ru/articles/1115322/",
-"https://habr.com/ru/articles/1115320/"
+"https://habr.com/ru/articles/1115324/"
 ],
 "fails": 0
 },
@@ -3349,6 +3349,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79898",
 "mash/79897",
 "mash/79896",
 "mash/79895",
@@ -3847,8 +3848,7 @@
 "mash/79210",
 "mash/79209",
 "mash/79208",
-"mash/79207",
-"mash/79206"
+"mash/79207"
 ],
 "fails": 0
 },
