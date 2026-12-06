@@ -874,6 +874,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b159c8c0079384f4b866666",
 "rssexport.rbc.ru:politics:6b158a46400dc11a72660a35",
 "rssexport.rbc.ru:business:6b1582f572a04fcc08e057dc",
 "rssexport.rbc.ru:politics:6b158389d88d02335c7c6f52",
@@ -1372,8 +1373,7 @@
 "rssexport.rbc.ru:quote:6b10681fdb3b9248e34b62f5",
 "rssexport.rbc.ru:society:6b1186b2b7b35ce5c718f62b",
 "rssexport.rbc.ru:politics:6b11816a989163d528e2c429",
-"rssexport.rbc.ru:business:6b11861cbd9f74667ae5cc14",
-"rssexport.rbc.ru::6b1184fd5940f6dfad83902e"
+"rssexport.rbc.ru:business:6b11861cbd9f74667ae5cc14"
 ],
 "fails": 0
 },
@@ -1383,6 +1383,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116628/",
 "https://habr.com/ru/articles/1116626/",
 "https://habr.com/ru/articles/1116622/",
 "https://habr.com/ru/articles/1116618/",
@@ -1881,8 +1882,7 @@
 "https://habr.com/ru/companies/F6/articles/1114870/",
 "https://habr.com/ru/companies/ru_mts/articles/1114224/",
 "https://habr.com/ru/companies/skbkontur/articles/1114900/",
-"https://habr.com/ru/articles/1115372/",
-"https://habr.com/ru/companies/edgecenter/articles/1115368/"
+"https://habr.com/ru/articles/1115372/"
 ],
 "fails": 0
 },
@@ -3855,6 +3855,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51425",
 "bazabazon/51424",
 "bazabazon/51423",
 "bazabazon/51421",
@@ -4353,8 +4354,7 @@
 "bazabazon/50693",
 "bazabazon/50690",
 "bazabazon/50687",
-"bazabazon/50686",
-"bazabazon/50685"
+"bazabazon/50686"
 ],
 "fails": 0
 },
