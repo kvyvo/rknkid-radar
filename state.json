@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116414/",
 "https://habr.com/ru/articles/1116468/",
 "https://habr.com/ru/articles/1116312/",
 "https://habr.com/ru/articles/1116464/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/articles/1114520/",
 "https://habr.com/ru/companies/aenix/articles/1115298/",
 "https://habr.com/ru/articles/1113826/",
-"https://habr.com/ru/articles/1115296/",
-"https://habr.com/ru/articles/1115294/"
+"https://habr.com/ru/articles/1115296/"
 ],
 "fails": 0
 },
@@ -3850,6 +3850,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51413",
 "bazabazon/51412",
 "bazabazon/51410",
 "bazabazon/51409",
@@ -4348,8 +4349,7 @@
 "bazabazon/50678",
 "bazabazon/50674",
 "bazabazon/50673",
-"bazabazon/50672",
-"bazabazon/50671"
+"bazabazon/50672"
 ],
 "fails": 0
 },
