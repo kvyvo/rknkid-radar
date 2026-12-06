@@ -866,10 +866,12 @@
 "https://www.kommersant.ru/doc/9148691",
 "https://www.kommersant.ru/doc/9148687"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b151a21ada81f285da98d96",
+"rssexport.rbc.ru:society:6b15190363dd85c73c53b7d9",
 "rssexport.rbc.ru:politics:6b1512e270ba36ef46e04ad3",
 "rssexport.rbc.ru:politics:6b151c4d6bd6aa3a732b380b",
 "rssexport.rbc.ru:politics:6b151099102b24e114f09f60",
@@ -1367,9 +1369,7 @@
 "rssexport.rbc.ru:sport:6b114fdde5d4c80f1aff59f4",
 "rssexport.rbc.ru:politics:6b114a5137ab162906094625",
 "rssexport.rbc.ru:politics:6b1145169f585f054f56d6fe",
-"rssexport.rbc.ru:economics:6b1141b689c3fed60a69843a",
-"rssexport.rbc.ru:technology_and_media:6b11248f3ba78139052037d0",
-"rssexport.rbc.ru:business:6b114be4f3ff8c31710861fd"
+"rssexport.rbc.ru:economics:6b1141b689c3fed60a69843a"
 ],
 "fails": 0
 },
@@ -1379,6 +1379,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ruvds/articles/1115818/",
+"https://habr.com/ru/articles/1116474/",
 "https://habr.com/ru/articles/1116470/",
 "https://habr.com/ru/articles/1116472/",
 "https://habr.com/ru/articles/1116414/",
@@ -1876,9 +1878,7 @@
 "https://habr.com/ru/articles/1115304/",
 "https://habr.com/ru/articles/1115302/",
 "https://habr.com/ru/articles/1115300/",
-"https://habr.com/ru/articles/1114856/",
-"https://habr.com/ru/articles/1114520/",
-"https://habr.com/ru/companies/aenix/articles/1115298/"
+"https://habr.com/ru/articles/1114856/"
 ],
 "fails": 0
 },
@@ -2389,6 +2389,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28830",
 "kod_ru/28829",
 "kod_ru/28828",
 "kod_ru/28827",
@@ -2887,8 +2888,7 @@
 "kod_ru/28325",
 "kod_ru/28326",
 "kod_ru/28327",
-"kod_ru/28328",
-"kod_ru/28329"
+"kod_ru/28328"
 ],
 "fails": 0
 },
