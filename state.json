@@ -369,6 +369,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164733",
+"https://www.kommersant.ru/doc/9164734",
 "https://www.kommersant.ru/doc/9164732",
 "https://www.kommersant.ru/doc/9164727",
 "https://www.kommersant.ru/doc/9164704",
@@ -866,14 +868,14 @@
 "https://www.kommersant.ru/doc/9148977",
 "https://www.kommersant.ru/doc/9148955",
 "https://www.kommersant.ru/doc/9148919",
-"https://www.kommersant.ru/doc/9148933",
-"https://www.kommersant.ru/doc/9148871",
-"https://www.kommersant.ru/doc/9148924"
+"https://www.kommersant.ru/doc/9148933"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1579da6ddd4af070d10def",
+"rssexport.rbc.ru:society:6b1577e241973964e9c67d49",
 "rssexport.rbc.ru:politics:6b157b12d88d02335c7c6f49",
 "rssexport.rbc.ru:sport:6b156b821d2eea77cd20a1b6",
 "rssexport.rbc.ru:politics:6b1572784fb1ae949a57ee83",
@@ -1371,9 +1373,7 @@
 "rssexport.rbc.ru:sport:6b1171026e6e3fab85e47633",
 "rssexport.rbc.ru:politics:6b117be1dc5d3629758367e8",
 "rssexport.rbc.ru:sport:6b1171c35fa218c63782ba42",
-"rssexport.rbc.ru:politics:6b11755f21db2ed3c4b8ddad",
-"rssexport.rbc.ru:politics:6b1179f5851a9498093e4a60",
-"rssexport.rbc.ru:society:6b116485989163d528e2c409"
+"rssexport.rbc.ru:politics:6b11755f21db2ed3c4b8ddad"
 ],
 "fails": 0
 },
@@ -1383,6 +1383,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116460/",
 "https://habr.com/ru/companies/tbank/articles/1114050/",
 "https://habr.com/ru/articles/1116564/",
 "https://habr.com/ru/articles/1116582/",
@@ -1881,8 +1882,7 @@
 "https://habr.com/ru/companies/teamly/articles/1114902/",
 "https://habr.com/ru/articles/1115354/",
 "https://habr.com/ru/companies/bothub/articles/1115352/",
-"https://habr.com/ru/articles/1115340/",
-"https://habr.com/ru/companies/ssp-soft/articles/1114878/"
+"https://habr.com/ru/articles/1115340/"
 ],
 "fails": 0
 },
@@ -3855,6 +3855,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51421",
 "bazabazon/51420",
 "bazabazon/51416",
 "bazabazon/51415",
@@ -4353,13 +4354,13 @@
 "bazabazon/50686",
 "bazabazon/50685",
 "bazabazon/50684",
-"bazabazon/50680",
-"bazabazon/50679"
+"bazabazon/50680"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102817",
 "shot_shot/102816",
 "shot_shot/102815",
 "shot_shot/102811",
@@ -4858,8 +4859,7 @@
 "shot_shot/102011",
 "shot_shot/102010",
 "shot_shot/102009",
-"shot_shot/102008",
-"shot_shot/102006"
+"shot_shot/102008"
 ],
 "fails": 0
 }
