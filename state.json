@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116464/",
 "https://habr.com/ru/companies/aenix/articles/1116434/",
 "https://habr.com/ru/companies/selectel/articles/1115594/",
 "https://habr.com/ru/articles/1116462/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/articles/1115296/",
 "https://habr.com/ru/articles/1115294/",
 "https://habr.com/ru/articles/1115286/",
-"https://habr.com/ru/articles/1115284/",
-"https://habr.com/ru/articles/1115274/"
+"https://habr.com/ru/articles/1115284/"
 ],
 "fails": 0
 },
@@ -3345,6 +3345,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79896",
 "mash/79895",
 "mash/79894",
 "mash/79893",
@@ -3843,8 +3844,7 @@
 "mash/79208",
 "mash/79207",
 "mash/79206",
-"mash/79205",
-"mash/79204"
+"mash/79205"
 ],
 "fails": 0
 },
