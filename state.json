@@ -368,6 +368,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9149547",
+"https://www.kommersant.ru/doc/9149535",
+"https://www.kommersant.ru/doc/9149517",
+"https://www.kommersant.ru/doc/9149538",
+"https://www.kommersant.ru/doc/9149537",
+"https://www.kommersant.ru/doc/9149498",
 "https://www.kommersant.ru/doc/9164645",
 "https://www.kommersant.ru/doc/9164647",
 "https://www.kommersant.ru/doc/9149530",
@@ -861,13 +867,7 @@
 "https://www.kommersant.ru/doc/9163508",
 "https://www.kommersant.ru/doc/9163532",
 "https://www.kommersant.ru/doc/9149583",
-"https://www.kommersant.ru/doc/9149578",
-"https://www.kommersant.ru/doc/9149579",
-"https://www.kommersant.ru/doc/9149567",
-"https://www.kommersant.ru/doc/9149561",
-"https://www.kommersant.ru/doc/9149562",
-"https://www.kommersant.ru/doc/9149557",
-"https://www.kommersant.ru/doc/9149518"
+"https://www.kommersant.ru/doc/9149578"
 ],
 "fails": 0
 },
@@ -1382,6 +1382,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116522/",
+"https://habr.com/ru/articles/1116530/",
 "https://habr.com/ru/articles/1116528/",
 "https://habr.com/ru/articles/1116524/",
 "https://habr.com/ru/articles/1116520/",
@@ -1879,9 +1881,7 @@
 "https://habr.com/ru/articles/1115334/",
 "https://habr.com/ru/companies/avito/articles/1113184/",
 "https://habr.com/ru/articles/1115330/",
-"https://habr.com/ru/articles/1115328/",
-"https://habr.com/ru/articles/1115326/",
-"https://habr.com/ru/companies/alfa/articles/1112856/"
+"https://habr.com/ru/articles/1115328/"
 ],
 "fails": 0
 },
