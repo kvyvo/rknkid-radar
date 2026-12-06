@@ -871,6 +871,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b15303670ba36ef46e04aef",
+"rssexport.rbc.ru:society:6b15349bac42038f699a4994",
 "rssexport.rbc.ru:technology_and_media:6b15327c63dd85c73c53b804",
 "rssexport.rbc.ru:politics:6b152f77ada81f285da98dd6",
 "rssexport.rbc.ru:politics:6b1532b163dd85c73c53b806",
@@ -1368,9 +1370,7 @@
 "rssexport.rbc.ru:society:6b1152f3904ad2a46c1255d5",
 "rssexport.rbc.ru:society:6b1144cf2e069c8d6baf1ca5",
 "rssexport.rbc.ru:politics:6b1159e3c32ce26c2bdd8bbd",
-"rssexport.rbc.ru:technology_and_media:6b114f98793369699dac15c4",
-"rssexport.rbc.ru:economics:6b115afae5d4c80f1aff5a25",
-"rssexport.rbc.ru:quote:6b114763989163d528e2c3a8"
+"rssexport.rbc.ru:technology_and_media:6b114f98793369699dac15c4"
 ],
 "fails": 0
 },
@@ -2390,6 +2390,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28831",
 "kod_ru/28830",
 "kod_ru/28829",
 "kod_ru/28828",
@@ -2888,8 +2889,7 @@
 "kod_ru/28324",
 "kod_ru/28325",
 "kod_ru/28326",
-"kod_ru/28327",
-"kod_ru/28328"
+"kod_ru/28327"
 ],
 "fails": 0
 },
