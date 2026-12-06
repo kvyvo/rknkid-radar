@@ -870,6 +870,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b151099102b24e114f09f60",
 "rssexport.rbc.ru:politics:6b150ce7715d491a95aacf21",
 "rssexport.rbc.ru:politics:6b150874804aa908336a8f42",
 "rssexport.rbc.ru:society:6b15116c6ddd4af070d10da2",
@@ -1368,8 +1369,7 @@
 "rssexport.rbc.ru:technology_and_media:6b11248f3ba78139052037d0",
 "rssexport.rbc.ru:business:6b114be4f3ff8c31710861fd",
 "rssexport.rbc.ru:politics:62074b119a7947b0e49b36f7",
-"rssexport.rbc.ru:sport:6b1145af37ab162906094601",
-"rssexport.rbc.ru:politics:6b113cb537ab1629060945a6"
+"rssexport.rbc.ru:sport:6b1145af37ab162906094601"
 ],
 "fails": 0
 },
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116468/",
 "https://habr.com/ru/articles/1116312/",
 "https://habr.com/ru/articles/1116464/",
 "https://habr.com/ru/companies/aenix/articles/1116434/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/companies/aenix/articles/1115298/",
 "https://habr.com/ru/articles/1113826/",
 "https://habr.com/ru/articles/1115296/",
-"https://habr.com/ru/articles/1115294/",
-"https://habr.com/ru/articles/1115286/"
+"https://habr.com/ru/articles/1115294/"
 ],
 "fails": 0
 },
