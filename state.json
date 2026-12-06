@@ -870,6 +870,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b14e4b7715d491a95aacf12",
+"rssexport.rbc.ru::6b14f1a66bd6aa3a732b3800",
 "rssexport.rbc.ru:society:6b14e939613e05ae1318a8b5",
 "rssexport.rbc.ru:politics:6b14e7f341e1c7682169c283",
 "rssexport.rbc.ru:society:6b14e1b959a8bb285e5da9a6",
@@ -1367,9 +1369,7 @@
 "rssexport.rbc.ru:politics:6b1126bb89c3fed60a6983d6",
 "rssexport.rbc.ru:technology_and_media:6b1133d756dafbfe9dc3c72d",
 "rssexport.rbc.ru:politics:6b112c4939b43001a0d00fb5",
-"rssexport.rbc.ru:society:6b1134346e409b5c481a91eb",
-"rssexport.rbc.ru:business:6b111f251c177ed4fc3f6bf7",
-"rssexport.rbc.ru:politics:6b112a6e37ab16290609454b"
+"rssexport.rbc.ru:society:6b1134346e409b5c481a91eb"
 ],
 "fails": 0
 },
@@ -1379,6 +1379,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116444/",
 "https://habr.com/ru/articles/1116442/",
 "https://habr.com/ru/articles/1116438/",
 "https://habr.com/ru/articles/1116416/",
@@ -1877,8 +1878,7 @@
 "https://habr.com/ru/articles/1115256/",
 "https://habr.com/ru/articles/1115262/",
 "https://habr.com/ru/companies/otus/articles/1108550/",
-"https://habr.com/ru/articles/1110988/",
-"https://habr.com/ru/articles/1115254/"
+"https://habr.com/ru/articles/1110988/"
 ],
 "fails": 0
 },
