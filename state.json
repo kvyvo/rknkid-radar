@@ -368,6 +368,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164677",
+"https://www.kommersant.ru/doc/9164678",
+"https://www.kommersant.ru/doc/9164679",
 "https://www.kommersant.ru/doc/9164674",
 "https://www.kommersant.ru/doc/9164671",
 "https://www.kommersant.ru/doc/9164672",
@@ -864,10 +867,7 @@
 "https://www.kommersant.ru/doc/9148759",
 "https://www.kommersant.ru/doc/9148753",
 "https://www.kommersant.ru/doc/9148713",
-"https://www.kommersant.ru/doc/9148742",
-"https://www.kommersant.ru/doc/9148729",
-"https://www.kommersant.ru/doc/9148721",
-"https://www.kommersant.ru/doc/9148717"
+"https://www.kommersant.ru/doc/9148742"
 ],
 "fails": 0
 },
@@ -1382,6 +1382,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116550/",
 "https://habr.com/ru/companies/cloud_ru/articles/1115770/",
 "https://habr.com/ru/articles/1116548/",
 "https://habr.com/ru/articles/1116540/",
@@ -1880,8 +1881,7 @@
 "https://habr.com/ru/articles/1115342/",
 "https://habr.com/ru/articles/1113362/",
 "https://habr.com/ru/articles/1115332/",
-"https://habr.com/ru/companies/otus/articles/1111452/",
-"https://habr.com/ru/articles/1115334/"
+"https://habr.com/ru/companies/otus/articles/1111452/"
 ],
 "fails": 0
 },
