@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64667/",
 "http://duma.gov.ru/news/64666/",
 "http://duma.gov.ru/news/64665/",
 "http://duma.gov.ru/news/64664/",
@@ -380,6 +381,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165333",
 "https://www.kommersant.ru/doc/9165358",
 "https://www.kommersant.ru/doc/9165313",
 "https://www.kommersant.ru/doc/9163988",
@@ -878,8 +880,7 @@
 "https://www.kommersant.ru/doc/9163497",
 "https://www.kommersant.ru/doc/9156114",
 "https://www.kommersant.ru/doc/9162457",
-"https://www.kommersant.ru/doc/9163398",
-"https://www.kommersant.ru/doc/9159946"
+"https://www.kommersant.ru/doc/9163398"
 ],
 "fails": 0
 },
@@ -1394,6 +1395,12 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116978/",
+"https://habr.com/ru/articles/1116976/",
+"https://habr.com/ru/articles/1116974/",
+"https://habr.com/ru/companies/ruvds/articles/1115696/",
+"https://habr.com/ru/articles/1116342/",
+"https://habr.com/ru/articles/1116970/",
 "https://habr.com/ru/companies/studyai/articles/1116968/",
 "https://habr.com/ru/companies/garda/articles/1116966/",
 "https://habr.com/ru/articles/1116962/",
@@ -1887,18 +1894,13 @@
 "https://habr.com/ru/companies/rshb/articles/1115668/",
 "https://habr.com/ru/articles/1115666/",
 "https://habr.com/ru/articles/1115664/",
-"https://habr.com/ru/articles/1115622/",
-"https://habr.com/ru/articles/1115662/",
-"https://habr.com/ru/articles/1114704/",
-"https://habr.com/ru/articles/1115660/",
-"https://habr.com/ru/articles/1115440/",
-"https://habr.com/ru/articles/1115654/",
-"https://habr.com/ru/articles/1115650/"
+"https://habr.com/ru/articles/1115622/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
 "https://www.cnews.ru/news/line/2026-12-07_mts_ads_bolee_poloviny_rossiyan",
 "https://www.cnews.ru/news/line/2026-12-07_gosnii_ga_perevodit_it-infrastrukturu",
 "https://www.cnews.ru/news/line/2026-12-07_severen-telekom_uskoril",
@@ -2397,8 +2399,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete",
-"https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
-"https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet"
+"https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word"
 ],
 "fails": 0
 },
@@ -3869,6 +3870,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51441",
 "bazabazon/51440",
 "bazabazon/51439",
 "bazabazon/51438",
@@ -4367,8 +4369,7 @@
 "bazabazon/50723",
 "bazabazon/50722",
 "bazabazon/50719",
-"bazabazon/50718",
-"bazabazon/50717"
+"bazabazon/50718"
 ],
 "fails": 0
 },
