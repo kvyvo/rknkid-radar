@@ -370,6 +370,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164898",
+"https://www.kommersant.ru/doc/9164912",
 "https://www.kommersant.ru/doc/9164910",
 "https://www.kommersant.ru/doc/9164907",
 "https://www.kommersant.ru/doc/9164892",
@@ -867,9 +869,7 @@
 "https://www.kommersant.ru/doc/9149323",
 "https://www.kommersant.ru/doc/9149298",
 "https://www.kommersant.ru/doc/9149292",
-"https://www.kommersant.ru/doc/9149293",
-"https://www.kommersant.ru/doc/9149291",
-"https://www.kommersant.ru/doc/9149262"
+"https://www.kommersant.ru/doc/9149293"
 ],
 "fails": 0
 },
@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 7
+"fails": 8
 },
 "fontanka": {
 "seen": [],
@@ -2394,6 +2394,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28838",
 "kod_ru/28837",
 "kod_ru/28836",
 "kod_ru/28835",
@@ -2892,8 +2893,7 @@
 "kod_ru/28331",
 "kod_ru/28330",
 "kod_ru/28319",
-"kod_ru/28320",
-"kod_ru/28321"
+"kod_ru/28320"
 ],
 "fails": 0
 },
