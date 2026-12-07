@@ -370,6 +370,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165014",
+"https://www.kommersant.ru/doc/9165006",
 "https://www.kommersant.ru/doc/9164998",
 "https://www.kommersant.ru/doc/9164984",
 "https://www.kommersant.ru/doc/9164900",
@@ -867,9 +869,7 @@
 "https://www.kommersant.ru/doc/9163560",
 "https://www.kommersant.ru/doc/9163552",
 "https://www.kommersant.ru/doc/9154509",
-"https://www.kommersant.ru/doc/9152012",
-"https://www.kommersant.ru/doc/9152099",
-"https://www.kommersant.ru/doc/9152298"
+"https://www.kommersant.ru/doc/9152012"
 ],
 "fails": 0
 },
@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 28
+"fails": 29
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1384,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116738/",
+"https://habr.com/ru/companies/hexlet/articles/1116736/",
+"https://habr.com/ru/articles/1116670/",
 "https://habr.com/ru/companies/teamly/articles/1114962/",
 "https://habr.com/ru/articles/1116732/",
 "https://habr.com/ru/articles/1116728/",
@@ -1880,15 +1883,13 @@
 "https://habr.com/ru/articles/1115428/",
 "https://habr.com/ru/companies/orbsoft/articles/1115306/",
 "https://habr.com/ru/articles/1115424/",
-"https://habr.com/ru/articles/1115422/",
-"https://habr.com/ru/companies/amiga_ru/articles/1115420/",
-"https://habr.com/ru/articles/1115250/",
-"https://habr.com/ru/companies/nanosoft/articles/1115418/"
+"https://habr.com/ru/articles/1115422/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_mvideo_perezapuskaet",
 "https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
 "https://www.cnews.ru/news/line/2026-12-07_servicepipe_vyvodit_na_rynok_otechestvennyj",
 "https://www.cnews.ru/news/line/2026-12-07_rossijskij_otvet_topovym",
@@ -2387,8 +2388,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_doveryayut_i_ne_proveryayut",
 "https://www.cnews.ru/news/line/2026-12-01_kontent_v_kvadrate_vkontakte",
 "https://www.cnews.ru/news/line/2026-12-01_eshche_tri_malyh_naselennyh",
-"https://www.cnews.ru/news/line/2026-12-01_spros_na_oblachnye_resheniya",
-"https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj"
+"https://www.cnews.ru/news/line/2026-12-01_spros_na_oblachnye_resheniya"
 ],
 "fails": 0
 },
