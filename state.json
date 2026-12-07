@@ -376,6 +376,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165169",
 "https://www.kommersant.ru/doc/9165159",
 "https://www.kommersant.ru/doc/9165160",
 "https://www.kommersant.ru/doc/9165138",
@@ -874,8 +875,7 @@
 "https://www.kommersant.ru/doc/9149347",
 "https://www.kommersant.ru/doc/9149342",
 "https://www.kommersant.ru/doc/9149339",
-"https://www.kommersant.ru/doc/9149337",
-"https://www.kommersant.ru/doc/9149336"
+"https://www.kommersant.ru/doc/9149337"
 ],
 "fails": 0
 },
@@ -1382,7 +1382,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 55
+"fails": 56
 },
 "fontanka": {
 "seen": [],
@@ -1895,6 +1895,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_laboratoriya_kasperskogo",
+"https://www.cnews.ru/news/line/2026-12-07_uchenye_permskogo_politeha",
 "https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj",
 "https://www.cnews.ru/news/top/2026-12-07_v_rossii_vpervye_zapustili",
 "https://www.cnews.ru/news/line/2026-12-07_mts_kolichestvo_nezhelatelnyh",
@@ -2392,9 +2394,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_50_ottenkov_vanadiya_uchenye",
 "https://www.cnews.ru/news/line/2026-12-01_aggregate_obyavila_o_vypuske",
 "https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
-"https://www.cnews.ru/news/line/2026-12-01_monitoring_zakonodatelstva",
-"https://www.cnews.ru/news/line/2026-12-01_na_stavropole_osenyu_chislo",
-"https://www.cnews.ru/news/line/2026-12-01_t2_polnostyu_importozamestil"
+"https://www.cnews.ru/news/line/2026-12-01_monitoring_zakonodatelstva"
 ],
 "fails": 0
 },
