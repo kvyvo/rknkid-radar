@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 3
+"fails": 4
 },
 "fontanka": {
 "seen": [],
@@ -3351,6 +3351,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79909",
 "mash/79906",
 "mash/79905",
 "mash/79904",
@@ -3849,13 +3850,13 @@
 "mash/79220",
 "mash/79219",
 "mash/79218",
-"mash/79217",
-"mash/79215"
+"mash/79217"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51430",
 "bazabazon/51429",
 "bazabazon/51427",
 "bazabazon/51426",
@@ -4354,13 +4355,13 @@
 "bazabazon/50697",
 "bazabazon/50696",
 "bazabazon/50695",
-"bazabazon/50694",
-"bazabazon/50693"
+"bazabazon/50694"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102829",
 "shot_shot/102826",
 "shot_shot/102825",
 "shot_shot/102824",
@@ -4859,8 +4860,7 @@
 "shot_shot/102025",
 "shot_shot/102022",
 "shot_shot/102021",
-"shot_shot/102020",
-"shot_shot/102017"
+"shot_shot/102020"
 ],
 "fails": 0
 }
