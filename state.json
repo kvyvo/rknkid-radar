@@ -389,6 +389,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165580",
+"https://www.kommersant.ru/doc/9165548",
+"https://www.kommersant.ru/doc/9164340",
+"https://www.kommersant.ru/doc/9164335",
+"https://www.kommersant.ru/doc/9164334",
+"https://www.kommersant.ru/doc/9164332",
+"https://www.kommersant.ru/doc/9164330",
+"https://www.kommersant.ru/doc/9164323",
+"https://www.kommersant.ru/doc/9164315",
+"https://www.kommersant.ru/doc/9164311",
+"https://www.kommersant.ru/doc/9164309",
 "https://www.kommersant.ru/doc/9165574",
 "https://www.kommersant.ru/doc/9165564",
 "https://www.kommersant.ru/doc/9164308",
@@ -877,23 +888,13 @@
 "https://www.kommersant.ru/doc/9148456",
 "https://www.kommersant.ru/doc/9148381",
 "https://www.kommersant.ru/doc/9164380",
-"https://www.kommersant.ru/doc/9164378",
-"https://www.kommersant.ru/doc/9164376",
-"https://www.kommersant.ru/doc/9164372",
-"https://www.kommersant.ru/doc/9164370",
-"https://www.kommersant.ru/doc/9164368",
-"https://www.kommersant.ru/doc/9164366",
-"https://www.kommersant.ru/doc/9164363",
-"https://www.kommersant.ru/doc/9164358",
-"https://www.kommersant.ru/doc/9164354",
-"https://www.kommersant.ru/doc/9164350",
-"https://www.kommersant.ru/doc/9164342",
-"https://www.kommersant.ru/doc/9164341"
+"https://www.kommersant.ru/doc/9164378"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b16d4a36e4aa5f945a6a66f",
 "rssexport.rbc.ru:sport:6b16933622785845bf19c925",
 "rssexport.rbc.ru:quote:6b0fdbef5521c9e9f6e36f8f",
 "rssexport.rbc.ru::6b16d2423eb77ecc81c326ba",
@@ -1392,8 +1393,7 @@
 "rssexport.rbc.ru:politics:6b12839d87c1ad1460c68847",
 "rssexport.rbc.ru::6b128b8f57e9b7000e325d4c",
 "rssexport.rbc.ru:society:6b128b923cded50a608f0cf4",
-"rssexport.rbc.ru:sport:6b1287306b346700c75555cf",
-"rssexport.rbc.ru:politics:6b1283b3aa1e9e62ab8a4eb2"
+"rssexport.rbc.ru:sport:6b1287306b346700c75555cf"
 ],
 "fails": 0
 },
@@ -1403,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/cloud_ru/articles/1115538/",
 "https://habr.com/ru/companies/syntx_ai/articles/1116998/",
 "https://habr.com/ru/companies/bothub/articles/1117054/",
 "https://habr.com/ru/companies/uzum/articles/1094380/",
@@ -1901,13 +1902,13 @@
 "https://habr.com/ru/articles/1115338/",
 "https://habr.com/ru/articles/1115746/",
 "https://habr.com/ru/articles/1115752/",
-"https://habr.com/ru/articles/1115748/",
-"https://habr.com/ru/companies/alfa/articles/1114762/"
+"https://habr.com/ru/articles/1115748/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut",
 "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki",
 "https://www.cnews.ru/news/line/2026-12-07_pochti_polovina_rossiyan_gotova",
 "https://www.cnews.ru/news/line/2026-12-07_dikidi_vyhodit_na_rynok_reshenij",
@@ -2406,8 +2407,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_gk_vekus_i_rossijskaya_assotsiatsiya",
 "https://www.cnews.ru/news/line/2026-12-02_ryazantsy_stali_v_35_raza_chashche",
 "https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii",
-"https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj",
-"https://www.cnews.ru/news/line/2026-12-01_medtech_vyros_pochti_na_chetvert"
+"https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj"
 ],
 "fails": 0
 },
