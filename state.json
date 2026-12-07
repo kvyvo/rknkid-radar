@@ -885,6 +885,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b16a0dc8c9ef282635c922d",
+"rssexport.rbc.ru:quote:6b16815e85f83c146ccb2ea4",
 "rssexport.rbc.ru:sport:6b169ac39ef695b11386fb15",
 "rssexport.rbc.ru:politics:6b169fbdcf290e0332d2b09d",
 "rssexport.rbc.ru:politics:6b169ee4d6fb83a91accdcc4",
@@ -1382,9 +1384,7 @@
 "rssexport.rbc.ru:politics:6b125d17a5e9ce1616759cfa",
 "rssexport.rbc.ru:politics:6b1254556282961f9fefa312",
 "rssexport.rbc.ru:politics:6b125195b78216f6dda66549",
-"rssexport.rbc.ru:politics:6b1245e130c1b69508af793e",
-"rssexport.rbc.ru:society:6b11723274eac375fd2f2810",
-"rssexport.rbc.ru:politics:6b12542a2519ba11d5739d70"
+"rssexport.rbc.ru:politics:6b1245e130c1b69508af793e"
 ],
 "fails": 0
 },
@@ -1394,6 +1394,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116938/",
+"https://habr.com/ru/articles/1116906/",
 "https://habr.com/ru/articles/1116936/",
 "https://habr.com/ru/articles/1116934/",
 "https://habr.com/ru/companies/yadro/articles/1115932/",
@@ -1891,9 +1893,7 @@
 "https://habr.com/ru/companies/garda/articles/1111082/",
 "https://habr.com/ru/companies/reksoft/articles/1115618/",
 "https://habr.com/ru/companies/sminex_developer/articles/1115226/",
-"https://habr.com/ru/articles/1115616/",
-"https://habr.com/ru/articles/1115614/",
-"https://habr.com/ru/articles/1115582/"
+"https://habr.com/ru/articles/1115616/"
 ],
 "fails": 0
 },
