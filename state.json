@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64658/",
 "http://duma.gov.ru/news/64657/",
 "http://duma.gov.ru/news/64654/",
 "http://duma.gov.ru/news/64653/",
@@ -371,6 +372,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165118",
 "https://www.kommersant.ru/doc/9165114",
 "https://www.kommersant.ru/doc/9165101",
 "https://www.kommersant.ru/doc/9165087",
@@ -869,8 +871,7 @@
 "https://www.kommersant.ru/doc/9149297",
 "https://www.kommersant.ru/doc/9148375",
 "https://www.kommersant.ru/doc/9163979",
-"https://www.kommersant.ru/doc/9163972",
-"https://www.kommersant.ru/doc/9163952"
+"https://www.kommersant.ru/doc/9163972"
 ],
 "fails": 0
 },
@@ -1377,7 +1378,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 45
+"fails": 46
 },
 "fontanka": {
 "seen": [],
@@ -1385,6 +1386,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116792/",
+"https://habr.com/ru/companies/agima/articles/1116118/",
 "https://habr.com/ru/companies/ruvds/articles/1111388/",
 "https://habr.com/ru/companies/tantor/articles/1115836/",
 "https://habr.com/ru/companies/F6/articles/1116790/",
@@ -1882,14 +1885,17 @@
 "https://habr.com/ru/articles/1115520/",
 "https://habr.com/ru/articles/1115518/",
 "https://habr.com/ru/articles/1115516/",
-"https://habr.com/ru/articles/1115504/",
-"https://habr.com/ru/articles/1115514/",
-"https://habr.com/ru/articles/1115510/"
+"https://habr.com/ru/articles/1115504/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_mts_tulskie_stroitelnye",
+"https://www.cnews.ru/news/line/2026-12-07_directum_13_mln_rubv_god_v_srednem",
+"https://www.cnews.ru/news/line/2026-12-07_solar_pochti_kazhdaya_vtoraya",
+"https://www.cnews.ru/news/line/2026-12-07_issledovanie_krok_it-byudzhety",
+"https://www.cnews.ru/news/line/2026-12-07_nejroservis_chad_zapustil",
 "https://www.cnews.ru/news/line/2026-12-07_vk_tech_predstavil_konstruktor",
 "https://www.cnews.ru/news/line/2026-12-07_t2_obespechil_svyaz_dlya_26_tys",
 "https://www.cnews.ru/news/line/2026-12-07_simpleone_137_pomogaet_servisnym",
@@ -2384,12 +2390,7 @@
 "https://www.cnews.ru/news/top/2026-12-01_besplatnyj_ubijtsa_photoshop",
 "https://www.cnews.ru/news/line/2026-12-01_mts_zapuskaet_servis_oplaty",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
-"https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat",
-"https://www.cnews.ru/news/line/2026-12-01_itogi_chernoj_pyatnitsy_2026",
-"https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapuskaet_domashnij",
-"https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
-"https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya",
-"https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor"
+"https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat"
 ],
 "fails": 0
 },
