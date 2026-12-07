@@ -382,6 +382,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165439",
+"https://www.kommersant.ru/doc/9165427",
+"https://www.kommersant.ru/doc/9165411",
 "https://www.kommersant.ru/doc/9165428",
 "https://www.kommersant.ru/doc/9165410",
 "https://www.kommersant.ru/doc/9165404",
@@ -878,10 +881,7 @@
 "https://www.kommersant.ru/doc/9163707",
 "https://www.kommersant.ru/doc/9163730",
 "https://www.kommersant.ru/doc/9163736",
-"https://www.kommersant.ru/doc/9163649",
-"https://www.kommersant.ru/doc/9163652",
-"https://www.kommersant.ru/doc/9163601",
-"https://www.kommersant.ru/doc/9163586"
+"https://www.kommersant.ru/doc/9163649"
 ],
 "fails": 0
 },
@@ -1396,6 +1396,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/otus/articles/1084912/",
+"https://habr.com/ru/articles/1116800/",
 "https://habr.com/ru/articles/1116994/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1116992/",
 "https://habr.com/ru/articles/1116990/",
@@ -1893,14 +1895,13 @@
 "https://habr.com/ru/companies/otus/articles/1108090/",
 "https://habr.com/ru/articles/1115698/",
 "https://habr.com/ru/articles/1115692/",
-"https://habr.com/ru/articles/1115694/",
-"https://habr.com/ru/articles/1113230/",
-"https://habr.com/ru/articles/1115676/"
+"https://habr.com/ru/articles/1115694/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
 "https://www.cnews.ru/news/top/2026-12-07_v_rossii_delali_tehnologicheskij",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
@@ -2399,8 +2400,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_servis_id_ot_konturegidy",
 "https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
 "https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
-"https://www.cnews.ru/news/line/2026-12-01_navitel_predstavila_navitel_mapkit",
-"https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server"
+"https://www.cnews.ru/news/line/2026-12-01_navitel_predstavila_navitel_mapkit"
 ],
 "fails": 0
 },
@@ -3873,6 +3873,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51442",
 "bazabazon/51441",
 "bazabazon/51440",
 "bazabazon/51439",
@@ -4371,8 +4372,7 @@
 "bazabazon/50724",
 "bazabazon/50723",
 "bazabazon/50722",
-"bazabazon/50719",
-"bazabazon/50718"
+"bazabazon/50719"
 ],
 "fails": 0
 },
