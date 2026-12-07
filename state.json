@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64663/",
 "http://duma.gov.ru/news/64662/",
 "http://duma.gov.ru/news/64661/",
 "http://duma.gov.ru/news/64660/",
@@ -1382,7 +1383,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 57
+"fails": 58
 },
 "fontanka": {
 "seen": [],
@@ -1390,6 +1391,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/habr_moneta/articles/1116848/",
+"https://habr.com/ru/articles/1116840/",
 "https://habr.com/ru/articles/1116838/",
 "https://habr.com/ru/articles/1116836/",
 "https://habr.com/ru/articles/1116830/",
@@ -1887,14 +1890,13 @@
 "https://habr.com/ru/companies/ruvds/articles/1115494/",
 "https://habr.com/ru/articles/1112116/",
 "https://habr.com/ru/companies/hexlet/articles/1115122/",
-"https://habr.com/ru/companies/yadro/articles/1114626/",
-"https://habr.com/ru/articles/1115554/",
-"https://habr.com/ru/companies/piter/articles/1115502/"
+"https://habr.com/ru/companies/yadro/articles/1114626/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_bitriks24_obnovil_messendzher",
 "https://www.cnews.ru/news/line/2026-12-07_laboratoriya_kasperskogo",
 "https://www.cnews.ru/news/line/2026-12-07_uchenye_permskogo_politeha",
 "https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj",
@@ -2393,8 +2395,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_it_task_stal_servisnym_partnerom",
 "https://www.cnews.ru/news/line/2026-12-01_50_ottenkov_vanadiya_uchenye",
 "https://www.cnews.ru/news/line/2026-12-01_aggregate_obyavila_o_vypuske",
-"https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
-"https://www.cnews.ru/news/line/2026-12-01_monitoring_zakonodatelstva"
+"https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model"
 ],
 "fails": 0
 },
