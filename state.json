@@ -1383,7 +1383,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 58
+"fails": 59
 },
 "fontanka": {
 "seen": [],
@@ -3360,6 +3360,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79912",
 "mash/79911",
 "mash/79910",
 "mash/79909",
@@ -3858,8 +3859,7 @@
 "mash/79223",
 "mash/79222",
 "mash/79221",
-"mash/79220",
-"mash/79219"
+"mash/79220"
 ],
 "fails": 0
 },
