@@ -377,6 +377,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165186",
+"https://www.kommersant.ru/doc/9165167",
 "https://www.kommersant.ru/doc/9165169",
 "https://www.kommersant.ru/doc/9165159",
 "https://www.kommersant.ru/doc/9165160",
@@ -874,9 +876,7 @@
 "https://www.kommersant.ru/doc/9149363",
 "https://www.kommersant.ru/doc/9149349",
 "https://www.kommersant.ru/doc/9149347",
-"https://www.kommersant.ru/doc/9149342",
-"https://www.kommersant.ru/doc/9149339",
-"https://www.kommersant.ru/doc/9149337"
+"https://www.kommersant.ru/doc/9149342"
 ],
 "fails": 0
 },
@@ -1383,7 +1383,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 59
+"fails": 60
 },
 "fontanka": {
 "seen": [],
@@ -1896,6 +1896,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_vejvaksess_realizovala",
+"https://www.cnews.ru/news/line/2026-12-07_turbo_oblako_na_it_i_telekom",
+"https://www.cnews.ru/news/line/2026-12-07_ves_dilerskij_tsentr_v_odnoj",
 "https://www.cnews.ru/news/line/2026-12-07_bitriks24_obnovil_messendzher",
 "https://www.cnews.ru/news/line/2026-12-07_laboratoriya_kasperskogo",
 "https://www.cnews.ru/news/line/2026-12-07_uchenye_permskogo_politeha",
@@ -2392,10 +2395,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil",
 "https://www.cnews.ru/news/line/2026-12-01_mango_office_poluchil_premiyu_customer",
 "https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie",
-"https://www.cnews.ru/news/line/2026-12-01_it_task_stal_servisnym_partnerom",
-"https://www.cnews.ru/news/line/2026-12-01_50_ottenkov_vanadiya_uchenye",
-"https://www.cnews.ru/news/line/2026-12-01_aggregate_obyavila_o_vypuske",
-"https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model"
+"https://www.cnews.ru/news/line/2026-12-01_it_task_stal_servisnym_partnerom"
 ],
 "fails": 0
 },
@@ -3865,6 +3865,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51436",
 "bazabazon/51435",
 "bazabazon/51434",
 "bazabazon/51433",
@@ -4363,8 +4364,7 @@
 "bazabazon/50711",
 "bazabazon/50707",
 "bazabazon/50706",
-"bazabazon/50705",
-"bazabazon/50699"
+"bazabazon/50705"
 ],
 "fails": 0
 },
