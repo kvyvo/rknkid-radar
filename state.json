@@ -378,6 +378,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165208",
+"https://www.kommersant.ru/doc/9165210",
 "https://www.kommersant.ru/doc/9165181",
 "https://www.kommersant.ru/doc/9165189",
 "https://www.kommersant.ru/doc/9165173",
@@ -875,14 +877,17 @@
 "https://www.kommersant.ru/doc/9149332",
 "https://www.kommersant.ru/doc/9149327",
 "https://www.kommersant.ru/doc/9149368",
-"https://www.kommersant.ru/doc/9149369",
-"https://www.kommersant.ru/doc/9149365",
-"https://www.kommersant.ru/doc/9149364"
+"https://www.kommersant.ru/doc/9149369"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1687a5c814c15a5e5e7553",
+"rssexport.rbc.ru:politics:6b168dddfb83cde336a8ce5c",
+"rssexport.rbc.ru:politics:6b168dd5a0abbb3e67ef554d",
+"rssexport.rbc.ru:politics:6b168e15fa818da4f666f275",
+"rssexport.rbc.ru:society:6b168cdeee839dacf39f0fe0",
 "rssexport.rbc.ru:finances:6b168c68fb83cde336a8ce2e",
 "rssexport.rbc.ru:radio:6b1682bdfb83cde336a8cdee",
 "rssexport.rbc.ru:economics:6b12700530d279d9fbfbb260",
@@ -1377,12 +1382,7 @@
 "rssexport.rbc.ru:business:6b121c91285c74fa763e5401",
 "rssexport.rbc.ru:business:6b122703486b1944048c437b",
 "rssexport.rbc.ru:technology_and_media:6b1220494f1c6b58f2e038a4",
-"rssexport.rbc.ru:society:6b12173ca61a21a05e7bbc9d",
-"rssexport.rbc.ru:business:6b1181f3851a9498093e4a77",
-"rssexport.rbc.ru:politics:6b121bc387be97ef99aa6b30",
-"rssexport.rbc.ru:society:6b120a19285c74fa763e53f7",
-"rssexport.rbc.ru:society:6b12112d285c74fa763e53fd",
-"rssexport.rbc.ru:politics:6b11f968def98d5dbef11578"
+"rssexport.rbc.ru:society:6b12173ca61a21a05e7bbc9d"
 ],
 "fails": 0
 },
@@ -1392,6 +1392,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/infostart/articles/1116856/",
 "https://habr.com/ru/articles/1116864/",
 "https://habr.com/ru/companies/redatlas/articles/1116862/",
 "https://habr.com/ru/companies/infostart/articles/1116842/",
@@ -1890,13 +1891,14 @@
 "https://habr.com/ru/articles/1115566/",
 "https://habr.com/ru/companies/raketa_pay/articles/1115564/",
 "https://habr.com/ru/companies/bastion/articles/1074936/",
-"https://habr.com/ru/articles/1115562/",
-"https://habr.com/ru/companies/ruvds/articles/1115494/"
+"https://habr.com/ru/articles/1115562/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_v_mestoxru_i_verstaio_poyavilsya_servis",
+"https://www.cnews.ru/news/top/2026-12-07_poyavilas_rossjiskaya_platforma",
 "https://www.cnews.ru/news/line/2026-12-07_testirovanie_k2teh_postgres",
 "https://www.cnews.ru/news/line/2026-12-07_vejvaksess_realizovala",
 "https://www.cnews.ru/news/line/2026-12-07_turbo_oblako_na_it_i_telekom",
@@ -2394,9 +2396,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_holodnyj_skauting_opazdyvaet",
 "https://www.cnews.ru/news/line/2026-12-01_mws_cloud_novgorodskaya_oblast",
 "https://www.cnews.ru/news/line/2026-12-01_galeks_perevela_infrastrukturu",
-"https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil",
-"https://www.cnews.ru/news/line/2026-12-01_mango_office_poluchil_premiyu_customer",
-"https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie"
+"https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil"
 ],
 "fails": 0
 },
@@ -4371,6 +4371,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102846",
 "shot_shot/102845",
 "shot_shot/102842",
 "shot_shot/102835",
@@ -4869,8 +4870,7 @@
 "shot_shot/102032",
 "shot_shot/102031",
 "shot_shot/102030",
-"shot_shot/102029",
-"shot_shot/102028"
+"shot_shot/102029"
 ],
 "fails": 0
 }
