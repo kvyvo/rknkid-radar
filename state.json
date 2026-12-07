@@ -885,6 +885,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b16a32922785845bf19c9a2",
 "rssexport.rbc.ru:society:6b16a7b9e40ec720c0779472",
 "rssexport.rbc.ru:politics:6b169adf18fc6c5673eacf52",
 "rssexport.rbc.ru:business:6b16a47f22785845bf19c9af",
@@ -1383,8 +1384,7 @@
 "rssexport.rbc.ru:technology_and_media:6b125d1f778b710c8905387c",
 "rssexport.rbc.ru:politics:6b124c3c154697070bc03069",
 "rssexport.rbc.ru:politics:6b125d8b486b1944048c43ba",
-"rssexport.rbc.ru:politics:6b125258154697070bc03074",
-"rssexport.rbc.ru:politics:6b125d17a5e9ce1616759cfa"
+"rssexport.rbc.ru:politics:6b125258154697070bc03074"
 ],
 "fails": 0
 },
@@ -1394,6 +1394,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/solarsecurity/articles/1116950/",
 "https://habr.com/ru/articles/1116948/",
 "https://habr.com/ru/companies/1cupis/articles/1116946/",
 "https://habr.com/ru/articles/1116944/",
@@ -1892,8 +1893,7 @@
 "https://habr.com/ru/companies/infotecs_tech/articles/1115496/",
 "https://habr.com/ru/articles/1115552/",
 "https://habr.com/ru/articles/1114948/",
-"https://habr.com/ru/companies/clearway/articles/1115638/",
-"https://habr.com/ru/articles/1115632/"
+"https://habr.com/ru/companies/clearway/articles/1115638/"
 ],
 "fails": 0
 },
