@@ -385,6 +385,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165174",
 "https://www.kommersant.ru/doc/9165505",
 "https://www.kommersant.ru/doc/9165484",
 "https://www.kommersant.ru/doc/9165344",
@@ -883,8 +884,7 @@
 "https://www.kommersant.ru/doc/9163977",
 "https://www.kommersant.ru/doc/9163951",
 "https://www.kommersant.ru/doc/9163930",
-"https://www.kommersant.ru/doc/9163919",
-"https://www.kommersant.ru/doc/9163884"
+"https://www.kommersant.ru/doc/9163919"
 ],
 "fails": 0
 },
@@ -1399,6 +1399,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117022/",
 "https://habr.com/ru/companies/361robotics/articles/1117020/",
 "https://habr.com/ru/companies/amiga_ru/articles/1117018/",
 "https://habr.com/ru/companies/kaspersky/articles/1116796/",
@@ -1897,13 +1898,15 @@
 "https://habr.com/ru/articles/1115086/",
 "https://habr.com/ru/articles/1115724/",
 "https://habr.com/ru/articles/1115722/",
-"https://habr.com/ru/companies/ispsystem/articles/1115720/",
-"https://habr.com/ru/articles/1115716/"
+"https://habr.com/ru/companies/ispsystem/articles/1115720/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_rossijskie_programmisty",
+"https://www.cnews.ru/news/top/2026-12-07_amerikanskij_proizvoditel",
+"https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
 "https://www.cnews.ru/news/top/2026-12-07_v_kompaniiosnovannoj_eks-ministrom",
 "https://www.cnews.ru/news/line/2026-12-07_kontur_planiruet_zapusk",
 "https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
@@ -2400,10 +2403,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_indeed_mfa_bolshe_vozmozhnostej",
 "https://www.cnews.ru/news/line/2026-12-01_zayana_achinova_rasskazala",
 "https://www.cnews.ru/news/line/2026-12-01_traks_vostok_rus_i_ozon_ukrepili",
-"https://www.cnews.ru/news/line/2026-12-01_novaya_versiya_setere_pdf",
-"https://www.cnews.ru/news/line/2026-12-01_k2teh_sozdal_edinyj_ii-kontur",
-"https://www.cnews.ru/news/line/2026-12-01_servis_id_ot_konturegidy",
-"https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo"
+"https://www.cnews.ru/news/line/2026-12-01_novaya_versiya_setere_pdf"
 ],
 "fails": 0
 },
