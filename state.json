@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64660/",
 "http://duma.gov.ru/news/64659/",
 "http://duma.gov.ru/news/64658/",
 "http://duma.gov.ru/news/64657/",
@@ -1379,7 +1380,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 50
+"fails": 51
 },
 "fontanka": {
 "seen": [],
@@ -1387,6 +1388,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/otus/articles/1115832/",
 "https://habr.com/ru/articles/1116700/",
 "https://habr.com/ru/companies/tbank/articles/1116030/",
 "https://habr.com/ru/companies/smclinic/articles/1116810/",
@@ -1885,13 +1887,15 @@
 "https://habr.com/ru/articles/1115532/",
 "https://habr.com/ru/companies/x-com/articles/1115530/",
 "https://habr.com/ru/companies/selectel/articles/1114906/",
-"https://habr.com/ru/companies/spacevm/articles/1114954/",
-"https://habr.com/ru/companies/syntx_ai/articles/1115408/"
+"https://habr.com/ru/companies/spacevm/articles/1114954/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_tenderpro_spros_na_razrabotku",
+"https://www.cnews.ru/news/line/2026-12-07_sferum_zapuskaet_poznavatelnyj",
+"https://www.cnews.ru/news/line/2026-12-07_itprotect_kazhdaya_vtoraya_rossijskaya",
 "https://www.cnews.ru/news/line/2026-12-07_sitroniks_kt_postavila",
 "https://www.cnews.ru/news/line/2026-12-07_sistema_upravleniya_sekretami",
 "https://www.cnews.ru/news/top/2026-12-01_rossiyane_sozdali_supersovremennyj",
@@ -2388,10 +2392,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_otsenivat_rezultatstavit",
 "https://www.cnews.ru/news/line/2026-12-01_v_omgtu_nachali_aktivno_vnedryat",
 "https://www.cnews.ru/news/line/2026-12-01_rukseo_i_postgres_professional_podtverdili",
-"https://www.cnews.ru/news/line/2026-12-01_ezhednevnaya_auditoriya_rutube",
-"https://www.cnews.ru/news/line/2026-12-01_86_oproshennyh_schitayut_obnaruzhenie",
-"https://www.cnews.ru/news/line/2026-12-01_nag_avtomatiziroval_obsluzhivanie",
-"https://www.cnews.ru/news/top/2026-11-25_putin_poruchil_stroit_data-tsentry"
+"https://www.cnews.ru/news/line/2026-12-01_ezhednevnaya_auditoriya_rutube"
 ],
 "fails": 0
 },
