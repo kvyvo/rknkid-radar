@@ -874,6 +874,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b162e0819e3587de1c13106",
 "rssexport.rbc.ru:politics:6b1630132da75052fa9097bb",
 "rssexport.rbc.ru:sport:6b154248c1cd88bdadb4dd59",
 "rssexport.rbc.ru:society:6b162346fde21a8ffc3b7f23",
@@ -1372,8 +1373,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6",
 "rssexport.rbc.ru:technology_and_media:6b11b4577a0a3313b3712463",
-"rssexport.rbc.ru:politics:6b11a3d2fe928aff6ddfb2e2",
-"rssexport.rbc.ru:technology_and_media:6b11ae10fe928aff6ddfb30e"
+"rssexport.rbc.ru:politics:6b11a3d2fe928aff6ddfb2e2"
 ],
 "fails": 0
 },
@@ -1383,6 +1383,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116702/",
 "https://habr.com/ru/articles/1116384/",
 "https://habr.com/ru/articles/1116456/",
 "https://habr.com/ru/articles/1116624/",
@@ -1881,13 +1882,13 @@
 "https://habr.com/ru/companies/hh/articles/1114984/",
 "https://habr.com/ru/articles/1115396/",
 "https://habr.com/ru/companies/fix_price/articles/1115394/",
-"https://habr.com/ru/articles/1115392/",
-"https://habr.com/ru/companies/mindbox/articles/1114600/"
+"https://habr.com/ru/articles/1115392/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_lyubimye_milliardami_windows",
 "https://www.cnews.ru/news/top/2026-11-30_hakery_vzlomali_oblachnuyu",
 "https://www.cnews.ru/news/line/2026-12-07_v_oez_tehnopolis_moskva",
 "https://www.cnews.ru/news/line/2026-12-07_filosoft_vnedryaet_mazhordom",
@@ -2386,8 +2387,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
 "https://www.cnews.ru/news/line/2026-11-30_ao_bank_natsionalnyj_standart",
 "https://www.cnews.ru/news/top/2026-11-24_vsemirno_izvestnyj_pochtovyj",
-"https://www.cnews.ru/news/top/2026-11-30_rossijskij_razrabotchik_subd",
-"https://www.cnews.ru/news/top/2026-11-30_pechatnye_platy_iz_importnyh"
+"https://www.cnews.ru/news/top/2026-11-30_rossijskij_razrabotchik_subd"
 ],
 "fails": 0
 },
