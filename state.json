@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64673/",
 "http://duma.gov.ru/news/64675/",
 "http://duma.gov.ru/news/64674/",
 "http://duma.gov.ru/news/64672/",
@@ -388,6 +389,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164290",
+"https://www.kommersant.ru/doc/9164289",
 "https://www.kommersant.ru/doc/9164288",
 "https://www.kommersant.ru/doc/9164286",
 "https://www.kommersant.ru/doc/9165529",
@@ -885,14 +888,15 @@
 "https://www.kommersant.ru/doc/9164296",
 "https://www.kommersant.ru/doc/9164295",
 "https://www.kommersant.ru/doc/9164294",
-"https://www.kommersant.ru/doc/9164293",
-"https://www.kommersant.ru/doc/9164292",
-"https://www.kommersant.ru/doc/9164291"
+"https://www.kommersant.ru/doc/9164293"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru::6b16cded5e347973a962122f",
+"rssexport.rbc.ru:business:6b16d0c009ef9a350cf01329",
+"rssexport.rbc.ru:politics:6b16cba3ee839dacf39f1095",
 "rssexport.rbc.ru:society:6b16c7d0fe86c047542c3e28",
 "rssexport.rbc.ru:business:6b16c773ee839dacf39f108d",
 "rssexport.rbc.ru:economics:6b16c5f8393a995e2a9bff01",
@@ -1389,10 +1393,7 @@
 "rssexport.rbc.ru:sport:6b127f388a373eaf148f8a4d",
 "rssexport.rbc.ru:society:6b1278866282961f9fefa3e1",
 "rssexport.rbc.ru:politics:6b116ae24e0ca2679db4a1c6",
-"rssexport.rbc.ru:quote:6b127eb1c97181495d40cf38",
-"rssexport.rbc.ru:economics:6b12708f7146d7e137c59e12",
-"rssexport.rbc.ru:society:6b12707f6d04bdbf76a7093f",
-"rssexport.rbc.ru:society:6b12805a6e478a6dfee307e1"
+"rssexport.rbc.ru:quote:6b127eb1c97181495d40cf38"
 ],
 "fails": 0
 },
@@ -1402,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/uzum/articles/1094380/",
 "https://habr.com/ru/articles/1117050/",
 "https://habr.com/ru/articles/1116908/",
 "https://habr.com/ru/companies/vktech/articles/1117046/",
@@ -1900,8 +1902,7 @@
 "https://habr.com/ru/articles/1115748/",
 "https://habr.com/ru/companies/alfa/articles/1114762/",
 "https://habr.com/ru/articles/1115742/",
-"https://habr.com/ru/articles/1115740/",
-"https://habr.com/ru/articles/1115738/"
+"https://habr.com/ru/articles/1115740/"
 ],
 "fails": 0
 },
