@@ -369,6 +369,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164850",
+"https://www.kommersant.ru/doc/9164847",
 "https://www.kommersant.ru/doc/9164849",
 "https://www.kommersant.ru/doc/9164848",
 "https://www.kommersant.ru/doc/9164846",
@@ -866,14 +868,13 @@
 "https://www.kommersant.ru/doc/9149199",
 "https://www.kommersant.ru/doc/9149181",
 "https://www.kommersant.ru/doc/9149176",
-"https://www.kommersant.ru/doc/9149153",
-"https://www.kommersant.ru/doc/9149161",
-"https://www.kommersant.ru/doc/9149130"
+"https://www.kommersant.ru/doc/9149153"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b161003a9f7b1c38b24e53a",
 "rssexport.rbc.ru:technology_and_media:6b15f78619e3587de1c13102",
 "rssexport.rbc.ru:politics:6b1607b3e0af7bfd445a4c5e",
 "rssexport.rbc.ru:politics:6b15ead1d8a06b554acfbb3c",
@@ -1372,8 +1373,7 @@
 "rssexport.rbc.ru:politics:6b11955a65aa80b49cae0982",
 "rssexport.rbc.ru:politics:6b11ae183b68225bd681592c",
 "rssexport.rbc.ru:quote:6b11a66117bdb1acae0e2bc4",
-"rssexport.rbc.ru:politics:6b11aaaa83d7f540d220f606",
-"rssexport.rbc.ru:economics:6b11a44f900b5fabc09ced20"
+"rssexport.rbc.ru:politics:6b11aaaa83d7f540d220f606"
 ],
 "fails": 0
 },
@@ -3350,6 +3350,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79906",
 "mash/79905",
 "mash/79904",
 "mash/79903",
@@ -3848,8 +3849,7 @@
 "mash/79219",
 "mash/79218",
 "mash/79217",
-"mash/79215",
-"mash/79214"
+"mash/79215"
 ],
 "fails": 0
 },
