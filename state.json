@@ -378,6 +378,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165183",
+"https://www.kommersant.ru/doc/9165201",
 "https://www.kommersant.ru/doc/9165208",
 "https://www.kommersant.ru/doc/9165210",
 "https://www.kommersant.ru/doc/9165181",
@@ -875,9 +877,7 @@
 "https://www.kommersant.ru/doc/9149371",
 "https://www.kommersant.ru/doc/9149370",
 "https://www.kommersant.ru/doc/9149332",
-"https://www.kommersant.ru/doc/9149327",
-"https://www.kommersant.ru/doc/9149368",
-"https://www.kommersant.ru/doc/9149369"
+"https://www.kommersant.ru/doc/9149327"
 ],
 "fails": 0
 },
@@ -1392,6 +1392,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116878/",
 "https://habr.com/ru/articles/1116874/",
 "https://habr.com/ru/companies/infostart/articles/1116856/",
 "https://habr.com/ru/articles/1116864/",
@@ -1890,13 +1891,13 @@
 "https://habr.com/ru/companies/speshu_ai/articles/1115576/",
 "https://habr.com/ru/articles/1115574/",
 "https://habr.com/ru/articles/1115566/",
-"https://habr.com/ru/companies/raketa_pay/articles/1115564/",
-"https://habr.com/ru/companies/bastion/articles/1074936/"
+"https://habr.com/ru/companies/raketa_pay/articles/1115564/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_novye_videokarty_nvidia_bolshe",
 "https://www.cnews.ru/news/line/2026-12-07_v_mestoxru_i_verstaio_poyavilsya_servis",
 "https://www.cnews.ru/news/top/2026-12-07_poyavilas_rossjiskaya_platforma",
 "https://www.cnews.ru/news/line/2026-12-07_testirovanie_k2teh_postgres",
@@ -2395,13 +2396,13 @@
 "https://www.cnews.ru/news/line/2026-12-01_merlion_voshla_v_top-3_rejtinga",
 "https://www.cnews.ru/news/line/2026-12-01_holodnyj_skauting_opazdyvaet",
 "https://www.cnews.ru/news/line/2026-12-01_mws_cloud_novgorodskaya_oblast",
-"https://www.cnews.ru/news/line/2026-12-01_galeks_perevela_infrastrukturu",
-"https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil"
+"https://www.cnews.ru/news/line/2026-12-01_galeks_perevela_infrastrukturu"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28842",
 "kod_ru/28841",
 "kod_ru/28840",
 "kod_ru/28839",
@@ -2900,8 +2901,7 @@
 "kod_ru/28335",
 "kod_ru/28334",
 "kod_ru/28333",
-"kod_ru/28332",
-"kod_ru/28331"
+"kod_ru/28332"
 ],
 "fails": 0
 },
