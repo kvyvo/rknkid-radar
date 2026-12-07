@@ -382,6 +382,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165428",
 "https://www.kommersant.ru/doc/9165410",
 "https://www.kommersant.ru/doc/9165404",
 "https://www.kommersant.ru/doc/9165395",
@@ -880,13 +881,14 @@
 "https://www.kommersant.ru/doc/9163649",
 "https://www.kommersant.ru/doc/9163652",
 "https://www.kommersant.ru/doc/9163601",
-"https://www.kommersant.ru/doc/9163586",
-"https://www.kommersant.ru/doc/9163572"
+"https://www.kommersant.ru/doc/9163586"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b169830d8a06b554acfbc50",
+"rssexport.rbc.ru:politics:6b16a8c2ee839dacf39f1050",
 "rssexport.rbc.ru:politics:6b16abc4ee839dacf39f105f",
 "rssexport.rbc.ru:society:6b169dbd873c684a148e244c",
 "rssexport.rbc.ru:society:6b16b32ae40ec720c0779493",
@@ -1384,9 +1386,7 @@
 "rssexport.rbc.ru:politics:6b127216b78216f6dda66613",
 "rssexport.rbc.ru:business:6b126444e58d66652f3f3d5e",
 "rssexport.rbc.ru:society:6b126add2519ba11d5739d8d",
-"rssexport.rbc.ru:society:6b12638f2519ba11d5739d85",
-"rssexport.rbc.ru:sport:6b126993eef991bb2b7e89c9",
-"rssexport.rbc.ru:society:6b12636b7146d7e137c59dd8"
+"rssexport.rbc.ru:society:6b12638f2519ba11d5739d85"
 ],
 "fails": 0
 },
@@ -1396,6 +1396,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116994/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1116992/",
 "https://habr.com/ru/articles/1116990/",
 "https://habr.com/ru/articles/1116988/",
@@ -1894,13 +1895,13 @@
 "https://habr.com/ru/articles/1115692/",
 "https://habr.com/ru/articles/1115694/",
 "https://habr.com/ru/articles/1113230/",
-"https://habr.com/ru/articles/1115676/",
-"https://habr.com/ru/articles/1115674/"
+"https://habr.com/ru/articles/1115676/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_v_rossii_delali_tehnologicheskij",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
 "https://www.cnews.ru/news/line/2026-12-07_umnyj_dom_bez_shtrobleniya",
@@ -2399,8 +2400,7 @@
 "https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
 "https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
 "https://www.cnews.ru/news/line/2026-12-01_navitel_predstavila_navitel_mapkit",
-"https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server",
-"https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport"
+"https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server"
 ],
 "fails": 0
 },
