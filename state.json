@@ -378,6 +378,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165235",
 "https://www.kommersant.ru/doc/9165199",
 "https://www.kommersant.ru/doc/9165236",
 "https://www.kommersant.ru/doc/9165233",
@@ -876,13 +877,15 @@
 "https://www.kommersant.ru/doc/9149375",
 "https://www.kommersant.ru/doc/9149374",
 "https://www.kommersant.ru/doc/9149373",
-"https://www.kommersant.ru/doc/9149372",
-"https://www.kommersant.ru/doc/9149371"
+"https://www.kommersant.ru/doc/9149372"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1696f818fc6c5673eacf13",
+"rssexport.rbc.ru:society:6b1687bbd6fb83a91accdc9a",
+"rssexport.rbc.ru:radio:6b16982a22785845bf19c940",
 "rssexport.rbc.ru:business:6b16970418fc6c5673eacf14",
 "rssexport.rbc.ru:society:6b168ff718fc6c5673eacee5",
 "rssexport.rbc.ru:radio:6b168b9c3fb188dc68cda868",
@@ -1379,10 +1382,7 @@
 "rssexport.rbc.ru:politics:6b1239ac285c74fa763e5407",
 "rssexport.rbc.ru:radio:6b11977660e9d6523c4383b2",
 "rssexport.rbc.ru:technology_and_media:6b1230e39b8178dee08908a2",
-"rssexport.rbc.ru:politics:6b123ea830c1b69508af7934",
-"rssexport.rbc.ru:politics:6b12362f285c74fa763e5405",
-"rssexport.rbc.ru:society:6b123946def98d5dbef11583",
-"rssexport.rbc.ru:economics:6b1227276512ffc01b426f0b"
+"rssexport.rbc.ru:politics:6b123ea830c1b69508af7934"
 ],
 "fails": 0
 },
@@ -1897,6 +1897,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_mar_consult_50_pcciyan_ne_gotovy",
+"https://www.cnews.ru/news/line/2026-12-07_novyj_rezident_oez_tehnopolis",
 "https://www.cnews.ru/news/line/2026-12-07_votour_zapustil_onlajn-vitrinu",
 "https://www.cnews.ru/news/line/2026-12-07_t2_vnedril_it-reshenie_dlya",
 "https://www.cnews.ru/news/top/2026-12-07_novye_videokarty_nvidia_bolshe",
@@ -2394,9 +2396,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
 "https://www.cnews.ru/news/line/2026-12-01_mts_obyavila_o_zapuske_5g",
 "https://www.cnews.ru/news/line/2026-12-01_sibirskaya_kletchatka_sokratila",
-"https://www.cnews.ru/news/line/2026-12-01_rggu_perevel_korporativnye",
-"https://www.cnews.ru/news/line/2026-12-01_merlion_voshla_v_top-3_rejtinga",
-"https://www.cnews.ru/news/line/2026-12-01_holodnyj_skauting_opazdyvaet"
+"https://www.cnews.ru/news/line/2026-12-01_rggu_perevel_korporativnye"
 ],
 "fails": 0
 },
