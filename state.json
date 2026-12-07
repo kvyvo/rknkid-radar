@@ -1403,6 +1403,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115236/",
+"https://habr.com/ru/articles/1117150/",
 "https://habr.com/ru/articles/1117138/",
 "https://habr.com/ru/articles/1117142/",
 "https://habr.com/ru/articles/1117130/",
@@ -1900,9 +1902,7 @@
 "https://habr.com/ru/companies/nanosoft/articles/1115788/",
 "https://habr.com/ru/companies/domate/articles/1115684/",
 "https://habr.com/ru/companies/selectel/articles/1112376/",
-"https://habr.com/ru/articles/1115786/",
-"https://habr.com/ru/articles/1115782/",
-"https://habr.com/ru/companies/megafon/articles/1115586/"
+"https://habr.com/ru/articles/1115786/"
 ],
 "fails": 0
 },
