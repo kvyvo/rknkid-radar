@@ -1377,7 +1377,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 35
+"fails": 36
 },
 "fontanka": {
 "seen": [],
@@ -1385,6 +1385,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116764/",
+"https://habr.com/ru/articles/1116762/",
+"https://habr.com/ru/companies/tantor/articles/1116760/",
 "https://habr.com/ru/articles/1116758/",
 "https://habr.com/ru/articles/1116654/",
 "https://habr.com/ru/companies/selectel/articles/1116726/",
@@ -1881,10 +1884,7 @@
 "https://habr.com/ru/articles/1115472/",
 "https://habr.com/ru/articles/1115412/",
 "https://habr.com/ru/articles/1115464/",
-"https://habr.com/ru/companies/mango_telecom/articles/1114664/",
-"https://habr.com/ru/articles/1115460/",
-"https://habr.com/ru/companies/hstx/articles/1115458/",
-"https://habr.com/ru/articles/1115456/"
+"https://habr.com/ru/companies/mango_telecom/articles/1114664/"
 ],
 "fails": 0
 },
