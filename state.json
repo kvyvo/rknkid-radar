@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64670/",
 "http://duma.gov.ru/news/64671/",
 "http://duma.gov.ru/news/64669/",
 "http://duma.gov.ru/news/64668/",
@@ -384,6 +385,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165505",
+"https://www.kommersant.ru/doc/9165484",
+"https://www.kommersant.ru/doc/9165344",
 "https://www.kommersant.ru/doc/9165489",
 "https://www.kommersant.ru/doc/9165495",
 "https://www.kommersant.ru/doc/9165434",
@@ -880,10 +884,7 @@
 "https://www.kommersant.ru/doc/9163951",
 "https://www.kommersant.ru/doc/9163930",
 "https://www.kommersant.ru/doc/9163919",
-"https://www.kommersant.ru/doc/9163884",
-"https://www.kommersant.ru/doc/9163877",
-"https://www.kommersant.ru/doc/9163875",
-"https://www.kommersant.ru/doc/9163847"
+"https://www.kommersant.ru/doc/9163884"
 ],
 "fails": 0
 },
@@ -1398,6 +1399,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/361robotics/articles/1117020/",
 "https://habr.com/ru/companies/amiga_ru/articles/1117018/",
 "https://habr.com/ru/companies/kaspersky/articles/1116796/",
 "https://habr.com/ru/companies/neoflex/articles/1117012/",
@@ -1896,13 +1898,13 @@
 "https://habr.com/ru/articles/1115724/",
 "https://habr.com/ru/articles/1115722/",
 "https://habr.com/ru/companies/ispsystem/articles/1115720/",
-"https://habr.com/ru/articles/1115716/",
-"https://habr.com/ru/articles/1115714/"
+"https://habr.com/ru/articles/1115716/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_v_kompaniiosnovannoj_eks-ministrom",
 "https://www.cnews.ru/news/line/2026-12-07_kontur_planiruet_zapusk",
 "https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
 "https://www.cnews.ru/news/top/2026-12-07_v_rossii_delali_tehnologicheskij",
@@ -2401,8 +2403,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_novaya_versiya_setere_pdf",
 "https://www.cnews.ru/news/line/2026-12-01_k2teh_sozdal_edinyj_ii-kontur",
 "https://www.cnews.ru/news/line/2026-12-01_servis_id_ot_konturegidy",
-"https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
-"https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu"
+"https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo"
 ],
 "fails": 0
 },
