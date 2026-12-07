@@ -370,6 +370,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164998",
 "https://www.kommersant.ru/doc/9164984",
 "https://www.kommersant.ru/doc/9164900",
 "https://www.kommersant.ru/doc/9164990",
@@ -868,8 +869,7 @@
 "https://www.kommersant.ru/doc/9154509",
 "https://www.kommersant.ru/doc/9152012",
 "https://www.kommersant.ru/doc/9152099",
-"https://www.kommersant.ru/doc/9152298",
-"https://www.kommersant.ru/doc/9149640"
+"https://www.kommersant.ru/doc/9152298"
 ],
 "fails": 0
 },
@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 26
+"fails": 27
 },
 "fontanka": {
 "seen": [],
@@ -1889,6 +1889,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
+"https://www.cnews.ru/news/line/2026-12-07_servicepipe_vyvodit_na_rynok_otechestvennyj",
 "https://www.cnews.ru/news/line/2026-12-07_rossijskij_otvet_topovym",
 "https://www.cnews.ru/news/top/2026-12-07_populyarnye_v_rossii_smart-tv",
 "https://www.cnews.ru/news/line/2026-12-07_tsifrovye_instrumenty_pomogli",
@@ -2386,9 +2388,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_kontent_v_kvadrate_vkontakte",
 "https://www.cnews.ru/news/line/2026-12-01_eshche_tri_malyh_naselennyh",
 "https://www.cnews.ru/news/line/2026-12-01_spros_na_oblachnye_resheniya",
-"https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj",
-"https://www.cnews.ru/news/top/2026-11-24_sovetskoe_izobretenie_70-letnej",
-"https://www.cnews.ru/news/line/2026-12-01_reliz_adh_cloud_podderzhka_starrocks"
+"https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj"
 ],
 "fails": 0
 },
