@@ -387,6 +387,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165529",
+"https://www.kommersant.ru/doc/9165532",
 "https://www.kommersant.ru/doc/9165533",
 "https://www.kommersant.ru/doc/9165536",
 "https://www.kommersant.ru/doc/9165518",
@@ -884,14 +886,13 @@
 "https://www.kommersant.ru/doc/9164292",
 "https://www.kommersant.ru/doc/9164291",
 "https://www.kommersant.ru/doc/9164290",
-"https://www.kommersant.ru/doc/9164289",
-"https://www.kommersant.ru/doc/9164288",
-"https://www.kommersant.ru/doc/9164286"
+"https://www.kommersant.ru/doc/9164289"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b16c773ee839dacf39f108d",
 "rssexport.rbc.ru:economics:6b16c5f8393a995e2a9bff01",
 "rssexport.rbc.ru:society:6b06e8e4808c91a48f7c1a93",
 "rssexport.rbc.ru:economics:6b16cc2ffe86c047542c3e2f",
@@ -1390,8 +1391,7 @@
 "rssexport.rbc.ru:economics:6b12708f7146d7e137c59e12",
 "rssexport.rbc.ru:society:6b12707f6d04bdbf76a7093f",
 "rssexport.rbc.ru:society:6b12805a6e478a6dfee307e1",
-"rssexport.rbc.ru:society:6b1276cb6282961f9fefa3cf",
-"rssexport.rbc.ru:society:6b12802157e9b7000e325cf8"
+"rssexport.rbc.ru:society:6b1276cb6282961f9fefa3cf"
 ],
 "fails": 0
 },
@@ -1401,6 +1401,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117044/",
 "https://habr.com/ru/companies/ssp-soft/articles/1117042/",
 "https://habr.com/ru/articles/1117030/",
 "https://habr.com/ru/companies/hisense_tv/articles/1117040/",
@@ -1899,13 +1900,14 @@
 "https://habr.com/ru/articles/1115738/",
 "https://habr.com/ru/articles/1115718/",
 "https://habr.com/ru/articles/1115736/",
-"https://habr.com/ru/articles/1115348/",
-"https://habr.com/ru/articles/1115732/"
+"https://habr.com/ru/articles/1115348/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_pochti_polovina_rossiyan_gotova",
+"https://www.cnews.ru/news/line/2026-12-07_dikidi_vyhodit_na_rynok_reshenij",
 "https://www.cnews.ru/news/line/2026-12-07_geoskan_poluchil_status",
 "https://www.cnews.ru/news/line/2026-12-07_aviatsionnaya_servisnaya_platforma",
 "https://www.cnews.ru/news/line/2026-12-07_v_ii-servise_proverka_dogovorov",
@@ -2403,9 +2405,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii",
 "https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj",
 "https://www.cnews.ru/news/line/2026-12-01_medtech_vyros_pochti_na_chetvert",
-"https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut",
-"https://www.cnews.ru/news/line/2026-12-01_weyro_otkryvaet_novuyu_glavu",
-"https://www.cnews.ru/news/line/2026-12-01_kompaniya_releks_obyavila"
+"https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut"
 ],
 "fails": 0
 },
@@ -4384,6 +4384,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102852",
 "shot_shot/102848",
 "shot_shot/102847",
 "shot_shot/102846",
@@ -4882,8 +4883,7 @@
 "shot_shot/102037",
 "shot_shot/102034",
 "shot_shot/102033",
-"shot_shot/102032",
-"shot_shot/102031"
+"shot_shot/102032"
 ],
 "fails": 0
 }
