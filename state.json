@@ -883,6 +883,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1692e8d8a06b554acfbc4a",
 "rssexport.rbc.ru:politics:6b16900f18fc6c5673eacee7",
 "rssexport.rbc.ru:society:6b1687a5c814c15a5e5e7553",
 "rssexport.rbc.ru:politics:6b168dddfb83cde336a8ce5c",
@@ -1381,8 +1382,7 @@
 "rssexport.rbc.ru:technology_and_media:6b122f9d4f1c6b58f2e038a6",
 "rssexport.rbc.ru:society:6b120f4d2519ba11d5739d64",
 "rssexport.rbc.ru:business:6b121c91285c74fa763e5401",
-"rssexport.rbc.ru:business:6b122703486b1944048c437b",
-"rssexport.rbc.ru:technology_and_media:6b1220494f1c6b58f2e038a4"
+"rssexport.rbc.ru:business:6b122703486b1944048c437b"
 ],
 "fails": 0
 },
@@ -3361,6 +3361,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79914",
 "mash/79913",
 "mash/79912",
 "mash/79911",
@@ -3859,8 +3860,7 @@
 "mash/79225",
 "mash/79224",
 "mash/79223",
-"mash/79222",
-"mash/79221"
+"mash/79222"
 ],
 "fails": 0
 },
