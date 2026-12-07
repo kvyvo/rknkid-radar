@@ -1377,7 +1377,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 39
+"fails": 40
 },
 "fontanka": {
 "seen": [],
@@ -1385,6 +1385,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116568/",
 "https://habr.com/ru/articles/1116778/",
 "https://habr.com/ru/articles/1116776/",
 "https://habr.com/ru/articles/1116770/",
@@ -1883,13 +1884,13 @@
 "https://habr.com/ru/companies/cloud_ru/articles/1115154/",
 "https://habr.com/ru/articles/1115466/",
 "https://habr.com/ru/articles/1115484/",
-"https://habr.com/ru/articles/1115482/",
-"https://habr.com/ru/articles/1115400/"
+"https://habr.com/ru/articles/1115482/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-11-30_na_konferentsii_isp_ran_predstavyat",
 "https://www.cnews.ru/news/line/2026-12-07_v_rossii_zapustili_proizvodstvo",
 "https://www.cnews.ru/news/line/2026-12-07_icl_tehno_osnastil_uchebnyj",
 "https://www.cnews.ru/news/line/2026-12-07_promyshlennye_kompyutery",
@@ -2388,8 +2389,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_selectel_obrashchaetsya_v_konstitutsionnyj",
 "https://www.cnews.ru/news/line/2026-12-01_regoblako_i_ispmanager_zapustili",
 "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
-"https://www.cnews.ru/news/line/2026-12-01_ksk_tehnologii_avtomatizirovala",
-"https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika"
+"https://www.cnews.ru/news/line/2026-12-01_ksk_tehnologii_avtomatizirovala"
 ],
 "fails": 0
 },
