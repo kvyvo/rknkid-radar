@@ -378,6 +378,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165181",
+"https://www.kommersant.ru/doc/9165189",
 "https://www.kommersant.ru/doc/9165173",
 "https://www.kommersant.ru/doc/9165198",
 "https://www.kommersant.ru/doc/9165186",
@@ -875,14 +877,13 @@
 "https://www.kommersant.ru/doc/9149368",
 "https://www.kommersant.ru/doc/9149369",
 "https://www.kommersant.ru/doc/9149365",
-"https://www.kommersant.ru/doc/9149364",
-"https://www.kommersant.ru/doc/9149363",
-"https://www.kommersant.ru/doc/9149349"
+"https://www.kommersant.ru/doc/9149364"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b168c68fb83cde336a8ce2e",
 "rssexport.rbc.ru:radio:6b1682bdfb83cde336a8cdee",
 "rssexport.rbc.ru:economics:6b12700530d279d9fbfbb260",
 "rssexport.rbc.ru:society:6b1688786eb1aa76c0e45bfb",
@@ -1381,8 +1382,7 @@
 "rssexport.rbc.ru:politics:6b121bc387be97ef99aa6b30",
 "rssexport.rbc.ru:society:6b120a19285c74fa763e53f7",
 "rssexport.rbc.ru:society:6b12112d285c74fa763e53fd",
-"rssexport.rbc.ru:politics:6b11f968def98d5dbef11578",
-"rssexport.rbc.ru:business:6b12082a30c1b69508af7915"
+"rssexport.rbc.ru:politics:6b11f968def98d5dbef11578"
 ],
 "fails": 0
 },
@@ -1897,6 +1897,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_testirovanie_k2teh_postgres",
 "https://www.cnews.ru/news/line/2026-12-07_vejvaksess_realizovala",
 "https://www.cnews.ru/news/line/2026-12-07_turbo_oblako_na_it_i_telekom",
 "https://www.cnews.ru/news/line/2026-12-07_ves_dilerskij_tsentr_v_odnoj",
@@ -2395,8 +2396,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_galeks_perevela_infrastrukturu",
 "https://www.cnews.ru/news/line/2026-12-01_astra_monitoring_sokratil",
 "https://www.cnews.ru/news/line/2026-12-01_mango_office_poluchil_premiyu_customer",
-"https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie",
-"https://www.cnews.ru/news/line/2026-12-01_it_task_stal_servisnym_partnerom"
+"https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie"
 ],
 "fails": 0
 },
@@ -3866,6 +3866,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51437",
 "bazabazon/51436",
 "bazabazon/51435",
 "bazabazon/51434",
@@ -4364,8 +4365,7 @@
 "bazabazon/50717",
 "bazabazon/50711",
 "bazabazon/50707",
-"bazabazon/50706",
-"bazabazon/50705"
+"bazabazon/50706"
 ],
 "fails": 0
 },
