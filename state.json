@@ -385,6 +385,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165515",
+"https://www.kommersant.ru/doc/9165503",
 "https://www.kommersant.ru/doc/9165174",
 "https://www.kommersant.ru/doc/9165505",
 "https://www.kommersant.ru/doc/9165484",
@@ -882,14 +884,15 @@
 "https://www.kommersant.ru/doc/9163983",
 "https://www.kommersant.ru/doc/9163981",
 "https://www.kommersant.ru/doc/9163977",
-"https://www.kommersant.ru/doc/9163951",
-"https://www.kommersant.ru/doc/9163930",
-"https://www.kommersant.ru/doc/9163919"
+"https://www.kommersant.ru/doc/9163951"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b16c56b880a46591bc953fc",
+"rssexport.rbc.ru:quote:6b16a85c18fc6c5673eacfc3",
+"rssexport.rbc.ru:politics:6b16c60b5e347973a9621214",
 "rssexport.rbc.ru:radio:6b16c3199986d10f3a9154d9",
 "rssexport.rbc.ru:politics:6b16beb8e40ec720c07794a9",
 "rssexport.rbc.ru:politics:6b16b0564dd715fc4c64dc69",
@@ -1386,10 +1389,7 @@
 "rssexport.rbc.ru:society:6b127b13a5e9ce1616759d2f",
 "rssexport.rbc.ru:society:6b12729357e9b7000e325c83",
 "rssexport.rbc.ru:sport:6b127652a5662fd1e6ccf88b",
-"rssexport.rbc.ru:politics:6b1277296282961f9fefa3d1",
-"rssexport.rbc.ru:politics:6b126b1056e115219147b108",
-"rssexport.rbc.ru:politics:6b1277cb0591e44cfe015c78",
-"rssexport.rbc.ru:technology_and_media:6b12733b3b68225bd6815994"
+"rssexport.rbc.ru:politics:6b1277296282961f9fefa3d1"
 ],
 "fails": 0
 },
@@ -1399,6 +1399,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117024/",
 "https://habr.com/ru/articles/1117022/",
 "https://habr.com/ru/companies/361robotics/articles/1117020/",
 "https://habr.com/ru/companies/amiga_ru/articles/1117018/",
@@ -1897,13 +1898,13 @@
 "https://habr.com/ru/articles/1115726/",
 "https://habr.com/ru/articles/1115086/",
 "https://habr.com/ru/articles/1115724/",
-"https://habr.com/ru/articles/1115722/",
-"https://habr.com/ru/companies/ispsystem/articles/1115720/"
+"https://habr.com/ru/articles/1115722/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
 "https://www.cnews.ru/news/line/2026-12-07_rossijskie_programmisty",
 "https://www.cnews.ru/news/top/2026-12-07_amerikanskij_proizvoditel",
 "https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
@@ -2402,8 +2403,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_kompaniya_releks_obyavila",
 "https://www.cnews.ru/news/line/2026-12-01_indeed_mfa_bolshe_vozmozhnostej",
 "https://www.cnews.ru/news/line/2026-12-01_zayana_achinova_rasskazala",
-"https://www.cnews.ru/news/line/2026-12-01_traks_vostok_rus_i_ozon_ukrepili",
-"https://www.cnews.ru/news/line/2026-12-01_novaya_versiya_setere_pdf"
+"https://www.cnews.ru/news/line/2026-12-01_traks_vostok_rus_i_ozon_ukrepili"
 ],
 "fails": 0
 },
@@ -3372,6 +3372,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79917",
 "mash/79916",
 "mash/79915",
 "mash/79914",
@@ -3870,8 +3871,7 @@
 "mash/79229",
 "mash/79228",
 "mash/79226",
-"mash/79225",
-"mash/79224"
+"mash/79225"
 ],
 "fails": 0
 },
