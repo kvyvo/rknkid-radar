@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64659/",
 "http://duma.gov.ru/news/64658/",
 "http://duma.gov.ru/news/64657/",
 "http://duma.gov.ru/news/64654/",
@@ -372,6 +373,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165139",
+"https://www.kommersant.ru/doc/9165126",
+"https://www.kommersant.ru/doc/9165124",
 "https://www.kommersant.ru/doc/9165135",
 "https://www.kommersant.ru/doc/9165130",
 "https://www.kommersant.ru/doc/9165121",
@@ -868,10 +872,7 @@
 "https://www.kommersant.ru/doc/9149336",
 "https://www.kommersant.ru/doc/9149333",
 "https://www.kommersant.ru/doc/9149324",
-"https://www.kommersant.ru/doc/9149321",
-"https://www.kommersant.ru/doc/9149318",
-"https://www.kommersant.ru/doc/9149310",
-"https://www.kommersant.ru/doc/9149309"
+"https://www.kommersant.ru/doc/9149321"
 ],
 "fails": 0
 },
@@ -1378,7 +1379,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 49
+"fails": 50
 },
 "fontanka": {
 "seen": [],
@@ -1386,6 +1387,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116700/",
+"https://habr.com/ru/companies/tbank/articles/1116030/",
 "https://habr.com/ru/companies/smclinic/articles/1116810/",
 "https://habr.com/ru/companies/bothub/articles/1116772/",
 "https://habr.com/ru/articles/1116808/",
@@ -1883,9 +1886,7 @@
 "https://habr.com/ru/companies/x-com/articles/1115530/",
 "https://habr.com/ru/companies/selectel/articles/1114906/",
 "https://habr.com/ru/companies/spacevm/articles/1114954/",
-"https://habr.com/ru/companies/syntx_ai/articles/1115408/",
-"https://habr.com/ru/articles/1115526/",
-"https://habr.com/ru/articles/1115524/"
+"https://habr.com/ru/companies/syntx_ai/articles/1115408/"
 ],
 "fails": 0
 },
@@ -2396,6 +2397,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28841",
 "kod_ru/28840",
 "kod_ru/28839",
 "kod_ru/28838",
@@ -2894,8 +2896,7 @@
 "kod_ru/28334",
 "kod_ru/28333",
 "kod_ru/28332",
-"kod_ru/28331",
-"kod_ru/28330"
+"kod_ru/28331"
 ],
 "fails": 0
 },
