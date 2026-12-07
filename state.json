@@ -1392,6 +1392,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/pt/articles/1116044/",
+"https://habr.com/ru/articles/1116890/",
+"https://habr.com/ru/articles/1116888/",
 "https://habr.com/ru/articles/1116544/",
 "https://habr.com/ru/companies/click/articles/1116880/",
 "https://habr.com/ru/companies/reksoft/articles/1116850/",
@@ -1888,10 +1891,7 @@
 "https://habr.com/ru/articles/1115596/",
 "https://habr.com/ru/companies/otus/articles/1115350/",
 "https://habr.com/ru/companies/ru_mts/articles/1115490/",
-"https://habr.com/ru/companies/glowbyte/articles/1115592/",
-"https://habr.com/ru/companies/spring_aio/articles/1115580/",
-"https://habr.com/ru/companies/leadertask/articles/1115578/",
-"https://habr.com/ru/companies/speshu_ai/articles/1115576/"
+"https://habr.com/ru/companies/glowbyte/articles/1115592/"
 ],
 "fails": 0
 },
