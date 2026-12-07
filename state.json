@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 27
+"fails": 28
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1384,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/teamly/articles/1114962/",
 "https://habr.com/ru/articles/1116732/",
 "https://habr.com/ru/articles/1116728/",
 "https://habr.com/ru/companies/yandex/articles/1113998/",
@@ -1882,8 +1883,7 @@
 "https://habr.com/ru/articles/1115422/",
 "https://habr.com/ru/companies/amiga_ru/articles/1115420/",
 "https://habr.com/ru/articles/1115250/",
-"https://habr.com/ru/companies/nanosoft/articles/1115418/",
-"https://habr.com/ru/companies/banki/articles/1114504/"
+"https://habr.com/ru/companies/nanosoft/articles/1115418/"
 ],
 "fails": 0
 },
