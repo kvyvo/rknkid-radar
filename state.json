@@ -369,6 +369,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164846",
 "https://www.kommersant.ru/doc/9164844",
 "https://www.kommersant.ru/doc/9164845",
 "https://www.kommersant.ru/doc/9164843",
@@ -867,8 +868,7 @@
 "https://www.kommersant.ru/doc/9149161",
 "https://www.kommersant.ru/doc/9149130",
 "https://www.kommersant.ru/doc/9149147",
-"https://www.kommersant.ru/doc/9149144",
-"https://www.kommersant.ru/doc/9149135"
+"https://www.kommersant.ru/doc/9149144"
 ],
 "fails": 0
 },
@@ -1383,6 +1383,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116496/",
 "https://habr.com/ru/articles/1116690/",
 "https://habr.com/ru/articles/1116674/",
 "https://habr.com/ru/articles/1116672/",
@@ -1881,8 +1882,7 @@
 "https://habr.com/ru/companies/mindbox/articles/1114600/",
 "https://habr.com/ru/articles/1115390/",
 "https://habr.com/ru/articles/1115384/",
-"https://habr.com/ru/companies/runity/articles/1115388/",
-"https://habr.com/ru/articles/1115234/"
+"https://habr.com/ru/companies/runity/articles/1115388/"
 ],
 "fails": 0
 },
