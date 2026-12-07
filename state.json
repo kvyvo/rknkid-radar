@@ -376,6 +376,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165159",
+"https://www.kommersant.ru/doc/9165160",
 "https://www.kommersant.ru/doc/9165138",
 "https://www.kommersant.ru/doc/9165139",
 "https://www.kommersant.ru/doc/9165126",
@@ -873,9 +875,7 @@
 "https://www.kommersant.ru/doc/9149342",
 "https://www.kommersant.ru/doc/9149339",
 "https://www.kommersant.ru/doc/9149337",
-"https://www.kommersant.ru/doc/9149336",
-"https://www.kommersant.ru/doc/9149333",
-"https://www.kommersant.ru/doc/9149324"
+"https://www.kommersant.ru/doc/9149336"
 ],
 "fails": 0
 },
@@ -1382,7 +1382,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 54
+"fails": 55
 },
 "fontanka": {
 "seen": [],
@@ -1390,6 +1390,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116830/",
+"https://habr.com/ru/companies/finam_broker/articles/1116024/",
+"https://habr.com/ru/articles/1116828/",
 "https://habr.com/ru/articles/1116824/",
 "https://habr.com/ru/articles/1116822/",
 "https://habr.com/ru/articles/1116820/",
@@ -1886,15 +1889,14 @@
 "https://habr.com/ru/articles/1115554/",
 "https://habr.com/ru/companies/piter/articles/1115502/",
 "https://habr.com/ru/articles/1113822/",
-"https://habr.com/ru/companies/securityvison/articles/1115540/",
-"https://habr.com/ru/companies/aenix/articles/1115542/",
-"https://habr.com/ru/articles/1115536/",
-"https://habr.com/ru/articles/1115534/"
+"https://habr.com/ru/companies/securityvison/articles/1115540/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj",
+"https://www.cnews.ru/news/top/2026-12-07_v_rossii_vpervye_zapustili",
 "https://www.cnews.ru/news/line/2026-12-07_mts_kolichestvo_nezhelatelnyh",
 "https://www.cnews.ru/news/line/2026-12-07_mont_budet_prodvigat_platformu",
 "https://www.cnews.ru/news/line/2026-12-07_reglab_otkryvaet_zakazchikam",
@@ -2392,9 +2394,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
 "https://www.cnews.ru/news/line/2026-12-01_monitoring_zakonodatelstva",
 "https://www.cnews.ru/news/line/2026-12-01_na_stavropole_osenyu_chislo",
-"https://www.cnews.ru/news/line/2026-12-01_t2_polnostyu_importozamestil",
-"https://www.cnews.ru/news/line/2026-12-01_laboratoriya_kasperskogo",
-"https://www.cnews.ru/news/line/2026-12-01_otsenivat_rezultatstavit"
+"https://www.cnews.ru/news/line/2026-12-01_t2_polnostyu_importozamestil"
 ],
 "fails": 0
 },
