@@ -892,6 +892,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b16cc2ffe86c047542c3e2f",
 "rssexport.rbc.ru:sport:6b16c0efa9ca6c8e00c1a8e3",
 "rssexport.rbc.ru:politics:6b16c0e8a3acc3896da551c5",
 "rssexport.rbc.ru:sport:6b168fa4080b3e925a95e7c0",
@@ -1390,8 +1391,7 @@
 "rssexport.rbc.ru:society:6b1276cb6282961f9fefa3cf",
 "rssexport.rbc.ru:society:6b12802157e9b7000e325cf8",
 "rssexport.rbc.ru:politics:6b127fd0a5e9ce1616759d39",
-"rssexport.rbc.ru:society:6b124bb7e2c3b6bfb73ab081",
-"rssexport.rbc.ru:politics:6b12762b57e9b7000e325c98"
+"rssexport.rbc.ru:society:6b124bb7e2c3b6bfb73ab081"
 ],
 "fails": 0
 },
@@ -1401,6 +1401,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117030/",
+"https://habr.com/ru/companies/hisense_tv/articles/1117040/",
 "https://habr.com/ru/companies/selectel/articles/1117034/",
 "https://habr.com/ru/companies/gazprombank/articles/1117038/",
 "https://habr.com/ru/companies/speshu_ai/articles/1117036/",
@@ -1898,14 +1900,14 @@
 "https://habr.com/ru/articles/1115736/",
 "https://habr.com/ru/articles/1115348/",
 "https://habr.com/ru/articles/1115732/",
-"https://habr.com/ru/companies/aenix/articles/1115730/",
-"https://habr.com/ru/articles/1115728/",
-"https://habr.com/ru/articles/1115548/"
+"https://habr.com/ru/companies/aenix/articles/1115730/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_geoskan_poluchil_status",
+"https://www.cnews.ru/news/line/2026-12-07_aviatsionnaya_servisnaya_platforma",
 "https://www.cnews.ru/news/line/2026-12-07_v_ii-servise_proverka_dogovorov",
 "https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
 "https://www.cnews.ru/news/line/2026-12-07_rossijskie_programmisty",
@@ -2403,9 +2405,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_medtech_vyros_pochti_na_chetvert",
 "https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut",
 "https://www.cnews.ru/news/line/2026-12-01_weyro_otkryvaet_novuyu_glavu",
-"https://www.cnews.ru/news/line/2026-12-01_kompaniya_releks_obyavila",
-"https://www.cnews.ru/news/line/2026-12-01_indeed_mfa_bolshe_vozmozhnostej",
-"https://www.cnews.ru/news/line/2026-12-01_zayana_achinova_rasskazala"
+"https://www.cnews.ru/news/line/2026-12-01_kompaniya_releks_obyavila"
 ],
 "fails": 0
 },
