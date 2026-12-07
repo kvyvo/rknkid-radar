@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64657/",
 "http://duma.gov.ru/news/64654/",
 "http://duma.gov.ru/news/64653/",
 "http://duma.gov.ru/news/64652/",
@@ -370,6 +371,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165046",
+"https://www.kommersant.ru/doc/9165035",
 "https://www.kommersant.ru/doc/9165025",
 "https://www.kommersant.ru/doc/9165021",
 "https://www.kommersant.ru/doc/9165027",
@@ -867,9 +870,7 @@
 "https://www.kommersant.ru/doc/9163724",
 "https://www.kommersant.ru/doc/9163700",
 "https://www.kommersant.ru/doc/9163648",
-"https://www.kommersant.ru/doc/9163642",
-"https://www.kommersant.ru/doc/9163565",
-"https://www.kommersant.ru/doc/9163577"
+"https://www.kommersant.ru/doc/9163642"
 ],
 "fails": 0
 },
@@ -1376,7 +1377,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 33
+"fails": 34
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1385,11 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116754/",
+"https://habr.com/ru/articles/1116750/",
+"https://habr.com/ru/companies/spacevm/articles/1114886/",
+"https://habr.com/ru/articles/1116194/",
+"https://habr.com/ru/articles/1116752/",
 "https://habr.com/ru/companies/diasoft_company/articles/1116040/",
 "https://habr.com/ru/articles/1116748/",
 "https://habr.com/ru/articles/1116744/",
@@ -1878,17 +1884,16 @@
 "https://habr.com/ru/articles/1115442/",
 "https://habr.com/ru/articles/1115450/",
 "https://habr.com/ru/articles/1105604/",
-"https://habr.com/ru/articles/1115446/",
-"https://habr.com/ru/companies/night_street/articles/1115444/",
-"https://habr.com/ru/articles/1115436/",
-"https://habr.com/ru/companies/ussc/articles/1115434/",
-"https://habr.com/ru/companies/infostart/articles/1115430/",
-"https://habr.com/ru/articles/1115426/"
+"https://habr.com/ru/articles/1115446/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_mts_naznachila_novogo_direktora",
+"https://www.cnews.ru/news/line/2026-12-07_mts_razvernula_tsifrovuyu",
+"https://www.cnews.ru/news/line/2026-12-07_yandeks_karty_i_ruviki",
+"https://www.cnews.ru/news/top/2026-12-07_rosteh_obognal_northrop_grumman",
 "https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov",
 "https://www.cnews.ru/news/line/2026-12-07_mvideo_perezapuskaet",
 "https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
@@ -2384,16 +2389,13 @@
 "https://www.cnews.ru/news/line/2026-12-01_ibs_vnedrila_sistemu_integrirovannogo",
 "https://www.cnews.ru/news/line/2026-12-01_predstavlena_tehnologiya",
 "https://www.cnews.ru/news/line/2026-12-01_ii-assistent_v_serchinform",
-"https://www.cnews.ru/news/line/2026-12-01_moskovskaya_birzha_nachala",
-"https://www.cnews.ru/news/line/2026-12-01_infowatch_ocr_povysit_kachestvo",
-"https://www.cnews.ru/news/line/2026-12-01_doveryayut_i_ne_proveryayut",
-"https://www.cnews.ru/news/line/2026-12-01_kontent_v_kvadrate_vkontakte",
-"https://www.cnews.ru/news/line/2026-12-01_eshche_tri_malyh_naselennyh"
+"https://www.cnews.ru/news/line/2026-12-01_moskovskaya_birzha_nachala"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28840",
 "kod_ru/28839",
 "kod_ru/28838",
 "kod_ru/28837",
@@ -2892,8 +2894,7 @@
 "kod_ru/28333",
 "kod_ru/28332",
 "kod_ru/28331",
-"kod_ru/28330",
-"kod_ru/28319"
+"kod_ru/28330"
 ],
 "fails": 0
 },
@@ -3856,6 +3857,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51434",
 "bazabazon/51433",
 "bazabazon/51432",
 "bazabazon/51430",
@@ -4354,13 +4356,13 @@
 "bazabazon/50706",
 "bazabazon/50705",
 "bazabazon/50699",
-"bazabazon/50697",
-"bazabazon/50696"
+"bazabazon/50697"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102835",
 "shot_shot/102834",
 "shot_shot/102833",
 "shot_shot/102830",
@@ -4859,8 +4861,7 @@
 "shot_shot/102029",
 "shot_shot/102028",
 "shot_shot/102027",
-"shot_shot/102026",
-"shot_shot/102025"
+"shot_shot/102026"
 ],
 "fails": 0
 }
