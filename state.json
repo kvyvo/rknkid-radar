@@ -371,6 +371,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165114",
+"https://www.kommersant.ru/doc/9165101",
 "https://www.kommersant.ru/doc/9165087",
 "https://www.kommersant.ru/doc/9165085",
 "https://www.kommersant.ru/doc/9165079",
@@ -868,9 +870,7 @@
 "https://www.kommersant.ru/doc/9148375",
 "https://www.kommersant.ru/doc/9163979",
 "https://www.kommersant.ru/doc/9163972",
-"https://www.kommersant.ru/doc/9163952",
-"https://www.kommersant.ru/doc/9163941",
-"https://www.kommersant.ru/doc/9163906"
+"https://www.kommersant.ru/doc/9163952"
 ],
 "fails": 0
 },
@@ -1377,7 +1377,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 43
+"fails": 44
 },
 "fontanka": {
 "seen": [],
@@ -1385,6 +1385,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/F6/articles/1116790/",
+"https://habr.com/ru/articles/1116788/",
 "https://habr.com/ru/articles/1116786/",
 "https://habr.com/ru/articles/1116784/",
 "https://habr.com/ru/companies/sberbank/articles/1115480/",
@@ -1882,14 +1884,17 @@
 "https://habr.com/ru/articles/1115514/",
 "https://habr.com/ru/articles/1115510/",
 "https://habr.com/ru/companies/orion_soft/articles/1115500/",
-"https://habr.com/ru/companies/netologyru/articles/1115010/",
-"https://habr.com/ru/articles/1115478/",
-"https://habr.com/ru/companies/avito/articles/1113162/"
+"https://habr.com/ru/companies/netologyru/articles/1115010/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_vk_tech_predstavil_konstruktor",
+"https://www.cnews.ru/news/line/2026-12-07_t2_obespechil_svyaz_dlya_26_tys",
+"https://www.cnews.ru/news/line/2026-12-07_simpleone_137_pomogaet_servisnym",
+"https://www.cnews.ru/news/line/2026-12-07_qlever_solutions_predlozhit_resheniya",
+"https://www.cnews.ru/news/line/2026-12-07_rossijskaya_it-kompaniya_vyvedet",
 "https://www.cnews.ru/news/line/2026-12-07_flant_i_nexign_podtverdili",
 "https://www.cnews.ru/news/line/2026-12-07_ryazanskaya_torgovlya_i_promyshlennost",
 "https://www.cnews.ru/news/line/2026-12-07_ultimatek_i_dis_group_budut",
@@ -2384,12 +2389,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapuskaet_domashnij",
 "https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
 "https://www.cnews.ru/news/top/2026-11-24_ii-shka_eto_ne_zolotaya",
-"https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor",
-"https://www.cnews.ru/news/line/2026-12-01_tsentr_sertifikatsii_aladdin_enterpriseca",
-"https://www.cnews.ru/news/line/2026-12-01_klientskie_sistemy_graviton",
-"https://www.cnews.ru/news/line/2026-12-01_bizone_antifraud_moshenniki_v_sem",
-"https://www.cnews.ru/news/line/2026-12-01_mts_tyumenskaya_oblast_stala",
-"https://www.cnews.ru/news/line/2026-12-01_magnit_zapuskaet_dostavku"
+"https://www.cnews.ru/news/line/2026-12-01_f6_vypustila_besplatnyj_dekriptor"
 ],
 "fails": 0
 },
