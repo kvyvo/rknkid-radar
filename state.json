@@ -389,6 +389,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165257",
+"https://www.kommersant.ru/doc/9165627",
 "https://www.kommersant.ru/doc/9165367",
 "https://www.kommersant.ru/doc/9165620",
 "https://www.kommersant.ru/doc/9164392",
@@ -886,14 +888,14 @@
 "https://www.kommersant.ru/doc/9149384",
 "https://www.kommersant.ru/doc/9149383",
 "https://www.kommersant.ru/doc/9148660",
-"https://www.kommersant.ru/doc/9164396",
-"https://www.kommersant.ru/doc/9148585",
-"https://www.kommersant.ru/doc/9148588"
+"https://www.kommersant.ru/doc/9164396"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b16cdcabf77d9be72202495",
+"rssexport.rbc.ru:politics:6b16c1157cf0b2fbb85bce84",
 "rssexport.rbc.ru:sport:6b16e3a5f02472b1defd45c5",
 "rssexport.rbc.ru:society:6b16df6839e1ff3ba8807d7e",
 "rssexport.rbc.ru:technology_and_media:6b16d0cf39e1ff3ba8807d3c",
@@ -1391,9 +1393,7 @@
 "rssexport.rbc.ru::56ead0539a79474e4031fc90",
 "rssexport.rbc.ru::56ead0549a79474e4031fc94",
 "rssexport.rbc.ru::56fe56199a7947b1e968867d",
-"rssexport.rbc.ru::56fe906d9a79473307f45063",
-"rssexport.rbc.ru::56ead0539a79474e4031fc8f",
-"rssexport.rbc.ru::5703813d9a794722c52d2e6a"
+"rssexport.rbc.ru::56fe906d9a79473307f45063"
 ],
 "fails": 0
 },
@@ -1403,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/bothub/articles/1117084/",
 "https://habr.com/ru/articles/1117088/",
 "https://habr.com/ru/articles/1117086/",
 "https://habr.com/ru/articles/1117078/",
@@ -1901,8 +1902,7 @@
 "https://habr.com/ru/articles/1115766/",
 "https://habr.com/ru/companies/ruvds/articles/1109210/",
 "https://habr.com/ru/articles/1115044/",
-"https://habr.com/ru/articles/1111502/",
-"https://habr.com/ru/articles/1115764/"
+"https://habr.com/ru/articles/1111502/"
 ],
 "fails": 0
 },
@@ -3376,6 +3376,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79921",
 "mash/79920",
 "mash/79919",
 "mash/79918",
@@ -3874,8 +3875,7 @@
 "mash/79235",
 "mash/79233",
 "mash/79232",
-"mash/79231",
-"mash/79229"
+"mash/79231"
 ],
 "fails": 0
 },
