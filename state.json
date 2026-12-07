@@ -883,6 +883,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b16900f18fc6c5673eacee7",
 "rssexport.rbc.ru:society:6b1687a5c814c15a5e5e7553",
 "rssexport.rbc.ru:politics:6b168dddfb83cde336a8ce5c",
 "rssexport.rbc.ru:politics:6b168dd5a0abbb3e67ef554d",
@@ -1381,8 +1382,7 @@
 "rssexport.rbc.ru:society:6b120f4d2519ba11d5739d64",
 "rssexport.rbc.ru:business:6b121c91285c74fa763e5401",
 "rssexport.rbc.ru:business:6b122703486b1944048c437b",
-"rssexport.rbc.ru:technology_and_media:6b1220494f1c6b58f2e038a4",
-"rssexport.rbc.ru:society:6b12173ca61a21a05e7bbc9d"
+"rssexport.rbc.ru:technology_and_media:6b1220494f1c6b58f2e038a4"
 ],
 "fails": 0
 },
@@ -1392,6 +1392,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116874/",
 "https://habr.com/ru/companies/infostart/articles/1116856/",
 "https://habr.com/ru/articles/1116864/",
 "https://habr.com/ru/companies/redatlas/articles/1116862/",
@@ -1890,8 +1891,7 @@
 "https://habr.com/ru/articles/1115574/",
 "https://habr.com/ru/articles/1115566/",
 "https://habr.com/ru/companies/raketa_pay/articles/1115564/",
-"https://habr.com/ru/companies/bastion/articles/1074936/",
-"https://habr.com/ru/articles/1115562/"
+"https://habr.com/ru/companies/bastion/articles/1074936/"
 ],
 "fails": 0
 },
@@ -3866,6 +3866,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51438",
 "bazabazon/51437",
 "bazabazon/51436",
 "bazabazon/51435",
@@ -4364,8 +4365,7 @@
 "bazabazon/50718",
 "bazabazon/50717",
 "bazabazon/50711",
-"bazabazon/50707",
-"bazabazon/50706"
+"bazabazon/50707"
 ],
 "fails": 0
 },
