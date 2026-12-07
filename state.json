@@ -370,6 +370,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164984",
+"https://www.kommersant.ru/doc/9164900",
 "https://www.kommersant.ru/doc/9164990",
 "https://www.kommersant.ru/doc/9164974",
 "https://www.kommersant.ru/doc/9164952",
@@ -867,9 +869,7 @@
 "https://www.kommersant.ru/doc/9152012",
 "https://www.kommersant.ru/doc/9152099",
 "https://www.kommersant.ru/doc/9152298",
-"https://www.kommersant.ru/doc/9149640",
-"https://www.kommersant.ru/doc/9149626",
-"https://www.kommersant.ru/doc/9149642"
+"https://www.kommersant.ru/doc/9149640"
 ],
 "fails": 0
 },
@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 25
+"fails": 26
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1384,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116732/",
 "https://habr.com/ru/articles/1116728/",
 "https://habr.com/ru/companies/yandex/articles/1113998/",
 "https://habr.com/ru/companies/ruvds/articles/1110634/",
@@ -1882,8 +1883,7 @@
 "https://habr.com/ru/companies/amiga_ru/articles/1115420/",
 "https://habr.com/ru/articles/1115250/",
 "https://habr.com/ru/companies/nanosoft/articles/1115418/",
-"https://habr.com/ru/companies/banki/articles/1114504/",
-"https://habr.com/ru/companies/X5Tech/articles/1108266/"
+"https://habr.com/ru/companies/banki/articles/1114504/"
 ],
 "fails": 0
 },
