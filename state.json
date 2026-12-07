@@ -370,6 +370,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165021",
+"https://www.kommersant.ru/doc/9165027",
 "https://www.kommersant.ru/doc/9165020",
 "https://www.kommersant.ru/doc/9165014",
 "https://www.kommersant.ru/doc/9165006",
@@ -867,9 +869,7 @@
 "https://www.kommersant.ru/doc/9163642",
 "https://www.kommersant.ru/doc/9163565",
 "https://www.kommersant.ru/doc/9163577",
-"https://www.kommersant.ru/doc/9163560",
-"https://www.kommersant.ru/doc/9163552",
-"https://www.kommersant.ru/doc/9154509"
+"https://www.kommersant.ru/doc/9163560"
 ],
 "fails": 0
 },
@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 30
+"fails": 31
 },
 "fontanka": {
 "seen": [],
