@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64654/",
 "http://duma.gov.ru/news/64653/",
 "http://duma.gov.ru/news/64652/",
 "http://duma.gov.ru/news/64651/",
@@ -1375,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 1
+"fails": 2
 },
 "fontanka": {
 "seen": [],
