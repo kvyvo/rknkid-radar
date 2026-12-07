@@ -380,6 +380,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165288",
+"https://www.kommersant.ru/doc/9165305",
 "https://www.kommersant.ru/doc/9165291",
 "https://www.kommersant.ru/doc/9165295",
 "https://www.kommersant.ru/doc/9165289",
@@ -877,14 +879,13 @@
 "https://www.kommersant.ru/doc/9159947",
 "https://www.kommersant.ru/doc/9159893",
 "https://www.kommersant.ru/doc/9156473",
-"https://www.kommersant.ru/doc/9163988",
-"https://www.kommersant.ru/doc/9158985",
-"https://www.kommersant.ru/doc/9158112"
+"https://www.kommersant.ru/doc/9163988"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b169ac39ef695b11386fb15",
 "rssexport.rbc.ru:politics:6b169fbdcf290e0332d2b09d",
 "rssexport.rbc.ru:politics:6b169ee4d6fb83a91accdcc4",
 "rssexport.rbc.ru:quote:6b169b3a14226b0ea335b8ce",
@@ -1383,8 +1384,7 @@
 "rssexport.rbc.ru:politics:6b125195b78216f6dda66549",
 "rssexport.rbc.ru:politics:6b1245e130c1b69508af793e",
 "rssexport.rbc.ru:society:6b11723274eac375fd2f2810",
-"rssexport.rbc.ru:politics:6b12542a2519ba11d5739d70",
-"rssexport.rbc.ru:politics:6b124b6d30c1b69508af7941"
+"rssexport.rbc.ru:politics:6b12542a2519ba11d5739d70"
 ],
 "fails": 0
 },
@@ -1394,6 +1394,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116936/",
 "https://habr.com/ru/articles/1116934/",
 "https://habr.com/ru/companies/yadro/articles/1115932/",
 "https://habr.com/ru/companies/timeweb/articles/1112196/",
@@ -1892,8 +1893,7 @@
 "https://habr.com/ru/companies/sminex_developer/articles/1115226/",
 "https://habr.com/ru/articles/1115616/",
 "https://habr.com/ru/articles/1115614/",
-"https://habr.com/ru/articles/1115582/",
-"https://habr.com/ru/articles/1115612/"
+"https://habr.com/ru/articles/1115582/"
 ],
 "fails": 0
 },
@@ -3031,6 +3031,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21331",
 "ekaterina_mizulina/21330",
 "ekaterina_mizulina/21321",
 "ekaterina_mizulina/21318",
@@ -4373,6 +4374,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102848",
 "shot_shot/102847",
 "shot_shot/102846",
 "shot_shot/102845",
@@ -4871,8 +4873,7 @@
 "shot_shot/102034",
 "shot_shot/102033",
 "shot_shot/102032",
-"shot_shot/102031",
-"shot_shot/102030"
+"shot_shot/102031"
 ],
 "fails": 0
 }
