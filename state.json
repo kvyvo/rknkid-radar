@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 23
+"fails": 24
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1384,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ruvds/articles/1110634/",
 "https://habr.com/ru/articles/1116724/",
 "https://habr.com/ru/companies/otus/articles/1116082/",
 "https://habr.com/ru/articles/1116722/",
@@ -1882,8 +1883,7 @@
 "https://habr.com/ru/companies/banki/articles/1114504/",
 "https://habr.com/ru/companies/X5Tech/articles/1108266/",
 "https://habr.com/ru/articles/1115416/",
-"https://habr.com/ru/companies/ruvds/articles/1115088/",
-"https://habr.com/ru/companies/selectel/articles/1115066/"
+"https://habr.com/ru/companies/ruvds/articles/1115088/"
 ],
 "fails": 0
 },
@@ -4361,6 +4361,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102834",
 "shot_shot/102833",
 "shot_shot/102830",
 "shot_shot/102829",
@@ -4859,8 +4860,7 @@
 "shot_shot/102028",
 "shot_shot/102027",
 "shot_shot/102026",
-"shot_shot/102025",
-"shot_shot/102022"
+"shot_shot/102025"
 ],
 "fails": 0
 }
