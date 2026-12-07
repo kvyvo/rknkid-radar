@@ -381,6 +381,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165362",
+"https://www.kommersant.ru/doc/9165384",
 "https://www.kommersant.ru/doc/9165381",
 "https://www.kommersant.ru/doc/9165375",
 "https://www.kommersant.ru/doc/9165373",
@@ -878,14 +880,16 @@
 "https://www.kommersant.ru/doc/9163596",
 "https://www.kommersant.ru/doc/9163592",
 "https://www.kommersant.ru/doc/9163503",
-"https://www.kommersant.ru/doc/9163504",
-"https://www.kommersant.ru/doc/9163496",
-"https://www.kommersant.ru/doc/9163497"
+"https://www.kommersant.ru/doc/9163504"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b16a0ab22785845bf19c97e",
+"rssexport.rbc.ru:technology_and_media:6b16978be40ec720c0779438",
+"rssexport.rbc.ru:economics:6b16b059a3acc3896da5515c",
+"rssexport.rbc.ru:business:6b16a89e880a46591bc9534b",
 "rssexport.rbc.ru:society:6b16a59e18fc6c5673eacfb5",
 "rssexport.rbc.ru:politics:6b16acd3fa818da4f666f296",
 "rssexport.rbc.ru:quote:6b16a6bc123f9e750763ee8b",
@@ -1381,11 +1385,7 @@
 "rssexport.rbc.ru:politics:6b1266757070c6bd295e1c82",
 "rssexport.rbc.ru:politics:6b126cc8b2bfe1aa3cbcdf74",
 "rssexport.rbc.ru:politics:6b125d4f6b346700c75555b9",
-"rssexport.rbc.ru:technology_and_media:6b11895e8d828e856204c9f4",
-"rssexport.rbc.ru:politics:6b1261d64e3d4080f84dc35e",
-"rssexport.rbc.ru:sport:6b126702778b710c89053890",
-"rssexport.rbc.ru:quote:6b1262107146d7e137c59dce",
-"rssexport.rbc.ru:society:6b12679617bdb1acae0e2bf1"
+"rssexport.rbc.ru:technology_and_media:6b11895e8d828e856204c9f4"
 ],
 "fails": 0
 },
@@ -1900,6 +1900,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
 "https://www.cnews.ru/news/line/2026-12-07_umnyj_dom_bez_shtrobleniya",
 "https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet",
 "https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
@@ -2398,8 +2399,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_navitel_predstavila_navitel_mapkit",
 "https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server",
 "https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
-"https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet",
-"https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe"
+"https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet"
 ],
 "fails": 0
 },
@@ -3366,6 +3366,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79916",
 "mash/79915",
 "mash/79914",
 "mash/79913",
@@ -3864,8 +3865,7 @@
 "mash/79228",
 "mash/79226",
 "mash/79225",
-"mash/79224",
-"mash/79223"
+"mash/79224"
 ],
 "fails": 0
 },
