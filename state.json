@@ -389,6 +389,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165521",
+"https://www.kommersant.ru/doc/9165571",
+"https://www.kommersant.ru/doc/9165544",
+"https://www.kommersant.ru/doc/9164299",
+"https://www.kommersant.ru/doc/9164298",
+"https://www.kommersant.ru/doc/9164297",
+"https://www.kommersant.ru/doc/9164296",
 "https://www.kommersant.ru/doc/9165566",
 "https://www.kommersant.ru/doc/9164295",
 "https://www.kommersant.ru/doc/9164294",
@@ -881,19 +888,13 @@
 "https://www.kommersant.ru/doc/9164323",
 "https://www.kommersant.ru/doc/9164315",
 "https://www.kommersant.ru/doc/9164311",
-"https://www.kommersant.ru/doc/9164309",
-"https://www.kommersant.ru/doc/9164308",
-"https://www.kommersant.ru/doc/9164307",
-"https://www.kommersant.ru/doc/9164306",
-"https://www.kommersant.ru/doc/9164304",
-"https://www.kommersant.ru/doc/9164303",
-"https://www.kommersant.ru/doc/9164302",
-"https://www.kommersant.ru/doc/9164301"
+"https://www.kommersant.ru/doc/9164309"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru::6b16d2423eb77ecc81c326ba",
 "rssexport.rbc.ru:society:6b16d102393a995e2a9bff57",
 "rssexport.rbc.ru:sport:6b16b0c18c9ef282635c9256",
 "rssexport.rbc.ru:sport:6b16cd2ccbf7f93b650623d3",
@@ -1392,8 +1393,7 @@
 "rssexport.rbc.ru:sport:6b1287306b346700c75555cf",
 "rssexport.rbc.ru:politics:6b1283b3aa1e9e62ab8a4eb2",
 "rssexport.rbc.ru:politics:6b12691fd72dddaf613e2bc4",
-"rssexport.rbc.ru:quote:6b128354ca2182376b7d05ec",
-"rssexport.rbc.ru:society:6b12754fbfe937749a5472e7"
+"rssexport.rbc.ru:quote:6b128354ca2182376b7d05ec"
 ],
 "fails": 0
 },
@@ -1403,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/syntx_ai/articles/1116998/",
 "https://habr.com/ru/companies/bothub/articles/1117054/",
 "https://habr.com/ru/companies/uzum/articles/1094380/",
 "https://habr.com/ru/articles/1117050/",
@@ -1901,8 +1902,7 @@
 "https://habr.com/ru/articles/1115746/",
 "https://habr.com/ru/articles/1115752/",
 "https://habr.com/ru/articles/1115748/",
-"https://habr.com/ru/companies/alfa/articles/1114762/",
-"https://habr.com/ru/articles/1115742/"
+"https://habr.com/ru/companies/alfa/articles/1114762/"
 ],
 "fails": 0
 },
