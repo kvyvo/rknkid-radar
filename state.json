@@ -885,6 +885,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:radio:6b16a7ff880a46591bc95346",
 "rssexport.rbc.ru:sport:6b16a32922785845bf19c9a2",
 "rssexport.rbc.ru:society:6b16a7b9e40ec720c0779472",
 "rssexport.rbc.ru:politics:6b169adf18fc6c5673eacf52",
@@ -1383,8 +1384,7 @@
 "rssexport.rbc.ru:politics:6b1266237070c6bd295e1c7e",
 "rssexport.rbc.ru:technology_and_media:6b125d1f778b710c8905387c",
 "rssexport.rbc.ru:politics:6b124c3c154697070bc03069",
-"rssexport.rbc.ru:politics:6b125d8b486b1944048c43ba",
-"rssexport.rbc.ru:politics:6b125258154697070bc03074"
+"rssexport.rbc.ru:politics:6b125d8b486b1944048c43ba"
 ],
 "fails": 0
 },
@@ -1394,6 +1394,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116952/",
 "https://habr.com/ru/companies/solarsecurity/articles/1116950/",
 "https://habr.com/ru/articles/1116948/",
 "https://habr.com/ru/companies/1cupis/articles/1116946/",
@@ -1892,13 +1893,14 @@
 "https://habr.com/ru/articles/1115642/",
 "https://habr.com/ru/companies/infotecs_tech/articles/1115496/",
 "https://habr.com/ru/articles/1115552/",
-"https://habr.com/ru/articles/1114948/",
-"https://habr.com/ru/companies/clearway/articles/1115638/"
+"https://habr.com/ru/articles/1114948/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_severen-telekom_uskoril",
+"https://www.cnews.ru/news/line/2026-12-07_mts_ivanovskie_it-kompanii",
 "https://www.cnews.ru/news/top/2026-12-07_protsessory_intel_tormozyat",
 "https://www.cnews.ru/news/top/2026-12-07_nejroseti_razom_polomali",
 "https://www.cnews.ru/news/line/2026-12-07_mar_consult_50_pcciyan_ne_gotovy",
@@ -2396,9 +2398,7 @@
 "https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
 "https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet",
 "https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
-"https://www.cnews.ru/news/line/2026-12-01_spetsstroj-svyaz_podtverdila",
-"https://www.cnews.ru/news/top/2026-11-25_rossiya_dobilas_prinyatiya",
-"https://www.cnews.ru/news/line/2026-12-01_mts_obyavila_o_zapuske_5g"
+"https://www.cnews.ru/news/line/2026-12-01_spetsstroj-svyaz_podtverdila"
 ],
 "fails": 0
 },
