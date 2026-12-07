@@ -889,6 +889,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b16beb8e40ec720c07794a9",
 "rssexport.rbc.ru:politics:6b16b0564dd715fc4c64dc69",
 "rssexport.rbc.ru:sport:6b16bc9c9986d10f3a91549a",
 "rssexport.rbc.ru:sport:6b16ab21a3acc3896da5512d",
@@ -1387,8 +1388,7 @@
 "rssexport.rbc.ru:politics:6b126b1056e115219147b108",
 "rssexport.rbc.ru:politics:6b1277cb0591e44cfe015c78",
 "rssexport.rbc.ru:technology_and_media:6b12733b3b68225bd6815994",
-"rssexport.rbc.ru:sport:6b1273f4b2bfe1aa3cbcdfac",
-"rssexport.rbc.ru:society:6b12771d30c1b69508af79d2"
+"rssexport.rbc.ru:sport:6b1273f4b2bfe1aa3cbcdfac"
 ],
 "fails": 0
 },
@@ -1398,6 +1398,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/amiga_ru/articles/1117018/",
+"https://habr.com/ru/companies/kaspersky/articles/1116796/",
 "https://habr.com/ru/companies/neoflex/articles/1117012/",
 "https://habr.com/ru/articles/1117010/",
 "https://habr.com/ru/specials/1115988/",
@@ -1895,9 +1897,7 @@
 "https://habr.com/ru/articles/1115722/",
 "https://habr.com/ru/companies/ispsystem/articles/1115720/",
 "https://habr.com/ru/articles/1115716/",
-"https://habr.com/ru/articles/1115714/",
-"https://habr.com/ru/articles/1115708/",
-"https://habr.com/ru/articles/1115702/"
+"https://habr.com/ru/articles/1115714/"
 ],
 "fails": 0
 },
@@ -2408,6 +2408,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28844",
 "kod_ru/28843",
 "kod_ru/28842",
 "kod_ru/28841",
@@ -2906,8 +2907,7 @@
 "kod_ru/28337",
 "kod_ru/28336",
 "kod_ru/28335",
-"kod_ru/28334",
-"kod_ru/28333"
+"kod_ru/28334"
 ],
 "fails": 0
 },
