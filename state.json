@@ -1392,6 +1392,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116544/",
+"https://habr.com/ru/companies/click/articles/1116880/",
+"https://habr.com/ru/companies/reksoft/articles/1116850/",
 "https://habr.com/ru/articles/1116878/",
 "https://habr.com/ru/articles/1116874/",
 "https://habr.com/ru/companies/infostart/articles/1116856/",
@@ -1888,10 +1891,7 @@
 "https://habr.com/ru/companies/glowbyte/articles/1115592/",
 "https://habr.com/ru/companies/spring_aio/articles/1115580/",
 "https://habr.com/ru/companies/leadertask/articles/1115578/",
-"https://habr.com/ru/companies/speshu_ai/articles/1115576/",
-"https://habr.com/ru/articles/1115574/",
-"https://habr.com/ru/articles/1115566/",
-"https://habr.com/ru/companies/raketa_pay/articles/1115564/"
+"https://habr.com/ru/companies/speshu_ai/articles/1115576/"
 ],
 "fails": 0
 },
@@ -4371,6 +4371,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102847",
 "shot_shot/102846",
 "shot_shot/102845",
 "shot_shot/102842",
@@ -4869,8 +4870,7 @@
 "shot_shot/102033",
 "shot_shot/102032",
 "shot_shot/102031",
-"shot_shot/102030",
-"shot_shot/102029"
+"shot_shot/102030"
 ],
 "fails": 0
 }
