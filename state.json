@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64661/",
 "http://duma.gov.ru/news/64660/",
 "http://duma.gov.ru/news/64659/",
 "http://duma.gov.ru/news/64658/",
@@ -1380,7 +1381,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 51
+"fails": 52
 },
 "fontanka": {
 "seen": [],
@@ -4367,6 +4368,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102842",
 "shot_shot/102835",
 "shot_shot/102834",
 "shot_shot/102833",
@@ -4865,8 +4867,7 @@
 "shot_shot/102030",
 "shot_shot/102029",
 "shot_shot/102028",
-"shot_shot/102027",
-"shot_shot/102026"
+"shot_shot/102027"
 ],
 "fails": 0
 }
