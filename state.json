@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 22
+"fails": 23
 },
 "fontanka": {
 "seen": [],
@@ -1889,6 +1889,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_populyarnye_v_rossii_smart-tv",
 "https://www.cnews.ru/news/line/2026-12-07_tsifrovye_instrumenty_pomogli",
 "https://www.cnews.ru/news/line/2026-12-07_flagmanskaya_8_mp_kupolnaya",
 "https://www.cnews.ru/news/line/2026-12-07_konfident_vypustil_novuyu",
@@ -2387,8 +2388,7 @@
 "https://www.cnews.ru/news/top/2026-11-23_proekt_po_vypusku_silovoj",
 "https://www.cnews.ru/news/top/2026-11-24_sovetskoe_izobretenie_70-letnej",
 "https://www.cnews.ru/news/line/2026-12-01_reliz_adh_cloud_podderzhka_starrocks",
-"https://www.cnews.ru/news/line/2026-12-01_issledovanie_rukontekst",
-"https://www.cnews.ru/news/line/2026-12-01_megafon_obnovil_telekom-set"
+"https://www.cnews.ru/news/line/2026-12-01_issledovanie_rukontekst"
 ],
 "fails": 0
 },
@@ -3856,6 +3856,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51433",
 "bazabazon/51432",
 "bazabazon/51430",
 "bazabazon/51429",
@@ -4354,8 +4355,7 @@
 "bazabazon/50705",
 "bazabazon/50699",
 "bazabazon/50697",
-"bazabazon/50696",
-"bazabazon/50695"
+"bazabazon/50696"
 ],
 "fails": 0
 },
