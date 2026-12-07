@@ -376,6 +376,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165138",
 "https://www.kommersant.ru/doc/9165139",
 "https://www.kommersant.ru/doc/9165126",
 "https://www.kommersant.ru/doc/9165124",
@@ -874,8 +875,7 @@
 "https://www.kommersant.ru/doc/9149337",
 "https://www.kommersant.ru/doc/9149336",
 "https://www.kommersant.ru/doc/9149333",
-"https://www.kommersant.ru/doc/9149324",
-"https://www.kommersant.ru/doc/9149321"
+"https://www.kommersant.ru/doc/9149324"
 ],
 "fails": 0
 },
@@ -1382,7 +1382,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 53
+"fails": 54
 },
 "fontanka": {
 "seen": [],
@@ -1390,6 +1390,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116824/",
+"https://habr.com/ru/articles/1116822/",
+"https://habr.com/ru/articles/1116820/",
 "https://habr.com/ru/companies/hostes/articles/1116818/",
 "https://habr.com/ru/companies/otus/articles/1115832/",
 "https://habr.com/ru/articles/1116700/",
@@ -1886,10 +1889,7 @@
 "https://habr.com/ru/companies/securityvison/articles/1115540/",
 "https://habr.com/ru/companies/aenix/articles/1115542/",
 "https://habr.com/ru/articles/1115536/",
-"https://habr.com/ru/articles/1115534/",
-"https://habr.com/ru/articles/1115532/",
-"https://habr.com/ru/companies/x-com/articles/1115530/",
-"https://habr.com/ru/companies/selectel/articles/1114906/"
+"https://habr.com/ru/articles/1115534/"
 ],
 "fails": 0
 },
