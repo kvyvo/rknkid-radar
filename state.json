@@ -381,6 +381,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165381",
+"https://www.kommersant.ru/doc/9165375",
+"https://www.kommersant.ru/doc/9165373",
 "https://www.kommersant.ru/doc/9165333",
 "https://www.kommersant.ru/doc/9165358",
 "https://www.kommersant.ru/doc/9165313",
@@ -877,10 +880,7 @@
 "https://www.kommersant.ru/doc/9163503",
 "https://www.kommersant.ru/doc/9163504",
 "https://www.kommersant.ru/doc/9163496",
-"https://www.kommersant.ru/doc/9163497",
-"https://www.kommersant.ru/doc/9156114",
-"https://www.kommersant.ru/doc/9162457",
-"https://www.kommersant.ru/doc/9163398"
+"https://www.kommersant.ru/doc/9163497"
 ],
 "fails": 0
 },
@@ -1395,6 +1395,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ru_mts/articles/1115944/",
+"https://habr.com/ru/articles/1116980/",
 "https://habr.com/ru/articles/1116978/",
 "https://habr.com/ru/articles/1116976/",
 "https://habr.com/ru/articles/1116974/",
@@ -1892,14 +1894,14 @@
 "https://habr.com/ru/articles/1115672/",
 "https://habr.com/ru/articles/1115670/",
 "https://habr.com/ru/companies/rshb/articles/1115668/",
-"https://habr.com/ru/articles/1115666/",
-"https://habr.com/ru/articles/1115664/",
-"https://habr.com/ru/articles/1115622/"
+"https://habr.com/ru/articles/1115666/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_umnyj_dom_bez_shtrobleniya",
+"https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet",
 "https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
 "https://www.cnews.ru/news/line/2026-12-07_mts_ads_bolee_poloviny_rossiyan",
 "https://www.cnews.ru/news/line/2026-12-07_gosnii_ga_perevodit_it-infrastrukturu",
@@ -2397,9 +2399,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_3logic_group_predstavila_ii-server",
 "https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
 "https://www.cnews.ru/news/line/2026-12-01_voxys_zapustil_lichnyj_kabinet",
-"https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
-"https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete",
-"https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word"
+"https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe"
 ],
 "fails": 0
 },
@@ -3291,6 +3291,7 @@
 },
 "na_svyazi_tg": {
 "seen": [
+"na_svyazi_helpdesk/1410",
 "na_svyazi_helpdesk/1409",
 "na_svyazi_helpdesk/1408",
 "na_svyazi_helpdesk/1407",
