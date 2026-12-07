@@ -369,6 +369,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164882",
 "https://www.kommersant.ru/doc/9164876",
 "https://www.kommersant.ru/doc/9164881",
 "https://www.kommersant.ru/doc/9164877",
@@ -867,8 +868,7 @@
 "https://www.kommersant.ru/doc/9149269",
 "https://www.kommersant.ru/doc/9149260",
 "https://www.kommersant.ru/doc/9149246",
-"https://www.kommersant.ru/doc/9149241",
-"https://www.kommersant.ru/doc/9149237"
+"https://www.kommersant.ru/doc/9149241"
 ],
 "fails": 0
 },
@@ -1383,6 +1383,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/okdesk/articles/1114750/",
 "https://habr.com/ru/articles/1116708/",
 "https://habr.com/ru/articles/1116706/",
 "https://habr.com/ru/articles/1116702/",
@@ -1881,8 +1882,7 @@
 "https://habr.com/ru/articles/1115404/",
 "https://habr.com/ru/articles/1115104/",
 "https://habr.com/ru/articles/1115402/",
-"https://habr.com/ru/companies/hh/articles/1114984/",
-"https://habr.com/ru/articles/1115396/"
+"https://habr.com/ru/companies/hh/articles/1114984/"
 ],
 "fails": 0
 },
