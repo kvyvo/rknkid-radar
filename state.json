@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 19
+"fails": 20
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1384,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116722/",
 "https://habr.com/ru/articles/1108072/",
 "https://habr.com/ru/articles/1116720/",
 "https://habr.com/ru/companies/getaclass/articles/1116714/",
@@ -1882,13 +1883,14 @@
 "https://habr.com/ru/companies/ruvds/articles/1115088/",
 "https://habr.com/ru/companies/selectel/articles/1115066/",
 "https://habr.com/ru/articles/1115410/",
-"https://habr.com/ru/articles/1110998/",
-"https://habr.com/ru/companies/rubytech/articles/1115406/"
+"https://habr.com/ru/articles/1110998/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_flagmanskaya_8_mp_kupolnaya",
+"https://www.cnews.ru/news/line/2026-12-07_konfident_vypustil_novuyu",
 "https://www.cnews.ru/news/line/2026-12-07_yakutiya_zanyala_pervoe_mesto",
 "https://www.cnews.ru/news/line/2026-12-07_letaj_ukrepil_mobilnuyu",
 "https://www.cnews.ru/news/line/2026-12-07_v_ekosisteme_spb_birzhi_otkryta",
@@ -2386,9 +2388,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_reliz_adh_cloud_podderzhka_starrocks",
 "https://www.cnews.ru/news/line/2026-12-01_issledovanie_rukontekst",
 "https://www.cnews.ru/news/line/2026-12-01_megafon_obnovil_telekom-set",
-"https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali",
-"https://www.cnews.ru/news/top/2026-11-24_veon_rasplatilsya_s_kompaniej",
-"https://www.cnews.ru/news/top/2026-11-24_rosteh_postavil_lazer"
+"https://www.cnews.ru/news/top/2026-11-24_v_rossii_uzhe_sproektirovali"
 ],
 "fails": 0
 },
