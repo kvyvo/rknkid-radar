@@ -372,6 +372,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165130",
+"https://www.kommersant.ru/doc/9165121",
+"https://www.kommersant.ru/doc/9165119",
 "https://www.kommersant.ru/doc/9165118",
 "https://www.kommersant.ru/doc/9165114",
 "https://www.kommersant.ru/doc/9165101",
@@ -868,10 +871,7 @@
 "https://www.kommersant.ru/doc/9149318",
 "https://www.kommersant.ru/doc/9149310",
 "https://www.kommersant.ru/doc/9149309",
-"https://www.kommersant.ru/doc/9149297",
-"https://www.kommersant.ru/doc/9148375",
-"https://www.kommersant.ru/doc/9163979",
-"https://www.kommersant.ru/doc/9163972"
+"https://www.kommersant.ru/doc/9149297"
 ],
 "fails": 0
 },
@@ -1378,7 +1378,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 47
+"fails": 48
 },
 "fontanka": {
 "seen": [],
@@ -1386,6 +1386,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/smclinic/articles/1116810/",
 "https://habr.com/ru/companies/bothub/articles/1116772/",
 "https://habr.com/ru/articles/1116808/",
 "https://habr.com/ru/articles/1116804/",
@@ -1884,13 +1885,17 @@
 "https://habr.com/ru/companies/spacevm/articles/1114954/",
 "https://habr.com/ru/companies/syntx_ai/articles/1115408/",
 "https://habr.com/ru/articles/1115526/",
-"https://habr.com/ru/articles/1115524/",
-"https://habr.com/ru/articles/1115522/"
+"https://habr.com/ru/articles/1115524/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_v_gk_sistemy_prakticheskoj",
+"https://www.cnews.ru/news/line/2026-12-07_rajtek_poluchila_sertifikat",
+"https://www.cnews.ru/news/line/2026-12-07_vladimirskaya_promyshlennost",
+"https://www.cnews.ru/news/line/2026-12-07_rostender_zapustil_umnuyu",
+"https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat",
 "https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
 "https://www.cnews.ru/news/line/2026-12-07_mts_tulskie_stroitelnye",
 "https://www.cnews.ru/news/line/2026-12-07_directum_13_mln_rubv_god_v_srednem",
@@ -2385,12 +2390,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_mws_cloud_spros_na_oblachnye_servisy",
 "https://www.cnews.ru/news/line/2026-12-01_podtverzhdena_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-01_bazalt_spo_vypustila",
-"https://www.cnews.ru/news/line/2026-12-01_t1_i_kiberprotekt_podtverdili",
-"https://www.cnews.ru/news/top/2026-12-01_rossiyane_sozdali_supersovremennyj",
-"https://www.cnews.ru/news/line/2026-12-01_telfin_obespechil_besperebojnuyu",
-"https://www.cnews.ru/news/top/2026-12-01_besplatnyj_ubijtsa_photoshop",
-"https://www.cnews.ru/news/line/2026-12-01_mts_zapuskaet_servis_oplaty",
-"https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe"
+"https://www.cnews.ru/news/line/2026-12-01_t1_i_kiberprotekt_podtverdili"
 ],
 "fails": 0
 },
@@ -3858,6 +3858,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51435",
 "bazabazon/51434",
 "bazabazon/51433",
 "bazabazon/51432",
@@ -4356,8 +4357,7 @@
 "bazabazon/50707",
 "bazabazon/50706",
 "bazabazon/50705",
-"bazabazon/50699",
-"bazabazon/50697"
+"bazabazon/50699"
 ],
 "fails": 0
 },
