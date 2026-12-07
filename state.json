@@ -1382,7 +1382,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 56
+"fails": 57
 },
 "fontanka": {
 "seen": [],
@@ -1390,6 +1390,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116838/",
+"https://habr.com/ru/articles/1116836/",
 "https://habr.com/ru/articles/1116830/",
 "https://habr.com/ru/companies/finam_broker/articles/1116024/",
 "https://habr.com/ru/articles/1116828/",
@@ -1887,9 +1889,7 @@
 "https://habr.com/ru/companies/hexlet/articles/1115122/",
 "https://habr.com/ru/companies/yadro/articles/1114626/",
 "https://habr.com/ru/articles/1115554/",
-"https://habr.com/ru/companies/piter/articles/1115502/",
-"https://habr.com/ru/articles/1113822/",
-"https://habr.com/ru/companies/securityvison/articles/1115540/"
+"https://habr.com/ru/companies/piter/articles/1115502/"
 ],
 "fails": 0
 },
