@@ -1378,7 +1378,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 46
+"fails": 47
 },
 "fontanka": {
 "seen": [],
@@ -1386,6 +1386,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/bothub/articles/1116772/",
+"https://habr.com/ru/articles/1116808/",
+"https://habr.com/ru/articles/1116804/",
+"https://habr.com/ru/articles/1116660/",
 "https://habr.com/ru/articles/1116792/",
 "https://habr.com/ru/companies/agima/articles/1116118/",
 "https://habr.com/ru/companies/ruvds/articles/1111388/",
@@ -1881,16 +1885,13 @@
 "https://habr.com/ru/companies/syntx_ai/articles/1115408/",
 "https://habr.com/ru/articles/1115526/",
 "https://habr.com/ru/articles/1115524/",
-"https://habr.com/ru/articles/1115522/",
-"https://habr.com/ru/articles/1115520/",
-"https://habr.com/ru/articles/1115518/",
-"https://habr.com/ru/articles/1115516/",
-"https://habr.com/ru/articles/1115504/"
+"https://habr.com/ru/articles/1115522/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
 "https://www.cnews.ru/news/line/2026-12-07_mts_tulskie_stroitelnye",
 "https://www.cnews.ru/news/line/2026-12-07_directum_13_mln_rubv_god_v_srednem",
 "https://www.cnews.ru/news/line/2026-12-07_solar_pochti_kazhdaya_vtoraya",
@@ -2389,8 +2390,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_telfin_obespechil_besperebojnuyu",
 "https://www.cnews.ru/news/top/2026-12-01_besplatnyj_ubijtsa_photoshop",
 "https://www.cnews.ru/news/line/2026-12-01_mts_zapuskaet_servis_oplaty",
-"https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe",
-"https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat"
+"https://www.cnews.ru/news/top/2026-11-25_v_rossii_zapuskaetsya_moshchnoe"
 ],
 "fails": 0
 },
