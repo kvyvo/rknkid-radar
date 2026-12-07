@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64668/",
 "http://duma.gov.ru/news/64667/",
 "http://duma.gov.ru/news/64666/",
 "http://duma.gov.ru/news/64665/",
@@ -381,6 +382,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165410",
+"https://www.kommersant.ru/doc/9165404",
 "https://www.kommersant.ru/doc/9165395",
 "https://www.kommersant.ru/doc/9165380",
 "https://www.kommersant.ru/doc/9165401",
@@ -878,9 +881,7 @@
 "https://www.kommersant.ru/doc/9163652",
 "https://www.kommersant.ru/doc/9163601",
 "https://www.kommersant.ru/doc/9163586",
-"https://www.kommersant.ru/doc/9163572",
-"https://www.kommersant.ru/doc/9163597",
-"https://www.kommersant.ru/doc/9163596"
+"https://www.kommersant.ru/doc/9163572"
 ],
 "fails": 0
 },
@@ -1395,6 +1396,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/jetinfosystems/articles/1116992/",
+"https://habr.com/ru/articles/1116990/",
 "https://habr.com/ru/articles/1116988/",
 "https://habr.com/ru/articles/1116986/",
 "https://habr.com/ru/companies/ru_mts/articles/1115944/",
@@ -1892,9 +1895,7 @@
 "https://habr.com/ru/articles/1115694/",
 "https://habr.com/ru/articles/1113230/",
 "https://habr.com/ru/articles/1115676/",
-"https://habr.com/ru/articles/1115674/",
-"https://habr.com/ru/articles/1115672/",
-"https://habr.com/ru/articles/1115670/"
+"https://habr.com/ru/articles/1115674/"
 ],
 "fails": 0
 },
@@ -3032,6 +3033,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21338",
 "ekaterina_mizulina/21331",
 "ekaterina_mizulina/21330",
 "ekaterina_mizulina/21321",
