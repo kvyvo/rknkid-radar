@@ -380,6 +380,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165358",
 "https://www.kommersant.ru/doc/9165313",
 "https://www.kommersant.ru/doc/9163988",
 "https://www.kommersant.ru/doc/9165262",
@@ -878,13 +879,15 @@
 "https://www.kommersant.ru/doc/9156114",
 "https://www.kommersant.ru/doc/9162457",
 "https://www.kommersant.ru/doc/9163398",
-"https://www.kommersant.ru/doc/9159946",
-"https://www.kommersant.ru/doc/9159947"
+"https://www.kommersant.ru/doc/9159946"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b16a59e18fc6c5673eacfb5",
+"rssexport.rbc.ru:politics:6b16acd3fa818da4f666f296",
+"rssexport.rbc.ru:quote:6b16a6bc123f9e750763ee8b",
 "rssexport.rbc.ru::6b16ab6f4dd715fc4c64dc49",
 "rssexport.rbc.ru:society:6b16a4b5f02472b1defd457d",
 "rssexport.rbc.ru:radio:6b16a7ff880a46591bc95346",
@@ -1381,10 +1384,7 @@
 "rssexport.rbc.ru:politics:6b1261d64e3d4080f84dc35e",
 "rssexport.rbc.ru:sport:6b126702778b710c89053890",
 "rssexport.rbc.ru:quote:6b1262107146d7e137c59dce",
-"rssexport.rbc.ru:society:6b12679617bdb1acae0e2bf1",
-"rssexport.rbc.ru:society:6b125b63778b710c89053878",
-"rssexport.rbc.ru:politics:6b1266237070c6bd295e1c7e",
-"rssexport.rbc.ru:technology_and_media:6b125d1f778b710c8905387c"
+"rssexport.rbc.ru:society:6b12679617bdb1acae0e2bf1"
 ],
 "fails": 0
 },
@@ -1394,6 +1394,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/studyai/articles/1116968/",
+"https://habr.com/ru/companies/garda/articles/1116966/",
+"https://habr.com/ru/articles/1116962/",
 "https://habr.com/ru/companies/cloud4y/articles/1116960/",
 "https://habr.com/ru/articles/1116954/",
 "https://habr.com/ru/articles/1116952/",
@@ -1890,15 +1893,14 @@
 "https://habr.com/ru/articles/1115660/",
 "https://habr.com/ru/articles/1115440/",
 "https://habr.com/ru/articles/1115654/",
-"https://habr.com/ru/articles/1115650/",
-"https://habr.com/ru/articles/1115644/",
-"https://habr.com/ru/articles/1115642/",
-"https://habr.com/ru/companies/infotecs_tech/articles/1115496/"
+"https://habr.com/ru/articles/1115650/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_mts_ads_bolee_poloviny_rossiyan",
+"https://www.cnews.ru/news/line/2026-12-07_gosnii_ga_perevodit_it-infrastrukturu",
 "https://www.cnews.ru/news/line/2026-12-07_severen-telekom_uskoril",
 "https://www.cnews.ru/news/line/2026-12-07_mts_ivanovskie_it-kompanii",
 "https://www.cnews.ru/news/top/2026-12-07_protsessory_intel_tormozyat",
@@ -2396,9 +2398,7 @@
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete",
 "https://www.cnews.ru/news/top/2026-12-01_amazon_vypustila_ii-zamenu_word",
-"https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet",
-"https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
-"https://www.cnews.ru/news/line/2026-12-01_spetsstroj-svyaz_podtverdila"
+"https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet"
 ],
 "fails": 0
 },
