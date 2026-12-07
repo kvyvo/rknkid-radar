@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 10
+"fails": 11
 },
 "fontanka": {
 "seen": [],
@@ -1889,6 +1889,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet",
 "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
 "https://www.cnews.ru/news/line/2026-12-07_prozrachnoe_shifrovanie_dannyh",
 "https://www.cnews.ru/news/line/2026-12-07_mts_obespechila_svyazyu_poselok",
@@ -2387,8 +2388,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_v_selah_zarubino_i_zuyata",
 "https://www.cnews.ru/news/line/2026-12-01_polywell_vyvodit_nvidia_jetson_thor_na",
 "https://www.cnews.ru/news/line/2026-12-01_spros_primorskogo_biznesa",
-"https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapustil_sovremennye",
-"https://www.cnews.ru/news/line/2026-12-01_zhiteli_sela_krasneno_poluchili"
+"https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapustil_sovremennye"
 ],
 "fails": 0
 },
