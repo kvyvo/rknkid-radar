@@ -1376,7 +1376,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 12
+"fails": 13
 },
 "fontanka": {
 "seen": [],
@@ -1384,6 +1384,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116720/",
 "https://habr.com/ru/companies/getaclass/articles/1116714/",
 "https://habr.com/ru/articles/1116712/",
 "https://habr.com/ru/articles/1116710/",
@@ -1882,8 +1883,7 @@
 "https://habr.com/ru/articles/1115410/",
 "https://habr.com/ru/articles/1110998/",
 "https://habr.com/ru/companies/rubytech/articles/1115406/",
-"https://habr.com/ru/companies/vk/articles/1114996/",
-"https://habr.com/ru/articles/1115404/"
+"https://habr.com/ru/companies/vk/articles/1114996/"
 ],
 "fails": 0
 },
@@ -3856,6 +3856,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51432",
 "bazabazon/51430",
 "bazabazon/51429",
 "bazabazon/51427",
@@ -4354,13 +4355,13 @@
 "bazabazon/50699",
 "bazabazon/50697",
 "bazabazon/50696",
-"bazabazon/50695",
-"bazabazon/50694"
+"bazabazon/50695"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102830",
 "shot_shot/102829",
 "shot_shot/102826",
 "shot_shot/102825",
@@ -4859,8 +4860,7 @@
 "shot_shot/102026",
 "shot_shot/102025",
 "shot_shot/102022",
-"shot_shot/102021",
-"shot_shot/102020"
+"shot_shot/102021"
 ],
 "fails": 0
 }
