@@ -369,6 +369,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164891",
 "https://www.kommersant.ru/doc/9164884",
 "https://www.kommersant.ru/doc/9164882",
 "https://www.kommersant.ru/doc/9164876",
@@ -867,8 +868,7 @@
 "https://www.kommersant.ru/doc/9149274",
 "https://www.kommersant.ru/doc/9149272",
 "https://www.kommersant.ru/doc/9149269",
-"https://www.kommersant.ru/doc/9149260",
-"https://www.kommersant.ru/doc/9149246"
+"https://www.kommersant.ru/doc/9149260"
 ],
 "fails": 0
 },
@@ -1375,7 +1375,7 @@
 "rssexport.rbc.ru:sport:6b11b8c117bdb1acae0e2bd0",
 "rssexport.rbc.ru:business:6b119dd5fe928aff6ddfb2d6"
 ],
-"fails": 0
+"fails": 1
 },
 "fontanka": {
 "seen": [],
@@ -1888,6 +1888,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_mts_obespechila_svyazyu_poselok",
 "https://www.cnews.ru/news/top/2026-11-30_rossijskij_razrabotchik_subd",
 "https://www.cnews.ru/news/top/2026-11-30_pechatnye_platy_iz_importnyh",
 "https://www.cnews.ru/news/top/2026-11-30_lyubimye_milliardami_windows",
@@ -2386,8 +2387,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_rostelekom_zapustil_sovremennye",
 "https://www.cnews.ru/news/line/2026-12-01_zhiteli_sela_krasneno_poluchili",
 "https://www.cnews.ru/news/line/2026-12-01_hyperpc_vysokoproizvoditelnye",
-"https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
-"https://www.cnews.ru/news/line/2026-11-30_ao_bank_natsionalnyj_standart"
+"https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii"
 ],
 "fails": 0
 },
@@ -4360,6 +4360,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102826",
 "shot_shot/102825",
 "shot_shot/102824",
 "shot_shot/102823",
@@ -4858,8 +4859,7 @@
 "shot_shot/102022",
 "shot_shot/102021",
 "shot_shot/102020",
-"shot_shot/102017",
-"shot_shot/102016"
+"shot_shot/102017"
 ],
 "fails": 0
 }
