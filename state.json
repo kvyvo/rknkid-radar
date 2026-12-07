@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64671/",
 "http://duma.gov.ru/news/64669/",
 "http://duma.gov.ru/news/64668/",
 "http://duma.gov.ru/news/64667/",
@@ -888,6 +889,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b16b0564dd715fc4c64dc69",
+"rssexport.rbc.ru:sport:6b16bc9c9986d10f3a91549a",
 "rssexport.rbc.ru:sport:6b16ab21a3acc3896da5512d",
 "rssexport.rbc.ru:politics:6b16bbf7a3acc3896da551b2",
 "rssexport.rbc.ru:politics:6b16b392a3acc3896da55176",
@@ -1385,9 +1388,7 @@
 "rssexport.rbc.ru:politics:6b1277cb0591e44cfe015c78",
 "rssexport.rbc.ru:technology_and_media:6b12733b3b68225bd6815994",
 "rssexport.rbc.ru:sport:6b1273f4b2bfe1aa3cbcdfac",
-"rssexport.rbc.ru:society:6b12771d30c1b69508af79d2",
-"rssexport.rbc.ru:politics:6b1271196282961f9fefa3b8",
-"rssexport.rbc.ru:base:6b1273b46282961f9fefa3c2"
+"rssexport.rbc.ru:society:6b12771d30c1b69508af79d2"
 ],
 "fails": 0
 },
@@ -1397,6 +1398,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/bhv_publishing/articles/1117008/",
 "https://habr.com/ru/companies/bothub/articles/1117006/",
 "https://habr.com/ru/companies/vkusvill/articles/1117004/",
 "https://habr.com/ru/companies/otus/articles/1084912/",
@@ -1895,13 +1897,13 @@
 "https://habr.com/ru/articles/1115702/",
 "https://habr.com/ru/articles/1115706/",
 "https://habr.com/ru/articles/1115700/",
-"https://habr.com/ru/companies/otus/articles/1108090/",
-"https://habr.com/ru/articles/1115698/"
+"https://habr.com/ru/companies/otus/articles/1108090/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-07_kontur_planiruet_zapusk",
 "https://www.cnews.ru/news/top/2026-12-01_kitaj_ogranichivaet_eksport",
 "https://www.cnews.ru/news/top/2026-12-07_v_rossii_delali_tehnologicheskij",
 "https://www.cnews.ru/news/top/2026-12-01_konferentsiya_cnews_tsifrovoe",
@@ -2400,8 +2402,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_k2teh_sozdal_edinyj_ii-kontur",
 "https://www.cnews.ru/news/line/2026-12-01_servis_id_ot_konturegidy",
 "https://www.cnews.ru/news/top/2026-12-01_yandeks_lishilsya_samogo",
-"https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu",
-"https://www.cnews.ru/news/line/2026-12-01_navitel_predstavila_navitel_mapkit"
+"https://www.cnews.ru/news/top/2026-12-01_rosteh_podderzhal_natsionalizatsiyu"
 ],
 "fails": 0
 },
