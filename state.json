@@ -395,6 +395,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166084",
+"https://www.kommersant.ru/doc/9164652",
+"https://www.kommersant.ru/doc/9164654",
 "https://www.kommersant.ru/doc/9166097",
 "https://www.kommersant.ru/doc/9166055",
 "https://www.kommersant.ru/doc/9164639",
@@ -891,10 +894,7 @@
 "https://www.kommersant.ru/doc/9149498",
 "https://www.kommersant.ru/doc/9164645",
 "https://www.kommersant.ru/doc/9164647",
-"https://www.kommersant.ru/doc/9149530",
-"https://www.kommersant.ru/doc/9149524",
-"https://www.kommersant.ru/doc/9149514",
-"https://www.kommersant.ru/doc/9149494"
+"https://www.kommersant.ru/doc/9149530"
 ],
 "fails": 0
 },
@@ -1401,7 +1401,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 8
+"fails": 9
 },
 "fontanka": {
 "seen": [],
@@ -1409,6 +1409,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117364/",
+"https://habr.com/ru/articles/1117362/",
 "https://habr.com/ru/articles/1117342/",
 "https://habr.com/ru/articles/1117348/",
 "https://habr.com/ru/companies/aglegal/articles/1117346/",
@@ -1906,14 +1908,18 @@
 "https://habr.com/ru/companies/naumen/articles/1116080/",
 "https://habr.com/ru/companies/speshu_ai/articles/1116074/",
 "https://habr.com/ru/articles/1116070/",
-"https://habr.com/ru/articles/1116064/",
-"https://habr.com/ru/companies/infowatch/articles/1116056/",
-"https://habr.com/ru/articles/1116050/"
+"https://habr.com/ru/articles/1116064/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_akvarius_i_kiberprotekt",
+"https://www.cnews.ru/news/line/2026-12-08_mts_zhiteli_mordovii_stali",
+"https://www.cnews.ru/news/line/2026-12-08_79_oproshennyh_it-direktorov",
+"https://www.cnews.ru/news/line/2026-12-08_kolibri_vypustila_obnovlenie",
+"https://www.cnews.ru/news/line/2026-12-08_zhiteli_chuvashii_stali_v_dva",
+"https://www.cnews.ru/news/line/2026-12-08_podtverzhdena_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-08_cmartfon_s_5g_est_u_kazhdogo",
 "https://www.cnews.ru/news/line/2026-12-08_pervyj_bit_pomog_arsenal",
 "https://www.cnews.ru/news/line/2026-12-08_kaspersky_ngfw_13_poluchil_sertifikat",
@@ -2407,13 +2413,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_dzen_nachal_delitsya_dohodami",
 "https://www.cnews.ru/news/line/2026-12-02_vse_polzovateli_alisy",
 "https://www.cnews.ru/news/line/2026-12-02_iva_360_predstavila_novyj_instrument",
-"https://www.cnews.ru/news/line/2026-12-02_mts_i_itmo_razrabotali_sposob",
-"https://www.cnews.ru/news/line/2026-12-02_v_tulskoj_oblasti_v_chetyre",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_5",
-"https://www.cnews.ru/news/top/2026-11-26_vzloman_gigantskij_menedzher",
-"https://www.cnews.ru/news/line/2026-12-02_mts_spros_na_oblachnye_servisy",
-"https://www.cnews.ru/news/line/2026-12-02_manufaqtury_rasshirila_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-12-02_analitiki_mts_pered_chernoj"
+"https://www.cnews.ru/news/line/2026-12-02_mts_i_itmo_razrabotali_sposob"
 ],
 "fails": 0
 },
@@ -3046,6 +3046,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21341",
 "ekaterina_mizulina/21340",
 "ekaterina_mizulina/21339",
 "ekaterina_mizulina/21338",
@@ -3888,6 +3889,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51464",
 "bazabazon/51462",
 "bazabazon/51460",
 "bazabazon/51459",
@@ -4386,8 +4388,7 @@
 "bazabazon/50747",
 "bazabazon/50746",
 "bazabazon/50744",
-"bazabazon/50743",
-"bazabazon/50741"
+"bazabazon/50743"
 ],
 "fails": 0
 },
