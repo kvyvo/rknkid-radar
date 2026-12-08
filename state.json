@@ -908,6 +908,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b182b16d211d82980cf9165",
 "rssexport.rbc.ru:society:6b182e72f2d1f9b05704f185",
 "rssexport.rbc.ru:society:6b17e3dca03ab4d6371308ae",
 "rssexport.rbc.ru:economics:6b182cf0ce094105a53b96ed",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:politics:6b144b4ba51b8cda62c7e67f",
 "rssexport.rbc.ru:business:6b14448018e55a768075b704",
 "rssexport.rbc.ru:technology_and_media:6b143bc9f9e4f27e9988ad6f",
-"rssexport.rbc.ru:technology_and_media:6b143546f9e4f27e9988ad61",
-"rssexport.rbc.ru:base:6b130e38397ee161b22c6953"
+"rssexport.rbc.ru:technology_and_media:6b143546f9e4f27e9988ad61"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/cloud_ru/articles/1117354/",
+"https://habr.com/ru/articles/1117574/",
+"https://habr.com/ru/articles/1117586/",
 "https://habr.com/ru/articles/1117584/",
 "https://habr.com/ru/articles/1117524/",
 "https://habr.com/ru/articles/1117576/",
@@ -1913,10 +1916,7 @@
 "https://habr.com/ru/companies/ruvds/articles/1116010/",
 "https://habr.com/ru/companies/studyai/articles/1115626/",
 "https://habr.com/ru/articles/1116254/",
-"https://habr.com/ru/articles/1116252/",
-"https://habr.com/ru/articles/1116248/",
-"https://habr.com/ru/articles/1116250/",
-"https://habr.com/ru/articles/1116246/"
+"https://habr.com/ru/articles/1116252/"
 ],
 "fails": 0
 },
@@ -3396,6 +3396,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79950",
 "mash/79949",
 "mash/79948",
 "mash/79947",
@@ -3894,8 +3895,7 @@
 "mash/79261",
 "mash/79260",
 "mash/79259",
-"mash/79258",
-"mash/79257"
+"mash/79258"
 ],
 "fails": 0
 },
