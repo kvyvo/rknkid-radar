@@ -402,6 +402,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165574",
 "https://www.kommersant.ru/doc/9166422",
 "https://www.kommersant.ru/doc/9165564",
 "https://www.kommersant.ru/doc/9166396",
@@ -900,8 +901,7 @@
 "https://www.kommersant.ru/doc/9164332",
 "https://www.kommersant.ru/doc/9164330",
 "https://www.kommersant.ru/doc/9164323",
-"https://www.kommersant.ru/doc/9164315",
-"https://www.kommersant.ru/doc/9164311"
+"https://www.kommersant.ru/doc/9164315"
 ],
 "fails": 0
 },
@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 58
+"fails": 59
 },
 "fontanka": {
 "seen": [],
@@ -1921,6 +1921,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_navitel_vypustil_navikit_sdk_gotovyj",
+"https://www.cnews.ru/news/line/2026-12-08_merlion_rasshiryaet_portfel_reshenij",
 "https://www.cnews.ru/news/line/2026-12-08_indastri_soft_solyushns",
 "https://www.cnews.ru/news/line/2026-12-08_ultimatek_i_ekspanta",
 "https://www.cnews.ru/news/line/2026-12-08_blink_zapustil_geksy_publichnye",
@@ -2418,9 +2420,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv",
 "https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij",
 "https://www.cnews.ru/news/line/2026-12-03_kompaniya_armtek_rasschitala",
-"https://www.cnews.ru/news/line/2026-12-03_megafon_i_minekologii",
-"https://www.cnews.ru/news/line/2026-12-03_v_treh_selah_primorya_poyavilas",
-"https://www.cnews.ru/news/line/2026-12-03_niu_vshe_sovmestno_s_yandeksom"
+"https://www.cnews.ru/news/line/2026-12-03_megafon_i_minekologii"
 ],
 "fails": 0
 },
