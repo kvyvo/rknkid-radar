@@ -389,6 +389,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165728",
 "https://www.kommersant.ru/doc/9165727",
 "https://www.kommersant.ru/doc/9165725",
 "https://www.kommersant.ru/doc/9165724",
@@ -887,8 +888,7 @@
 "https://www.kommersant.ru/doc/9163793",
 "https://www.kommersant.ru/doc/9163823",
 "https://www.kommersant.ru/doc/9163824",
-"https://www.kommersant.ru/doc/9163787",
-"https://www.kommersant.ru/doc/9163717"
+"https://www.kommersant.ru/doc/9163787"
 ],
 "fails": 0
 },
@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 43
+"fails": 44
 },
 "fontanka": {
 "seen": [],
@@ -1403,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116904/",
 "https://habr.com/ru/articles/1117048/",
 "https://habr.com/ru/articles/1117166/",
 "https://habr.com/ru/articles/1117164/",
@@ -1901,8 +1902,7 @@
 "https://habr.com/ru/companies/oleg-bunin/articles/1115798/",
 "https://habr.com/ru/articles/1115796/",
 "https://habr.com/ru/articles/1115794/",
-"https://habr.com/ru/companies/astralinux/articles/1115792/",
-"https://habr.com/ru/companies/bothub/articles/1115790/"
+"https://habr.com/ru/companies/astralinux/articles/1115792/"
 ],
 "fails": 0
 },
