@@ -279,7 +279,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 0
+"fails": 1
 },
 "minjust_extremist": {
 "seen": [
@@ -403,6 +403,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166457",
+"https://www.kommersant.ru/doc/9166439",
+"https://www.kommersant.ru/doc/9166456",
+"https://www.kommersant.ru/doc/9166451",
 "https://www.kommersant.ru/doc/9166446",
 "https://www.kommersant.ru/doc/9166429",
 "https://www.kommersant.ru/doc/9166427",
@@ -898,16 +902,14 @@
 "https://www.kommersant.ru/doc/9164363",
 "https://www.kommersant.ru/doc/9164358",
 "https://www.kommersant.ru/doc/9164354",
-"https://www.kommersant.ru/doc/9164350",
-"https://www.kommersant.ru/doc/9164342",
-"https://www.kommersant.ru/doc/9164341",
-"https://www.kommersant.ru/doc/9165580",
-"https://www.kommersant.ru/doc/9165548"
+"https://www.kommersant.ru/doc/9164350"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b182325eba7141f993f1900",
+"rssexport.rbc.ru:society:6a3528259a7947c176313597",
 "rssexport.rbc.ru:society:6b181a6b4198dc99d828fbcd",
 "rssexport.rbc.ru:technology_and_media:6b181fc5bd442d34f87931fc",
 "rssexport.rbc.ru:sport:6b181cb9fc9caff64cd22dc7",
@@ -1405,9 +1407,7 @@
 "rssexport.rbc.ru:technology_and_media:6b1438e535466218a991d8a2",
 "rssexport.rbc.ru:finances:6b14300e715d491a95aacebd",
 "rssexport.rbc.ru:politics:6b142ee3f9e4f27e9988ad56",
-"rssexport.rbc.ru:technology_and_media:6b14316d0bdda96fb1546825",
-"rssexport.rbc.ru:society:6b142d3735466218a991d886",
-"rssexport.rbc.ru:politics:6b1428430732efe368c376df"
+"rssexport.rbc.ru:technology_and_media:6b14316d0bdda96fb1546825"
 ],
 "fails": 0
 },
@@ -2427,6 +2427,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28861",
 "kod_ru/28860",
 "kod_ru/28859",
 "kod_ru/28854",
@@ -2925,8 +2926,7 @@
 "kod_ru/28350",
 "kod_ru/28349",
 "kod_ru/28348",
-"kod_ru/28347",
-"kod_ru/28346"
+"kod_ru/28347"
 ],
 "fails": 0
 },
