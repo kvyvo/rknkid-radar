@@ -390,6 +390,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165889",
 "https://www.kommersant.ru/doc/9165883",
 "https://www.kommersant.ru/doc/9165877",
 "https://www.kommersant.ru/doc/9165853",
@@ -888,8 +889,7 @@
 "https://www.kommersant.ru/doc/9164510",
 "https://www.kommersant.ru/doc/9164478",
 "https://www.kommersant.ru/doc/9164474",
-"https://www.kommersant.ru/doc/9164470",
-"https://www.kommersant.ru/doc/9164468"
+"https://www.kommersant.ru/doc/9164470"
 ],
 "fails": 0
 },
@@ -1909,6 +1909,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_kommunalnye_voprosy_i_sotsialnye",
 "https://www.cnews.ru/news/line/2026-12-08_nvbs_i_icl_tehno_obespechili",
 "https://www.cnews.ru/news/line/2026-12-08_linx_cloud_zapustil_promyshlennuyu",
 "https://www.cnews.ru/news/line/2026-12-08_avtomatika_dlya_upravleniya",
@@ -2407,8 +2408,7 @@
 "https://www.cnews.ru/news/line/2026-12-01_gk_a101_vnedryaet_umnuyu_videoanalitiku",
 "https://www.cnews.ru/news/line/2026-12-02_v_mts_link_poyavilis_zvonki",
 "https://www.cnews.ru/news/line/2026-12-02_ideco_podtverdil_sovmestimost",
-"https://www.cnews.ru/news/line/2026-12-02_znaniyakotorye_zashchishchayut",
-"https://www.cnews.ru/news/line/2026-12-02_rossiyane_stali_rezhe_preduprezhdat"
+"https://www.cnews.ru/news/line/2026-12-02_znaniyakotorye_zashchishchayut"
 ],
 "fails": 0
 },
