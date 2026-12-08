@@ -1404,6 +1404,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116172/",
 "https://habr.com/ru/articles/1117228/",
 "https://habr.com/ru/articles/1117226/",
 "https://habr.com/ru/articles/1117220/",
@@ -1902,8 +1903,7 @@
 "https://habr.com/ru/companies/cloud_ru/articles/1115924/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1115920/",
 "https://habr.com/ru/articles/1115916/",
-"https://habr.com/ru/articles/1115914/",
-"https://habr.com/ru/companies/ru_mts/articles/1115894/"
+"https://habr.com/ru/articles/1115914/"
 ],
 "fails": 0
 },
@@ -3377,6 +3377,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79931",
 "mash/79928",
 "mash/79927",
 "mash/79926",
@@ -3875,8 +3876,7 @@
 "mash/79244",
 "mash/79243",
 "mash/79241",
-"mash/79239",
-"mash/79238"
+"mash/79239"
 ],
 "fails": 0
 },
