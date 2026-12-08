@@ -1406,7 +1406,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 29
+"fails": 30
 },
 "fontanka": {
 "seen": [],
@@ -1414,6 +1414,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117470/",
 "https://habr.com/ru/articles/1117466/",
 "https://habr.com/ru/companies/regionsoft/articles/1117456/",
 "https://habr.com/ru/articles/1117428/",
@@ -1912,13 +1913,13 @@
 "https://habr.com/ru/articles/1115882/",
 "https://habr.com/ru/articles/1116178/",
 "https://habr.com/ru/articles/1105730/",
-"https://habr.com/ru/articles/1116048/",
-"https://habr.com/ru/articles/1116162/"
+"https://habr.com/ru/articles/1116048/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_smeshchen_s_postov_postroivshij",
 "https://www.cnews.ru/news/line/2026-12-08_mts_yamal_voshel_v_pyaterku",
 "https://www.cnews.ru/news/line/2026-12-08_gruppa_astra_i_indastri",
 "https://www.cnews.ru/news/line/2026-12-08_mts_pochti_kazhdyj_chetvertyj",
@@ -2417,8 +2418,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_rossijskij_sektor_ikt_v_i",
 "https://www.cnews.ru/news/line/2026-12-02_roborock_predstavil_v_rossii",
 "https://www.cnews.ru/news/line/2026-12-02_novyj_bitriks24_osnovanie",
-"https://www.cnews.ru/news/top/2026-11-26_sberbank_sozdal_domashnij",
-"https://www.cnews.ru/news/line/2026-12-02_yandeks_disk_rasshiryaet"
+"https://www.cnews.ru/news/top/2026-11-26_sberbank_sozdal_domashnij"
 ],
 "fails": 0
 },
