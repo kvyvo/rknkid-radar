@@ -1406,6 +1406,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117276/",
+"https://habr.com/ru/companies/ruvds/articles/1077494/",
 "https://habr.com/ru/articles/1117068/",
 "https://habr.com/ru/articles/1117282/",
 "https://habr.com/ru/companies/cloud4y/articles/1117280/",
@@ -1903,14 +1905,14 @@
 "https://habr.com/ru/articles/1115744/",
 "https://habr.com/ru/articles/1115978/",
 "https://habr.com/ru/articles/1116014/",
-"https://habr.com/ru/companies/beeline_tech/articles/1115640/",
-"https://habr.com/ru/companies/vktech/articles/1116012/",
-"https://habr.com/ru/companies/infostart/articles/1116006/"
+"https://habr.com/ru/companies/beeline_tech/articles/1115640/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_gk_severles_perevela_kontrol",
+"https://www.cnews.ru/news/line/2026-12-08_termidesk_vdi_sovmestim_s_subd",
 "https://www.cnews.ru/news/line/2026-12-08_transtelekom_zavershil",
 "https://www.cnews.ru/news/line/2026-12-08_rostelekom_i_gruppa_rubytech",
 "https://www.cnews.ru/news/line/2026-12-08_korporativnyj_tsentr_sertifikatsii",
@@ -2408,9 +2410,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
 "https://www.cnews.ru/news/top/2026-12-02_ssha_vydvorili_iz_strany_britanskogo",
 "https://www.cnews.ru/news/top/2026-12-02_armiya_rossii_porazila_krupnyj",
-"https://www.cnews.ru/news/top/2026-12-02_v_darknete_nachinayushchim_zloumyshlennikam",
-"https://www.cnews.ru/news/line/2026-12-02_sravni_zapustil_servis",
-"https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu"
+"https://www.cnews.ru/news/top/2026-12-02_v_darknete_nachinayushchim_zloumyshlennikam"
 ],
 "fails": 0
 },
@@ -3885,6 +3885,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51462",
 "bazabazon/51460",
 "bazabazon/51459",
 "bazabazon/51458",
@@ -4383,8 +4384,7 @@
 "bazabazon/50746",
 "bazabazon/50744",
 "bazabazon/50743",
-"bazabazon/50741",
-"bazabazon/50740"
+"bazabazon/50741"
 ],
 "fails": 0
 },
