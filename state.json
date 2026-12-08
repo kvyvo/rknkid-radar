@@ -1405,7 +1405,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 23
+"fails": 24
 },
 "fontanka": {
 "seen": [],
@@ -1413,6 +1413,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yadro/articles/1115556/",
+"https://habr.com/ru/companies/w_code/articles/1117440/",
+"https://habr.com/ru/articles/1117436/",
+"https://habr.com/ru/companies/airi/articles/1114002/",
 "https://habr.com/ru/articles/1117432/",
 "https://habr.com/ru/articles/1117430/",
 "https://habr.com/ru/articles/1117404/",
@@ -1908,16 +1912,14 @@
 "https://habr.com/ru/articles/1116140/",
 "https://habr.com/ru/companies/aenix/articles/1116134/",
 "https://habr.com/ru/articles/1116124/",
-"https://habr.com/ru/articles/1116122/",
-"https://habr.com/ru/articles/1115754/",
-"https://habr.com/ru/articles/1116116/",
-"https://habr.com/ru/articles/1116114/",
-"https://habr.com/ru/articles/1116108/"
+"https://habr.com/ru/articles/1116122/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_mts_ulyanovtsy_stali_v_35",
+"https://www.cnews.ru/news/line/2026-12-08_softlajn_resheniya_i_kontsern",
 "https://www.cnews.ru/news/top/2026-12-02_otkryta_registratsiya_na_konferentsiyu",
 "https://www.cnews.ru/news/top/2026-12-08_opyt_ne_propeshotets_linux",
 "https://www.cnews.ru/news/top/2026-12-08_krivye_drajvery_nvidia_priveli",
@@ -2415,9 +2417,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_6",
 "https://www.cnews.ru/news/line/2026-12-02_v_yandeks_go_mozhno_oplachivat",
 "https://www.cnews.ru/news/top/2026-12-02_v_rossii_sozdali_fotonnyj",
-"https://www.cnews.ru/news/top/2026-12-02_velikobritaniya_vvela_sanktsii",
-"https://www.cnews.ru/news/line/2026-12-02_ankey_idm_v_top-3_rejtinga_cnews",
-"https://www.cnews.ru/news/line/2026-12-02_aida_tech_predstavila_platformu"
+"https://www.cnews.ru/news/top/2026-12-02_velikobritaniya_vvela_sanktsii"
 ],
 "fails": 0
 },
@@ -3894,6 +3894,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51467",
 "bazabazon/51466",
 "bazabazon/51464",
 "bazabazon/51462",
@@ -4392,8 +4393,7 @@
 "bazabazon/50755",
 "bazabazon/50748",
 "bazabazon/50747",
-"bazabazon/50746",
-"bazabazon/50744"
+"bazabazon/50746"
 ],
 "fails": 0
 },
