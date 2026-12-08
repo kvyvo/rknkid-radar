@@ -395,6 +395,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166110",
+"https://www.kommersant.ru/doc/9166093",
 "https://www.kommersant.ru/doc/9166084",
 "https://www.kommersant.ru/doc/9164652",
 "https://www.kommersant.ru/doc/9164654",
@@ -892,9 +894,7 @@
 "https://www.kommersant.ru/doc/9149538",
 "https://www.kommersant.ru/doc/9149537",
 "https://www.kommersant.ru/doc/9149498",
-"https://www.kommersant.ru/doc/9164645",
-"https://www.kommersant.ru/doc/9164647",
-"https://www.kommersant.ru/doc/9149530"
+"https://www.kommersant.ru/doc/9164645"
 ],
 "fails": 0
 },
@@ -1401,7 +1401,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 9
+"fails": 10
 },
 "fontanka": {
 "seen": [],
@@ -1409,6 +1409,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117370/",
+"https://habr.com/ru/articles/1117368/",
+"https://habr.com/ru/companies/alfa/articles/1117288/",
 "https://habr.com/ru/articles/1117364/",
 "https://habr.com/ru/articles/1117362/",
 "https://habr.com/ru/articles/1117342/",
@@ -1905,15 +1908,14 @@
 "https://habr.com/ru/companies/timeweb/articles/1115282/",
 "https://habr.com/ru/articles/1116086/",
 "https://habr.com/ru/companies/gpugo/articles/1116084/",
-"https://habr.com/ru/companies/naumen/articles/1116080/",
-"https://habr.com/ru/companies/speshu_ai/articles/1116074/",
-"https://habr.com/ru/articles/1116070/",
-"https://habr.com/ru/articles/1116064/"
+"https://habr.com/ru/companies/naumen/articles/1116080/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_v_rossii_zapustili_platformu",
+"https://www.cnews.ru/news/line/2026-12-08_bank_uralsib_perevel_korporativnoe",
 "https://www.cnews.ru/news/line/2026-12-08_akvarius_i_kiberprotekt",
 "https://www.cnews.ru/news/line/2026-12-08_mts_zhiteli_mordovii_stali",
 "https://www.cnews.ru/news/line/2026-12-08_79_oproshennyh_it-direktorov",
@@ -2411,9 +2413,7 @@
 "https://www.cnews.ru/news/top/2026-12-02_dzhej_di_vens_o_ii_velikoe",
 "https://www.cnews.ru/news/top/2026-12-02_novuyu_videokartu_pokupat",
 "https://www.cnews.ru/news/line/2026-12-02_dzen_nachal_delitsya_dohodami",
-"https://www.cnews.ru/news/line/2026-12-02_vse_polzovateli_alisy",
-"https://www.cnews.ru/news/line/2026-12-02_iva_360_predstavila_novyj_instrument",
-"https://www.cnews.ru/news/line/2026-12-02_mts_i_itmo_razrabotali_sposob"
+"https://www.cnews.ru/news/line/2026-12-02_vse_polzovateli_alisy"
 ],
 "fails": 0
 },
@@ -2965,6 +2965,7 @@
 },
 "gorelkin_tg": {
 "seen": [
+"webstrangler/5095",
 "webstrangler/5094",
 "webstrangler/5093",
 "webstrangler/5092",
