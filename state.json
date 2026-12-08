@@ -402,6 +402,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164869",
+"https://www.kommersant.ru/doc/9164872",
+"https://www.kommersant.ru/doc/9164851",
+"https://www.kommersant.ru/doc/9164861",
+"https://www.kommersant.ru/doc/9164854",
+"https://www.kommersant.ru/doc/9164850",
+"https://www.kommersant.ru/doc/9164847",
+"https://www.kommersant.ru/doc/9164849",
+"https://www.kommersant.ru/doc/9164848",
+"https://www.kommersant.ru/doc/9164846",
+"https://www.kommersant.ru/doc/9164844",
+"https://www.kommersant.ru/doc/9164845",
 "https://www.kommersant.ru/doc/9164843",
 "https://www.kommersant.ru/doc/9164842",
 "https://www.kommersant.ru/doc/9164840",
@@ -889,19 +901,7 @@
 "https://www.kommersant.ru/doc/9164912",
 "https://www.kommersant.ru/doc/9164910",
 "https://www.kommersant.ru/doc/9164907",
-"https://www.kommersant.ru/doc/9164892",
-"https://www.kommersant.ru/doc/9164904",
-"https://www.kommersant.ru/doc/9164903",
-"https://www.kommersant.ru/doc/9164885",
-"https://www.kommersant.ru/doc/9164870",
-"https://www.kommersant.ru/doc/9164860",
-"https://www.kommersant.ru/doc/9164852",
-"https://www.kommersant.ru/doc/9164891",
-"https://www.kommersant.ru/doc/9164884",
-"https://www.kommersant.ru/doc/9164882",
-"https://www.kommersant.ru/doc/9164876",
-"https://www.kommersant.ru/doc/9164881",
-"https://www.kommersant.ru/doc/9164877"
+"https://www.kommersant.ru/doc/9164892"
 ],
 "fails": 0
 },
@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 44
+"fails": 45
 },
 "fontanka": {
 "seen": [],
@@ -2972,6 +2972,7 @@
 },
 "gorelkin_tg": {
 "seen": [
+"webstrangler/5096",
 "webstrangler/5095",
 "webstrangler/5094",
 "webstrangler/5093",
@@ -4403,6 +4404,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102878",
 "shot_shot/102877",
 "shot_shot/102876",
 "shot_shot/102875",
@@ -4901,8 +4903,7 @@
 "shot_shot/102057",
 "shot_shot/102055",
 "shot_shot/102053",
-"shot_shot/102052",
-"shot_shot/102051"
+"shot_shot/102052"
 ],
 "fails": 0
 }
