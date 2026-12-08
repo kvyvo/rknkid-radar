@@ -390,6 +390,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165793",
 "https://www.kommersant.ru/doc/9165790",
 "https://www.kommersant.ru/doc/9165796",
 "https://www.kommersant.ru/doc/9165783",
@@ -888,8 +889,7 @@
 "https://www.kommersant.ru/doc/9164456",
 "https://www.kommersant.ru/doc/9164452",
 "https://www.kommersant.ru/doc/9164451",
-"https://www.kommersant.ru/doc/9164447",
-"https://www.kommersant.ru/doc/9164444"
+"https://www.kommersant.ru/doc/9164447"
 ],
 "fails": 0
 },
@@ -1404,6 +1404,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ggsel/articles/1117126/",
 "https://habr.com/ru/articles/1117124/",
 "https://habr.com/ru/articles/1117194/",
 "https://habr.com/ru/companies/otus/articles/1101928/",
@@ -1902,13 +1903,13 @@
 "https://habr.com/ru/companies/speshu_ai/articles/1115776/",
 "https://habr.com/ru/articles/1115844/",
 "https://habr.com/ru/articles/1115834/",
-"https://habr.com/ru/companies/ppr/articles/1115784/",
-"https://habr.com/ru/articles/1115830/"
+"https://habr.com/ru/companies/ppr/articles/1115784/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_megafon_narastil_skorost",
 "https://www.cnews.ru/news/line/2026-12-08_anton_nechaev_naznachen_generalnym",
 "https://www.cnews.ru/news/line/2026-12-08_issledovanie_rejtinga_runeta",
 "https://www.cnews.ru/news/line/2026-12-08_chislo_nezhelatelnyh_zvonkov",
@@ -2407,8 +2408,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_microsoft_slomaet_bluetooth_v_windows",
 "https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy",
 "https://www.cnews.ru/news/line/2026-12-02_filosoft_obnovila_mazhordom",
-"https://www.cnews.ru/news/line/2026-12-02_d-link_ofitsialno_uvedomil",
-"https://www.cnews.ru/news/line/2026-12-02_eltex_rasshiryaet_vozmozhnosti"
+"https://www.cnews.ru/news/line/2026-12-02_d-link_ofitsialno_uvedomil"
 ],
 "fails": 0
 },
