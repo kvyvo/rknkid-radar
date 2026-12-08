@@ -403,6 +403,23 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166328",
+"https://www.kommersant.ru/doc/9166340",
+"https://www.kommersant.ru/doc/9166339",
+"https://www.kommersant.ru/doc/9166315",
+"https://www.kommersant.ru/doc/9164843",
+"https://www.kommersant.ru/doc/9164842",
+"https://www.kommersant.ru/doc/9164840",
+"https://www.kommersant.ru/doc/9164838",
+"https://www.kommersant.ru/doc/9164836",
+"https://www.kommersant.ru/doc/9164837",
+"https://www.kommersant.ru/doc/9164835",
+"https://www.kommersant.ru/doc/9164834",
+"https://www.kommersant.ru/doc/9164832",
+"https://www.kommersant.ru/doc/9164833",
+"https://www.kommersant.ru/doc/9164831",
+"https://www.kommersant.ru/doc/9164804",
+"https://www.kommersant.ru/doc/9164802",
 "https://www.kommersant.ru/doc/9166330",
 "https://www.kommersant.ru/doc/9166324",
 "https://www.kommersant.ru/doc/9164801",
@@ -885,24 +902,7 @@
 "https://www.kommersant.ru/doc/9164884",
 "https://www.kommersant.ru/doc/9164882",
 "https://www.kommersant.ru/doc/9164885",
-"https://www.kommersant.ru/doc/9164876",
-"https://www.kommersant.ru/doc/9164881",
-"https://www.kommersant.ru/doc/9164877",
-"https://www.kommersant.ru/doc/9164870",
-"https://www.kommersant.ru/doc/9164860",
-"https://www.kommersant.ru/doc/9164852",
-"https://www.kommersant.ru/doc/9164869",
-"https://www.kommersant.ru/doc/9164872",
-"https://www.kommersant.ru/doc/9164851",
-"https://www.kommersant.ru/doc/9164861",
-"https://www.kommersant.ru/doc/9164854",
-"https://www.kommersant.ru/doc/9164850",
-"https://www.kommersant.ru/doc/9164847",
-"https://www.kommersant.ru/doc/9164849",
-"https://www.kommersant.ru/doc/9164848",
-"https://www.kommersant.ru/doc/9164846",
-"https://www.kommersant.ru/doc/9164844",
-"https://www.kommersant.ru/doc/9164845"
+"https://www.kommersant.ru/doc/9164876"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117682/",
+"https://habr.com/ru/articles/1117680/",
 "https://habr.com/ru/articles/1117676/",
 "https://habr.com/ru/articles/1117678/",
 "https://habr.com/ru/articles/1117666/",
@@ -1914,9 +1916,7 @@
 "https://habr.com/ru/companies/bothub/articles/1116350/",
 "https://habr.com/ru/articles/1116338/",
 "https://habr.com/ru/articles/1116336/",
-"https://habr.com/ru/companies/timeweb/articles/1116230/",
-"https://habr.com/ru/articles/1116326/",
-"https://habr.com/ru/articles/1116320/"
+"https://habr.com/ru/companies/timeweb/articles/1116230/"
 ],
 "fails": 0
 },
@@ -2427,6 +2427,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28865",
 "kod_ru/28864",
 "kod_ru/28863",
 "kod_ru/28862",
@@ -2925,8 +2926,7 @@
 "kod_ru/28354",
 "kod_ru/28353",
 "kod_ru/28352",
-"kod_ru/28351",
-"kod_ru/28350"
+"kod_ru/28351"
 ],
 "fails": 0
 },
