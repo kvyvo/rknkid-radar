@@ -403,6 +403,21 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166580",
+"https://www.kommersant.ru/doc/9166290",
+"https://www.kommersant.ru/doc/9166279",
+"https://www.kommersant.ru/doc/9166247",
+"https://www.kommersant.ru/doc/9164693",
+"https://www.kommersant.ru/doc/9164694",
+"https://www.kommersant.ru/doc/9164686",
+"https://www.kommersant.ru/doc/9164689",
+"https://www.kommersant.ru/doc/9164688",
+"https://www.kommersant.ru/doc/9164685",
+"https://www.kommersant.ru/doc/9164681",
+"https://www.kommersant.ru/doc/9164683",
+"https://www.kommersant.ru/doc/9164677",
+"https://www.kommersant.ru/doc/9164678",
+"https://www.kommersant.ru/doc/9164679",
 "https://www.kommersant.ru/doc/9166276",
 "https://www.kommersant.ru/doc/9166258",
 "https://www.kommersant.ru/doc/9166254",
@@ -887,22 +902,7 @@
 "https://www.kommersant.ru/doc/9164710",
 "https://www.kommersant.ru/doc/9164746",
 "https://www.kommersant.ru/doc/9164735",
-"https://www.kommersant.ru/doc/9164740",
-"https://www.kommersant.ru/doc/9164733",
-"https://www.kommersant.ru/doc/9164734",
-"https://www.kommersant.ru/doc/9164732",
-"https://www.kommersant.ru/doc/9164727",
-"https://www.kommersant.ru/doc/9165977",
-"https://www.kommersant.ru/doc/9164704",
-"https://www.kommersant.ru/doc/9164725",
-"https://www.kommersant.ru/doc/9164718",
-"https://www.kommersant.ru/doc/9164720",
-"https://www.kommersant.ru/doc/9164711",
-"https://www.kommersant.ru/doc/9164706",
-"https://www.kommersant.ru/doc/9164705",
-"https://www.kommersant.ru/doc/9164701",
-"https://www.kommersant.ru/doc/9164702",
-"https://www.kommersant.ru/doc/9166291"
+"https://www.kommersant.ru/doc/9164740"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117668/",
 "https://habr.com/ru/articles/1117664/",
 "https://habr.com/ru/companies/otus/articles/1115164/",
 "https://habr.com/ru/articles/1117654/",
@@ -1915,8 +1916,7 @@
 "https://habr.com/ru/articles/1116320/",
 "https://habr.com/ru/articles/1116318/",
 "https://habr.com/ru/companies/gptunnel/articles/1116316/",
-"https://habr.com/ru/articles/1116310/",
-"https://habr.com/ru/companies/otus/articles/1115682/"
+"https://habr.com/ru/articles/1116310/"
 ],
 "fails": 0
 },
@@ -3056,6 +3056,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21345",
 "ekaterina_mizulina/21344",
 "ekaterina_mizulina/21343",
 "ekaterina_mizulina/21341",
