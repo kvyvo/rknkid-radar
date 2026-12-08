@@ -895,6 +895,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b17922c30bbd9bc91e7b59e",
+"rssexport.rbc.ru:society:6b179188e85286681f56c7ef",
 "rssexport.rbc.ru:politics:6b1709b94d5afdfc9e956f3f",
 "rssexport.rbc.ru:society:6b17893f6c6bc10c1fc8b967",
 "rssexport.rbc.ru:politics:6b1793332370140b438c3606",
@@ -1392,9 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12f1fdc778df9d2e7127b3",
 "rssexport.rbc.ru::6b12eb73dfe3bd4a4a80a691",
 "rssexport.rbc.ru:politics:6b12e8b5d2edd1e0096bc2ca",
-"rssexport.rbc.ru::6b12eae74081a05d390662cd",
-"rssexport.rbc.ru:society:6b12eb594081a05d390662d1",
-"rssexport.rbc.ru:society:6b12eb24dd3d06e29ade70b5"
+"rssexport.rbc.ru::6b12eae74081a05d390662cd"
 ],
 "fails": 0
 },
@@ -1404,6 +1404,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/habr_moneta/articles/1117188/",
+"https://habr.com/ru/companies/flant/articles/1116716/",
+"https://habr.com/ru/articles/1117186/",
 "https://habr.com/ru/companies/haulmont/articles/1115898/",
 "https://habr.com/ru/companies/safemobile/articles/1117134/",
 "https://habr.com/ru/articles/1117180/",
@@ -1900,10 +1903,7 @@
 "https://habr.com/ru/companies/first/articles/1114430/",
 "https://habr.com/ru/articles/1115816/",
 "https://habr.com/ru/articles/1115822/",
-"https://habr.com/ru/articles/1115820/",
-"https://habr.com/ru/articles/1115814/",
-"https://habr.com/ru/articles/1115812/",
-"https://habr.com/ru/articles/1115488/"
+"https://habr.com/ru/articles/1115820/"
 ],
 "fails": 0
 },
