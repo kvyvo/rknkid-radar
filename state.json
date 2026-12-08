@@ -400,6 +400,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164666",
+"https://www.kommersant.ru/doc/9164656",
 "https://www.kommersant.ru/doc/9166235",
 "https://www.kommersant.ru/doc/9166233",
 "https://www.kommersant.ru/doc/9166205",
@@ -897,9 +899,7 @@
 "https://www.kommersant.ru/doc/9164664",
 "https://www.kommersant.ru/doc/9163986",
 "https://www.kommersant.ru/doc/9163980",
-"https://www.kommersant.ru/doc/9163971",
-"https://www.kommersant.ru/doc/9163962",
-"https://www.kommersant.ru/doc/9163940"
+"https://www.kommersant.ru/doc/9163971"
 ],
 "fails": 0
 },
@@ -1406,7 +1406,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 28
+"fails": 29
 },
 "fontanka": {
 "seen": [],
@@ -1414,6 +1414,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117466/",
+"https://habr.com/ru/companies/regionsoft/articles/1117456/",
+"https://habr.com/ru/articles/1117428/",
 "https://habr.com/ru/companies/tbank/articles/1117302/",
 "https://habr.com/ru/articles/1117154/",
 "https://habr.com/ru/articles/1117438/",
@@ -1910,15 +1913,18 @@
 "https://habr.com/ru/articles/1116178/",
 "https://habr.com/ru/articles/1105730/",
 "https://habr.com/ru/articles/1116048/",
-"https://habr.com/ru/articles/1116162/",
-"https://habr.com/ru/articles/1116160/",
-"https://habr.com/ru/articles/1116158/",
-"https://habr.com/ru/articles/1116154/"
+"https://habr.com/ru/articles/1116162/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_mts_yamal_voshel_v_pyaterku",
+"https://www.cnews.ru/news/line/2026-12-08_gruppa_astra_i_indastri",
+"https://www.cnews.ru/news/line/2026-12-08_mts_pochti_kazhdyj_chetvertyj",
+"https://www.cnews.ru/news/line/2026-12-08_gk_kargonomika_zapustila",
+"https://www.cnews.ru/news/top/2026-12-02_v_rossii_sozdali_fotonnyj",
+"https://www.cnews.ru/news/top/2026-12-02_velikobritaniya_vvela_sanktsii",
 "https://www.cnews.ru/news/line/2026-12-08_mts_zhiteli_marij_el_stali",
 "https://www.cnews.ru/news/line/2026-12-08_udv_i_rt-informatsionnaya_bezopasnost",
 "https://www.cnews.ru/news/line/2026-12-08_mts_ulyanovtsy_stali_v_35",
@@ -2412,13 +2418,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_roborock_predstavil_v_rossii",
 "https://www.cnews.ru/news/line/2026-12-02_novyj_bitriks24_osnovanie",
 "https://www.cnews.ru/news/top/2026-11-26_sberbank_sozdal_domashnij",
-"https://www.cnews.ru/news/line/2026-12-02_yandeks_disk_rasshiryaet",
-"https://www.cnews.ru/news/top/2026-12-02_smeshchen_s_postov_postroivshij",
-"https://www.cnews.ru/news/line/2026-12-02_gis_panorama_vypolnyaet",
-"https://www.cnews.ru/news/line/2026-12-02_vk_techminobrnauki_i_natsionalnye",
-"https://www.cnews.ru/news/line/2026-12-02_alfastrahovanie_sokratila",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_6",
-"https://www.cnews.ru/news/line/2026-12-02_v_yandeks_go_mozhno_oplachivat"
+"https://www.cnews.ru/news/line/2026-12-02_yandeks_disk_rasshiryaet"
 ],
 "fails": 0
 },
