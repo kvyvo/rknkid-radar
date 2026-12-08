@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64690/",
 "http://duma.gov.ru/news/64684/",
 "http://duma.gov.ru/news/64682/",
 "http://duma.gov.ru/news/64685/",
@@ -402,6 +403,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166429",
 "https://www.kommersant.ru/doc/9166427",
 "https://www.kommersant.ru/doc/9166433",
 "https://www.kommersant.ru/doc/9166437",
@@ -900,13 +902,13 @@
 "https://www.kommersant.ru/doc/9164341",
 "https://www.kommersant.ru/doc/9165580",
 "https://www.kommersant.ru/doc/9165548",
-"https://www.kommersant.ru/doc/9164340",
-"https://www.kommersant.ru/doc/9164335"
+"https://www.kommersant.ru/doc/9164340"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b181fc5bd442d34f87931fc",
 "rssexport.rbc.ru:sport:6b181cb9fc9caff64cd22dc7",
 "rssexport.rbc.ru:technology_and_media:6b18102f24c747f0bcb6821b",
 "rssexport.rbc.ru:business:6b181f4cabdce2b77709ad88",
@@ -1405,8 +1407,7 @@
 "rssexport.rbc.ru:technology_and_media:6b14316d0bdda96fb1546825",
 "rssexport.rbc.ru:society:6b142d3735466218a991d886",
 "rssexport.rbc.ru:politics:6b1428430732efe368c376df",
-"rssexport.rbc.ru:politics:6b142c11a44391b5f39c7e5a",
-"rssexport.rbc.ru:sport:6b142a2b3a19d6cb92c4cd5c"
+"rssexport.rbc.ru:politics:6b142c11a44391b5f39c7e5a"
 ],
 "fails": 0
 },
@@ -1921,6 +1922,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_sozdana_eksperimentalnaya",
+"https://www.cnews.ru/news/line/2026-12-08_rost_otklikov_kandidatov",
 "https://www.cnews.ru/news/line/2026-12-08_navitel_vypustil_navikit_sdk_gotovyj",
 "https://www.cnews.ru/news/line/2026-12-08_merlion_rasshiryaet_portfel_reshenij",
 "https://www.cnews.ru/news/line/2026-12-08_indastri_soft_solyushns",
@@ -2418,9 +2421,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_evrohim_povyshaet_effektivnost",
 "https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
 "https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv",
-"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij",
-"https://www.cnews.ru/news/line/2026-12-03_kompaniya_armtek_rasschitala",
-"https://www.cnews.ru/news/line/2026-12-03_megafon_i_minekologii"
+"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij"
 ],
 "fails": 0
 },
@@ -3395,6 +3396,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79948",
 "mash/79947",
 "mash/79944",
 "mash/79943",
@@ -3893,8 +3895,7 @@
 "mash/79259",
 "mash/79258",
 "mash/79257",
-"mash/79254",
-"mash/79253"
+"mash/79254"
 ],
 "fails": 0
 },
