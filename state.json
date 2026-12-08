@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64686/",
 "http://duma.gov.ru/news/64678/",
 "http://duma.gov.ru/news/64677/",
 "http://duma.gov.ru/news/64680/",
@@ -396,6 +397,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166153",
+"https://www.kommersant.ru/doc/9166132",
 "https://www.kommersant.ru/doc/9166115",
 "https://www.kommersant.ru/doc/9166108",
 "https://www.kommersant.ru/doc/9166127",
@@ -893,9 +896,7 @@
 "https://www.kommersant.ru/doc/9149583",
 "https://www.kommersant.ru/doc/9149578",
 "https://www.kommersant.ru/doc/9164658",
-"https://www.kommersant.ru/doc/9164659",
-"https://www.kommersant.ru/doc/9149579",
-"https://www.kommersant.ru/doc/9149567"
+"https://www.kommersant.ru/doc/9164659"
 ],
 "fails": 0
 },
@@ -1402,7 +1403,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 16
+"fails": 17
 },
 "fontanka": {
 "seen": [],
@@ -1410,6 +1411,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117390/",
+"https://habr.com/ru/articles/1117402/",
 "https://habr.com/ru/articles/1117366/",
 "https://habr.com/ru/articles/1117378/",
 "https://habr.com/ru/companies/onlinepatent/articles/1117372/",
@@ -1907,14 +1910,13 @@
 "https://habr.com/ru/companies/bothub/articles/1116060/",
 "https://habr.com/ru/articles/1116102/",
 "https://habr.com/ru/articles/1116100/",
-"https://habr.com/ru/companies/cloud_ru/articles/1110020/",
-"https://habr.com/ru/companies/speshu_ai/articles/1115588/",
-"https://habr.com/ru/articles/1116098/"
+"https://habr.com/ru/companies/cloud_ru/articles/1110020/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_onlajn-pozhertvovaniya_rossiyan",
 "https://www.cnews.ru/news/top/2026-12-02_v_krupnejshej_strane_mira",
 "https://www.cnews.ru/news/line/2026-12-08_engels_svechi_zazhiganiya",
 "https://www.cnews.ru/news/line/2026-12-08_reklamnye_formaty_poiska",
@@ -2413,8 +2415,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_aida_tech_predstavila_platformu",
 "https://www.cnews.ru/news/line/2026-12-02_mts_chislo_nezhelatelnyh",
 "https://www.cnews.ru/news/top/2026-12-02_otkryta_registratsiya_na_konferentsiyu",
-"https://www.cnews.ru/news/line/2026-12-02_v_yandeks_pej_poyavilsya_rezhim",
-"https://www.cnews.ru/news/line/2026-12-02_kibersemya_bilajna_stala"
+"https://www.cnews.ru/news/line/2026-12-02_v_yandeks_pej_poyavilsya_rezhim"
 ],
 "fails": 0
 },
