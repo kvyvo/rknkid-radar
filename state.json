@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 23
+"fails": 24
 },
 "fontanka": {
 "seen": [],
@@ -3881,6 +3881,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51450",
 "bazabazon/51448",
 "bazabazon/51447",
 "bazabazon/51446",
@@ -4379,8 +4380,7 @@
 "bazabazon/50730",
 "bazabazon/50729",
 "bazabazon/50728",
-"bazabazon/50727",
-"bazabazon/50725"
+"bazabazon/50727"
 ],
 "fails": 0
 },
