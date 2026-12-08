@@ -403,6 +403,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165727",
+"https://www.kommersant.ru/doc/9165725",
+"https://www.kommersant.ru/doc/9165724",
+"https://www.kommersant.ru/doc/9165723",
+"https://www.kommersant.ru/doc/9165722",
+"https://www.kommersant.ru/doc/9165719",
 "https://www.kommersant.ru/doc/9166542",
 "https://www.kommersant.ru/doc/9165718",
 "https://www.kommersant.ru/doc/9165717",
@@ -896,18 +902,13 @@
 "https://www.kommersant.ru/doc/9165676",
 "https://www.kommersant.ru/doc/9165755",
 "https://www.kommersant.ru/doc/9165750",
-"https://www.kommersant.ru/doc/9165746",
-"https://www.kommersant.ru/doc/9165732",
-"https://www.kommersant.ru/doc/9165726",
-"https://www.kommersant.ru/doc/9165731",
-"https://www.kommersant.ru/doc/9165729",
-"https://www.kommersant.ru/doc/9165730",
-"https://www.kommersant.ru/doc/9165728"
+"https://www.kommersant.ru/doc/9165746"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1841a2ce7dc2783eb7265f",
 "rssexport.rbc.ru:sport:6b1844f1ef76a492f7332623",
 "rssexport.rbc.ru:society:6b1841022e708e005005df93",
 "rssexport.rbc.ru:politics:6b18392feba7141f993f1938",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:society:6b14790b804aa908336a8f02",
 "rssexport.rbc.ru:technology_and_media:6b147b5035466218a991d8d1",
 "rssexport.rbc.ru:politics:6b14732edc42540a26746e54",
-"rssexport.rbc.ru:politics:6b14733032ac4eaa58aac130",
-"rssexport.rbc.ru:politics:6b146e24873c684a148e23f7"
+"rssexport.rbc.ru:politics:6b14733032ac4eaa58aac130"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117648/",
 "https://habr.com/ru/articles/1117646/",
 "https://habr.com/ru/articles/1117644/",
 "https://habr.com/ru/articles/1117638/",
@@ -1915,8 +1916,7 @@
 "https://habr.com/ru/companies/ruvds/articles/1100868/",
 "https://habr.com/ru/articles/1115512/",
 "https://habr.com/ru/articles/1116304/",
-"https://habr.com/ru/companies/aenix/articles/1116300/",
-"https://habr.com/ru/companies/ru_mts/articles/1115938/"
+"https://habr.com/ru/companies/aenix/articles/1116300/"
 ],
 "fails": 0
 },
