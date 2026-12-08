@@ -3882,6 +3882,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51454",
 "bazabazon/51452",
 "bazabazon/51451",
 "bazabazon/51450",
@@ -4380,13 +4381,13 @@
 "bazabazon/50739",
 "bazabazon/50736",
 "bazabazon/50735",
-"bazabazon/50730",
-"bazabazon/50729"
+"bazabazon/50730"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102862",
 "shot_shot/102861",
 "shot_shot/102860",
 "shot_shot/102859",
@@ -4885,8 +4886,7 @@
 "shot_shot/102044",
 "shot_shot/102043",
 "shot_shot/102042",
-"shot_shot/102041",
-"shot_shot/102040"
+"shot_shot/102041"
 ],
 "fails": 0
 }
