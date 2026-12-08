@@ -908,6 +908,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:base:6b17fae285566f3f4e7c45da",
+"rssexport.rbc.ru:business:6b1823d125d7a95cf7921a2c",
 "rssexport.rbc.ru:sport:6b18279d06e641d28786e713",
 "rssexport.rbc.ru:society:6b18250eb2a2e6edf5bf71ea",
 "rssexport.rbc.ru:sport:6b182325eba7141f993f1900",
@@ -1405,9 +1407,7 @@
 "rssexport.rbc.ru:base:6b130e38397ee161b22c6953",
 "rssexport.rbc.ru:economics:6b1440d63a19d6cb92c4cd69",
 "rssexport.rbc.ru:sport:6b143ef3f1efd5e4dc845f01",
-"rssexport.rbc.ru:sport:6b1432fb715d491a95aacec0",
-"rssexport.rbc.ru:technology_and_media:6b1438e535466218a991d8a2",
-"rssexport.rbc.ru:finances:6b14300e715d491a95aacebd"
+"rssexport.rbc.ru:sport:6b1432fb715d491a95aacec0"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117584/",
 "https://habr.com/ru/articles/1117524/",
 "https://habr.com/ru/articles/1117576/",
 "https://habr.com/ru/articles/1117572/",
@@ -1915,13 +1916,13 @@
 "https://habr.com/ru/articles/1116252/",
 "https://habr.com/ru/articles/1116248/",
 "https://habr.com/ru/articles/1116250/",
-"https://habr.com/ru/articles/1116246/",
-"https://habr.com/ru/articles/1116242/"
+"https://habr.com/ru/articles/1116246/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-08_investgruppa_iz_90-h_ishchet",
 "https://www.cnews.ru/news/line/2026-12-08_v_odnom_ritme_infinix_zapuskaet",
 "https://www.cnews.ru/news/line/2026-12-08_sozdana_eksperimentalnaya",
 "https://www.cnews.ru/news/line/2026-12-08_rost_otklikov_kandidatov",
@@ -2420,8 +2421,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_turisty_na_altajskoj_ekotrope",
 "https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye",
 "https://www.cnews.ru/news/line/2026-12-03_evrohim_povyshaet_effektivnost",
-"https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
-"https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv"
+"https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire"
 ],
 "fails": 0
 },
@@ -3901,6 +3901,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51471",
 "bazabazon/51470",
 "bazabazon/51469",
 "bazabazon/51468",
@@ -4399,8 +4400,7 @@
 "bazabazon/50760",
 "bazabazon/50759",
 "bazabazon/50758",
-"bazabazon/50756",
-"bazabazon/50755"
+"bazabazon/50756"
 ],
 "fails": 0
 },
