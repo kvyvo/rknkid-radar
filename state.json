@@ -401,6 +401,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166246",
+"https://www.kommersant.ru/doc/9166250",
 "https://www.kommersant.ru/doc/9166261",
 "https://www.kommersant.ru/doc/9166255",
 "https://www.kommersant.ru/doc/9164666",
@@ -898,9 +900,7 @@
 "https://www.kommersant.ru/doc/9164679",
 "https://www.kommersant.ru/doc/9164674",
 "https://www.kommersant.ru/doc/9164671",
-"https://www.kommersant.ru/doc/9164672",
-"https://www.kommersant.ru/doc/9164664",
-"https://www.kommersant.ru/doc/9163986"
+"https://www.kommersant.ru/doc/9164672"
 ],
 "fails": 0
 },
@@ -1407,7 +1407,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 31
+"fails": 32
 },
 "fontanka": {
 "seen": [],
@@ -1415,6 +1415,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117480/",
+"https://habr.com/ru/articles/1117458/",
 "https://habr.com/ru/companies/cian/articles/1117474/",
 "https://habr.com/ru/articles/1117470/",
 "https://habr.com/ru/articles/1117466/",
@@ -1912,9 +1914,7 @@
 "https://habr.com/ru/articles/1115756/",
 "https://habr.com/ru/articles/1116186/",
 "https://habr.com/ru/articles/1116184/",
-"https://habr.com/ru/articles/1115882/",
-"https://habr.com/ru/articles/1116178/",
-"https://habr.com/ru/articles/1105730/"
+"https://habr.com/ru/articles/1115882/"
 ],
 "fails": 0
 },
@@ -3391,6 +3391,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79942",
 "mash/79940",
 "mash/79937",
 "mash/79936",
@@ -3889,8 +3890,7 @@
 "mash/79253",
 "mash/79250",
 "mash/79249",
-"mash/79247",
-"mash/79248"
+"mash/79247"
 ],
 "fails": 0
 },
