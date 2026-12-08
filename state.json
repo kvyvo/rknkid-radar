@@ -392,6 +392,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165973",
+"https://www.kommersant.ru/doc/9165987",
+"https://www.kommersant.ru/doc/9164532",
+"https://www.kommersant.ru/doc/9164531",
 "https://www.kommersant.ru/doc/9166000",
 "https://www.kommersant.ru/doc/9164530",
 "https://www.kommersant.ru/doc/9164529",
@@ -887,16 +891,13 @@
 "https://www.kommersant.ru/doc/9164542",
 "https://www.kommersant.ru/doc/9164541",
 "https://www.kommersant.ru/doc/9164539",
-"https://www.kommersant.ru/doc/9164537",
-"https://www.kommersant.ru/doc/9164536",
-"https://www.kommersant.ru/doc/9164535",
-"https://www.kommersant.ru/doc/9164534",
-"https://www.kommersant.ru/doc/9164533"
+"https://www.kommersant.ru/doc/9164537"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b17bd8d5096b10b6be79e2d",
 "rssexport.rbc.ru:sport:6b17cb1b77dfaf92b9c39569",
 "rssexport.rbc.ru:politics:6b17b86f3d444c82b9b732f6",
 "rssexport.rbc.ru:technology_and_media:6b17a64d2370140b438c3669",
@@ -1395,8 +1396,7 @@
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832",
 "rssexport.rbc.ru:radio:6b12d1a8c6456eb9d3b8d926",
 "rssexport.rbc.ru:politics:6b136b8017aba827a26bb08a",
-"rssexport.rbc.ru:politics:6b13782417aba827a26bb08e",
-"rssexport.rbc.ru:politics:6b13590918e55a768075b67a"
+"rssexport.rbc.ru:politics:6b13782417aba827a26bb08e"
 ],
 "fails": 0
 },
@@ -1406,6 +1406,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117292/",
+"https://habr.com/ru/companies/oleg-bunin/articles/1109368/",
 "https://habr.com/ru/companies/ru_mts/articles/1114774/",
 "https://habr.com/ru/articles/1117276/",
 "https://habr.com/ru/companies/ruvds/articles/1077494/",
@@ -1903,14 +1905,17 @@
 "https://habr.com/ru/companies/tbank/articles/1115908/",
 "https://habr.com/ru/companies/yadro/articles/1114896/",
 "https://habr.com/ru/companies/otus/articles/1113994/",
-"https://habr.com/ru/articles/1115744/",
-"https://habr.com/ru/articles/1115978/",
-"https://habr.com/ru/articles/1116014/"
+"https://habr.com/ru/articles/1115744/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_positive_technologies_hakery_268_dnej",
+"https://www.cnews.ru/news/line/2026-12-08_k2teh_i_skajfoll_labs",
+"https://www.cnews.ru/news/line/2026-12-08_mws_octapi_obespechit_kontroliruemyj",
+"https://www.cnews.ru/news/top/2026-12-08_besplatnaya_zamena_ms_office_bet",
+"https://www.cnews.ru/news/top/2026-12-08_tsian_rekomendoval_aktsioneram",
 "https://www.cnews.ru/news/top/2026-12-02_ssha_vydvorili_iz_strany_britanskogo",
 "https://www.cnews.ru/news/top/2026-12-02_armiya_rossii_porazila_krupnyj",
 "https://www.cnews.ru/news/line/2026-12-08_kazhdyj_pyatyj_smartfon_v_prikame",
@@ -2405,12 +2410,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_rejtingovoe_agentstvo_akra",
 "https://www.cnews.ru/news/line/2026-12-02_utssb_vnedril_workspad_dlya_zashchishchennogo",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_3",
-"https://www.cnews.ru/news/line/2026-12-02_just_ai_predstavila_just_talk_sintez",
-"https://www.cnews.ru/news/top/2026-11-26_v_rossii_sozdadut_suverennyj",
-"https://www.cnews.ru/news/line/2026-12-02_partneram_ocs_stanut_dostupny",
-"https://www.cnews.ru/news/line/2026-12-02_zashchita_veb-prilozhenij_s_pomoshchyu",
-"https://www.cnews.ru/news/line/2026-12-02_podtverzhdena_sovmestimost",
-"https://www.cnews.ru/news/line/2026-12-02_vtoroj_akt_vozrozhdennaya"
+"https://www.cnews.ru/news/line/2026-12-02_just_ai_predstavila_just_talk_sintez"
 ],
 "fails": 0
 },
