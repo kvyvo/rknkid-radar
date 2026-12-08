@@ -396,6 +396,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166115",
+"https://www.kommersant.ru/doc/9166108",
 "https://www.kommersant.ru/doc/9166127",
 "https://www.kommersant.ru/doc/9166135",
 "https://www.kommersant.ru/doc/9166124",
@@ -893,9 +895,7 @@
 "https://www.kommersant.ru/doc/9164658",
 "https://www.kommersant.ru/doc/9164659",
 "https://www.kommersant.ru/doc/9149579",
-"https://www.kommersant.ru/doc/9149567",
-"https://www.kommersant.ru/doc/9149561",
-"https://www.kommersant.ru/doc/9149562"
+"https://www.kommersant.ru/doc/9149567"
 ],
 "fails": 0
 },
@@ -1402,7 +1402,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 15
+"fails": 16
 },
 "fontanka": {
 "seen": [],
@@ -1915,6 +1915,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_v_krupnejshej_strane_mira",
 "https://www.cnews.ru/news/line/2026-12-08_engels_svechi_zazhiganiya",
 "https://www.cnews.ru/news/line/2026-12-08_reklamnye_formaty_poiska",
 "https://www.cnews.ru/news/line/2026-12-08_kama_usilila_zashchitu_personala",
@@ -2413,8 +2414,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_mts_chislo_nezhelatelnyh",
 "https://www.cnews.ru/news/top/2026-12-02_otkryta_registratsiya_na_konferentsiyu",
 "https://www.cnews.ru/news/line/2026-12-02_v_yandeks_pej_poyavilsya_rezhim",
-"https://www.cnews.ru/news/line/2026-12-02_kibersemya_bilajna_stala",
-"https://www.cnews.ru/news/line/2026-12-02_talarix_avtomatizirovala_markirovku"
+"https://www.cnews.ru/news/line/2026-12-02_kibersemya_bilajna_stala"
 ],
 "fails": 0
 },
@@ -3891,6 +3891,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51466",
 "bazabazon/51464",
 "bazabazon/51462",
 "bazabazon/51460",
@@ -4389,8 +4390,7 @@
 "bazabazon/50748",
 "bazabazon/50747",
 "bazabazon/50746",
-"bazabazon/50744",
-"bazabazon/50743"
+"bazabazon/50744"
 ],
 "fails": 0
 },
