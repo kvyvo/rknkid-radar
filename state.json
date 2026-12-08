@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 22
+"fails": 23
 },
 "fontanka": {
 "seen": [],
@@ -4386,6 +4386,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102859",
 "shot_shot/102858",
 "shot_shot/102855",
 "shot_shot/102854",
@@ -4884,8 +4885,7 @@
 "shot_shot/102041",
 "shot_shot/102040",
 "shot_shot/102039",
-"shot_shot/102038",
-"shot_shot/102037"
+"shot_shot/102038"
 ],
 "fails": 0
 }
