@@ -392,6 +392,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165935",
 "https://www.kommersant.ru/doc/9165963",
 "https://www.kommersant.ru/doc/9165960",
 "https://www.kommersant.ru/doc/9165953",
@@ -890,13 +891,14 @@
 "https://www.kommersant.ru/doc/9164532",
 "https://www.kommersant.ru/doc/9164531",
 "https://www.kommersant.ru/doc/9164530",
-"https://www.kommersant.ru/doc/9164529",
-"https://www.kommersant.ru/doc/9164524"
+"https://www.kommersant.ru/doc/9164529"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b17c2ba77dfaf92b9c39541",
+"rssexport.rbc.ru:society:6b167548730f80f62273d2ee",
 "rssexport.rbc.ru:politics:6b17c48a753e932f76f66db8",
 "rssexport.rbc.ru:society:6b17ae09c37449e5a97b51e5",
 "rssexport.rbc.ru::6b17c1d45096b10b6be79e43",
@@ -1394,9 +1396,7 @@
 "rssexport.rbc.ru:politics:6b13408068a2e38754c288aa",
 "rssexport.rbc.ru:politics:6b13493e18e55a768075b676",
 "rssexport.rbc.ru:finances:6b134b390732efe368c376d7",
-"rssexport.rbc.ru:politics:6b1348af093c571b4d73c0af",
-"rssexport.rbc.ru:society:6b133c065da0dc5e8f6221f4",
-"rssexport.rbc.ru:politics:6b133cd9a65fdbcee56af7e8"
+"rssexport.rbc.ru:politics:6b1348af093c571b4d73c0af"
 ],
 "fails": 0
 },
@@ -1406,6 +1406,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/jetinfosystems/articles/1117242/",
+"https://habr.com/ru/articles/1117274/",
+"https://habr.com/ru/companies/otus/articles/1117262/",
 "https://habr.com/ru/companies/tochka/articles/1117016/",
 "https://habr.com/ru/articles/1117272/",
 "https://habr.com/ru/companies/first/articles/1117238/",
@@ -1902,15 +1905,17 @@
 "https://habr.com/ru/companies/infostart/articles/1116006/",
 "https://habr.com/ru/companies/ozontech/articles/1115958/",
 "https://habr.com/ru/articles/1115966/",
-"https://habr.com/ru/articles/1116004/",
-"https://habr.com/ru/articles/1116002/",
-"https://habr.com/ru/companies/ruvds/articles/1115356/",
-"https://habr.com/ru/companies/agima/articles/1115906/"
+"https://habr.com/ru/articles/1116004/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_transtelekom_zavershil",
+"https://www.cnews.ru/news/line/2026-12-08_rostelekom_i_gruppa_rubytech",
+"https://www.cnews.ru/news/line/2026-12-08_korporativnyj_tsentr_sertifikatsii",
+"https://www.cnews.ru/news/line/2026-12-08_platforma_upravleniya_snabzheniem",
+"https://www.cnews.ru/news/top/2026-12-08_eksplojt-pustyshka_na_github",
 "https://www.cnews.ru/news/line/2026-12-08_rossijskie_kriptografy_podtverdili",
 "https://www.cnews.ru/news/line/2026-12-08_satel_predstavil_ii-modul",
 "https://www.cnews.ru/news/line/2026-12-08_wmx_i_neomsa_aktualizirovali",
@@ -2405,12 +2410,7 @@
 "https://www.cnews.ru/news/top/2026-12-02_armiya_rossii_porazila_krupnyj",
 "https://www.cnews.ru/news/top/2026-12-02_v_darknete_nachinayushchim_zloumyshlennikam",
 "https://www.cnews.ru/news/line/2026-12-02_sravni_zapustil_servis",
-"https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu",
-"https://www.cnews.ru/news/line/2026-12-02_oberon_biznes_prismatrivaetsya",
-"https://www.cnews.ru/news/line/2026-12-02_obnovlennyj_ii-assistent",
-"https://www.cnews.ru/news/line/2026-12-02_logisticheskaya_platforma",
-"https://www.cnews.ru/news/line/2026-12-02_rtk-tsod_poluchil_sertifikaty",
-"https://www.cnews.ru/news/line/2026-12-02_mts_i_ozon_bank_obedinili"
+"https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu"
 ],
 "fails": 0
 },
@@ -3380,6 +3380,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79933",
 "mash/79932",
 "mash/79931",
 "mash/79928",
@@ -3878,8 +3879,7 @@
 "mash/79246",
 "mash/79245",
 "mash/79244",
-"mash/79243",
-"mash/79241"
+"mash/79243"
 ],
 "fails": 0
 },
