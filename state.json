@@ -403,6 +403,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165973",
+"https://www.kommersant.ru/doc/9165987",
+"https://www.kommersant.ru/doc/9166000",
+"https://www.kommersant.ru/doc/9165948",
+"https://www.kommersant.ru/doc/9164534",
+"https://www.kommersant.ru/doc/9164533",
+"https://www.kommersant.ru/doc/9164532",
+"https://www.kommersant.ru/doc/9164531",
+"https://www.kommersant.ru/doc/9164530",
+"https://www.kommersant.ru/doc/9164529",
 "https://www.kommersant.ru/doc/9166567",
 "https://www.kommersant.ru/doc/9165935",
 "https://www.kommersant.ru/doc/9165963",
@@ -892,22 +902,13 @@
 "https://www.kommersant.ru/doc/9165998",
 "https://www.kommersant.ru/doc/9166015",
 "https://www.kommersant.ru/doc/9164547",
-"https://www.kommersant.ru/doc/9164546",
-"https://www.kommersant.ru/doc/9164545",
-"https://www.kommersant.ru/doc/9164544",
-"https://www.kommersant.ru/doc/9164543",
-"https://www.kommersant.ru/doc/9165968",
-"https://www.kommersant.ru/doc/9164542",
-"https://www.kommersant.ru/doc/9164541",
-"https://www.kommersant.ru/doc/9164539",
-"https://www.kommersant.ru/doc/9164537",
-"https://www.kommersant.ru/doc/9164536",
-"https://www.kommersant.ru/doc/9164535"
+"https://www.kommersant.ru/doc/9164546"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b18035e761ee9237c277c12",
 "rssexport.rbc.ru:sport:6b184c70ef76a492f733262d",
 "rssexport.rbc.ru:business:6b183e13ce7dc2783eb7265d",
 "rssexport.rbc.ru:politics:6b183e81eba7141f993f193f",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:politics:6b148b8035466218a991d8f3",
 "rssexport.rbc.ru:business:6b14815e85566f3f4e7c4523",
 "rssexport.rbc.ru:sport:6b1455d818e55a768075b708",
-"rssexport.rbc.ru:society:6b144663873c684a148e23f2",
-"rssexport.rbc.ru:technology_and_media:6b14829bf9e4f27e9988add1"
+"rssexport.rbc.ru:society:6b144663873c684a148e23f2"
 ],
 "fails": 0
 },
@@ -2427,6 +2427,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28863",
 "kod_ru/28862",
 "kod_ru/28861",
 "kod_ru/28860",
@@ -2925,8 +2926,7 @@
 "kod_ru/28352",
 "kod_ru/28351",
 "kod_ru/28350",
-"kod_ru/28349",
-"kod_ru/28348"
+"kod_ru/28349"
 ],
 "fails": 0
 },
@@ -3396,6 +3396,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79951",
 "mash/79950",
 "mash/79949",
 "mash/79948",
@@ -3894,8 +3895,7 @@
 "mash/79262",
 "mash/79261",
 "mash/79260",
-"mash/79259",
-"mash/79258"
+"mash/79259"
 ],
 "fails": 0
 },
