@@ -402,6 +402,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166282",
+"https://www.kommersant.ru/doc/9164745",
+"https://www.kommersant.ru/doc/9164748",
+"https://www.kommersant.ru/doc/9164710",
+"https://www.kommersant.ru/doc/9164746",
+"https://www.kommersant.ru/doc/9164735",
+"https://www.kommersant.ru/doc/9164740",
+"https://www.kommersant.ru/doc/9164733",
+"https://www.kommersant.ru/doc/9164734",
+"https://www.kommersant.ru/doc/9164732",
+"https://www.kommersant.ru/doc/9164727",
 "https://www.kommersant.ru/doc/9165977",
 "https://www.kommersant.ru/doc/9164704",
 "https://www.kommersant.ru/doc/9164725",
@@ -890,18 +901,7 @@
 "https://www.kommersant.ru/doc/9164798",
 "https://www.kommersant.ru/doc/9164795",
 "https://www.kommersant.ru/doc/9164794",
-"https://www.kommersant.ru/doc/9164792",
-"https://www.kommersant.ru/doc/9164791",
-"https://www.kommersant.ru/doc/9164783",
-"https://www.kommersant.ru/doc/9164781",
-"https://www.kommersant.ru/doc/9164779",
-"https://www.kommersant.ru/doc/9164776",
-"https://www.kommersant.ru/doc/9164764",
-"https://www.kommersant.ru/doc/9164765",
-"https://www.kommersant.ru/doc/9164766",
-"https://www.kommersant.ru/doc/9164753",
-"https://www.kommersant.ru/doc/9164758",
-"https://www.kommersant.ru/doc/9164752"
+"https://www.kommersant.ru/doc/9164792"
 ],
 "fails": 0
 },
@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 37
+"fails": 38
 },
 "fontanka": {
 "seen": [],
@@ -1416,6 +1416,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117502/",
+"https://habr.com/ru/companies/swordfish_security/articles/1117500/",
 "https://habr.com/ru/articles/1117498/",
 "https://habr.com/ru/companies/ru_mts/articles/1111638/",
 "https://habr.com/ru/articles/1117496/",
@@ -1913,14 +1915,15 @@
 "https://habr.com/ru/articles/1116208/",
 "https://habr.com/ru/articles/1116206/",
 "https://habr.com/ru/articles/1116204/",
-"https://habr.com/ru/articles/1116192/",
-"https://habr.com/ru/articles/1116022/",
-"https://habr.com/ru/articles/1116198/"
+"https://habr.com/ru/articles/1116192/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_pikodata_stala_tehnologicheskim",
+"https://www.cnews.ru/news/top/2026-12-08_profsoyuz_gigantskogo_chipmejkera",
+"https://www.cnews.ru/news/top/2026-12-08_v_evrope_formiruet_pravila",
 "https://www.cnews.ru/news/line/2026-12-08_drreddys_laboratories_v_rossii_perevela",
 "https://www.cnews.ru/news/line/2026-12-08_konturotel_dobavil_sverku",
 "https://www.cnews.ru/news/top/2026-12-02_smeshchen_s_postov_postroivshij",
@@ -2417,10 +2420,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_vo_frantsii_arestovali_aktivy",
 "https://www.cnews.ru/news/line/2026-12-03_a-sysone_predstavila_asysobject",
 "https://www.cnews.ru/news/line/2026-12-03_novyj_servis_dostavki_wb_track",
-"https://www.cnews.ru/news/line/2026-12-03_wildberries_zapustila_dlya_prodavtsov",
-"https://www.cnews.ru/news/top/2026-12-02_rossiyane_sozdali_po_dlya_poiska",
-"https://www.cnews.ru/news/line/2026-12-02_rossijskij_sektor_ikt_v_i",
-"https://www.cnews.ru/news/line/2026-12-02_roborock_predstavil_v_rossii"
+"https://www.cnews.ru/news/line/2026-12-03_wildberries_zapustila_dlya_prodavtsov"
 ],
 "fails": 0
 },
@@ -3898,6 +3898,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51468",
 "bazabazon/51467",
 "bazabazon/51466",
 "bazabazon/51464",
@@ -4396,8 +4397,7 @@
 "bazabazon/50756",
 "bazabazon/50755",
 "bazabazon/50748",
-"bazabazon/50747",
-"bazabazon/50746"
+"bazabazon/50747"
 ],
 "fails": 0
 },
