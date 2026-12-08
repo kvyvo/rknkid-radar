@@ -403,6 +403,23 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166581",
+"https://www.kommersant.ru/doc/9166282",
+"https://www.kommersant.ru/doc/9164781",
+"https://www.kommersant.ru/doc/9164779",
+"https://www.kommersant.ru/doc/9164776",
+"https://www.kommersant.ru/doc/9164764",
+"https://www.kommersant.ru/doc/9164765",
+"https://www.kommersant.ru/doc/9164766",
+"https://www.kommersant.ru/doc/9164753",
+"https://www.kommersant.ru/doc/9164758",
+"https://www.kommersant.ru/doc/9164752",
+"https://www.kommersant.ru/doc/9164745",
+"https://www.kommersant.ru/doc/9164748",
+"https://www.kommersant.ru/doc/9164710",
+"https://www.kommersant.ru/doc/9164746",
+"https://www.kommersant.ru/doc/9164735",
+"https://www.kommersant.ru/doc/9164740",
 "https://www.kommersant.ru/doc/9166579",
 "https://www.kommersant.ru/doc/9165977",
 "https://www.kommersant.ru/doc/9166291",
@@ -885,24 +902,7 @@
 "https://www.kommersant.ru/doc/9164827",
 "https://www.kommersant.ru/doc/9164825",
 "https://www.kommersant.ru/doc/9164826",
-"https://www.kommersant.ru/doc/9164807",
-"https://www.kommersant.ru/doc/9164790",
-"https://www.kommersant.ru/doc/9164796",
-"https://www.kommersant.ru/doc/9164809",
-"https://www.kommersant.ru/doc/9164811",
-"https://www.kommersant.ru/doc/9166303",
-"https://www.kommersant.ru/doc/9164810",
-"https://www.kommersant.ru/doc/9164808",
-"https://www.kommersant.ru/doc/9164805",
-"https://www.kommersant.ru/doc/9164798",
-"https://www.kommersant.ru/doc/9164795",
-"https://www.kommersant.ru/doc/9164794",
-"https://www.kommersant.ru/doc/9164792",
-"https://www.kommersant.ru/doc/9166294",
-"https://www.kommersant.ru/doc/9166306",
-"https://www.kommersant.ru/doc/9166283",
-"https://www.kommersant.ru/doc/9164791",
-"https://www.kommersant.ru/doc/9164783"
+"https://www.kommersant.ru/doc/9164807"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117666/",
 "https://habr.com/ru/articles/1117668/",
 "https://habr.com/ru/articles/1117664/",
 "https://habr.com/ru/companies/otus/articles/1115164/",
@@ -1915,8 +1916,7 @@
 "https://habr.com/ru/articles/1116326/",
 "https://habr.com/ru/articles/1116320/",
 "https://habr.com/ru/articles/1116318/",
-"https://habr.com/ru/companies/gptunnel/articles/1116316/",
-"https://habr.com/ru/articles/1116310/"
+"https://habr.com/ru/companies/gptunnel/articles/1116316/"
 ],
 "fails": 0
 },
