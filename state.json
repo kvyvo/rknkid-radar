@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64682/",
 "http://duma.gov.ru/news/64685/",
 "http://duma.gov.ru/news/64688/",
 "http://duma.gov.ru/news/64687/",
@@ -400,6 +401,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166261",
+"https://www.kommersant.ru/doc/9166255",
 "https://www.kommersant.ru/doc/9164666",
 "https://www.kommersant.ru/doc/9164656",
 "https://www.kommersant.ru/doc/9166235",
@@ -897,9 +900,7 @@
 "https://www.kommersant.ru/doc/9164671",
 "https://www.kommersant.ru/doc/9164672",
 "https://www.kommersant.ru/doc/9164664",
-"https://www.kommersant.ru/doc/9163986",
-"https://www.kommersant.ru/doc/9163980",
-"https://www.kommersant.ru/doc/9163971"
+"https://www.kommersant.ru/doc/9163986"
 ],
 "fails": 0
 },
@@ -1406,7 +1407,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 30
+"fails": 31
 },
 "fontanka": {
 "seen": [],
@@ -1414,6 +1415,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/cian/articles/1117474/",
 "https://habr.com/ru/articles/1117470/",
 "https://habr.com/ru/articles/1117466/",
 "https://habr.com/ru/companies/regionsoft/articles/1117456/",
@@ -1912,8 +1914,7 @@
 "https://habr.com/ru/articles/1116184/",
 "https://habr.com/ru/articles/1115882/",
 "https://habr.com/ru/articles/1116178/",
-"https://habr.com/ru/articles/1105730/",
-"https://habr.com/ru/articles/1116048/"
+"https://habr.com/ru/articles/1105730/"
 ],
 "fails": 0
 },
