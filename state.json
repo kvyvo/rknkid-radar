@@ -392,6 +392,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164536",
+"https://www.kommersant.ru/doc/9164535",
+"https://www.kommersant.ru/doc/9164534",
+"https://www.kommersant.ru/doc/9164533",
 "https://www.kommersant.ru/doc/9165973",
 "https://www.kommersant.ru/doc/9165987",
 "https://www.kommersant.ru/doc/9164532",
@@ -887,16 +891,15 @@
 "https://www.kommersant.ru/doc/9164546",
 "https://www.kommersant.ru/doc/9164545",
 "https://www.kommersant.ru/doc/9164544",
-"https://www.kommersant.ru/doc/9164543",
-"https://www.kommersant.ru/doc/9164542",
-"https://www.kommersant.ru/doc/9164541",
-"https://www.kommersant.ru/doc/9164539",
-"https://www.kommersant.ru/doc/9164537"
+"https://www.kommersant.ru/doc/9164543"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b17cce641e1c7682169c320",
+"rssexport.rbc.ru:politics:6b17cbec064988f8923adecd",
+"rssexport.rbc.ru:politics:6b17c1ed4ed56f3fa9ce0f03",
 "rssexport.rbc.ru:politics:6b17bd8d5096b10b6be79e2d",
 "rssexport.rbc.ru:sport:6b17cb1b77dfaf92b9c39569",
 "rssexport.rbc.ru:politics:6b17b86f3d444c82b9b732f6",
@@ -1393,10 +1396,7 @@
 "rssexport.rbc.ru:politics:6b13875a17aba827a26bb092",
 "rssexport.rbc.ru:politics:6b1381cb18e55a768075b67e",
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
-"rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832",
-"rssexport.rbc.ru:radio:6b12d1a8c6456eb9d3b8d926",
-"rssexport.rbc.ru:politics:6b136b8017aba827a26bb08a",
-"rssexport.rbc.ru:politics:6b13782417aba827a26bb08e"
+"rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
 "fails": 0
 },
@@ -1406,6 +1406,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117296/",
+"https://habr.com/ru/companies/selectel/articles/1117234/",
 "https://habr.com/ru/articles/1117292/",
 "https://habr.com/ru/companies/oleg-bunin/articles/1109368/",
 "https://habr.com/ru/companies/ru_mts/articles/1114774/",
@@ -1903,9 +1905,7 @@
 "https://habr.com/ru/articles/1115990/",
 "https://habr.com/ru/articles/1115734/",
 "https://habr.com/ru/companies/tbank/articles/1115908/",
-"https://habr.com/ru/companies/yadro/articles/1114896/",
-"https://habr.com/ru/companies/otus/articles/1113994/",
-"https://habr.com/ru/articles/1115744/"
+"https://habr.com/ru/companies/yadro/articles/1114896/"
 ],
 "fails": 0
 },
@@ -4390,6 +4390,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102872",
 "shot_shot/102871",
 "shot_shot/102870",
 "shot_shot/102867",
@@ -4888,8 +4889,7 @@
 "shot_shot/102050",
 "shot_shot/102049",
 "shot_shot/102048",
-"shot_shot/102046",
-"shot_shot/102045"
+"shot_shot/102046"
 ],
 "fails": 0
 }
