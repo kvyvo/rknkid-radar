@@ -895,6 +895,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b17a3fa2370140b438c365a",
 "rssexport.rbc.ru:quote:6b17a480064988f8923ade02",
 "rssexport.rbc.ru::6b17a4a5064988f8923ade03",
 "rssexport.rbc.ru:business:6b179f9ac37449e5a97b51c1",
@@ -1393,8 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12f97c3c1d500534a00acb",
 "rssexport.rbc.ru:sport:6b12ed80315f3e6684db3893",
 "rssexport.rbc.ru:politics:6b12f4d9397ee161b22c691f",
-"rssexport.rbc.ru:radio:6b12f759fa692209a5608d1e",
-"rssexport.rbc.ru:politics:6b12f4927329ec7266b9b47a"
+"rssexport.rbc.ru:radio:6b12f759fa692209a5608d1e"
 ],
 "fails": 0
 },
@@ -1909,6 +1909,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_molodezh_chashche_otvlekaetsya",
+"https://www.cnews.ru/news/line/2026-12-08_oberon_mini-tsody_stanut_chastyu",
 "https://www.cnews.ru/news/line/2026-12-08_v_konnekte_ot_konturegidy",
 "https://www.cnews.ru/news/line/2026-12-08_mts_zapustila_lte_v_vetoshkino",
 "https://www.cnews.ru/news/line/2026-12-08_megafon_narastil_skorost",
@@ -2406,9 +2408,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_xpg_predstavlyaet_operativnuyu",
 "https://www.cnews.ru/news/line/2026-12-02_kuzbassovtsy_stali_v_tri_raza",
 "https://www.cnews.ru/news/top/2026-11-25_populyarnyj_dns-servis_ushel",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_2",
-"https://www.cnews.ru/news/top/2026-11-25_microsoft_slomaet_bluetooth_v_windows",
-"https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy"
+"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_2"
 ],
 "fails": 0
 },
