@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 55
+"fails": 56
 },
 "fontanka": {
 "seen": [],
@@ -1416,6 +1416,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117546/",
+"https://habr.com/ru/companies/selectel/articles/1117386/",
 "https://habr.com/ru/articles/1117548/",
 "https://habr.com/ru/companies/aquaphor/articles/1111990/",
 "https://habr.com/ru/articles/1117544/",
@@ -1913,9 +1915,7 @@
 "https://habr.com/ru/companies/selectel/articles/1116026/",
 "https://habr.com/ru/articles/1116236/",
 "https://habr.com/ru/articles/1116234/",
-"https://habr.com/ru/articles/1116232/",
-"https://habr.com/ru/articles/1115808/",
-"https://habr.com/ru/articles/1115840/"
+"https://habr.com/ru/articles/1116232/"
 ],
 "fails": 0
 },
@@ -3055,6 +3055,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21344",
 "ekaterina_mizulina/21343",
 "ekaterina_mizulina/21341",
 "ekaterina_mizulina/21340",
