@@ -392,6 +392,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164529",
 "https://www.kommersant.ru/doc/9165948",
 "https://www.kommersant.ru/doc/9165935",
 "https://www.kommersant.ru/doc/9165963",
@@ -890,13 +891,15 @@
 "https://www.kommersant.ru/doc/9164534",
 "https://www.kommersant.ru/doc/9164533",
 "https://www.kommersant.ru/doc/9164532",
-"https://www.kommersant.ru/doc/9164531",
-"https://www.kommersant.ru/doc/9164530"
+"https://www.kommersant.ru/doc/9164531"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b17b86f3d444c82b9b732f6",
+"rssexport.rbc.ru:technology_and_media:6b17a64d2370140b438c3669",
+"rssexport.rbc.ru:politics:6b17c6746c6bc10c1fc8b99f",
 "rssexport.rbc.ru:politics:6b17c6d93d444c82b9b73312",
 "rssexport.rbc.ru:society:6b17c1bbc37449e5a97b526b",
 "rssexport.rbc.ru:sport:6b17c2ba77dfaf92b9c39541",
@@ -1393,10 +1396,7 @@
 "rssexport.rbc.ru:politics:6b136b8017aba827a26bb08a",
 "rssexport.rbc.ru:politics:6b13782417aba827a26bb08e",
 "rssexport.rbc.ru:politics:6b13590918e55a768075b67a",
-"rssexport.rbc.ru:technology_and_media:6b135f26f405eb05850229ac",
-"rssexport.rbc.ru:politics:6b136106f23ccc4579a03964",
-"rssexport.rbc.ru:politics:6b13408068a2e38754c288aa",
-"rssexport.rbc.ru:politics:6b13493e18e55a768075b676"
+"rssexport.rbc.ru:technology_and_media:6b135f26f405eb05850229ac"
 ],
 "fails": 0
 },
@@ -1911,6 +1911,10 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_kazhdyj_pyatyj_smartfon_v_prikame",
+"https://www.cnews.ru/news/line/2026-12-08_yuzhnouraltsy_stali_chashche_pokupat",
+"https://www.cnews.ru/news/line/2026-12-08_vk_object_storage_nachal_fiksirovat",
+"https://www.cnews.ru/news/top/2026-12-02_v_darknete_nachinayushchim_zloumyshlennikam",
 "https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu",
 "https://www.cnews.ru/news/line/2026-12-08_gk_severles_perevela_kontrol",
 "https://www.cnews.ru/news/line/2026-12-08_termidesk_vdi_sovmestim_s_subd",
@@ -2406,11 +2410,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_podtverzhdena_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-02_vtoroj_akt_vozrozhdennaya",
 "https://www.cnews.ru/news/line/2026-12-02_rossijskie_bazovye_stantsii",
-"https://www.cnews.ru/news/line/2026-12-02_smart_engines_obnovila_tehnologiyu",
-"https://www.cnews.ru/news/line/2026-12-02_sberbank_zapustil_proekt",
-"https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
-"https://www.cnews.ru/news/top/2026-12-02_ssha_vydvorili_iz_strany_britanskogo",
-"https://www.cnews.ru/news/top/2026-12-02_armiya_rossii_porazila_krupnyj"
+"https://www.cnews.ru/news/line/2026-12-02_smart_engines_obnovila_tehnologiyu"
 ],
 "fails": 0
 },
