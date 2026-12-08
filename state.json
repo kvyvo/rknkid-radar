@@ -392,6 +392,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165948",
 "https://www.kommersant.ru/doc/9165935",
 "https://www.kommersant.ru/doc/9165963",
 "https://www.kommersant.ru/doc/9165960",
@@ -890,13 +891,13 @@
 "https://www.kommersant.ru/doc/9164533",
 "https://www.kommersant.ru/doc/9164532",
 "https://www.kommersant.ru/doc/9164531",
-"https://www.kommersant.ru/doc/9164530",
-"https://www.kommersant.ru/doc/9164529"
+"https://www.kommersant.ru/doc/9164530"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b17c6d93d444c82b9b73312",
 "rssexport.rbc.ru:society:6b17c1bbc37449e5a97b526b",
 "rssexport.rbc.ru:sport:6b17c2ba77dfaf92b9c39541",
 "rssexport.rbc.ru:society:6b167548730f80f62273d2ee",
@@ -1395,8 +1396,7 @@
 "rssexport.rbc.ru:technology_and_media:6b135f26f405eb05850229ac",
 "rssexport.rbc.ru:politics:6b136106f23ccc4579a03964",
 "rssexport.rbc.ru:politics:6b13408068a2e38754c288aa",
-"rssexport.rbc.ru:politics:6b13493e18e55a768075b676",
-"rssexport.rbc.ru:finances:6b134b390732efe368c376d7"
+"rssexport.rbc.ru:politics:6b13493e18e55a768075b676"
 ],
 "fails": 0
 },
@@ -1406,6 +1406,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ru_mts/articles/1114774/",
 "https://habr.com/ru/articles/1117276/",
 "https://habr.com/ru/companies/ruvds/articles/1077494/",
 "https://habr.com/ru/articles/1117068/",
@@ -1904,13 +1905,13 @@
 "https://habr.com/ru/companies/otus/articles/1113994/",
 "https://habr.com/ru/articles/1115744/",
 "https://habr.com/ru/articles/1115978/",
-"https://habr.com/ru/articles/1116014/",
-"https://habr.com/ru/companies/beeline_tech/articles/1115640/"
+"https://habr.com/ru/articles/1116014/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_hakery_slomali_bankovskuyu",
 "https://www.cnews.ru/news/line/2026-12-08_gk_severles_perevela_kontrol",
 "https://www.cnews.ru/news/line/2026-12-08_termidesk_vdi_sovmestim_s_subd",
 "https://www.cnews.ru/news/line/2026-12-08_transtelekom_zavershil",
@@ -2409,8 +2410,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_sberbank_zapustil_proekt",
 "https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
 "https://www.cnews.ru/news/top/2026-12-02_ssha_vydvorili_iz_strany_britanskogo",
-"https://www.cnews.ru/news/top/2026-12-02_armiya_rossii_porazila_krupnyj",
-"https://www.cnews.ru/news/top/2026-12-02_v_darknete_nachinayushchim_zloumyshlennikam"
+"https://www.cnews.ru/news/top/2026-12-02_armiya_rossii_porazila_krupnyj"
 ],
 "fails": 0
 },
@@ -3380,6 +3380,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79934",
 "mash/79933",
 "mash/79932",
 "mash/79931",
@@ -3878,8 +3879,7 @@
 "mash/79248",
 "mash/79246",
 "mash/79245",
-"mash/79244",
-"mash/79243"
+"mash/79244"
 ],
 "fails": 0
 },
