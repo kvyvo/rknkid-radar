@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64685/",
 "http://duma.gov.ru/news/64688/",
 "http://duma.gov.ru/news/64687/",
 "http://duma.gov.ru/news/64686/",
@@ -399,6 +400,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166223",
+"https://www.kommersant.ru/doc/9166217",
+"https://www.kommersant.ru/doc/9166186",
+"https://www.kommersant.ru/doc/9166225",
 "https://www.kommersant.ru/doc/9166189",
 "https://www.kommersant.ru/doc/9166204",
 "https://www.kommersant.ru/doc/9166140",
@@ -894,11 +899,7 @@
 "https://www.kommersant.ru/doc/9163869",
 "https://www.kommersant.ru/doc/9164666",
 "https://www.kommersant.ru/doc/9164656",
-"https://www.kommersant.ru/doc/9163848",
-"https://www.kommersant.ru/doc/9163810",
-"https://www.kommersant.ru/doc/9163788",
-"https://www.kommersant.ru/doc/9163747",
-"https://www.kommersant.ru/doc/9163706"
+"https://www.kommersant.ru/doc/9163848"
 ],
 "fails": 0
 },
@@ -1405,7 +1406,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 25
+"fails": 26
 },
 "fontanka": {
 "seen": [],
@@ -1413,6 +1414,14 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/tbank/articles/1117302/",
+"https://habr.com/ru/articles/1117154/",
+"https://habr.com/ru/articles/1117438/",
+"https://habr.com/ru/companies/otus/articles/1112844/",
+"https://habr.com/ru/companies/infostart/articles/1117014/",
+"https://habr.com/ru/companies/speshu_ai/articles/1117446/",
+"https://habr.com/ru/companies/unn/articles/1117444/",
+"https://habr.com/ru/companies/selectel/articles/1117396/",
 "https://habr.com/ru/articles/1117442/",
 "https://habr.com/ru/articles/1117414/",
 "https://habr.com/ru/companies/yadro/articles/1115556/",
@@ -1904,15 +1913,7 @@
 "https://habr.com/ru/articles/1116162/",
 "https://habr.com/ru/articles/1116160/",
 "https://habr.com/ru/articles/1116158/",
-"https://habr.com/ru/articles/1116154/",
-"https://habr.com/ru/articles/1116156/",
-"https://habr.com/ru/articles/1116152/",
-"https://habr.com/ru/articles/1116150/",
-"https://habr.com/ru/articles/1116138/",
-"https://habr.com/ru/articles/1116132/",
-"https://habr.com/ru/articles/1116146/",
-"https://habr.com/ru/articles/1116140/",
-"https://habr.com/ru/companies/aenix/articles/1116134/"
+"https://habr.com/ru/articles/1116154/"
 ],
 "fails": 0
 },
