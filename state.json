@@ -392,6 +392,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165968",
+"https://www.kommersant.ru/doc/9164542",
+"https://www.kommersant.ru/doc/9164541",
+"https://www.kommersant.ru/doc/9164539",
+"https://www.kommersant.ru/doc/9164537",
 "https://www.kommersant.ru/doc/9164536",
 "https://www.kommersant.ru/doc/9164535",
 "https://www.kommersant.ru/doc/9164534",
@@ -886,12 +891,7 @@
 "https://www.kommersant.ru/doc/9164551",
 "https://www.kommersant.ru/doc/9164550",
 "https://www.kommersant.ru/doc/9164549",
-"https://www.kommersant.ru/doc/9164548",
-"https://www.kommersant.ru/doc/9164547",
-"https://www.kommersant.ru/doc/9164546",
-"https://www.kommersant.ru/doc/9164545",
-"https://www.kommersant.ru/doc/9164544",
-"https://www.kommersant.ru/doc/9164543"
+"https://www.kommersant.ru/doc/9164548"
 ],
 "fails": 0
 },
@@ -1406,6 +1406,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/first/articles/1116832/",
 "https://habr.com/ru/articles/1117296/",
 "https://habr.com/ru/companies/selectel/articles/1117234/",
 "https://habr.com/ru/articles/1117292/",
@@ -1904,13 +1905,14 @@
 "https://habr.com/ru/companies/habr_career/articles/1116018/",
 "https://habr.com/ru/articles/1115990/",
 "https://habr.com/ru/articles/1115734/",
-"https://habr.com/ru/companies/tbank/articles/1115908/",
-"https://habr.com/ru/companies/yadro/articles/1114896/"
+"https://habr.com/ru/companies/tbank/articles/1115908/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_v_gorode-kurorte_yarovoe_megafon",
+"https://www.cnews.ru/news/line/2026-12-08_pmh-infoteh_avtomatiziroval",
 "https://www.cnews.ru/news/line/2026-12-08_positive_technologies_hakery_268_dnej",
 "https://www.cnews.ru/news/line/2026-12-08_k2teh_i_skajfoll_labs",
 "https://www.cnews.ru/news/line/2026-12-08_mws_octapi_obespechit_kontroliruemyj",
@@ -2408,9 +2410,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_k2teh_integrirovala_r7-ofis",
 "https://www.cnews.ru/news/line/2026-12-02_nizhegorodskaya_oblast_zanyala",
 "https://www.cnews.ru/news/line/2026-12-02_rejtingovoe_agentstvo_akra",
-"https://www.cnews.ru/news/line/2026-12-02_utssb_vnedril_workspad_dlya_zashchishchennogo",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_3",
-"https://www.cnews.ru/news/line/2026-12-02_just_ai_predstavila_just_talk_sintez"
+"https://www.cnews.ru/news/line/2026-12-02_utssb_vnedril_workspad_dlya_zashchishchennogo"
 ],
 "fails": 0
 },
