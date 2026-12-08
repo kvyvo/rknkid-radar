@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64676/",
 "http://duma.gov.ru/news/64673/",
 "http://duma.gov.ru/news/64675/",
 "http://duma.gov.ru/news/64674/",
@@ -1908,6 +1909,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_issledovatelskij_tsentr",
+"https://www.cnews.ru/news/line/2026-12-08_tgu_razrabotaet_metod_perenosa",
 "https://www.cnews.ru/news/line/2026-12-08_selo_kedrovo_vpervye_poluchilo",
 "https://www.cnews.ru/news/line/2026-12-08_v_chukotskom_sele_yanrakynnot",
 "https://www.cnews.ru/news/line/2026-12-08_megafon_usilil_svyaz_na",
@@ -2405,9 +2408,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_transportnye_i_torgovye",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_1",
-"https://www.cnews.ru/news/line/2026-12-02_it-rynok_v_novogodnie_prazdniki",
-"https://www.cnews.ru/news/line/2026-12-02_na_zavode_steklovolokna",
-"https://www.cnews.ru/news/line/2026-12-02_permyaki_stali_v_25_raza_chashche"
+"https://www.cnews.ru/news/line/2026-12-02_it-rynok_v_novogodnie_prazdniki"
 ],
 "fails": 0
 },
