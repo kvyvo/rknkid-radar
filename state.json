@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 59
+"fails": 60
 },
 "fontanka": {
 "seen": [],
@@ -1908,6 +1908,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj",
 "https://www.cnews.ru/news/line/2026-12-08_umai_retail_integrirovala_ml-prognozirovanie",
 "https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut",
 "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki",
@@ -2406,8 +2407,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_najdena_besplatnaya_i_otkrytaya",
 "https://www.cnews.ru/news/line/2026-12-02_chislo_kriticheskih_uyazvimostej",
 "https://www.cnews.ru/news/line/2026-12-02_gk_vekus_i_rossijskaya_assotsiatsiya",
-"https://www.cnews.ru/news/line/2026-12-02_ryazantsy_stali_v_35_raza_chashche",
-"https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii"
+"https://www.cnews.ru/news/line/2026-12-02_ryazantsy_stali_v_35_raza_chashche"
 ],
 "fails": 0
 },
