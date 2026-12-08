@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64678/",
 "http://duma.gov.ru/news/64677/",
 "http://duma.gov.ru/news/64680/",
 "http://duma.gov.ru/news/64679/",
@@ -395,6 +396,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166135",
+"https://www.kommersant.ru/doc/9166124",
 "https://www.kommersant.ru/doc/9166065",
 "https://www.kommersant.ru/doc/9165951",
 "https://www.kommersant.ru/doc/9166118",
@@ -892,9 +895,7 @@
 "https://www.kommersant.ru/doc/9149567",
 "https://www.kommersant.ru/doc/9149561",
 "https://www.kommersant.ru/doc/9149562",
-"https://www.kommersant.ru/doc/9149557",
-"https://www.kommersant.ru/doc/9149518",
-"https://www.kommersant.ru/doc/9149547"
+"https://www.kommersant.ru/doc/9149557"
 ],
 "fails": 0
 },
@@ -1401,7 +1402,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 13
+"fails": 14
 },
 "fontanka": {
 "seen": [],
@@ -1409,6 +1410,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117366/",
 "https://habr.com/ru/articles/1117378/",
 "https://habr.com/ru/companies/onlinepatent/articles/1117372/",
 "https://habr.com/ru/companies/T1Holding/articles/1117026/",
@@ -1907,13 +1909,15 @@
 "https://habr.com/ru/articles/1116100/",
 "https://habr.com/ru/companies/cloud_ru/articles/1110020/",
 "https://habr.com/ru/companies/speshu_ai/articles/1115588/",
-"https://habr.com/ru/articles/1116098/",
-"https://habr.com/ru/articles/1116076/"
+"https://habr.com/ru/articles/1116098/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_kama_usilila_zashchitu_personala",
+"https://www.cnews.ru/news/line/2026-12-08_tochka_bank_zapustil_optovyj",
+"https://www.cnews.ru/news/line/2026-12-08_richat_otkryvaet_dostup_k_300",
 "https://www.cnews.ru/news/top/2026-12-02_novuyu_videokartu_pokupat",
 "https://www.cnews.ru/news/top/2026-12-02_dzhej_di_vens_o_ii_velikoe",
 "https://www.cnews.ru/news/line/2026-12-08_nko_mobilnaya_karta_zapustila",
@@ -2410,10 +2414,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_kibersemya_bilajna_stala",
 "https://www.cnews.ru/news/line/2026-12-02_talarix_avtomatizirovala_markirovku",
 "https://www.cnews.ru/news/top/2026-12-02_v_krupnejshej_strane_mira",
-"https://www.cnews.ru/news/top/2026-11-26_v_rossii_vpervye_ustanovili",
-"https://www.cnews.ru/news/line/2026-12-02_vas_experts_poluchila_sertifikat",
-"https://www.cnews.ru/news/line/2026-12-02_gazinformservis_voshel",
-"https://www.cnews.ru/news/line/2026-12-02_sitronics_group_zavershila_razrabotku"
+"https://www.cnews.ru/news/top/2026-11-26_v_rossii_vpervye_ustanovili"
 ],
 "fails": 0
 },
@@ -3385,6 +3386,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79937",
 "mash/79936",
 "mash/79934",
 "mash/79933",
@@ -3883,8 +3885,7 @@
 "mash/79249",
 "mash/79247",
 "mash/79248",
-"mash/79246",
-"mash/79245"
+"mash/79246"
 ],
 "fails": 0
 },
@@ -4395,6 +4396,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102874",
 "shot_shot/102872",
 "shot_shot/102871",
 "shot_shot/102870",
@@ -4893,8 +4895,7 @@
 "shot_shot/102051",
 "shot_shot/102050",
 "shot_shot/102049",
-"shot_shot/102048",
-"shot_shot/102046"
+"shot_shot/102048"
 ],
 "fails": 0
 }
