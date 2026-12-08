@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 54
+"fails": 55
 },
 "fontanka": {
 "seen": [],
@@ -1403,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117174/",
 "https://habr.com/ru/articles/1117090/",
 "https://habr.com/ru/articles/1117140/",
 "https://habr.com/ru/articles/1117114/",
@@ -1901,8 +1902,7 @@
 "https://habr.com/ru/articles/1115778/",
 "https://habr.com/ru/articles/1115710/",
 "https://habr.com/ru/articles/1115678/",
-"https://habr.com/ru/articles/1115804/",
-"https://habr.com/ru/companies/k2tech/articles/1114492/"
+"https://habr.com/ru/articles/1115804/"
 ],
 "fails": 0
 },
