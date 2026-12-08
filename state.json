@@ -403,6 +403,15 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166561",
+"https://www.kommersant.ru/doc/9165848",
+"https://www.kommersant.ru/doc/9165822",
+"https://www.kommersant.ru/doc/9165811",
+"https://www.kommersant.ru/doc/9165823",
+"https://www.kommersant.ru/doc/9165793",
+"https://www.kommersant.ru/doc/9165790",
+"https://www.kommersant.ru/doc/9165796",
+"https://www.kommersant.ru/doc/9165783",
 "https://www.kommersant.ru/doc/9165777",
 "https://www.kommersant.ru/doc/9165757",
 "https://www.kommersant.ru/doc/9165770",
@@ -893,21 +902,13 @@
 "https://www.kommersant.ru/doc/9165940",
 "https://www.kommersant.ru/doc/9165927",
 "https://www.kommersant.ru/doc/9165914",
-"https://www.kommersant.ru/doc/9165917",
-"https://www.kommersant.ru/doc/9165899",
-"https://www.kommersant.ru/doc/9165891",
-"https://www.kommersant.ru/doc/9165889",
-"https://www.kommersant.ru/doc/9165883",
-"https://www.kommersant.ru/doc/9165877",
-"https://www.kommersant.ru/doc/9165853",
-"https://www.kommersant.ru/doc/9165851",
-"https://www.kommersant.ru/doc/9165832",
-"https://www.kommersant.ru/doc/9165836"
+"https://www.kommersant.ru/doc/9165917"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b183e81eba7141f993f193f",
 "rssexport.rbc.ru:politics:6b184e61ef76a492f7332632",
 "rssexport.rbc.ru:society:6b1841a2ce7dc2783eb7265f",
 "rssexport.rbc.ru:sport:6b1844f1ef76a492f7332623",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:society:6b144663873c684a148e23f2",
 "rssexport.rbc.ru:technology_and_media:6b14829bf9e4f27e9988add1",
 "rssexport.rbc.ru:society:6b14790b804aa908336a8f02",
-"rssexport.rbc.ru:technology_and_media:6b147b5035466218a991d8d1",
-"rssexport.rbc.ru:politics:6b14732edc42540a26746e54"
+"rssexport.rbc.ru:technology_and_media:6b147b5035466218a991d8d1"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117652/",
 "https://habr.com/ru/companies/bothub/articles/1117650/",
 "https://habr.com/ru/articles/1117648/",
 "https://habr.com/ru/articles/1117646/",
@@ -1915,8 +1916,7 @@
 "https://habr.com/ru/companies/otus/articles/1115682/",
 "https://habr.com/ru/articles/1116306/",
 "https://habr.com/ru/companies/ruvds/articles/1100868/",
-"https://habr.com/ru/articles/1115512/",
-"https://habr.com/ru/articles/1116304/"
+"https://habr.com/ru/articles/1115512/"
 ],
 "fails": 0
 },
