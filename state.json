@@ -392,6 +392,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165983",
+"https://www.kommersant.ru/doc/9164580",
+"https://www.kommersant.ru/doc/9164575",
+"https://www.kommersant.ru/doc/9164574",
+"https://www.kommersant.ru/doc/9164571",
+"https://www.kommersant.ru/doc/9164567",
+"https://www.kommersant.ru/doc/9164568",
+"https://www.kommersant.ru/doc/9163958",
 "https://www.kommersant.ru/doc/9164556",
 "https://www.kommersant.ru/doc/9164555",
 "https://www.kommersant.ru/doc/9164553",
@@ -883,15 +891,7 @@
 "https://www.kommersant.ru/doc/9164620",
 "https://www.kommersant.ru/doc/9164614",
 "https://www.kommersant.ru/doc/9164612",
-"https://www.kommersant.ru/doc/9164617",
-"https://www.kommersant.ru/doc/9164609",
-"https://www.kommersant.ru/doc/9164602",
-"https://www.kommersant.ru/doc/9164605",
-"https://www.kommersant.ru/doc/9164606",
-"https://www.kommersant.ru/doc/9164604",
-"https://www.kommersant.ru/doc/9164592",
-"https://www.kommersant.ru/doc/9164597",
-"https://www.kommersant.ru/doc/9164588"
+"https://www.kommersant.ru/doc/9164617"
 ],
 "fails": 0
 },
@@ -1398,7 +1398,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 2
+"fails": 3
 },
 "fontanka": {
 "seen": [],
@@ -1406,6 +1406,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117338/",
+"https://habr.com/ru/companies/x-com/articles/1117334/",
 "https://habr.com/ru/articles/1117330/",
 "https://habr.com/ru/companies/diasoft_company/articles/1117328/",
 "https://habr.com/ru/articles/1117298/",
@@ -1903,14 +1905,15 @@
 "https://habr.com/ru/articles/1116028/",
 "https://habr.com/ru/articles/1115996/",
 "https://habr.com/ru/companies/ruvds/articles/1115980/",
-"https://habr.com/ru/companies/oggetto/articles/1116016/",
-"https://habr.com/ru/articles/1116020/",
-"https://habr.com/ru/companies/habr_career/articles/1116018/"
+"https://habr.com/ru/companies/oggetto/articles/1116016/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_v_prilozhenii_gosuslugi",
+"https://www.cnews.ru/news/line/2026-12-08_v_bearpass_poyavilsya_modul_dlya",
+"https://www.cnews.ru/news/line/2026-12-08_bolshinstvo_rossiyan_ignoriruyut",
 "https://www.cnews.ru/news/line/2026-12-08_iva_technologies_predstavlyaet_reliz",
 "https://www.cnews.ru/news/line/2026-12-08_t2_zapustil_5g_na_krupnejshem",
 "https://www.cnews.ru/news/line/2026-12-08_v_gorode-kurorte_yarovoe_megafon",
@@ -2407,10 +2410,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_rossiyane_nachali_zarabatyvat",
 "https://www.cnews.ru/news/line/2026-12-02_bilajn_biznes_pomog_agentstvu",
 "https://www.cnews.ru/news/line/2026-12-02_osmi_it_predstavila_reshenie",
-"https://www.cnews.ru/news/line/2026-12-02_medsi_vnedrila_indeed_pam",
-"https://www.cnews.ru/news/line/2026-12-02_nejroset_uskorila_poisk",
-"https://www.cnews.ru/news/line/2026-12-02_k2teh_integrirovala_r7-ofis",
-"https://www.cnews.ru/news/line/2026-12-02_nizhegorodskaya_oblast_zanyala"
+"https://www.cnews.ru/news/line/2026-12-02_medsi_vnedrila_indeed_pam"
 ],
 "fails": 0
 },
