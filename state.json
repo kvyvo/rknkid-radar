@@ -895,6 +895,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1709b94d5afdfc9e956f3f",
 "rssexport.rbc.ru:society:6b17893f6c6bc10c1fc8b967",
 "rssexport.rbc.ru:politics:6b1793332370140b438c3606",
 "rssexport.rbc.ru:politics:6b16daec39e1ff3ba8807d62",
@@ -1393,8 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12e8b5d2edd1e0096bc2ca",
 "rssexport.rbc.ru::6b12eae74081a05d390662cd",
 "rssexport.rbc.ru:society:6b12eb594081a05d390662d1",
-"rssexport.rbc.ru:society:6b12eb24dd3d06e29ade70b5",
-"rssexport.rbc.ru:politics:6b12ede0d18e8ca17258953f"
+"rssexport.rbc.ru:society:6b12eb24dd3d06e29ade70b5"
 ],
 "fails": 0
 },
@@ -1909,6 +1909,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_chislo_nezhelatelnyh_zvonkov",
 "https://www.cnews.ru/news/line/2026-12-08_megafon_uskoril_internet",
 "https://www.cnews.ru/news/line/2026-12-08_issledovatelskij_tsentr",
 "https://www.cnews.ru/news/line/2026-12-08_tgu_razrabotaet_metod_perenosa",
@@ -2407,8 +2408,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_d-link_ofitsialno_uvedomil",
 "https://www.cnews.ru/news/line/2026-12-02_eltex_rasshiryaet_vozmozhnosti",
 "https://www.cnews.ru/news/line/2026-12-02_transportnye_i_torgovye",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_1"
+"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy"
 ],
 "fails": 0
 },
