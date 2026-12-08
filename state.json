@@ -400,6 +400,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166235",
+"https://www.kommersant.ru/doc/9166233",
+"https://www.kommersant.ru/doc/9166205",
+"https://www.kommersant.ru/doc/9166232",
+"https://www.kommersant.ru/doc/9166154",
 "https://www.kommersant.ru/doc/9166207",
 "https://www.kommersant.ru/doc/9166223",
 "https://www.kommersant.ru/doc/9166217",
@@ -894,12 +899,7 @@
 "https://www.kommersant.ru/doc/9163980",
 "https://www.kommersant.ru/doc/9163971",
 "https://www.kommersant.ru/doc/9163962",
-"https://www.kommersant.ru/doc/9163940",
-"https://www.kommersant.ru/doc/9163929",
-"https://www.kommersant.ru/doc/9163897",
-"https://www.kommersant.ru/doc/9163869",
-"https://www.kommersant.ru/doc/9164666",
-"https://www.kommersant.ru/doc/9164656"
+"https://www.kommersant.ru/doc/9163940"
 ],
 "fails": 0
 },
@@ -1406,7 +1406,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 27
+"fails": 28
 },
 "fontanka": {
 "seen": [],
@@ -1919,6 +1919,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_mts_zhiteli_marij_el_stali",
+"https://www.cnews.ru/news/line/2026-12-08_udv_i_rt-informatsionnaya_bezopasnost",
 "https://www.cnews.ru/news/line/2026-12-08_mts_ulyanovtsy_stali_v_35",
 "https://www.cnews.ru/news/line/2026-12-08_softlajn_resheniya_i_kontsern",
 "https://www.cnews.ru/news/top/2026-12-02_otkryta_registratsiya_na_konferentsiyu",
@@ -2416,9 +2418,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_vk_techminobrnauki_i_natsionalnye",
 "https://www.cnews.ru/news/line/2026-12-02_alfastrahovanie_sokratila",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_6",
-"https://www.cnews.ru/news/line/2026-12-02_v_yandeks_go_mozhno_oplachivat",
-"https://www.cnews.ru/news/top/2026-12-02_v_rossii_sozdali_fotonnyj",
-"https://www.cnews.ru/news/top/2026-12-02_velikobritaniya_vvela_sanktsii"
+"https://www.cnews.ru/news/line/2026-12-02_v_yandeks_go_mozhno_oplachivat"
 ],
 "fails": 0
 },
