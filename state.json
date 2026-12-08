@@ -1405,6 +1405,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/runity/articles/1117252/",
+"https://habr.com/ru/companies/pt/articles/1115032/",
 "https://habr.com/ru/companies/spring_aio/articles/1117250/",
 "https://habr.com/ru/articles/1117246/",
 "https://habr.com/ru/articles/1117244/",
@@ -1902,14 +1904,13 @@
 "https://habr.com/ru/articles/1115970/",
 "https://habr.com/ru/articles/1115942/",
 "https://habr.com/ru/companies/infostart/articles/1115928/",
-"https://habr.com/ru/articles/1115962/",
-"https://habr.com/ru/specials/1115918/",
-"https://habr.com/ru/companies/pvs-studio/articles/1115960/"
+"https://habr.com/ru/articles/1115962/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_oblaka_bolshe_ne_nuzhnypolzovateli",
 "https://www.cnews.ru/news/line/2026-12-08_nejroseti_mogut_proektirovat",
 "https://www.cnews.ru/news/line/2026-12-08_bizone_mail_security_sohranit_marshrutizatsiyu",
 "https://www.cnews.ru/news/line/2026-12-08_tajnyj_gost_f6_issledovala",
@@ -2408,8 +2409,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_mts_razvernula_otechestvennuyu",
 "https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu",
 "https://www.cnews.ru/news/line/2026-12-02_sistemnyj_soft_perevel",
-"https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril",
-"https://www.cnews.ru/news/line/2026-12-02_megafon_rossiyane_stali"
+"https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril"
 ],
 "fails": 0
 },
@@ -4389,6 +4389,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102871",
 "shot_shot/102870",
 "shot_shot/102867",
 "shot_shot/102866",
@@ -4887,8 +4888,7 @@
 "shot_shot/102049",
 "shot_shot/102048",
 "shot_shot/102046",
-"shot_shot/102045",
-"shot_shot/102044"
+"shot_shot/102045"
 ],
 "fails": 0
 }
