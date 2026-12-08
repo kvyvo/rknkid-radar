@@ -395,6 +395,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166065",
+"https://www.kommersant.ru/doc/9165951",
+"https://www.kommersant.ru/doc/9166118",
+"https://www.kommersant.ru/doc/9164645",
 "https://www.kommersant.ru/doc/9166037",
 "https://www.kommersant.ru/doc/9164647",
 "https://www.kommersant.ru/doc/9166110",
@@ -890,11 +894,7 @@
 "https://www.kommersant.ru/doc/9149562",
 "https://www.kommersant.ru/doc/9149557",
 "https://www.kommersant.ru/doc/9149518",
-"https://www.kommersant.ru/doc/9149547",
-"https://www.kommersant.ru/doc/9149535",
-"https://www.kommersant.ru/doc/9149517",
-"https://www.kommersant.ru/doc/9149538",
-"https://www.kommersant.ru/doc/9149537"
+"https://www.kommersant.ru/doc/9149547"
 ],
 "fails": 0
 },
@@ -1401,7 +1401,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 11
+"fails": 12
 },
 "fontanka": {
 "seen": [],
@@ -1409,6 +1409,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117378/",
 "https://habr.com/ru/companies/onlinepatent/articles/1117372/",
 "https://habr.com/ru/companies/T1Holding/articles/1117026/",
 "https://habr.com/ru/articles/1117358/",
@@ -1907,13 +1908,16 @@
 "https://habr.com/ru/companies/cloud_ru/articles/1110020/",
 "https://habr.com/ru/companies/speshu_ai/articles/1115588/",
 "https://habr.com/ru/articles/1116098/",
-"https://habr.com/ru/articles/1116076/",
-"https://habr.com/ru/companies/timeweb/articles/1115282/"
+"https://habr.com/ru/articles/1116076/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_nko_mobilnaya_karta_zapustila",
+"https://www.cnews.ru/news/line/2026-12-08_gruppa_astra_predstavila",
+"https://www.cnews.ru/news/line/2026-12-08_uchenye_predlozhili_novyj",
+"https://www.cnews.ru/news/line/2026-12-08_maibenben_predstavil_novyj_ultrabuk",
 "https://www.cnews.ru/news/line/2026-12-08_v_rossii_zapustili_platformu",
 "https://www.cnews.ru/news/line/2026-12-08_bank_uralsib_perevel_korporativnoe",
 "https://www.cnews.ru/news/line/2026-12-08_akvarius_i_kiberprotekt",
@@ -2409,11 +2413,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_gazinformservis_voshel",
 "https://www.cnews.ru/news/line/2026-12-02_sitronics_group_zavershila_razrabotku",
 "https://www.cnews.ru/news/line/2026-12-02_laboratoriya_kasperskogo",
-"https://www.cnews.ru/news/line/2026-12-02_gruppa_arenadata_i_k2teh_obedinyayut",
-"https://www.cnews.ru/news/top/2026-12-02_dzhej_di_vens_o_ii_velikoe",
-"https://www.cnews.ru/news/top/2026-12-02_novuyu_videokartu_pokupat",
-"https://www.cnews.ru/news/line/2026-12-02_dzen_nachal_delitsya_dohodami",
-"https://www.cnews.ru/news/line/2026-12-02_vse_polzovateli_alisy"
+"https://www.cnews.ru/news/line/2026-12-02_gruppa_arenadata_i_k2teh_obedinyayut"
 ],
 "fails": 0
 },
