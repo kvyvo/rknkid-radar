@@ -392,6 +392,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164556",
+"https://www.kommersant.ru/doc/9164555",
+"https://www.kommersant.ru/doc/9164553",
+"https://www.kommersant.ru/doc/9164551",
+"https://www.kommersant.ru/doc/9164550",
+"https://www.kommersant.ru/doc/9164549",
+"https://www.kommersant.ru/doc/9164548",
 "https://www.kommersant.ru/doc/9165998",
 "https://www.kommersant.ru/doc/9166015",
 "https://www.kommersant.ru/doc/9164547",
@@ -884,14 +891,7 @@
 "https://www.kommersant.ru/doc/9164604",
 "https://www.kommersant.ru/doc/9164592",
 "https://www.kommersant.ru/doc/9164597",
-"https://www.kommersant.ru/doc/9164588",
-"https://www.kommersant.ru/doc/9164580",
-"https://www.kommersant.ru/doc/9163958",
-"https://www.kommersant.ru/doc/9164575",
-"https://www.kommersant.ru/doc/9164574",
-"https://www.kommersant.ru/doc/9164571",
-"https://www.kommersant.ru/doc/9164567",
-"https://www.kommersant.ru/doc/9164568"
+"https://www.kommersant.ru/doc/9164588"
 ],
 "fails": 0
 },
@@ -1398,7 +1398,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 1
+"fails": 2
 },
 "fontanka": {
 "seen": [],
@@ -1406,6 +1406,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117330/",
+"https://habr.com/ru/companies/diasoft_company/articles/1117328/",
 "https://habr.com/ru/articles/1117298/",
 "https://habr.com/ru/companies/first/articles/1116832/",
 "https://habr.com/ru/articles/1117296/",
@@ -1903,14 +1905,14 @@
 "https://habr.com/ru/companies/ruvds/articles/1115980/",
 "https://habr.com/ru/companies/oggetto/articles/1116016/",
 "https://habr.com/ru/articles/1116020/",
-"https://habr.com/ru/companies/habr_career/articles/1116018/",
-"https://habr.com/ru/articles/1115990/",
-"https://habr.com/ru/articles/1115734/"
+"https://habr.com/ru/companies/habr_career/articles/1116018/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_iva_technologies_predstavlyaet_reliz",
+"https://www.cnews.ru/news/line/2026-12-08_t2_zapustil_5g_na_krupnejshem",
 "https://www.cnews.ru/news/line/2026-12-08_v_gorode-kurorte_yarovoe_megafon",
 "https://www.cnews.ru/news/line/2026-12-08_pmh-infoteh_avtomatiziroval",
 "https://www.cnews.ru/news/line/2026-12-08_positive_technologies_hakery_268_dnej",
@@ -2408,9 +2410,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_medsi_vnedrila_indeed_pam",
 "https://www.cnews.ru/news/line/2026-12-02_nejroset_uskorila_poisk",
 "https://www.cnews.ru/news/line/2026-12-02_k2teh_integrirovala_r7-ofis",
-"https://www.cnews.ru/news/line/2026-12-02_nizhegorodskaya_oblast_zanyala",
-"https://www.cnews.ru/news/line/2026-12-02_rejtingovoe_agentstvo_akra",
-"https://www.cnews.ru/news/line/2026-12-02_utssb_vnedril_workspad_dlya_zashchishchennogo"
+"https://www.cnews.ru/news/line/2026-12-02_nizhegorodskaya_oblast_zanyala"
 ],
 "fails": 0
 },
