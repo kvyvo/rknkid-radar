@@ -399,6 +399,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166204",
+"https://www.kommersant.ru/doc/9166140",
+"https://www.kommersant.ru/doc/9166203",
 "https://www.kommersant.ru/doc/9166200",
 "https://www.kommersant.ru/doc/9166175",
 "https://www.kommersant.ru/doc/9166182",
@@ -895,10 +898,7 @@
 "https://www.kommersant.ru/doc/9163788",
 "https://www.kommersant.ru/doc/9163747",
 "https://www.kommersant.ru/doc/9163706",
-"https://www.kommersant.ru/doc/9163698",
-"https://www.kommersant.ru/doc/9163674",
-"https://www.kommersant.ru/doc/9163688",
-"https://www.kommersant.ru/doc/9163608"
+"https://www.kommersant.ru/doc/9163698"
 ],
 "fails": 0
 },
@@ -1405,7 +1405,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 22
+"fails": 23
 },
 "fontanka": {
 "seen": [],
@@ -1918,6 +1918,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_otkryta_registratsiya_na_konferentsiyu",
 "https://www.cnews.ru/news/top/2026-12-08_opyt_ne_propeshotets_linux",
 "https://www.cnews.ru/news/top/2026-12-08_krivye_drajvery_nvidia_priveli",
 "https://www.cnews.ru/news/line/2026-12-08_onlajn-pozhertvovaniya_rossiyan",
@@ -2416,8 +2417,7 @@
 "https://www.cnews.ru/news/top/2026-12-02_v_rossii_sozdali_fotonnyj",
 "https://www.cnews.ru/news/top/2026-12-02_velikobritaniya_vvela_sanktsii",
 "https://www.cnews.ru/news/line/2026-12-02_ankey_idm_v_top-3_rejtinga_cnews",
-"https://www.cnews.ru/news/line/2026-12-02_aida_tech_predstavila_platformu",
-"https://www.cnews.ru/news/line/2026-12-02_mts_chislo_nezhelatelnyh"
+"https://www.cnews.ru/news/line/2026-12-02_aida_tech_predstavila_platformu"
 ],
 "fails": 0
 },
