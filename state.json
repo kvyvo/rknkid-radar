@@ -402,6 +402,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165521",
+"https://www.kommersant.ru/doc/9165571",
+"https://www.kommersant.ru/doc/9165544",
 "https://www.kommersant.ru/doc/9166400",
 "https://www.kommersant.ru/doc/9165566",
 "https://www.kommersant.ru/doc/9165554",
@@ -898,10 +901,7 @@
 "https://www.kommersant.ru/doc/9164311",
 "https://www.kommersant.ru/doc/9164309",
 "https://www.kommersant.ru/doc/9165574",
-"https://www.kommersant.ru/doc/9165564",
-"https://www.kommersant.ru/doc/9164308",
-"https://www.kommersant.ru/doc/9164307",
-"https://www.kommersant.ru/doc/9164306"
+"https://www.kommersant.ru/doc/9165564"
 ],
 "fails": 0
 },
@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 54
+"fails": 55
 },
 "fontanka": {
 "seen": [],
@@ -1921,6 +1921,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_ultimatek_i_ekspanta",
+"https://www.cnews.ru/news/line/2026-12-08_blink_zapustil_geksy_publichnye",
 "https://www.cnews.ru/news/line/2026-12-08_onyx_boox_picco_novyj_standart",
 "https://www.cnews.ru/news/top/2026-12-08_windows_proigrala_besplatnomu",
 "https://www.cnews.ru/news/top/2026-12-08_razrabotchik_pk_na_bajkalah",
@@ -2418,9 +2420,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_megafon_i_minekologii",
 "https://www.cnews.ru/news/line/2026-12-03_v_treh_selah_primorya_poyavilas",
 "https://www.cnews.ru/news/line/2026-12-03_niu_vshe_sovmestno_s_yandeksom",
-"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov",
-"https://www.cnews.ru/news/line/2026-12-03_orion_soft_zapuskaet_tehnologicheskoe",
-"https://www.cnews.ru/news/top/2026-11-26_microsoft_rasprostranyaet_uyazvimyj"
+"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov"
 ],
 "fails": 0
 },
