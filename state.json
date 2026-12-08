@@ -895,6 +895,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b17ab473c508cba9ceb40fb",
 "rssexport.rbc.ru:politics:6b17ada42d170145035538c0",
 "rssexport.rbc.ru:radio:6b17ae362370140b438c367b",
 "rssexport.rbc.ru:society:6b17b01c753e932f76f66d23",
@@ -1393,8 +1394,7 @@
 "rssexport.rbc.ru:sport:6b13068eca3e5bc263fbedee",
 "rssexport.rbc.ru:sport:6b130165ca3e5bc263fbeddc",
 "rssexport.rbc.ru:sport:6b130493e16e3ed882bb3200",
-"rssexport.rbc.ru:society:6b130121fc666ff040debf61",
-"rssexport.rbc.ru:politics:6b12ef0ffc666ff040debee8"
+"rssexport.rbc.ru:society:6b130121fc666ff040debf61"
 ],
 "fails": 0
 },
@@ -1404,6 +1404,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117222/",
 "https://habr.com/ru/articles/1114220/",
 "https://habr.com/ru/articles/1117182/",
 "https://habr.com/ru/articles/1116202/",
@@ -1902,13 +1903,13 @@
 "https://habr.com/ru/companies/ru_mts/articles/1115894/",
 "https://habr.com/ru/articles/1115910/",
 "https://habr.com/ru/articles/1115546/",
-"https://habr.com/ru/companies/smclinic/articles/1115890/",
-"https://habr.com/ru/articles/1115888/"
+"https://habr.com/ru/companies/smclinic/articles/1115890/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_nvbs_i_icl_tehno_obespechili",
 "https://www.cnews.ru/news/line/2026-12-08_linx_cloud_zapustil_promyshlennuyu",
 "https://www.cnews.ru/news/line/2026-12-08_avtomatika_dlya_upravleniya",
 "https://www.cnews.ru/news/line/2026-12-08_analitika_mts_24_smartfonov",
@@ -2407,8 +2408,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_v_mts_link_poyavilis_zvonki",
 "https://www.cnews.ru/news/line/2026-12-02_ideco_podtverdil_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-02_znaniyakotorye_zashchishchayut",
-"https://www.cnews.ru/news/line/2026-12-02_rossiyane_stali_rezhe_preduprezhdat",
-"https://www.cnews.ru/news/line/2026-12-02_niu_vshe_i_kitajskij_slai_razrabotayut"
+"https://www.cnews.ru/news/line/2026-12-02_rossiyane_stali_rezhe_preduprezhdat"
 ],
 "fails": 0
 },
