@@ -895,6 +895,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b179694cbf7f93b6506244a",
 "rssexport.rbc.ru:quote:6b1789bdf0a473707f6c0456",
 "rssexport.rbc.ru:society:6b17922c30bbd9bc91e7b59e",
 "rssexport.rbc.ru:society:6b179188e85286681f56c7ef",
@@ -1393,8 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12f34a315f3e6684db38aa",
 "rssexport.rbc.ru:sport:6b12ed62f3a1ecbb1231e548",
 "rssexport.rbc.ru:politics:6b12f1fdc778df9d2e7127b3",
-"rssexport.rbc.ru::6b12eb73dfe3bd4a4a80a691",
-"rssexport.rbc.ru:politics:6b12e8b5d2edd1e0096bc2ca"
+"rssexport.rbc.ru::6b12eb73dfe3bd4a4a80a691"
 ],
 "fails": 0
 },
@@ -3377,6 +3377,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79924",
 "mash/79923",
 "mash/79922",
 "mash/79921",
@@ -3875,8 +3876,7 @@
 "mash/79238",
 "mash/79237",
 "mash/79236",
-"mash/79235",
-"mash/79233"
+"mash/79235"
 ],
 "fails": 0
 },
