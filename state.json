@@ -395,6 +395,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166037",
+"https://www.kommersant.ru/doc/9164647",
 "https://www.kommersant.ru/doc/9166110",
 "https://www.kommersant.ru/doc/9166093",
 "https://www.kommersant.ru/doc/9166084",
@@ -892,9 +894,7 @@
 "https://www.kommersant.ru/doc/9149535",
 "https://www.kommersant.ru/doc/9149517",
 "https://www.kommersant.ru/doc/9149538",
-"https://www.kommersant.ru/doc/9149537",
-"https://www.kommersant.ru/doc/9149498",
-"https://www.kommersant.ru/doc/9164645"
+"https://www.kommersant.ru/doc/9149537"
 ],
 "fails": 0
 },
@@ -1401,7 +1401,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 10
+"fails": 11
 },
 "fontanka": {
 "seen": [],
@@ -1409,6 +1409,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/onlinepatent/articles/1117372/",
+"https://habr.com/ru/companies/T1Holding/articles/1117026/",
+"https://habr.com/ru/articles/1117358/",
 "https://habr.com/ru/articles/1117370/",
 "https://habr.com/ru/articles/1117368/",
 "https://habr.com/ru/companies/alfa/articles/1117288/",
@@ -1905,10 +1908,7 @@
 "https://habr.com/ru/companies/speshu_ai/articles/1115588/",
 "https://habr.com/ru/articles/1116098/",
 "https://habr.com/ru/articles/1116076/",
-"https://habr.com/ru/companies/timeweb/articles/1115282/",
-"https://habr.com/ru/articles/1116086/",
-"https://habr.com/ru/companies/gpugo/articles/1116084/",
-"https://habr.com/ru/companies/naumen/articles/1116080/"
+"https://habr.com/ru/companies/timeweb/articles/1115282/"
 ],
 "fails": 0
 },
