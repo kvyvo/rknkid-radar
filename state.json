@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64684/",
 "http://duma.gov.ru/news/64682/",
 "http://duma.gov.ru/news/64685/",
 "http://duma.gov.ru/news/64688/",
@@ -401,6 +402,15 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166291",
+"https://www.kommersant.ru/doc/9166290",
+"https://www.kommersant.ru/doc/9164693",
+"https://www.kommersant.ru/doc/9164694",
+"https://www.kommersant.ru/doc/9164686",
+"https://www.kommersant.ru/doc/9164689",
+"https://www.kommersant.ru/doc/9164688",
+"https://www.kommersant.ru/doc/9164685",
+"https://www.kommersant.ru/doc/9164681",
 "https://www.kommersant.ru/doc/9166279",
 "https://www.kommersant.ru/doc/9166247",
 "https://www.kommersant.ru/doc/9164683",
@@ -891,16 +901,7 @@
 "https://www.kommersant.ru/doc/9164733",
 "https://www.kommersant.ru/doc/9164734",
 "https://www.kommersant.ru/doc/9164732",
-"https://www.kommersant.ru/doc/9164727",
-"https://www.kommersant.ru/doc/9164704",
-"https://www.kommersant.ru/doc/9164725",
-"https://www.kommersant.ru/doc/9164718",
-"https://www.kommersant.ru/doc/9164720",
-"https://www.kommersant.ru/doc/9164711",
-"https://www.kommersant.ru/doc/9164706",
-"https://www.kommersant.ru/doc/9164705",
-"https://www.kommersant.ru/doc/9164701",
-"https://www.kommersant.ru/doc/9164702"
+"https://www.kommersant.ru/doc/9164727"
 ],
 "fails": 0
 },
@@ -1407,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 35
+"fails": 36
 },
 "fontanka": {
 "seen": [],
@@ -1415,6 +1416,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ru_mts/articles/1111638/",
+"https://habr.com/ru/articles/1117496/",
+"https://habr.com/ru/companies/ruvds/articles/1114588/",
 "https://habr.com/ru/companies/selectel/articles/1117382/",
 "https://habr.com/ru/companies/bothub/articles/1117478/",
 "https://habr.com/ru/articles/1117492/",
@@ -1911,10 +1915,7 @@
 "https://habr.com/ru/articles/1116192/",
 "https://habr.com/ru/articles/1116022/",
 "https://habr.com/ru/articles/1116198/",
-"https://habr.com/ru/companies/onlinepatent/articles/1116164/",
-"https://habr.com/ru/articles/1116190/",
-"https://habr.com/ru/articles/1116188/",
-"https://habr.com/ru/articles/1113800/"
+"https://habr.com/ru/companies/onlinepatent/articles/1116164/"
 ],
 "fails": 0
 },
