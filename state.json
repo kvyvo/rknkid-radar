@@ -895,6 +895,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b17a0266c6bc10c1fc8b97d",
+"rssexport.rbc.ru:economics:6b166c32730f80f62273d29e",
 "rssexport.rbc.ru:business:6b179f97e85286681f56c830",
 "rssexport.rbc.ru:society:6b17a9fa3c508cba9ceb40e6",
 "rssexport.rbc.ru:politics:6b17a3fa2370140b438c365a",
@@ -1392,9 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12f8f1d18e8ca172589577",
 "rssexport.rbc.ru:sport:6b12fc083ce2d2a8e863dcd2",
 "rssexport.rbc.ru:society:6b12fbfb3ce2d2a8e863dcd1",
-"rssexport.rbc.ru:politics:6b12fba83ce2d2a8e863dccc",
-"rssexport.rbc.ru:politics:6b12f97c3c1d500534a00acb",
-"rssexport.rbc.ru:sport:6b12ed80315f3e6684db3893"
+"rssexport.rbc.ru:politics:6b12fba83ce2d2a8e863dccc"
 ],
 "fails": 0
 },
@@ -1404,6 +1404,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116228/",
 "https://habr.com/ru/articles/1117206/",
 "https://habr.com/ru/articles/1117204/",
 "https://habr.com/ru/articles/1117170/",
@@ -1902,13 +1903,14 @@
 "https://habr.com/ru/companies/pt/articles/1115508/",
 "https://habr.com/ru/companies/mws/articles/1115828/",
 "https://habr.com/ru/articles/1115870/",
-"https://habr.com/ru/companies/finam_broker/articles/1115838/",
-"https://habr.com/ru/companies/x-com/articles/1115866/"
+"https://habr.com/ru/companies/finam_broker/articles/1115838/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_zala_predstavila_vertiport",
+"https://www.cnews.ru/news/top/2026-12-08_smenil_nomer_ostalsya_bez",
 "https://www.cnews.ru/news/line/2026-12-08_molodezh_chashche_otvlekaetsya",
 "https://www.cnews.ru/news/line/2026-12-08_oberon_mini-tsody_stanut_chastyu",
 "https://www.cnews.ru/news/line/2026-12-08_v_konnekte_ot_konturegidy",
@@ -2406,14 +2408,13 @@
 "https://www.cnews.ru/news/line/2026-12-02_kirovchane_stali_v_15_raz_chashche",
 "https://www.cnews.ru/news/top/2026-11-25_v_rossii_razvernut_plavuchij",
 "https://www.cnews.ru/news/line/2026-12-02_xpg_predstavlyaet_operativnuyu",
-"https://www.cnews.ru/news/line/2026-12-02_kuzbassovtsy_stali_v_tri_raza",
-"https://www.cnews.ru/news/top/2026-11-25_populyarnyj_dns-servis_ushel",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_2"
+"https://www.cnews.ru/news/line/2026-12-02_kuzbassovtsy_stali_v_tri_raza"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28851",
 "kod_ru/28850",
 "kod_ru/28849",
 "kod_ru/28848",
@@ -2912,8 +2913,7 @@
 "kod_ru/28344",
 "kod_ru/28343",
 "kod_ru/28342",
-"kod_ru/28341",
-"kod_ru/28340"
+"kod_ru/28341"
 ],
 "fails": 0
 },
@@ -3882,6 +3882,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51458",
 "bazabazon/51455",
 "bazabazon/51454",
 "bazabazon/51452",
@@ -4380,8 +4381,7 @@
 "bazabazon/50741",
 "bazabazon/50740",
 "bazabazon/50739",
-"bazabazon/50736",
-"bazabazon/50735"
+"bazabazon/50736"
 ],
 "fails": 0
 },
