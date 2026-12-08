@@ -391,6 +391,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165953",
 "https://www.kommersant.ru/doc/9165911",
 "https://www.kommersant.ru/doc/9165940",
 "https://www.kommersant.ru/doc/9165927",
@@ -889,13 +890,15 @@
 "https://www.kommersant.ru/doc/9164529",
 "https://www.kommersant.ru/doc/9164524",
 "https://www.kommersant.ru/doc/9164521",
-"https://www.kommersant.ru/doc/9164520",
-"https://www.kommersant.ru/doc/9164519"
+"https://www.kommersant.ru/doc/9164520"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b17ae09c37449e5a97b51e5",
+"rssexport.rbc.ru::6b17c1d45096b10b6be79e43",
+"rssexport.rbc.ru:society:6b17bcf377dfaf92b9c39503",
 "rssexport.rbc.ru:society:6b17bb6f3e0322835814476d",
 "rssexport.rbc.ru:sport:6b17be466c6bc10c1fc8b99a",
 "rssexport.rbc.ru:radio:6b167254123f9e750763edba",
@@ -1392,10 +1395,7 @@
 "rssexport.rbc.ru:politics:6b1348af093c571b4d73c0af",
 "rssexport.rbc.ru:society:6b133c065da0dc5e8f6221f4",
 "rssexport.rbc.ru:politics:6b133cd9a65fdbcee56af7e8",
-"rssexport.rbc.ru:politics:6b132f4f3ff7ad16b174fa49",
-"rssexport.rbc.ru:finances:6b131e9cca3e5bc263fbee1c",
-"rssexport.rbc.ru:society:6b132e55e1925f1229031ac0",
-"rssexport.rbc.ru:politics:6b132608ec8efb8f9536868a"
+"rssexport.rbc.ru:politics:6b132f4f3ff7ad16b174fa49"
 ],
 "fails": 0
 },
@@ -1910,6 +1910,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_wmx_i_neomsa_aktualizirovali",
+"https://www.cnews.ru/news/line/2026-12-08_mts_zapustila_sobstvennuyu",
 "https://www.cnews.ru/news/line/2026-12-08_garda_data_masking_rasshiryaet",
 "https://www.cnews.ru/news/top/2026-12-08_nejroseti_za_mgnovenie_sozdali",
 "https://www.cnews.ru/news/top/2026-12-02_oblaka_bolshe_ne_nuzhnypolzovateli",
@@ -2407,9 +2409,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_rtk-tsod_poluchil_sertifikaty",
 "https://www.cnews.ru/news/line/2026-12-02_mts_i_ozon_bank_obedinili",
 "https://www.cnews.ru/news/line/2026-12-02_sberinvestitsii_vernulis",
-"https://www.cnews.ru/news/line/2026-12-02_akademiya_ajti_podgotovila",
-"https://www.cnews.ru/news/line/2026-12-02_mts_razvernula_otechestvennuyu",
-"https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu"
+"https://www.cnews.ru/news/line/2026-12-02_akademiya_ajti_podgotovila"
 ],
 "fails": 0
 },
