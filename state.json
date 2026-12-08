@@ -1401,7 +1401,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 12
+"fails": 13
 },
 "fontanka": {
 "seen": [],
@@ -1914,6 +1914,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_novuyu_videokartu_pokupat",
+"https://www.cnews.ru/news/top/2026-12-02_dzhej_di_vens_o_ii_velikoe",
 "https://www.cnews.ru/news/line/2026-12-08_nko_mobilnaya_karta_zapustila",
 "https://www.cnews.ru/news/line/2026-12-08_gruppa_astra_predstavila",
 "https://www.cnews.ru/news/line/2026-12-08_uchenye_predlozhili_novyj",
@@ -2411,9 +2413,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_v_rossii_vpervye_ustanovili",
 "https://www.cnews.ru/news/line/2026-12-02_vas_experts_poluchila_sertifikat",
 "https://www.cnews.ru/news/line/2026-12-02_gazinformservis_voshel",
-"https://www.cnews.ru/news/line/2026-12-02_sitronics_group_zavershila_razrabotku",
-"https://www.cnews.ru/news/line/2026-12-02_laboratoriya_kasperskogo",
-"https://www.cnews.ru/news/line/2026-12-02_gruppa_arenadata_i_k2teh_obedinyayut"
+"https://www.cnews.ru/news/line/2026-12-02_sitronics_group_zavershila_razrabotku"
 ],
 "fails": 0
 },
