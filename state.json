@@ -402,6 +402,25 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166367",
+"https://www.kommersant.ru/doc/9166372",
+"https://www.kommersant.ru/doc/9165518",
+"https://www.kommersant.ru/doc/9165519",
+"https://www.kommersant.ru/doc/9165515",
+"https://www.kommersant.ru/doc/9165503",
+"https://www.kommersant.ru/doc/9165174",
+"https://www.kommersant.ru/doc/9165505",
+"https://www.kommersant.ru/doc/9165484",
+"https://www.kommersant.ru/doc/9165344",
+"https://www.kommersant.ru/doc/9165489",
+"https://www.kommersant.ru/doc/9165495",
+"https://www.kommersant.ru/doc/9165434",
+"https://www.kommersant.ru/doc/9165433",
+"https://www.kommersant.ru/doc/9165443",
+"https://www.kommersant.ru/doc/9165474",
+"https://www.kommersant.ru/doc/9165471",
+"https://www.kommersant.ru/doc/9165425",
+"https://www.kommersant.ru/doc/9165468",
 "https://www.kommersant.ru/doc/9165334",
 "https://www.kommersant.ru/doc/9165439",
 "https://www.kommersant.ru/doc/9165427",
@@ -882,26 +901,7 @@
 "https://www.kommersant.ru/doc/9164301",
 "https://www.kommersant.ru/doc/9165521",
 "https://www.kommersant.ru/doc/9165571",
-"https://www.kommersant.ru/doc/9165544",
-"https://www.kommersant.ru/doc/9164299",
-"https://www.kommersant.ru/doc/9164298",
-"https://www.kommersant.ru/doc/9164297",
-"https://www.kommersant.ru/doc/9164296",
-"https://www.kommersant.ru/doc/9165566",
-"https://www.kommersant.ru/doc/9164295",
-"https://www.kommersant.ru/doc/9164294",
-"https://www.kommersant.ru/doc/9164293",
-"https://www.kommersant.ru/doc/9165554",
-"https://www.kommersant.ru/doc/9164292",
-"https://www.kommersant.ru/doc/9164291",
-"https://www.kommersant.ru/doc/9164290",
-"https://www.kommersant.ru/doc/9164289",
-"https://www.kommersant.ru/doc/9164288",
-"https://www.kommersant.ru/doc/9164286",
-"https://www.kommersant.ru/doc/9165529",
-"https://www.kommersant.ru/doc/9165532",
-"https://www.kommersant.ru/doc/9165533",
-"https://www.kommersant.ru/doc/9165536"
+"https://www.kommersant.ru/doc/9165544"
 ],
 "fails": 0
 },
@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 52
+"fails": 53
 },
 "fontanka": {
 "seen": [],
