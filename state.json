@@ -908,6 +908,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b181a6b4198dc99d828fbcd",
 "rssexport.rbc.ru:technology_and_media:6b181fc5bd442d34f87931fc",
 "rssexport.rbc.ru:sport:6b181cb9fc9caff64cd22dc7",
 "rssexport.rbc.ru:technology_and_media:6b18102f24c747f0bcb6821b",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:politics:6b142ee3f9e4f27e9988ad56",
 "rssexport.rbc.ru:technology_and_media:6b14316d0bdda96fb1546825",
 "rssexport.rbc.ru:society:6b142d3735466218a991d886",
-"rssexport.rbc.ru:politics:6b1428430732efe368c376df",
-"rssexport.rbc.ru:politics:6b142c11a44391b5f39c7e5a"
+"rssexport.rbc.ru:politics:6b1428430732efe368c376df"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1113974/",
 "https://habr.com/ru/companies/otus/articles/1106840/",
 "https://habr.com/ru/companies/infostart/articles/1117556/",
 "https://habr.com/ru/articles/1117554/",
@@ -1915,13 +1916,13 @@
 "https://habr.com/ru/articles/1116242/",
 "https://habr.com/ru/articles/1116240/",
 "https://habr.com/ru/articles/1116238/",
-"https://habr.com/ru/companies/ru_mts/articles/1116000/",
-"https://habr.com/ru/companies/ruvds/articles/1116008/"
+"https://habr.com/ru/companies/ru_mts/articles/1116000/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_v_odnom_ritme_infinix_zapuskaet",
 "https://www.cnews.ru/news/line/2026-12-08_sozdana_eksperimentalnaya",
 "https://www.cnews.ru/news/line/2026-12-08_rost_otklikov_kandidatov",
 "https://www.cnews.ru/news/line/2026-12-08_navitel_vypustil_navikit_sdk_gotovyj",
@@ -2420,8 +2421,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye",
 "https://www.cnews.ru/news/line/2026-12-03_evrohim_povyshaet_effektivnost",
 "https://www.cnews.ru/news/top/2026-11-19_odna_iz_krupnejshih_v_mire",
-"https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv",
-"https://www.cnews.ru/news/top/2026-11-26_amerikanskij_fizikstoyavshij"
+"https://www.cnews.ru/news/line/2026-12-03_doshli_do_kazhdogo_100_domohozyajstv"
 ],
 "fails": 0
 },
@@ -3396,6 +3396,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79949",
 "mash/79948",
 "mash/79947",
 "mash/79944",
@@ -3894,8 +3895,7 @@
 "mash/79260",
 "mash/79259",
 "mash/79258",
-"mash/79257",
-"mash/79254"
+"mash/79257"
 ],
 "fails": 0
 },
