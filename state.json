@@ -403,6 +403,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166475",
+"https://www.kommersant.ru/doc/9166466",
+"https://www.kommersant.ru/doc/9166491",
+"https://www.kommersant.ru/doc/9166467",
 "https://www.kommersant.ru/doc/9166465",
 "https://www.kommersant.ru/doc/9166470",
 "https://www.kommersant.ru/doc/9166462",
@@ -898,16 +902,13 @@
 "https://www.kommersant.ru/doc/9165587",
 "https://www.kommersant.ru/doc/9165212",
 "https://www.kommersant.ru/doc/9164384",
-"https://www.kommersant.ru/doc/9164380",
-"https://www.kommersant.ru/doc/9164378",
-"https://www.kommersant.ru/doc/9165583",
-"https://www.kommersant.ru/doc/9164376",
-"https://www.kommersant.ru/doc/9164372"
+"https://www.kommersant.ru/doc/9164380"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1823d5ce7dc2783eb72622",
 "rssexport.rbc.ru::6b1832aece7dc2783eb7264f",
 "rssexport.rbc.ru:technology_and_media:6b182c3aeba7141f993f191f",
 "rssexport.rbc.ru:sport:6b182b16d211d82980cf9165",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:technology_and_media:6b144da0a51b8cda62c7e681",
 "rssexport.rbc.ru:business:6b144d8ff1efd5e4dc845f0e",
 "rssexport.rbc.ru::6b144d7af9e4f27e9988ada1",
-"rssexport.rbc.ru:politics:6b144b4ba51b8cda62c7e67f",
-"rssexport.rbc.ru:business:6b14448018e55a768075b704"
+"rssexport.rbc.ru:politics:6b144b4ba51b8cda62c7e67f"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117598/",
+"https://habr.com/ru/articles/1117596/",
+"https://habr.com/ru/articles/1117594/",
+"https://habr.com/ru/articles/1117592/",
 "https://habr.com/ru/companies/cloud_ru/articles/1117354/",
 "https://habr.com/ru/articles/1117574/",
 "https://habr.com/ru/articles/1117586/",
@@ -1912,11 +1916,7 @@
 "https://habr.com/ru/articles/1116258/",
 "https://habr.com/ru/articles/1114208/",
 "https://habr.com/ru/articles/1116130/",
-"https://habr.com/ru/articles/1116256/",
-"https://habr.com/ru/companies/ruvds/articles/1116010/",
-"https://habr.com/ru/companies/studyai/articles/1115626/",
-"https://habr.com/ru/articles/1116254/",
-"https://habr.com/ru/articles/1116252/"
+"https://habr.com/ru/articles/1116256/"
 ],
 "fails": 0
 },
@@ -3901,6 +3901,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51472",
 "bazabazon/51471",
 "bazabazon/51470",
 "bazabazon/51469",
@@ -4399,8 +4400,7 @@
 "bazabazon/50761",
 "bazabazon/50760",
 "bazabazon/50759",
-"bazabazon/50758",
-"bazabazon/50756"
+"bazabazon/50758"
 ],
 "fails": 0
 },
