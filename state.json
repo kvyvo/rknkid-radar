@@ -401,6 +401,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166276",
+"https://www.kommersant.ru/doc/9166258",
+"https://www.kommersant.ru/doc/9166254",
+"https://www.kommersant.ru/doc/9164671",
+"https://www.kommersant.ru/doc/9164672",
 "https://www.kommersant.ru/doc/9166264",
 "https://www.kommersant.ru/doc/9164664",
 "https://www.kommersant.ru/doc/9166246",
@@ -895,12 +900,7 @@
 "https://www.kommersant.ru/doc/9164689",
 "https://www.kommersant.ru/doc/9164688",
 "https://www.kommersant.ru/doc/9164685",
-"https://www.kommersant.ru/doc/9164681",
-"https://www.kommersant.ru/doc/9164683",
-"https://www.kommersant.ru/doc/9164677",
-"https://www.kommersant.ru/doc/9164678",
-"https://www.kommersant.ru/doc/9164679",
-"https://www.kommersant.ru/doc/9164674"
+"https://www.kommersant.ru/doc/9164681"
 ],
 "fails": 0
 },
@@ -1407,7 +1407,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 33
+"fails": 34
 },
 "fontanka": {
 "seen": [],
@@ -1415,6 +1415,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117488/",
 "https://habr.com/ru/companies/timeweb/articles/1117484/",
 "https://habr.com/ru/articles/1117480/",
 "https://habr.com/ru/articles/1117458/",
@@ -1913,13 +1914,13 @@
 "https://habr.com/ru/articles/1116168/",
 "https://habr.com/ru/articles/1115964/",
 "https://habr.com/ru/articles/1115756/",
-"https://habr.com/ru/articles/1116186/",
-"https://habr.com/ru/articles/1116184/"
+"https://habr.com/ru/articles/1116186/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_drreddys_laboratories_v_rossii_perevela",
 "https://www.cnews.ru/news/line/2026-12-08_konturotel_dobavil_sverku",
 "https://www.cnews.ru/news/top/2026-12-02_smeshchen_s_postov_postroivshij",
 "https://www.cnews.ru/news/line/2026-12-08_mts_yamal_voshel_v_pyaterku",
@@ -2418,8 +2419,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_wildberries_zapustila_dlya_prodavtsov",
 "https://www.cnews.ru/news/top/2026-12-02_rossiyane_sozdali_po_dlya_poiska",
 "https://www.cnews.ru/news/line/2026-12-02_rossijskij_sektor_ikt_v_i",
-"https://www.cnews.ru/news/line/2026-12-02_roborock_predstavil_v_rossii",
-"https://www.cnews.ru/news/line/2026-12-02_novyj_bitriks24_osnovanie"
+"https://www.cnews.ru/news/line/2026-12-02_roborock_predstavil_v_rossii"
 ],
 "fails": 0
 },
