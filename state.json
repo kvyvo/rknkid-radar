@@ -390,6 +390,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165851",
 "https://www.kommersant.ru/doc/9165832",
 "https://www.kommersant.ru/doc/9165836",
 "https://www.kommersant.ru/doc/9165848",
@@ -888,13 +889,14 @@
 "https://www.kommersant.ru/doc/9164468",
 "https://www.kommersant.ru/doc/9164467",
 "https://www.kommersant.ru/doc/9164464",
-"https://www.kommersant.ru/doc/9164463",
-"https://www.kommersant.ru/doc/9164462"
+"https://www.kommersant.ru/doc/9164463"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b17ad710466c137abca3946",
+"rssexport.rbc.ru:politics:6b17a6b5bba8e2ead9b84f11",
 "rssexport.rbc.ru:economics:6b167dbc873c684a148e2438",
 "rssexport.rbc.ru:sport:6b17a54c30bbd9bc91e7b5e1",
 "rssexport.rbc.ru:radio:6b17aabb77dfaf92b9c3946a",
@@ -1392,9 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12ef0ffc666ff040debee8",
 "rssexport.rbc.ru:society:6b12774457e9b7000e325ca4",
 "rssexport.rbc.ru:politics:6b130008c685788a6e30c5db",
-"rssexport.rbc.ru:politics:6b12e9bd7e2b1452f6f66428",
-"rssexport.rbc.ru:finances:6b12f43e397ee161b22c691c",
-"rssexport.rbc.ru:politics:6b12fcfcd990692e890d9065"
+"rssexport.rbc.ru:politics:6b12e9bd7e2b1452f6f66428"
 ],
 "fails": 0
 },
@@ -1404,6 +1404,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117182/",
 "https://habr.com/ru/articles/1116202/",
 "https://habr.com/ru/articles/1117214/",
 "https://habr.com/ru/articles/1117210/",
@@ -1902,13 +1903,15 @@
 "https://habr.com/ru/articles/1115546/",
 "https://habr.com/ru/companies/smclinic/articles/1115890/",
 "https://habr.com/ru/articles/1115888/",
-"https://habr.com/ru/companies/ruvds/articles/1115550/",
-"https://habr.com/ru/companies/ua-hosting/articles/1115876/"
+"https://habr.com/ru/companies/ruvds/articles/1115550/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_avtomatika_dlya_upravleniya",
+"https://www.cnews.ru/news/line/2026-12-08_analitika_mts_24_smartfonov",
+"https://www.cnews.ru/news/top/2026-12-08_putin_obyazal_vvodit_vremennoe",
 "https://www.cnews.ru/news/line/2026-12-08_vladimirtsy_stali_v_chetyre",
 "https://www.cnews.ru/news/line/2026-12-08_mts_pochti_tret_smartfonov",
 "https://www.cnews.ru/news/line/2026-12-08_zala_predstavila_vertiport",
@@ -2405,10 +2408,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_znaniyakotorye_zashchishchayut",
 "https://www.cnews.ru/news/line/2026-12-02_rossiyane_stali_rezhe_preduprezhdat",
 "https://www.cnews.ru/news/line/2026-12-02_niu_vshe_i_kitajskij_slai_razrabotayut",
-"https://www.cnews.ru/news/line/2026-12-02_yakovlev_vnedril_ii_dlya",
-"https://www.cnews.ru/news/line/2026-12-02_hhru_i_konturegida_tolko",
-"https://www.cnews.ru/news/line/2026-12-02_kirovchane_stali_v_15_raz_chashche",
-"https://www.cnews.ru/news/top/2026-11-25_v_rossii_razvernut_plavuchij"
+"https://www.cnews.ru/news/line/2026-12-02_yakovlev_vnedril_ii_dlya"
 ],
 "fails": 0
 },
