@@ -390,6 +390,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165811",
 "https://www.kommersant.ru/doc/9165823",
 "https://www.kommersant.ru/doc/9165793",
 "https://www.kommersant.ru/doc/9165790",
@@ -888,13 +889,13 @@
 "https://www.kommersant.ru/doc/9164458",
 "https://www.kommersant.ru/doc/9164457",
 "https://www.kommersant.ru/doc/9164456",
-"https://www.kommersant.ru/doc/9164452",
-"https://www.kommersant.ru/doc/9164451"
+"https://www.kommersant.ru/doc/9164452"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b179ba169dc3579c82c1772",
 "rssexport.rbc.ru:politics:6b179aed6c6bc10c1fc8b973",
 "rssexport.rbc.ru:quote:6b16eb4a17bbe4c4e6315e7e",
 "rssexport.rbc.ru:politics:6b17975b77dfaf92b9c39424",
@@ -1393,8 +1394,7 @@
 "rssexport.rbc.ru:politics:6b12f4927329ec7266b9b47a",
 "rssexport.rbc.ru:politics:6b12f299d990692e890d9021",
 "rssexport.rbc.ru:politics:6b12f14f4c0e357dd9a0e67e",
-"rssexport.rbc.ru:society:6b12e8eb045e39c9dac96f10",
-"rssexport.rbc.ru:politics:6b12f34a315f3e6684db38aa"
+"rssexport.rbc.ru:society:6b12e8eb045e39c9dac96f10"
 ],
 "fails": 0
 },
@@ -1909,6 +1909,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_v_konnekte_ot_konturegidy",
 "https://www.cnews.ru/news/line/2026-12-08_mts_zapustila_lte_v_vetoshkino",
 "https://www.cnews.ru/news/line/2026-12-08_megafon_narastil_skorost",
 "https://www.cnews.ru/news/line/2026-12-08_anton_nechaev_naznachen_generalnym",
@@ -2407,8 +2408,7 @@
 "https://www.cnews.ru/news/top/2026-11-25_populyarnyj_dns-servis_ushel",
 "https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_2",
 "https://www.cnews.ru/news/top/2026-11-25_microsoft_slomaet_bluetooth_v_windows",
-"https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy",
-"https://www.cnews.ru/news/line/2026-12-02_filosoft_obnovila_mazhordom"
+"https://www.cnews.ru/news/top/2026-11-25_ddos_i_vymogateli_byut_rekordy"
 ],
 "fails": 0
 },
