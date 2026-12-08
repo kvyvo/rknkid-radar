@@ -389,6 +389,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165746",
 "https://www.kommersant.ru/doc/9165732",
 "https://www.kommersant.ru/doc/9165726",
 "https://www.kommersant.ru/doc/9165731",
@@ -887,8 +888,7 @@
 "https://www.kommersant.ru/doc/9163893",
 "https://www.kommersant.ru/doc/9163859",
 "https://www.kommersant.ru/doc/9164409",
-"https://www.kommersant.ru/doc/9163867",
-"https://www.kommersant.ru/doc/9163854"
+"https://www.kommersant.ru/doc/9163867"
 ],
 "fails": 0
 },
@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 58
+"fails": 59
 },
 "fontanka": {
 "seen": [],
@@ -1908,6 +1908,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_umai_retail_integrirovala_ml-prognozirovanie",
 "https://www.cnews.ru/news/top/2026-12-01_konets_nezavisimosti_kriptovalyut",
 "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki",
 "https://www.cnews.ru/news/line/2026-12-07_pochti_polovina_rossiyan_gotova",
@@ -2406,8 +2407,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_chislo_kriticheskih_uyazvimostej",
 "https://www.cnews.ru/news/line/2026-12-02_gk_vekus_i_rossijskaya_assotsiatsiya",
 "https://www.cnews.ru/news/line/2026-12-02_ryazantsy_stali_v_35_raza_chashche",
-"https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii",
-"https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj"
+"https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii"
 ],
 "fails": 0
 },
@@ -3376,6 +3376,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79923",
 "mash/79922",
 "mash/79921",
 "mash/79920",
@@ -3874,8 +3875,7 @@
 "mash/79237",
 "mash/79236",
 "mash/79235",
-"mash/79233",
-"mash/79232"
+"mash/79233"
 ],
 "fails": 0
 },
