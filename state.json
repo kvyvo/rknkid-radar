@@ -403,6 +403,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165672",
+"https://www.kommersant.ru/doc/9165712",
+"https://www.kommersant.ru/doc/9165711",
+"https://www.kommersant.ru/doc/9165696",
+"https://www.kommersant.ru/doc/9165694",
 "https://www.kommersant.ru/doc/9165693",
 "https://www.kommersant.ru/doc/9165690",
 "https://www.kommersant.ru/doc/9165689",
@@ -897,12 +902,7 @@
 "https://www.kommersant.ru/doc/9165724",
 "https://www.kommersant.ru/doc/9165723",
 "https://www.kommersant.ru/doc/9165722",
-"https://www.kommersant.ru/doc/9165719",
-"https://www.kommersant.ru/doc/9165718",
-"https://www.kommersant.ru/doc/9165717",
-"https://www.kommersant.ru/doc/9165716",
-"https://www.kommersant.ru/doc/9165715",
-"https://www.kommersant.ru/doc/9165670"
+"https://www.kommersant.ru/doc/9165719"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117646/",
+"https://habr.com/ru/articles/1117644/",
 "https://habr.com/ru/articles/1117638/",
 "https://habr.com/ru/articles/1117622/",
 "https://habr.com/ru/companies/speshu_ai/articles/1117620/",
@@ -1914,9 +1916,7 @@
 "https://habr.com/ru/articles/1115512/",
 "https://habr.com/ru/articles/1116304/",
 "https://habr.com/ru/companies/aenix/articles/1116300/",
-"https://habr.com/ru/companies/ru_mts/articles/1115938/",
-"https://habr.com/ru/articles/1116290/",
-"https://habr.com/ru/articles/1116280/"
+"https://habr.com/ru/companies/ru_mts/articles/1115938/"
 ],
 "fails": 0
 },
