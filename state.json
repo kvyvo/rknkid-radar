@@ -897,6 +897,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b17c1bbc37449e5a97b526b",
 "rssexport.rbc.ru:sport:6b17c2ba77dfaf92b9c39541",
 "rssexport.rbc.ru:society:6b167548730f80f62273d2ee",
 "rssexport.rbc.ru:politics:6b17c48a753e932f76f66db8",
@@ -1395,8 +1396,7 @@
 "rssexport.rbc.ru:politics:6b136106f23ccc4579a03964",
 "rssexport.rbc.ru:politics:6b13408068a2e38754c288aa",
 "rssexport.rbc.ru:politics:6b13493e18e55a768075b676",
-"rssexport.rbc.ru:finances:6b134b390732efe368c376d7",
-"rssexport.rbc.ru:politics:6b1348af093c571b4d73c0af"
+"rssexport.rbc.ru:finances:6b134b390732efe368c376d7"
 ],
 "fails": 0
 },
@@ -1406,6 +1406,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117068/",
+"https://habr.com/ru/articles/1117282/",
+"https://habr.com/ru/companies/cloud4y/articles/1117280/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1117242/",
 "https://habr.com/ru/articles/1117274/",
 "https://habr.com/ru/companies/otus/articles/1117262/",
@@ -1902,10 +1905,7 @@
 "https://habr.com/ru/articles/1116014/",
 "https://habr.com/ru/companies/beeline_tech/articles/1115640/",
 "https://habr.com/ru/companies/vktech/articles/1116012/",
-"https://habr.com/ru/companies/infostart/articles/1116006/",
-"https://habr.com/ru/companies/ozontech/articles/1115958/",
-"https://habr.com/ru/articles/1115966/",
-"https://habr.com/ru/articles/1116004/"
+"https://habr.com/ru/companies/infostart/articles/1116006/"
 ],
 "fails": 0
 },
