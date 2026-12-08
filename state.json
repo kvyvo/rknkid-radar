@@ -402,6 +402,20 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166294",
+"https://www.kommersant.ru/doc/9166306",
+"https://www.kommersant.ru/doc/9166283",
+"https://www.kommersant.ru/doc/9164791",
+"https://www.kommersant.ru/doc/9164783",
+"https://www.kommersant.ru/doc/9164781",
+"https://www.kommersant.ru/doc/9164779",
+"https://www.kommersant.ru/doc/9164776",
+"https://www.kommersant.ru/doc/9164764",
+"https://www.kommersant.ru/doc/9164765",
+"https://www.kommersant.ru/doc/9164766",
+"https://www.kommersant.ru/doc/9164753",
+"https://www.kommersant.ru/doc/9164758",
+"https://www.kommersant.ru/doc/9164752",
 "https://www.kommersant.ru/doc/9166282",
 "https://www.kommersant.ru/doc/9164745",
 "https://www.kommersant.ru/doc/9164748",
@@ -887,21 +901,7 @@
 "https://www.kommersant.ru/doc/9164809",
 "https://www.kommersant.ru/doc/9164811",
 "https://www.kommersant.ru/doc/9163624",
-"https://www.kommersant.ru/doc/9163618",
-"https://www.kommersant.ru/doc/9149597",
-"https://www.kommersant.ru/doc/9164810",
-"https://www.kommersant.ru/doc/9149622",
-"https://www.kommersant.ru/doc/9149621",
-"https://www.kommersant.ru/doc/9149602",
-"https://www.kommersant.ru/doc/9149588",
-"https://www.kommersant.ru/doc/9164808",
-"https://www.kommersant.ru/doc/9149608",
-"https://www.kommersant.ru/doc/9149591",
-"https://www.kommersant.ru/doc/9164805",
-"https://www.kommersant.ru/doc/9164798",
-"https://www.kommersant.ru/doc/9164795",
-"https://www.kommersant.ru/doc/9164794",
-"https://www.kommersant.ru/doc/9164792"
+"https://www.kommersant.ru/doc/9163618"
 ],
 "fails": 0
 },
@@ -1408,7 +1408,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 38
+"fails": 39
 },
 "fontanka": {
 "seen": [],
@@ -1921,6 +1921,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-02_rossiyane_sozdali_po_dlya_poiska",
 "https://www.cnews.ru/news/line/2026-12-08_pikodata_stala_tehnologicheskim",
 "https://www.cnews.ru/news/top/2026-12-08_profsoyuz_gigantskogo_chipmejkera",
 "https://www.cnews.ru/news/top/2026-12-08_v_evrope_formiruet_pravila",
@@ -2419,8 +2420,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_microsoft_rasprostranyaet_uyazvimyj",
 "https://www.cnews.ru/news/top/2026-11-26_vo_frantsii_arestovali_aktivy",
 "https://www.cnews.ru/news/line/2026-12-03_a-sysone_predstavila_asysobject",
-"https://www.cnews.ru/news/line/2026-12-03_novyj_servis_dostavki_wb_track",
-"https://www.cnews.ru/news/line/2026-12-03_wildberries_zapustila_dlya_prodavtsov"
+"https://www.cnews.ru/news/line/2026-12-03_novyj_servis_dostavki_wb_track"
 ],
 "fails": 0
 },
@@ -3393,6 +3393,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79943",
 "mash/79942",
 "mash/79940",
 "mash/79937",
@@ -3891,8 +3892,7 @@
 "mash/79254",
 "mash/79253",
 "mash/79250",
-"mash/79249",
-"mash/79247"
+"mash/79249"
 ],
 "fails": 0
 },
