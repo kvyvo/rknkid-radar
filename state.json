@@ -1908,6 +1908,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_efsol_zapustila_1s_dlya_kompanii",
 "https://www.cnews.ru/news/line/2026-12-08_sharks_datatsentr_predstavlyaet",
 "https://www.cnews.ru/news/top/2026-12-01_t2_zapustit_moshchnyj_telefonnyj",
 "https://www.cnews.ru/news/line/2026-12-08_umai_retail_integrirovala_ml-prognozirovanie",
@@ -2406,8 +2407,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_permyaki_stali_v_25_raza_chashche",
 "https://www.cnews.ru/news/top/2026-11-25_voditelskie_prava_i_sts",
 "https://www.cnews.ru/news/top/2026-11-25_najdena_besplatnaya_i_otkrytaya",
-"https://www.cnews.ru/news/line/2026-12-02_chislo_kriticheskih_uyazvimostej",
-"https://www.cnews.ru/news/line/2026-12-02_gk_vekus_i_rossijskaya_assotsiatsiya"
+"https://www.cnews.ru/news/line/2026-12-02_chislo_kriticheskih_uyazvimostej"
 ],
 "fails": 0
 },
@@ -4386,6 +4386,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102860",
 "shot_shot/102859",
 "shot_shot/102858",
 "shot_shot/102855",
@@ -4884,8 +4885,7 @@
 "shot_shot/102042",
 "shot_shot/102041",
 "shot_shot/102040",
-"shot_shot/102039",
-"shot_shot/102038"
+"shot_shot/102039"
 ],
 "fails": 0
 }
