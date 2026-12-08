@@ -392,6 +392,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9164609",
+"https://www.kommersant.ru/doc/9164602",
+"https://www.kommersant.ru/doc/9164605",
+"https://www.kommersant.ru/doc/9164606",
+"https://www.kommersant.ru/doc/9164604",
+"https://www.kommersant.ru/doc/9164592",
+"https://www.kommersant.ru/doc/9164597",
+"https://www.kommersant.ru/doc/9164588",
 "https://www.kommersant.ru/doc/9165983",
 "https://www.kommersant.ru/doc/9164580",
 "https://www.kommersant.ru/doc/9164575",
@@ -883,15 +891,7 @@
 "https://www.kommersant.ru/doc/9149447",
 "https://www.kommersant.ru/doc/9149448",
 "https://www.kommersant.ru/doc/9164642",
-"https://www.kommersant.ru/doc/9164633",
-"https://www.kommersant.ru/doc/9164636",
-"https://www.kommersant.ru/doc/9164635",
-"https://www.kommersant.ru/doc/9164623",
-"https://www.kommersant.ru/doc/9164625",
-"https://www.kommersant.ru/doc/9164620",
-"https://www.kommersant.ru/doc/9164614",
-"https://www.kommersant.ru/doc/9164612",
-"https://www.kommersant.ru/doc/9164617"
+"https://www.kommersant.ru/doc/9164633"
 ],
 "fails": 0
 },
@@ -1398,7 +1398,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 3
+"fails": 4
 },
 "fontanka": {
 "seen": [],
@@ -1406,6 +1406,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117110/",
+"https://habr.com/ru/articles/1117158/",
 "https://habr.com/ru/articles/1117338/",
 "https://habr.com/ru/companies/x-com/articles/1117334/",
 "https://habr.com/ru/articles/1117330/",
@@ -1903,9 +1905,7 @@
 "https://habr.com/ru/articles/1116034/",
 "https://habr.com/ru/articles/1116032/",
 "https://habr.com/ru/articles/1116028/",
-"https://habr.com/ru/articles/1115996/",
-"https://habr.com/ru/companies/ruvds/articles/1115980/",
-"https://habr.com/ru/companies/oggetto/articles/1116016/"
+"https://habr.com/ru/articles/1115996/"
 ],
 "fails": 0
 },
@@ -2416,6 +2416,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28853",
 "kod_ru/28852",
 "kod_ru/28851",
 "kod_ru/28850",
@@ -2914,8 +2915,7 @@
 "kod_ru/28346",
 "kod_ru/28345",
 "kod_ru/28344",
-"kod_ru/28343",
-"kod_ru/28342"
+"kod_ru/28343"
 ],
 "fails": 0
 },
