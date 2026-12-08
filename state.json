@@ -403,6 +403,18 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166084",
+"https://www.kommersant.ru/doc/9166097",
+"https://www.kommersant.ru/doc/9166055",
+"https://www.kommersant.ru/doc/9164652",
+"https://www.kommersant.ru/doc/9164654",
+"https://www.kommersant.ru/doc/9164639",
+"https://www.kommersant.ru/doc/9164642",
+"https://www.kommersant.ru/doc/9164633",
+"https://www.kommersant.ru/doc/9164636",
+"https://www.kommersant.ru/doc/9164635",
+"https://www.kommersant.ru/doc/9164623",
+"https://www.kommersant.ru/doc/9164625",
 "https://www.kommersant.ru/doc/9166570",
 "https://www.kommersant.ru/doc/9164620",
 "https://www.kommersant.ru/doc/9164614",
@@ -890,24 +902,14 @@
 "https://www.kommersant.ru/doc/9166159",
 "https://www.kommersant.ru/doc/9166153",
 "https://www.kommersant.ru/doc/9166132",
-"https://www.kommersant.ru/doc/9166115",
-"https://www.kommersant.ru/doc/9166108",
-"https://www.kommersant.ru/doc/9166127",
-"https://www.kommersant.ru/doc/9166135",
-"https://www.kommersant.ru/doc/9166124",
-"https://www.kommersant.ru/doc/9166065",
-"https://www.kommersant.ru/doc/9165951",
-"https://www.kommersant.ru/doc/9166118",
-"https://www.kommersant.ru/doc/9164645",
-"https://www.kommersant.ru/doc/9166037",
-"https://www.kommersant.ru/doc/9164647",
-"https://www.kommersant.ru/doc/9166110",
-"https://www.kommersant.ru/doc/9166093"
+"https://www.kommersant.ru/doc/9166115"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:radio:6b17ec11c33a18a7ebcd44bd",
+"rssexport.rbc.ru:technology_and_media:6b185889bd442d34f879324d",
 "rssexport.rbc.ru:society:6b184bd60086b5637c5d3f62",
 "rssexport.rbc.ru:society:6b184f1f89bb4494f1fb74d8",
 "rssexport.rbc.ru:business:6b18035e761ee9237c277c12",
@@ -1405,9 +1407,7 @@
 "rssexport.rbc.ru:politics:6b14929df1efd5e4dc845f1c",
 "rssexport.rbc.ru:politics:6b1492d2cc478afd9dcd2b00",
 "rssexport.rbc.ru:sport:6b070a1742de12d8a0691146",
-"rssexport.rbc.ru:politics:6b148b5a73432ad43d00392e",
-"rssexport.rbc.ru:politics:6b148b8035466218a991d8f3",
-"rssexport.rbc.ru:business:6b14815e85566f3f4e7c4523"
+"rssexport.rbc.ru:politics:6b148b5a73432ad43d00392e"
 ],
 "fails": 0
 },
