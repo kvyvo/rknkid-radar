@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64677/",
 "http://duma.gov.ru/news/64680/",
 "http://duma.gov.ru/news/64679/",
 "http://duma.gov.ru/news/64683/",
@@ -394,6 +395,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166097",
+"https://www.kommersant.ru/doc/9166055",
 "https://www.kommersant.ru/doc/9164639",
 "https://www.kommersant.ru/doc/9164642",
 "https://www.kommersant.ru/doc/9164633",
@@ -891,9 +894,7 @@
 "https://www.kommersant.ru/doc/9149530",
 "https://www.kommersant.ru/doc/9149524",
 "https://www.kommersant.ru/doc/9149514",
-"https://www.kommersant.ru/doc/9149494",
-"https://www.kommersant.ru/doc/9164652",
-"https://www.kommersant.ru/doc/9164654"
+"https://www.kommersant.ru/doc/9149494"
 ],
 "fails": 0
 },
@@ -1400,7 +1401,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 7
+"fails": 8
 },
 "fontanka": {
 "seen": [],
