@@ -6,6 +6,8 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64680/",
+"http://duma.gov.ru/news/64679/",
 "http://duma.gov.ru/news/64683/",
 "http://duma.gov.ru/news/64681/",
 "http://duma.gov.ru/news/64676/",
@@ -1398,7 +1400,7 @@
 "rssexport.rbc.ru:society:6b13884d74c427cd4b80fa59",
 "rssexport.rbc.ru:politics:6b1383e8613e05ae1318a832"
 ],
-"fails": 6
+"fails": 7
 },
 "fontanka": {
 "seen": [],
@@ -1406,6 +1408,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117342/",
 "https://habr.com/ru/articles/1117348/",
 "https://habr.com/ru/companies/aglegal/articles/1117346/",
 "https://habr.com/ru/articles/1117344/",
@@ -1904,13 +1907,17 @@
 "https://habr.com/ru/articles/1116070/",
 "https://habr.com/ru/articles/1116064/",
 "https://habr.com/ru/companies/infowatch/articles/1116056/",
-"https://habr.com/ru/articles/1116050/",
-"https://habr.com/ru/articles/1116046/"
+"https://habr.com/ru/articles/1116050/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_cmartfon_s_5g_est_u_kazhdogo",
+"https://www.cnews.ru/news/line/2026-12-08_pervyj_bit_pomog_arsenal",
+"https://www.cnews.ru/news/line/2026-12-08_kaspersky_ngfw_13_poluchil_sertifikat",
+"https://www.cnews.ru/news/line/2026-12-08_megafon_naznachil_novogo",
+"https://www.cnews.ru/news/line/2026-12-08_uchenye_sechenovskogo_universiteta",
 "https://www.cnews.ru/news/line/2026-12-08_exeplant_fabricaoneai_predstavila",
 "https://www.cnews.ru/news/line/2026-12-08_t2_usilil_svyaz_na_trassah",
 "https://www.cnews.ru/news/top/2026-12-08_kitaj_nasmehaetsya_nad_ssha",
@@ -2405,12 +2412,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_vzloman_gigantskij_menedzher",
 "https://www.cnews.ru/news/line/2026-12-02_mts_spros_na_oblachnye_servisy",
 "https://www.cnews.ru/news/line/2026-12-02_manufaqtury_rasshirila_vozmozhnosti",
-"https://www.cnews.ru/news/line/2026-12-02_analitiki_mts_pered_chernoj",
-"https://www.cnews.ru/news/line/2026-12-02_lanit_pomogla_fondu_ne",
-"https://www.cnews.ru/news/line/2026-12-02_rosatom_moderniziroval",
-"https://www.cnews.ru/news/line/2026-12-02_vk_zapustila_nejropoisk_discovery",
-"https://www.cnews.ru/news/line/2026-12-02_spros_na_oblachnye_servisy_4",
-"https://www.cnews.ru/news/line/2026-12-02_informzashchita_v_5_raz_vyroslo"
+"https://www.cnews.ru/news/line/2026-12-02_analitiki_mts_pered_chernoj"
 ],
 "fails": 0
 },
@@ -3380,6 +3382,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79936",
 "mash/79934",
 "mash/79933",
 "mash/79932",
@@ -3878,8 +3881,7 @@
 "mash/79247",
 "mash/79248",
 "mash/79246",
-"mash/79245",
-"mash/79244"
+"mash/79245"
 ],
 "fails": 0
 },
