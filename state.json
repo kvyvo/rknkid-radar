@@ -1395,7 +1395,7 @@
 "rssexport.rbc.ru::583574769a794717039ee13e",
 "rssexport.rbc.ru::584fcc0e9a7947bd354d273f"
 ],
-"fails": 42
+"fails": 43
 },
 "fontanka": {
 "seen": [],
@@ -1403,6 +1403,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117048/",
 "https://habr.com/ru/articles/1117166/",
 "https://habr.com/ru/articles/1117164/",
 "https://habr.com/ru/articles/1117162/",
@@ -1901,8 +1902,7 @@
 "https://habr.com/ru/articles/1115796/",
 "https://habr.com/ru/articles/1115794/",
 "https://habr.com/ru/companies/astralinux/articles/1115792/",
-"https://habr.com/ru/companies/bothub/articles/1115790/",
-"https://habr.com/ru/articles/1115680/"
+"https://habr.com/ru/companies/bothub/articles/1115790/"
 ],
 "fails": 0
 },
