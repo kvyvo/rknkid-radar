@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64681/",
 "http://duma.gov.ru/news/64676/",
 "http://duma.gov.ru/news/64673/",
 "http://duma.gov.ru/news/64675/",
@@ -390,6 +391,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9165917",
+"https://www.kommersant.ru/doc/9165899",
 "https://www.kommersant.ru/doc/9165891",
 "https://www.kommersant.ru/doc/9165889",
 "https://www.kommersant.ru/doc/9165883",
@@ -887,14 +890,17 @@
 "https://www.kommersant.ru/doc/9164515",
 "https://www.kommersant.ru/doc/9164513",
 "https://www.kommersant.ru/doc/9164512",
-"https://www.kommersant.ru/doc/9164510",
-"https://www.kommersant.ru/doc/9164478",
-"https://www.kommersant.ru/doc/9164474"
+"https://www.kommersant.ru/doc/9164510"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b17b6292d170145035538f7",
+"rssexport.rbc.ru:politics:6b17ae8639e1ff3ba8807e12",
+"rssexport.rbc.ru:politics:6b17b13977dfaf92b9c3949c",
+"rssexport.rbc.ru:politics:6b17b23f753e932f76f66d33",
+"rssexport.rbc.ru:society:6b17b88d064988f8923ade82",
 "rssexport.rbc.ru:society:6b17a6893c508cba9ceb40d4",
 "rssexport.rbc.ru:politics:6b17b860afce315e36c9279f",
 "rssexport.rbc.ru:politics:6b17b3c54ed56f3fa9ce0ee2",
@@ -1389,12 +1395,7 @@
 "rssexport.rbc.ru:politics:6b13160fd990692e890d90b8",
 "rssexport.rbc.ru:sport:6adb918029605033db5b656c",
 "rssexport.rbc.ru:politics:6b1314a3d990692e890d90b6",
-"rssexport.rbc.ru:sport:6b1312db0deedcd223544353",
-"rssexport.rbc.ru:politics:6b1307be397ee161b22c6941",
-"rssexport.rbc.ru:quote:6b12bbdedd1ece22e071078f",
-"rssexport.rbc.ru:society:6b130d81397ee161b22c6951",
-"rssexport.rbc.ru:politics:6b130e2f894d26711ecf0e26",
-"rssexport.rbc.ru:technology_and_media:6b13075a8ad0edb8b44df981"
+"rssexport.rbc.ru:sport:6b1312db0deedcd223544353"
 ],
 "fails": 0
 },
@@ -1404,6 +1405,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/abp2b/articles/1117240/",
 "https://habr.com/ru/companies/sberbank/articles/1112310/",
 "https://habr.com/ru/articles/1114134/",
 "https://habr.com/ru/companies/selectel/articles/1115892/",
@@ -1902,13 +1904,14 @@
 "https://habr.com/ru/articles/1115954/",
 "https://habr.com/ru/articles/1115952/",
 "https://habr.com/ru/companies/alfa/articles/1115946/",
-"https://habr.com/ru/articles/1115922/",
-"https://habr.com/ru/articles/1115926/"
+"https://habr.com/ru/articles/1115922/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_tajnyj_gost_f6_issledovala",
+"https://www.cnews.ru/news/line/2026-12-08_resheniya_laboratorii_kasperskogo",
 "https://www.cnews.ru/news/line/2026-12-08_ishchut_rabotu_po_polgoda",
 "https://www.cnews.ru/news/line/2026-12-08_mts_sotsialnye_vyplaty_stali",
 "https://www.cnews.ru/news/line/2026-12-08_v_rossii_predlozhili_novyj",
@@ -2406,9 +2409,7 @@
 "https://www.cnews.ru/news/line/2026-12-02_korus_konsalting_vnedril",
 "https://www.cnews.ru/news/line/2026-12-02_megafon_rossiyane_stali",
 "https://www.cnews.ru/news/top/2026-12-02_oblaka_bolshe_ne_nuzhnypolzovateli",
-"https://www.cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval",
-"https://www.cnews.ru/news/top/2026-11-25_minpromtorg_suditsya_s_proizvoditelem",
-"https://www.cnews.ru/news/line/2026-12-01_gk_a101_vnedryaet_umnuyu_videoanalitiku"
+"https://www.cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval"
 ],
 "fails": 0
 },
