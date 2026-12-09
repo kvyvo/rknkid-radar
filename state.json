@@ -6,6 +6,8 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64691/",
+"http://duma.gov.ru/news/64689/",
 "http://duma.gov.ru/news/64692/",
 "http://duma.gov.ru/news/64690/",
 "http://duma.gov.ru/news/64684/",
@@ -404,6 +406,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166671",
+"https://www.kommersant.ru/doc/9166065",
+"https://www.kommersant.ru/doc/9165951",
+"https://www.kommersant.ru/doc/9166118",
 "https://www.kommersant.ru/doc/9166037",
 "https://www.kommersant.ru/doc/9166110",
 "https://www.kommersant.ru/doc/9166093",
@@ -899,11 +905,7 @@
 "https://www.kommersant.ru/doc/9166132",
 "https://www.kommersant.ru/doc/9166115",
 "https://www.kommersant.ru/doc/9164658",
-"https://www.kommersant.ru/doc/9164659",
-"https://www.kommersant.ru/doc/9166108",
-"https://www.kommersant.ru/doc/9166127",
-"https://www.kommersant.ru/doc/9166135",
-"https://www.kommersant.ru/doc/9166124"
+"https://www.kommersant.ru/doc/9164659"
 ],
 "fails": 0
 },
