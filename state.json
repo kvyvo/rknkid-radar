@@ -1922,6 +1922,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_kazhdyj_tretij_smartfon_v",
 "https://www.cnews.ru/news/line/2026-12-09_sahalinskaya_oblast_voshla",
 "https://www.cnews.ru/news/line/2026-12-09_eltex_vypustil_versiyu_13_sistemu",
 "https://www.cnews.ru/news/line/2026-12-09_hakery_za_mesyats_vzlomali",
@@ -2420,8 +2421,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_primortsy_stali_v_pyat_raz",
 "https://www.cnews.ru/news/line/2026-12-03_transportnye_i_torgovye",
 "https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_1",
-"https://www.cnews.ru/news/line/2026-12-03_mniirs_razrabotal_aviatsionnuyu",
-"https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili"
+"https://www.cnews.ru/news/line/2026-12-03_mniirs_razrabotal_aviatsionnuyu"
 ],
 "fails": 0
 },
@@ -3902,6 +3902,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51479",
 "bazabazon/51478",
 "bazabazon/51477",
 "bazabazon/51476",
@@ -4400,13 +4401,13 @@
 "bazabazon/50768",
 "bazabazon/50767",
 "bazabazon/50765",
-"bazabazon/50764",
-"bazabazon/50763"
+"bazabazon/50764"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102890",
 "shot_shot/102889",
 "shot_shot/102888",
 "shot_shot/102887",
@@ -4905,8 +4906,7 @@
 "shot_shot/102079",
 "shot_shot/102073",
 "shot_shot/102072",
-"shot_shot/102071",
-"shot_shot/102068"
+"shot_shot/102071"
 ],
 "fails": 0
 }
