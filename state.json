@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166702",
+"https://www.kommersant.ru/doc/9166708",
+"https://www.kommersant.ru/doc/9166261",
 "https://www.kommersant.ru/doc/9166255",
 "https://www.kommersant.ru/doc/9166693",
 "https://www.kommersant.ru/doc/9166681",
@@ -902,10 +905,7 @@
 "https://www.kommersant.ru/doc/9164679",
 "https://www.kommersant.ru/doc/9166276",
 "https://www.kommersant.ru/doc/9166258",
-"https://www.kommersant.ru/doc/9166254",
-"https://www.kommersant.ru/doc/9166264",
-"https://www.kommersant.ru/doc/9166246",
-"https://www.kommersant.ru/doc/9166250"
+"https://www.kommersant.ru/doc/9166254"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ggsel/articles/1117692/",
+"https://habr.com/ru/companies/dorfa/articles/1117230/",
 "https://habr.com/ru/articles/1117628/",
 "https://habr.com/ru/articles/1021486/",
 "https://habr.com/ru/articles/1116592/",
@@ -1917,9 +1919,7 @@
 "https://habr.com/ru/articles/1116436/",
 "https://habr.com/ru/articles/1116430/",
 "https://habr.com/ru/articles/1116428/",
-"https://habr.com/ru/articles/1116426/",
-"https://habr.com/ru/companies/redatlas/articles/1116424/",
-"https://habr.com/ru/articles/1116418/"
+"https://habr.com/ru/articles/1116426/"
 ],
 "fails": 0
 },
