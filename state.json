@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 23
+"fails": 24
 },
 "minjust_extremist": {
 "seen": [
@@ -911,6 +911,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1914f43680cc4bedb9ba2b",
 "rssexport.rbc.ru:society:6b19138009ef9a350cf01340",
 "rssexport.rbc.ru::6b1913873680cc4bedb9ba18",
 "rssexport.rbc.ru:quote:6b16bfc8ae051645f0729851",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:society:6b156b62d88d02335c7c6f41",
 "rssexport.rbc.ru:politics:6b15653c1d2eea77cd20a1a1",
 "rssexport.rbc.ru:politics:6b155a610a2388cc639708fc",
-"rssexport.rbc.ru:sport:6b15556b400dc11a726609a0",
-"rssexport.rbc.ru:sport:6b1561530079384f4b86662a"
+"rssexport.rbc.ru:sport:6b15556b400dc11a726609a0"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117832/",
 "https://habr.com/ru/articles/1117830/",
 "https://habr.com/ru/companies/selectel/articles/1117826/",
 "https://habr.com/ru/companies/kryptonite/articles/1117804/",
@@ -1918,13 +1919,14 @@
 "https://habr.com/ru/articles/1116648/",
 "https://habr.com/ru/articles/1116640/",
 "https://habr.com/ru/articles/1116638/",
-"https://habr.com/ru/articles/1116608/",
-"https://habr.com/ru/articles/1116636/"
+"https://habr.com/ru/articles/1116608/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_predprinimateli_gotovy_delegirovat",
+"https://www.cnews.ru/news/top/2026-12-09_nejroseti_nachali_obshchatsya",
 "https://www.cnews.ru/news/line/2026-12-09_verstaio_zapustil_dlya_korporativnyh",
 "https://www.cnews.ru/news/line/2026-12-08_sady_stavropolya_pereveli",
 "https://www.cnews.ru/news/line/2026-12-09_v_panorama_vision_uskorena_obrabotka",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/top/2026-11-27_yandeks_obedinit_gumanoidnyh",
 "https://www.cnews.ru/news/line/2026-12-03_kolichestvo_podozritelnyh",
 "https://www.cnews.ru/news/line/2026-12-03_v_derevne_sibirskih_tatar",
-"https://www.cnews.ru/news/line/2026-12-03_efsol_razrabotali_servis_korporativnogo",
-"https://www.cnews.ru/news/line/2026-12-03_astrahanskie_kompanii_narashchivayut",
-"https://www.cnews.ru/news/line/2026-12-03_stavropole_lider_po_vnedreniyu"
+"https://www.cnews.ru/news/line/2026-12-03_efsol_razrabotali_servis_korporativnogo"
 ],
 "fails": 0
 },
@@ -3400,6 +3400,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79963",
 "mash/79962",
 "mash/79961",
 "mash/79958",
@@ -3898,8 +3899,7 @@
 "mash/79275",
 "mash/79274",
 "mash/79273",
-"mash/79272",
-"mash/79267"
+"mash/79272"
 ],
 "fails": 0
 },
