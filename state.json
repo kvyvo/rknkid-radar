@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 44
+"fails": 45
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166993",
+"https://www.kommersant.ru/doc/9167004",
+"https://www.kommersant.ru/doc/9166283",
+"https://www.kommersant.ru/doc/9164790",
+"https://www.kommersant.ru/doc/9164796",
 "https://www.kommersant.ru/doc/9167026",
 "https://www.kommersant.ru/doc/9167028",
 "https://www.kommersant.ru/doc/9164809",
@@ -900,17 +905,13 @@
 "https://www.kommersant.ru/doc/9164829",
 "https://www.kommersant.ru/doc/9164828",
 "https://www.kommersant.ru/doc/9164827",
-"https://www.kommersant.ru/doc/9164825",
-"https://www.kommersant.ru/doc/9164826",
-"https://www.kommersant.ru/doc/9164807",
-"https://www.kommersant.ru/doc/9166303",
-"https://www.kommersant.ru/doc/9166294",
-"https://www.kommersant.ru/doc/9166306"
+"https://www.kommersant.ru/doc/9164825"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b192dc074ae7e073c813a01",
 "rssexport.rbc.ru:politics:6b1930ddd9024be90fceca42",
 "rssexport.rbc.ru:politics:6b192ef6664d827ec37d8f9f",
 "rssexport.rbc.ru:politics:6b192e0364af1f7ec35cf7b7",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:sport:6b0c393ddb880f23647cc046",
 "rssexport.rbc.ru:finances:6b15915919e3587de1c130ca",
 "rssexport.rbc.ru:politics:6b15a72c41973964e9c67d71",
-"rssexport.rbc.ru:sport:6b15a7a11d2eea77cd20a1e6",
-"rssexport.rbc.ru:business:6b15a721f6d1db2c2c50196f"
+"rssexport.rbc.ru:sport:6b15a7a11d2eea77cd20a1e6"
 ],
 "fails": 0
 },
@@ -1925,6 +1925,10 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_svyshe_5_tysyach_semej_lipetska",
+"https://www.cnews.ru/news/line/2026-12-09_issledovanie_ibs_i_kluba_farmakod",
+"https://www.cnews.ru/news/line/2026-12-09_voxys_dobavil_generativnyj",
+"https://www.cnews.ru/news/line/2026-12-09_tovary_hoff_poyavilis_na_vitrine",
 "https://www.cnews.ru/news/line/2026-12-09_pooling_avtomatiziroval_poisk",
 "https://www.cnews.ru/news/line/2026-12-09_pervuyu_set_5g_v_chernozeme",
 "https://www.cnews.ru/news/line/2026-12-09_issledovanie_xello_86_oproshennyh",
@@ -2420,11 +2424,7 @@
 "https://www.cnews.ru/news/top/2026-12-03_rossiyane_po-krupnomu_vzlomali",
 "https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj",
 "https://www.cnews.ru/news/top/2026-11-27_rodina_glavnoj_mirovoj_kompanii",
-"https://www.cnews.ru/news/line/2026-12-03_gk_summa_elementov_perevela",
-"https://www.cnews.ru/news/line/2026-12-03_pt_ngfw_111_sovmestim_s_sistemoj",
-"https://www.cnews.ru/news/line/2026-12-03_mts_ads_reklamu_byuti-produktov",
-"https://www.cnews.ru/news/line/2026-12-03_postgres_professional_vypustila_postgres",
-"https://www.cnews.ru/news/line/2026-12-03_chem_vyshe_obrazovanie_i_dohod"
+"https://www.cnews.ru/news/line/2026-12-03_gk_summa_elementov_perevela"
 ],
 "fails": 0
 },
@@ -4412,6 +4412,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102908",
 "shot_shot/102905",
 "shot_shot/102904",
 "shot_shot/102903",
@@ -4910,8 +4911,7 @@
 "shot_shot/102094",
 "shot_shot/102092",
 "shot_shot/102087",
-"shot_shot/102086",
-"shot_shot/102085"
+"shot_shot/102086"
 ],
 "fails": 0
 }
