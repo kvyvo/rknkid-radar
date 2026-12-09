@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 13
+"fails": 14
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166806",
 "https://www.kommersant.ru/doc/9166808",
 "https://www.kommersant.ru/doc/9166786",
 "https://www.kommersant.ru/doc/9166763",
@@ -904,13 +905,13 @@
 "https://www.kommersant.ru/doc/9166580",
 "https://www.kommersant.ru/doc/9166290",
 "https://www.kommersant.ru/doc/9166279",
-"https://www.kommersant.ru/doc/9166247",
-"https://www.kommersant.ru/doc/9164693"
+"https://www.kommersant.ru/doc/9166247"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1907ff0b7cff29cdfde50a",
 "rssexport.rbc.ru:society:6b19023f6255b1ca65531cc6",
 "rssexport.rbc.ru:society:6b18fd24324eb58b5e18a8b0",
 "rssexport.rbc.ru:politics:6b1900d83840490aa569533a",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b15469d59a8bb285e5da9d9",
 "rssexport.rbc.ru:politics:6b15463563dd85c73c53b83f",
 "rssexport.rbc.ru:technology_and_media:6b15426c8f83e49bf525e0b8",
-"rssexport.rbc.ru:politics:6b153ee9ada81f285da98e11",
-"rssexport.rbc.ru:politics:6b153e4fe15de6eb26b17e65"
+"rssexport.rbc.ru:politics:6b153ee9ada81f285da98e11"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117792/",
+"https://habr.com/ru/companies/se_blog/articles/1117796/",
 "https://habr.com/ru/articles/1117794/",
 "https://habr.com/ru/articles/1115994/",
 "https://habr.com/ru/articles/1117790/",
@@ -1917,14 +1919,13 @@
 "https://habr.com/ru/articles/1116582/",
 "https://habr.com/ru/articles/1116580/",
 "https://habr.com/ru/articles/1116566/",
-"https://habr.com/ru/articles/1116440/",
-"https://habr.com/ru/articles/1116562/",
-"https://habr.com/ru/articles/1116558/"
+"https://habr.com/ru/articles/1116440/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-03_sobstvennaya_sotsset_sberbanka",
 "https://www.cnews.ru/news/line/2026-12-09_arenadata_narashchivaet_temp_sobstvennyh",
 "https://www.cnews.ru/news/line/2026-12-09_rossiyane_stali_obshchatsya",
 "https://www.cnews.ru/news/line/2026-12-09_kazhdyj_tretij_smartfon_na",
@@ -2423,13 +2424,13 @@
 "https://www.cnews.ru/news/line/2026-12-03_datark_i_yakutiya_dogovorilis",
 "https://www.cnews.ru/news/line/2026-12-03_sber_nachal_gotovit_ii-redaktorov",
 "https://www.cnews.ru/news/top/2026-11-27_lyudi_nam_bolshe_ne_nuzhny",
-"https://www.cnews.ru/news/line/2026-12-03_it-resheniya_povysili_effektivnost",
-"https://www.cnews.ru/news/line/2026-12-03_svyaz_mts_prishla_v_dva_malyh"
+"https://www.cnews.ru/news/line/2026-12-03_it-resheniya_povysili_effektivnost"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28868",
 "kod_ru/28867",
 "kod_ru/28866",
 "kod_ru/28865",
@@ -2928,8 +2929,7 @@
 "kod_ru/28357",
 "kod_ru/28356",
 "kod_ru/28355",
-"kod_ru/28354",
-"kod_ru/28353"
+"kod_ru/28354"
 ],
 "fails": 0
 },
