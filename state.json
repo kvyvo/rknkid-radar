@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 49
+"fails": 50
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167050",
+"https://www.kommersant.ru/doc/9166328",
+"https://www.kommersant.ru/doc/9166340",
+"https://www.kommersant.ru/doc/9166339",
+"https://www.kommersant.ru/doc/9166315",
+"https://www.kommersant.ru/doc/9164846",
+"https://www.kommersant.ru/doc/9164844",
+"https://www.kommersant.ru/doc/9164845",
+"https://www.kommersant.ru/doc/9164843",
+"https://www.kommersant.ru/doc/9164842",
+"https://www.kommersant.ru/doc/9164840",
+"https://www.kommersant.ru/doc/9164838",
+"https://www.kommersant.ru/doc/9164836",
 "https://www.kommersant.ru/doc/9167056",
 "https://www.kommersant.ru/doc/9167057",
 "https://www.kommersant.ru/doc/9167003",
@@ -892,20 +905,7 @@
 "https://www.kommersant.ru/doc/9164885",
 "https://www.kommersant.ru/doc/9164876",
 "https://www.kommersant.ru/doc/9166583",
-"https://www.kommersant.ru/doc/9164881",
-"https://www.kommersant.ru/doc/9164877",
-"https://www.kommersant.ru/doc/9164870",
-"https://www.kommersant.ru/doc/9164869",
-"https://www.kommersant.ru/doc/9164872",
-"https://www.kommersant.ru/doc/9164851",
-"https://www.kommersant.ru/doc/9164860",
-"https://www.kommersant.ru/doc/9164861",
-"https://www.kommersant.ru/doc/9164854",
-"https://www.kommersant.ru/doc/9164852",
-"https://www.kommersant.ru/doc/9164850",
-"https://www.kommersant.ru/doc/9164847",
-"https://www.kommersant.ru/doc/9164849",
-"https://www.kommersant.ru/doc/9164848"
+"https://www.kommersant.ru/doc/9164881"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/se_blog/articles/1117942/",
 "https://habr.com/ru/companies/vktech/articles/1117926/",
 "https://habr.com/ru/articles/1117938/",
 "https://habr.com/ru/articles/1117672/",
@@ -1918,13 +1919,14 @@
 "https://habr.com/ru/companies/mws/articles/1115842/",
 "https://habr.com/ru/companies/onlinepatent/articles/1116756/",
 "https://habr.com/ru/articles/1116754/",
-"https://habr.com/ru/articles/1116750/",
-"https://habr.com/ru/companies/spacevm/articles/1114886/"
+"https://habr.com/ru/articles/1116750/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_universitetskaya_kvantovaya",
+"https://www.cnews.ru/news/line/2026-12-09_vyshel_fbx_aktualnyj_go-drajver",
 "https://www.cnews.ru/news/line/2026-12-09_omegalliance_fabricaoneai_i_atommajnd",
 "https://www.cnews.ru/news/line/2026-12-09_indeks_tsifrovoj_gramotnosti",
 "https://www.cnews.ru/news/top/2026-12-03_rossiyane_po-krupnomu_vzlomali",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_t2_usilil_infrastrukturu",
 "https://www.cnews.ru/news/line/2026-12-03_dostup_tolko_dlya_svoih",
 "https://www.cnews.ru/news/line/2026-12-03_oksidy_redkozemelnyh_metallov",
-"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_3",
-"https://www.cnews.ru/news/top/2026-11-27_putin_na_smartfonah_dolzhno",
-"https://www.cnews.ru/news/line/2026-12-03_vk_tech_dobavila_v_vk_object_storage"
+"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_3"
 ],
 "fails": 0
 },
@@ -4412,6 +4412,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102909",
 "shot_shot/102908",
 "shot_shot/102905",
 "shot_shot/102904",
@@ -4910,8 +4911,7 @@
 "shot_shot/102095",
 "shot_shot/102094",
 "shot_shot/102092",
-"shot_shot/102087",
-"shot_shot/102086"
+"shot_shot/102087"
 ],
 "fails": 0
 }
