@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 40
+"fails": 41
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167013",
+"https://www.kommersant.ru/doc/9167001",
+"https://www.kommersant.ru/doc/9166959",
 "https://www.kommersant.ru/doc/9167006",
 "https://www.kommersant.ru/doc/9166998",
 "https://www.kommersant.ru/doc/9167002",
@@ -902,15 +905,14 @@
 "https://www.kommersant.ru/doc/9164790",
 "https://www.kommersant.ru/doc/9164796",
 "https://www.kommersant.ru/doc/9164809",
-"https://www.kommersant.ru/doc/9164811",
-"https://www.kommersant.ru/doc/9164810",
-"https://www.kommersant.ru/doc/9164808",
-"https://www.kommersant.ru/doc/9164805"
+"https://www.kommersant.ru/doc/9164811"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b192d9974ae7e073c8139fe",
+"rssexport.rbc.ru:technology_and_media:6b19221c32eb4efcdd1ac0f3",
 "rssexport.rbc.ru:politics:6b191e22de6ec21e912d90d9",
 "rssexport.rbc.ru:sport:6b1927b9f8175b6f8ce01102",
 "rssexport.rbc.ru:society:6b1929b6117ddfa2db665fb4",
@@ -1408,9 +1410,7 @@
 "rssexport.rbc.ru:politics:6b15973441973964e9c67d6b",
 "rssexport.rbc.ru:sport:6b15970e41973964e9c67d69",
 "rssexport.rbc.ru:politics:6b1593f872a04fcc08e05803",
-"rssexport.rbc.ru:sport:6b158ae2080b3e925a95e797",
-"rssexport.rbc.ru:society:6b159db5400dc11a72660a3c",
-"rssexport.rbc.ru:politics:6b159c8c0079384f4b866666"
+"rssexport.rbc.ru:sport:6b158ae2080b3e925a95e797"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/glowbyte/articles/1117922/",
+"https://habr.com/ru/articles/1117876/",
 "https://habr.com/ru/articles/1117898/",
 "https://habr.com/ru/companies/habr_career/articles/1117920/",
 "https://habr.com/ru/companies/rudesktop/articles/1117914/",
@@ -1917,14 +1919,15 @@
 "https://habr.com/ru/articles/1116744/",
 "https://habr.com/ru/articles/1116734/",
 "https://habr.com/ru/articles/1116740/",
-"https://habr.com/ru/articles/1116738/",
-"https://habr.com/ru/companies/hexlet/articles/1116736/",
-"https://habr.com/ru/articles/1116670/"
+"https://habr.com/ru/articles/1116738/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_moskvich_kupil_bilety_na_shchelkunchika",
+"https://www.cnews.ru/news/line/2026-12-09_chetvert_oproshennyh_rossiyan",
+"https://www.cnews.ru/news/line/2026-12-09_evraz_ntmk_avtomatiziruet",
 "https://www.cnews.ru/news/line/2026-12-09_itprotect_kazhdaya_tretya_kompaniya",
 "https://www.cnews.ru/news/line/2026-12-09_magnit_uskoryaet_zapusk",
 "https://www.cnews.ru/news/line/2026-12-09_sozdan_dataset_dlya_obucheniya",
@@ -2421,10 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_pridex_avtomatizirovala_vvod",
 "https://www.cnews.ru/news/line/2026-12-03_cicada8_vypustila_dependency_firewall",
 "https://www.cnews.ru/news/line/2026-12-03_podtverzhdena_sovmestimost",
-"https://www.cnews.ru/news/line/2026-12-03_megafon_obespechil_uverennyj",
-"https://www.cnews.ru/news/line/2026-12-03_studenty_mgimo_odintsovo",
-"https://www.cnews.ru/news/line/2026-12-03_mts_link_sozdast_tsifrovuyu",
-"https://www.cnews.ru/news/line/2026-12-03_federalnoe_gosudarstvennoe"
+"https://www.cnews.ru/news/line/2026-12-03_megafon_obespechil_uverennyj"
 ],
 "fails": 0
 },
@@ -4411,6 +4411,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102905",
 "shot_shot/102904",
 "shot_shot/102903",
 "shot_shot/102902",
@@ -4909,8 +4910,7 @@
 "shot_shot/102092",
 "shot_shot/102087",
 "shot_shot/102086",
-"shot_shot/102085",
-"shot_shot/102084"
+"shot_shot/102085"
 ],
 "fails": 0
 }
