@@ -911,6 +911,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18ec0785cb43a29c2f3ed8",
 "rssexport.rbc.ru:business:6b18dd7040abd98c7bf63766",
 "rssexport.rbc.ru:society:6b18e739651e80903410141f",
 "rssexport.rbc.ru:society:6b18e7e0ba8dd6092500cd9a",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b152f77ada81f285da98dd6",
 "rssexport.rbc.ru:politics:6b1532b163dd85c73c53b806",
 "rssexport.rbc.ru:politics:6b15319970ba36ef46e04af1",
-"rssexport.rbc.ru:politics:6b1526a06e2158d91796a495",
-"rssexport.rbc.ru:sport:6b1526e26ddd4af070d10db6"
+"rssexport.rbc.ru:politics:6b1526a06e2158d91796a495"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117224/",
+"https://habr.com/ru/articles/1117736/",
 "https://habr.com/ru/articles/1117704/",
 "https://habr.com/ru/articles/1117734/",
 "https://habr.com/ru/companies/ggsel/articles/1117692/",
@@ -1917,14 +1919,14 @@
 "https://habr.com/ru/articles/1116442/",
 "https://habr.com/ru/articles/1116438/",
 "https://habr.com/ru/articles/1116416/",
-"https://habr.com/ru/articles/1116348/",
-"https://habr.com/ru/articles/1116436/",
-"https://habr.com/ru/articles/1116430/"
+"https://habr.com/ru/articles/1116348/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_novosibirtsy_v_tri_raza_chashche",
+"https://www.cnews.ru/news/line/2026-12-09_reliz_mis_qms_262_skorost",
 "https://www.cnews.ru/news/line/2026-12-09_polzovateli_smogut_vybrat",
 "https://www.cnews.ru/news/line/2026-12-09_mts_vpervye_zapustila_sverhskorostnuyu",
 "https://www.cnews.ru/news/line/2026-12-09_chukotka_lidiruet_v_rossii",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_2",
 "https://www.cnews.ru/news/line/2026-12-03_mws_cloud_zapustila_decision-model",
 "https://www.cnews.ru/news/line/2026-12-03_b2b-center_61_rossijskih_kompanij",
-"https://www.cnews.ru/news/line/2026-12-03_gruppa_t-tehnologii_predstavila",
-"https://www.cnews.ru/news/top/2026-11-26_rabotniki_vsemirno_izvestnogo",
-"https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij"
+"https://www.cnews.ru/news/line/2026-12-03_gruppa_t-tehnologii_predstavila"
 ],
 "fails": 0
 },
