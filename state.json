@@ -417,6 +417,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167571",
 "https://www.kommersant.ru/doc/9167570",
 "https://www.kommersant.ru/doc/9167556",
 "https://www.kommersant.ru/doc/9167555",
@@ -915,8 +916,7 @@
 "https://www.kommersant.ru/doc/9165038",
 "https://www.kommersant.ru/doc/9165046",
 "https://www.kommersant.ru/doc/9165035",
-"https://www.kommersant.ru/doc/9165025",
-"https://www.kommersant.ru/doc/9165021"
+"https://www.kommersant.ru/doc/9165025"
 ],
 "fails": 0
 },
@@ -1423,7 +1423,7 @@
 "rssexport.rbc.ru:quote:6b16784fbf6c0bddfdce71b7",
 "rssexport.rbc.ru:technology_and_media:6b16bd06ae051645f0729837"
 ],
-"fails": 0
+"fails": 1
 },
 "fontanka": {
 "seen": [],
@@ -1431,6 +1431,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118168/",
 "https://habr.com/ru/articles/1118164/",
 "https://habr.com/ru/articles/1118160/",
 "https://habr.com/ru/articles/1118148/",
@@ -1929,8 +1930,7 @@
 "https://habr.com/ru/articles/1116342/",
 "https://habr.com/ru/articles/1116970/",
 "https://habr.com/ru/companies/studyai/articles/1116968/",
-"https://habr.com/ru/companies/garda/articles/1116966/",
-"https://habr.com/ru/articles/1116962/"
+"https://habr.com/ru/companies/garda/articles/1116966/"
 ],
 "fails": 0
 },
