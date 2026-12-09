@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 24
+"fails": 25
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166872",
+"https://www.kommersant.ru/doc/9166901",
 "https://www.kommersant.ru/doc/9166877",
 "https://www.kommersant.ru/doc/9166869",
 "https://www.kommersant.ru/doc/9166856",
@@ -903,9 +905,7 @@
 "https://www.kommersant.ru/doc/9164740",
 "https://www.kommersant.ru/doc/9166579",
 "https://www.kommersant.ru/doc/9165977",
-"https://www.kommersant.ru/doc/9166291",
-"https://www.kommersant.ru/doc/9164733",
-"https://www.kommersant.ru/doc/9164734"
+"https://www.kommersant.ru/doc/9166291"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117838/",
+"https://habr.com/ru/articles/1116148/",
+"https://habr.com/ru/articles/1117836/",
+"https://habr.com/ru/companies/otus/articles/1112850/",
 "https://habr.com/ru/articles/1117832/",
 "https://habr.com/ru/articles/1117830/",
 "https://habr.com/ru/companies/selectel/articles/1117826/",
@@ -1915,11 +1919,7 @@
 "https://habr.com/ru/articles/1116666/",
 "https://habr.com/ru/articles/1116662/",
 "https://habr.com/ru/articles/1116646/",
-"https://habr.com/ru/articles/1116652/",
-"https://habr.com/ru/articles/1116648/",
-"https://habr.com/ru/articles/1116640/",
-"https://habr.com/ru/articles/1116638/",
-"https://habr.com/ru/articles/1116608/"
+"https://habr.com/ru/articles/1116652/"
 ],
 "fails": 0
 },
