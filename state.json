@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 46
+"fails": 47
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167037",
+"https://www.kommersant.ru/doc/9164785",
+"https://www.kommersant.ru/doc/9164789",
+"https://www.kommersant.ru/doc/9164830",
+"https://www.kommersant.ru/doc/9164829",
+"https://www.kommersant.ru/doc/9164828",
+"https://www.kommersant.ru/doc/9164827",
+"https://www.kommersant.ru/doc/9164825",
 "https://www.kommersant.ru/doc/9167032",
 "https://www.kommersant.ru/doc/9167019",
 "https://www.kommersant.ru/doc/9166303",
@@ -897,20 +905,16 @@
 "https://www.kommersant.ru/doc/9164833",
 "https://www.kommersant.ru/doc/9164831",
 "https://www.kommersant.ru/doc/9164804",
-"https://www.kommersant.ru/doc/9164802",
-"https://www.kommersant.ru/doc/9166330",
-"https://www.kommersant.ru/doc/9166324",
-"https://www.kommersant.ru/doc/9164801",
-"https://www.kommersant.ru/doc/9164800",
-"https://www.kommersant.ru/doc/9164799",
-"https://www.kommersant.ru/doc/9164797",
-"https://www.kommersant.ru/doc/9164788",
-"https://www.kommersant.ru/doc/9164784"
+"https://www.kommersant.ru/doc/9164802"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1933bcd9024be90fceca4f",
+"rssexport.rbc.ru:quote:6b1922628de550051684e6e4",
+"rssexport.rbc.ru:technology_and_media:6b19340111cb9e41b5cff9d6",
+"rssexport.rbc.ru:technology_and_media:6b19287f7793e798d0cccfd9",
 "rssexport.rbc.ru:politics:6b192dc074ae7e073c813a01",
 "rssexport.rbc.ru:politics:6b1930ddd9024be90fceca42",
 "rssexport.rbc.ru:politics:6b192ef6664d827ec37d8f9f",
@@ -1406,11 +1410,7 @@
 "rssexport.rbc.ru:politics:6b15b0d9ecbdc61524bc251e",
 "rssexport.rbc.ru:sport:6b15aae5e51d3d9c0afa53ff",
 "rssexport.rbc.ru:politics:6b15b133f6d1db2c2c501977",
-"rssexport.rbc.ru:finances:6b15a30a6ddd4af070d10e0a",
-"rssexport.rbc.ru:sport:6b0c393ddb880f23647cc046",
-"rssexport.rbc.ru:finances:6b15915919e3587de1c130ca",
-"rssexport.rbc.ru:politics:6b15a72c41973964e9c67d71",
-"rssexport.rbc.ru:sport:6b15a7a11d2eea77cd20a1e6"
+"rssexport.rbc.ru:finances:6b15a30a6ddd4af070d10e0a"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117934/",
 "https://habr.com/ru/articles/1117580/",
 "https://habr.com/ru/articles/1117928/",
 "https://habr.com/ru/companies/skbkontur/articles/1113876/",
@@ -1918,13 +1919,16 @@
 "https://habr.com/ru/companies/spacevm/articles/1114886/",
 "https://habr.com/ru/articles/1116194/",
 "https://habr.com/ru/articles/1116752/",
-"https://habr.com/ru/companies/diasoft_company/articles/1116040/",
-"https://habr.com/ru/articles/1116748/"
+"https://habr.com/ru/companies/diasoft_company/articles/1116040/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_rozygrysh_novogodnego_milliarda",
+"https://www.cnews.ru/news/line/2026-12-09_aguikki_i_knomary_sozdadut_edinyj",
+"https://www.cnews.ru/news/line/2026-12-09_octo_unit_razvernula_v_timeweb_cloud",
+"https://www.cnews.ru/news/line/2026-12-09_zunami_tsifrovye_instrumenty",
 "https://www.cnews.ru/news/line/2026-12-09_svyshe_5_tysyach_semej_lipetska",
 "https://www.cnews.ru/news/line/2026-12-09_issledovanie_ibs_i_kluba_farmakod",
 "https://www.cnews.ru/news/line/2026-12-09_voxys_dobavil_generativnyj",
@@ -2420,16 +2424,13 @@
 "https://www.cnews.ru/news/line/2026-12-03_mts_vnedrila_bystruyu_avtorizatsiyu",
 "https://www.cnews.ru/news/line/2026-12-03_tochka_bank_avtomatiziroval",
 "https://www.cnews.ru/news/line/2026-12-03_issledovanie_mws_rynok_po",
-"https://www.cnews.ru/news/line/2026-12-03_sdek_zapustil_tarif_posylka",
-"https://www.cnews.ru/news/top/2026-12-03_rossiyane_po-krupnomu_vzlomali",
-"https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj",
-"https://www.cnews.ru/news/top/2026-11-27_rodina_glavnoj_mirovoj_kompanii",
-"https://www.cnews.ru/news/line/2026-12-03_gk_summa_elementov_perevela"
+"https://www.cnews.ru/news/line/2026-12-03_sdek_zapustil_tarif_posylka"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28871",
 "kod_ru/28870",
 "kod_ru/28869",
 "kod_ru/28868",
@@ -2928,8 +2929,7 @@
 "kod_ru/28360",
 "kod_ru/28359",
 "kod_ru/28358",
-"kod_ru/28357",
-"kod_ru/28356"
+"kod_ru/28357"
 ],
 "fails": 0
 },
@@ -3402,6 +3402,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79979",
 "mash/79978",
 "mash/79969",
 "mash/79968",
@@ -3900,8 +3901,7 @@
 "mash/79283",
 "mash/79282",
 "mash/79281",
-"mash/79279",
-"mash/79277"
+"mash/79279"
 ],
 "fails": 0
 },
