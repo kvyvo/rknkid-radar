@@ -404,6 +404,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166669",
+"https://www.kommersant.ru/doc/9166084",
+"https://www.kommersant.ru/doc/9166097",
+"https://www.kommersant.ru/doc/9166055",
 "https://www.kommersant.ru/doc/9166659",
 "https://www.kommersant.ru/doc/9166644",
 "https://www.kommersant.ru/doc/9166636",
@@ -899,16 +903,16 @@
 "https://www.kommersant.ru/doc/9166124",
 "https://www.kommersant.ru/doc/9166065",
 "https://www.kommersant.ru/doc/9165951",
-"https://www.kommersant.ru/doc/9166118",
-"https://www.kommersant.ru/doc/9166037",
-"https://www.kommersant.ru/doc/9166110",
-"https://www.kommersant.ru/doc/9166093",
-"https://www.kommersant.ru/doc/9164645"
+"https://www.kommersant.ru/doc/9166118"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18dd71ba8dd6092500cd84",
+"rssexport.rbc.ru:politics:6b18d735ba8dd6092500cd7f",
+"rssexport.rbc.ru:politics:6b18dc293840490aa56952cc",
+"rssexport.rbc.ru:quote:6b17d38f4ed56f3fa9ce0f13",
 "rssexport.rbc.ru:politics:6b18d8b2651e8090341013c7",
 "rssexport.rbc.ru:business:6b175bcd30bbd9bc91e7b572",
 "rssexport.rbc.ru:society:6b18c8abf755711f535a6343",
@@ -1404,11 +1408,7 @@
 "rssexport.rbc.ru:politics:6b151c4d6bd6aa3a732b380b",
 "rssexport.rbc.ru:politics:6b151099102b24e114f09f60",
 "rssexport.rbc.ru:politics:6b150ce7715d491a95aacf21",
-"rssexport.rbc.ru:politics:6b150874804aa908336a8f42",
-"rssexport.rbc.ru:society:6b15116c6ddd4af070d10da2",
-"rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
-"rssexport.rbc.ru:politics:6b150ae663dd85c73c53b7ba",
-"rssexport.rbc.ru:society:6b1505b2fde21a8ffc3b7ecf"
+"rssexport.rbc.ru:politics:6b150874804aa908336a8f42"
 ],
 "fails": 0
 },
@@ -1923,6 +1923,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_mts_rasshirila_set_na_trasse",
 "https://www.cnews.ru/news/line/2026-12-09_35_smartfonov_kolymchan_podderzhivayut",
 "https://www.cnews.ru/news/line/2026-12-09_kazhdyj_tretij_smartfon_v",
 "https://www.cnews.ru/news/line/2026-12-09_sahalinskaya_oblast_voshla",
@@ -2421,8 +2422,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij",
 "https://www.cnews.ru/news/line/2026-12-03_mts_obespechila_lte_eshche_odin",
 "https://www.cnews.ru/news/line/2026-12-03_primortsy_stali_v_pyat_raz",
-"https://www.cnews.ru/news/line/2026-12-03_transportnye_i_torgovye",
-"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_1"
+"https://www.cnews.ru/news/line/2026-12-03_transportnye_i_torgovye"
 ],
 "fails": 0
 },
