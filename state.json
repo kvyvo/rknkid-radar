@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 30
+"fails": 31
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166886",
 "https://www.kommersant.ru/doc/9166922",
 "https://www.kommersant.ru/doc/9166899",
 "https://www.kommersant.ru/doc/9166911",
@@ -904,13 +905,14 @@
 "https://www.kommersant.ru/doc/9164766",
 "https://www.kommersant.ru/doc/9164753",
 "https://www.kommersant.ru/doc/9164758",
-"https://www.kommersant.ru/doc/9164752",
-"https://www.kommersant.ru/doc/9164745"
+"https://www.kommersant.ru/doc/9164752"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b190a3f32eb4efcdd1ac08a",
+"rssexport.rbc.ru:technology_and_media:6b1916300525e4ffd4469f76",
 "rssexport.rbc.ru::6b191dd0569158bf4fee4717",
 "rssexport.rbc.ru:business:6b19186f7793e798d0cccf53",
 "rssexport.rbc.ru:technology_and_media:6b1911313680cc4bedb9ba10",
@@ -1408,9 +1410,7 @@
 "rssexport.rbc.ru:sport:6b157a49400dc11a726609fb",
 "rssexport.rbc.ru:technology_and_media:6b15767abf6c0bddfdce718b",
 "rssexport.rbc.ru:society:6b1579da6ddd4af070d10def",
-"rssexport.rbc.ru:society:6b1577e241973964e9c67d49",
-"rssexport.rbc.ru:politics:6b157b12d88d02335c7c6f49",
-"rssexport.rbc.ru:sport:6b156b821d2eea77cd20a1b6"
+"rssexport.rbc.ru:society:6b1577e241973964e9c67d49"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117866/",
+"https://habr.com/ru/articles/1117862/",
 "https://habr.com/ru/companies/orion_soft/articles/1117858/",
 "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1107098/",
 "https://habr.com/ru/articles/1117846/",
@@ -1917,9 +1919,7 @@
 "https://habr.com/ru/articles/1116702/",
 "https://habr.com/ru/articles/1116384/",
 "https://habr.com/ru/articles/1116456/",
-"https://habr.com/ru/articles/1116624/",
-"https://habr.com/ru/articles/1116496/",
-"https://habr.com/ru/articles/1116690/"
+"https://habr.com/ru/articles/1116624/"
 ],
 "fails": 0
 },
