@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 15
+"fails": 16
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166840",
+"https://www.kommersant.ru/doc/9166835",
+"https://www.kommersant.ru/doc/9166247",
 "https://www.kommersant.ru/doc/9166838",
 "https://www.kommersant.ru/doc/9166806",
 "https://www.kommersant.ru/doc/9166808",
@@ -902,15 +905,13 @@
 "https://www.kommersant.ru/doc/9164706",
 "https://www.kommersant.ru/doc/9164705",
 "https://www.kommersant.ru/doc/9164701",
-"https://www.kommersant.ru/doc/9164702",
-"https://www.kommersant.ru/doc/9166580",
-"https://www.kommersant.ru/doc/9166290",
-"https://www.kommersant.ru/doc/9166279"
+"https://www.kommersant.ru/doc/9164702"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b190a6f32eb4efcdd1ac08d",
 "rssexport.rbc.ru:sport:6b1903b80b7cff29cdfde4f6",
 "rssexport.rbc.ru:politics:6b1907ff0b7cff29cdfde50a",
 "rssexport.rbc.ru:society:6b19023f6255b1ca65531cc6",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
 "rssexport.rbc.ru:politics:6b1547848f83e49bf525e0cd",
 "rssexport.rbc.ru:politics:6b15469d59a8bb285e5da9d9",
-"rssexport.rbc.ru:politics:6b15463563dd85c73c53b83f",
-"rssexport.rbc.ru:technology_and_media:6b15426c8f83e49bf525e0b8"
+"rssexport.rbc.ru:politics:6b15463563dd85c73c53b83f"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1115476/",
+"https://habr.com/ru/companies/selectel/articles/1114742/",
+"https://habr.com/ru/companies/F6/articles/1117416/",
+"https://habr.com/ru/articles/1117788/",
 "https://habr.com/ru/articles/1117802/",
 "https://habr.com/ru/companies/ru_mts/articles/1115152/",
 "https://habr.com/ru/companies/T1Holding/articles/1115872/",
@@ -1915,11 +1919,7 @@
 "https://habr.com/ru/articles/1116612/",
 "https://habr.com/ru/companies/ru_mts/articles/1115948/",
 "https://habr.com/ru/companies/bothub/articles/1116610/",
-"https://habr.com/ru/companies/globalsign/articles/1116606/",
-"https://habr.com/ru/articles/1116602/",
-"https://habr.com/ru/companies/aenix/articles/1116600/",
-"https://habr.com/ru/articles/1116460/",
-"https://habr.com/ru/companies/tbank/articles/1114050/"
+"https://habr.com/ru/companies/globalsign/articles/1116606/"
 ],
 "fails": 0
 },
@@ -3400,6 +3400,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79961",
 "mash/79958",
 "mash/79956",
 "mash/79953",
@@ -3898,8 +3899,7 @@
 "mash/79273",
 "mash/79272",
 "mash/79267",
-"mash/79265",
-"mash/79264"
+"mash/79265"
 ],
 "fails": 0
 },
