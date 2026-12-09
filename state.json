@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 6
+"fails": 7
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166767",
 "https://www.kommersant.ru/doc/9166738",
 "https://www.kommersant.ru/doc/9166724",
 "https://www.kommersant.ru/doc/9166276",
@@ -904,13 +905,14 @@
 "https://www.kommersant.ru/doc/9164694",
 "https://www.kommersant.ru/doc/9164686",
 "https://www.kommersant.ru/doc/9164689",
-"https://www.kommersant.ru/doc/9164688",
-"https://www.kommersant.ru/doc/9164685"
+"https://www.kommersant.ru/doc/9164688"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18fbec92706873caf555ad",
+"rssexport.rbc.ru:sport:6b18fbc2cf290e0332d2b0ca",
 "rssexport.rbc.ru:politics:6b18f35b0008e92ede333f42",
 "rssexport.rbc.ru:politics:6b18f8580245a8dd95932ba5",
 "rssexport.rbc.ru:politics:6b18f3c9c7eec9bac2b0f82e",
@@ -1408,9 +1410,7 @@
 "rssexport.rbc.ru:sport:6a46961e9a79472d40eac258",
 "rssexport.rbc.ru:society:6b1527056e2158d91796a497",
 "rssexport.rbc.ru:politics:6b15350a102b24e114f09fe5",
-"rssexport.rbc.ru:sport:6b1538e863dd85c73c53b80e",
-"rssexport.rbc.ru:politics:6b1531980d2d921555b656b7",
-"rssexport.rbc.ru:politics:6b15361959a8bb285e5da9cf"
+"rssexport.rbc.ru:sport:6b1538e863dd85c73c53b80e"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117772/",
+"https://habr.com/ru/articles/1117768/",
 "https://habr.com/ru/companies/ssp-soft/articles/1115224/",
 "https://habr.com/ru/articles/1117766/",
 "https://habr.com/ru/companies/lansoft_career/articles/1117552/",
@@ -1917,14 +1919,15 @@
 "https://habr.com/ru/articles/1116528/",
 "https://habr.com/ru/articles/1116524/",
 "https://habr.com/ru/articles/1116520/",
-"https://habr.com/ru/articles/1116518/",
-"https://habr.com/ru/articles/1116516/",
-"https://habr.com/ru/articles/1116504/"
+"https://habr.com/ru/articles/1116518/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_angara_security_v_top-10_postavshchikov",
+"https://www.cnews.ru/news/line/2026-12-09_mts_obespechila_svyazyu_5g_vse",
+"https://www.cnews.ru/news/top/2026-12-09_v_rossii_novyj_defitsitotkuda",
 "https://www.cnews.ru/news/line/2026-12-09_chislo_nezhelatelnyh_zvonkov",
 "https://www.cnews.ru/news/line/2026-12-09_mts_zapustila_set_5g_v_joshkar-ole",
 "https://www.cnews.ru/news/line/2026-12-09_spaceweb_podklyuchil_novyj_tsod",
@@ -2421,10 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_servis_odnorazovyh_kodov",
 "https://www.cnews.ru/news/line/2026-12-03_rustore_i_f6_predupredili_o_moshennicheskih",
 "https://www.cnews.ru/news/top/2026-11-26_t-bank_dopustil_pokupku",
-"https://www.cnews.ru/news/line/2026-12-03_1serp_v_torgovo-proizvodstvennoj",
-"https://www.cnews.ru/news/line/2026-12-03_irnitu_i_cloud_x_dogovorilis",
-"https://www.cnews.ru/news/line/2026-12-03_mts_chislo_nezhelatelnyh",
-"https://www.cnews.ru/news/line/2026-12-03_kompaniya_infoteks_vypustila"
+"https://www.cnews.ru/news/line/2026-12-03_1serp_v_torgovo-proizvodstvennoj"
 ],
 "fails": 0
 },
