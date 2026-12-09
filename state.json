@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 27
+"fails": 28
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166899",
+"https://www.kommersant.ru/doc/9166911",
+"https://www.kommersant.ru/doc/9166579",
+"https://www.kommersant.ru/doc/9165977",
 "https://www.kommersant.ru/doc/9166913",
 "https://www.kommersant.ru/doc/9166291",
 "https://www.kommersant.ru/doc/9166898",
@@ -901,16 +905,13 @@
 "https://www.kommersant.ru/doc/9164758",
 "https://www.kommersant.ru/doc/9164752",
 "https://www.kommersant.ru/doc/9164745",
-"https://www.kommersant.ru/doc/9164748",
-"https://www.kommersant.ru/doc/9164710",
-"https://www.kommersant.ru/doc/9164746",
-"https://www.kommersant.ru/doc/9164735",
-"https://www.kommersant.ru/doc/9164740"
+"https://www.kommersant.ru/doc/9164748"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b191381569158bf4fee46fa",
 "rssexport.rbc.ru:radio:6b191394fe6cbed72e33cd5a",
 "rssexport.rbc.ru:society:6b1917053840490aa5695392",
 "rssexport.rbc.ru:politics:6b1914f43680cc4bedb9ba2b",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b156c53400dc11a726609cb",
 "rssexport.rbc.ru:politics:6b1564ced88d02335c7c6f3e",
 "rssexport.rbc.ru:sport:6b156be4400dc11a726609c9",
-"rssexport.rbc.ru:society:6b156b62d88d02335c7c6f41",
-"rssexport.rbc.ru:politics:6b15653c1d2eea77cd20a1a1"
+"rssexport.rbc.ru:society:6b156b62d88d02335c7c6f41"
 ],
 "fails": 0
 },
@@ -1925,6 +1925,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_telfin_vypustil_publichnyj",
+"https://www.cnews.ru/news/line/2026-12-09_na_yamale_razrabotali_tsifrovuyu",
+"https://www.cnews.ru/news/top/2026-12-09_konferentsiya_cnews_tsifrovoe",
 "https://www.cnews.ru/news/line/2026-12-09_postgres_professional_i_askon_obespechat",
 "https://www.cnews.ru/news/line/2026-12-09_rt-tehpriemka_predstavila",
 "https://www.cnews.ru/news/line/2026-12-09_biznes_nizhegorodskoj_oblasti",
@@ -2421,10 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_greendata_i_ao_gtlk_obedinili",
 "https://www.cnews.ru/news/line/2026-12-03_skb_kontur_i_pravitelstvo",
 "https://www.cnews.ru/news/line/2026-12-03_megafon_usilil_set_vo",
-"https://www.cnews.ru/news/line/2026-12-03_sds_trok_ot_gruppy_astra_proshel",
-"https://www.cnews.ru/news/line/2026-12-03_na_wb_resejl_poyavilas_vozmozhnost",
-"https://www.cnews.ru/news/line/2026-12-03_rosel_peredal_mchs_mobilnye",
-"https://www.cnews.ru/news/top/2026-11-27_yandeks_obedinit_gumanoidnyh"
+"https://www.cnews.ru/news/line/2026-12-03_sds_trok_ot_gruppy_astra_proshel"
 ],
 "fails": 0
 },
