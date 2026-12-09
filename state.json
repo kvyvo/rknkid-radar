@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 4
+"fails": 5
 },
 "minjust_extremist": {
 "seen": [
@@ -911,6 +911,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18f35b0008e92ede333f42",
 "rssexport.rbc.ru:politics:6b18f8580245a8dd95932ba5",
 "rssexport.rbc.ru:politics:6b18f3c9c7eec9bac2b0f82e",
 "rssexport.rbc.ru:politics:6b18f477324eb58b5e18a87c",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b15350a102b24e114f09fe5",
 "rssexport.rbc.ru:sport:6b1538e863dd85c73c53b80e",
 "rssexport.rbc.ru:politics:6b1531980d2d921555b656b7",
-"rssexport.rbc.ru:politics:6b15361959a8bb285e5da9cf",
-"rssexport.rbc.ru:politics:6b1536ec73432ad43d003936"
+"rssexport.rbc.ru:politics:6b15361959a8bb285e5da9cf"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117660/",
+"https://habr.com/ru/articles/1117202/",
 "https://habr.com/ru/companies/mclouds/articles/1115998/",
 "https://habr.com/ru/articles/1117756/",
 "https://habr.com/ru/articles/1117750/",
@@ -1917,14 +1919,15 @@
 "https://habr.com/ru/companies/ru_mts/articles/1116052/",
 "https://habr.com/ru/companies/ruvds/articles/1115818/",
 "https://habr.com/ru/articles/1116474/",
-"https://habr.com/ru/articles/1116470/",
-"https://habr.com/ru/articles/1116472/",
-"https://habr.com/ru/articles/1116414/"
+"https://habr.com/ru/articles/1116470/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_chislo_nezhelatelnyh_zvonkov",
+"https://www.cnews.ru/news/line/2026-12-09_mts_zapustila_set_5g_v_joshkar-ole",
+"https://www.cnews.ru/news/line/2026-12-09_spaceweb_podklyuchil_novyj_tsod",
 "https://www.cnews.ru/news/line/2026-12-09_peterburgskij_biznes_stal",
 "https://www.cnews.ru/news/line/2026-12-09_70_novyh_bazovyh_stantsij_mts",
 "https://www.cnews.ru/news/line/2026-12-09_astra_cloud_i_mont_otkryvayut_partneram",
@@ -2421,10 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_1serp_v_torgovo-proizvodstvennoj",
 "https://www.cnews.ru/news/line/2026-12-03_irnitu_i_cloud_x_dogovorilis",
 "https://www.cnews.ru/news/line/2026-12-03_mts_chislo_nezhelatelnyh",
-"https://www.cnews.ru/news/line/2026-12-03_kompaniya_infoteks_vypustila",
-"https://www.cnews.ru/news/line/2026-12-03_bolee_200_kompanij_protestirovali",
-"https://www.cnews.ru/news/line/2026-12-03_v_novyh_zhilyh_kompleksah",
-"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_2"
+"https://www.cnews.ru/news/line/2026-12-03_kompaniya_infoteks_vypustila"
 ],
 "fails": 0
 },
