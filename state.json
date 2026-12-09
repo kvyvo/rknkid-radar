@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 32
+"fails": 33
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166942",
+"https://www.kommersant.ru/doc/9166925",
 "https://www.kommersant.ru/doc/9166886",
 "https://www.kommersant.ru/doc/9166922",
 "https://www.kommersant.ru/doc/9166899",
@@ -903,14 +905,13 @@
 "https://www.kommersant.ru/doc/9164764",
 "https://www.kommersant.ru/doc/9164765",
 "https://www.kommersant.ru/doc/9164766",
-"https://www.kommersant.ru/doc/9164753",
-"https://www.kommersant.ru/doc/9164758",
-"https://www.kommersant.ru/doc/9164752"
+"https://www.kommersant.ru/doc/9164753"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b191ca311cb9e41b5cff978",
 "rssexport.rbc.ru:politics:6b191e972af9e1ae922a889c",
 "rssexport.rbc.ru:politics:6b191b31bef0c976b88941da",
 "rssexport.rbc.ru:society:6b190a3f32eb4efcdd1ac08a",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:sport:6b1570bc400dc11a726609d2",
 "rssexport.rbc.ru:society:6b1569ac400dc11a726609c5",
 "rssexport.rbc.ru:politics:6b15765041973964e9c67d46",
-"rssexport.rbc.ru:sport:6b157a49400dc11a726609fb",
-"rssexport.rbc.ru:technology_and_media:6b15767abf6c0bddfdce718b"
+"rssexport.rbc.ru:sport:6b157a49400dc11a726609fb"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117884/",
+"https://habr.com/ru/articles/1117878/",
+"https://habr.com/ru/articles/1117880/",
 "https://habr.com/ru/articles/1117874/",
 "https://habr.com/ru/articles/1117872/",
 "https://habr.com/ru/articles/1117870/",
@@ -1916,10 +1919,7 @@
 "https://habr.com/ru/companies/getaclass/articles/1116714/",
 "https://habr.com/ru/articles/1116712/",
 "https://habr.com/ru/articles/1116710/",
-"https://habr.com/ru/companies/okdesk/articles/1114750/",
-"https://habr.com/ru/articles/1116708/",
-"https://habr.com/ru/articles/1116706/",
-"https://habr.com/ru/articles/1116702/"
+"https://habr.com/ru/companies/okdesk/articles/1114750/"
 ],
 "fails": 0
 },
@@ -3059,6 +3059,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21346",
 "ekaterina_mizulina/21345",
 "ekaterina_mizulina/21344",
 "ekaterina_mizulina/21343",
@@ -3400,6 +3401,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79967",
 "mash/79965",
 "mash/79963",
 "mash/79962",
@@ -3898,8 +3900,7 @@
 "mash/79277",
 "mash/79276",
 "mash/79275",
-"mash/79274",
-"mash/79273"
+"mash/79274"
 ],
 "fails": 0
 },
