@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 22
+"fails": 23
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166877",
 "https://www.kommersant.ru/doc/9166869",
 "https://www.kommersant.ru/doc/9166856",
 "https://www.kommersant.ru/doc/9166885",
@@ -904,13 +905,18 @@
 "https://www.kommersant.ru/doc/9165977",
 "https://www.kommersant.ru/doc/9166291",
 "https://www.kommersant.ru/doc/9164733",
-"https://www.kommersant.ru/doc/9164734",
-"https://www.kommersant.ru/doc/9164732"
+"https://www.kommersant.ru/doc/9164734"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b19138009ef9a350cf01340",
+"rssexport.rbc.ru::6b1913873680cc4bedb9ba18",
+"rssexport.rbc.ru:quote:6b16bfc8ae051645f0729851",
+"rssexport.rbc.ru:society:6b190ffa569158bf4fee46f1",
+"rssexport.rbc.ru:society:6b190ead15bcf595dff28210",
+"rssexport.rbc.ru:business:6b1913172af9e1ae922a8849",
 "rssexport.rbc.ru:finances:6b1910518de550051684e60a",
 "rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8",
 "rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
@@ -1404,13 +1410,7 @@
 "rssexport.rbc.ru:politics:6b15653c1d2eea77cd20a1a1",
 "rssexport.rbc.ru:politics:6b155a610a2388cc639708fc",
 "rssexport.rbc.ru:sport:6b15556b400dc11a726609a0",
-"rssexport.rbc.ru:sport:6b1561530079384f4b86662a",
-"rssexport.rbc.ru:politics:6b15540c400dc11a7266099b",
-"rssexport.rbc.ru:politics:6b155f75d88d02335c7c6f34",
-"rssexport.rbc.ru:business:6b154ee38f83e49bf525e0da",
-"rssexport.rbc.ru:society:6b1555330079384f4b866622",
-"rssexport.rbc.ru:politics:6b1550f8400dc11a72660994",
-"rssexport.rbc.ru:politics:6b1548bc873c684a148e2405"
+"rssexport.rbc.ru:sport:6b1561530079384f4b86662a"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117830/",
 "https://habr.com/ru/companies/selectel/articles/1117826/",
 "https://habr.com/ru/companies/kryptonite/articles/1117804/",
 "https://habr.com/ru/articles/1117822/",
@@ -1918,8 +1919,7 @@
 "https://habr.com/ru/articles/1116640/",
 "https://habr.com/ru/articles/1116638/",
 "https://habr.com/ru/articles/1116608/",
-"https://habr.com/ru/articles/1116636/",
-"https://habr.com/ru/articles/1116632/"
+"https://habr.com/ru/articles/1116636/"
 ],
 "fails": 0
 },
