@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 7
+"fails": 8
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166754",
 "https://www.kommersant.ru/doc/9166767",
 "https://www.kommersant.ru/doc/9166738",
 "https://www.kommersant.ru/doc/9166724",
@@ -904,13 +905,13 @@
 "https://www.kommersant.ru/doc/9164693",
 "https://www.kommersant.ru/doc/9164694",
 "https://www.kommersant.ru/doc/9164686",
-"https://www.kommersant.ru/doc/9164689",
-"https://www.kommersant.ru/doc/9164688"
+"https://www.kommersant.ru/doc/9164689"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18fc8fba8dd6092500ce29",
 "rssexport.rbc.ru:politics:6b18fbec92706873caf555ad",
 "rssexport.rbc.ru:sport:6b18fbc2cf290e0332d2b0ca",
 "rssexport.rbc.ru:politics:6b18f35b0008e92ede333f42",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b153e6d102b24e114f09ff3",
 "rssexport.rbc.ru:sport:6a46961e9a79472d40eac258",
 "rssexport.rbc.ru:society:6b1527056e2158d91796a497",
-"rssexport.rbc.ru:politics:6b15350a102b24e114f09fe5",
-"rssexport.rbc.ru:sport:6b1538e863dd85c73c53b80e"
+"rssexport.rbc.ru:politics:6b15350a102b24e114f09fe5"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117778/",
+"https://habr.com/ru/articles/1117776/",
+"https://habr.com/ru/articles/1117774/",
 "https://habr.com/ru/articles/1117772/",
 "https://habr.com/ru/articles/1117768/",
 "https://habr.com/ru/companies/ssp-soft/articles/1115224/",
@@ -1916,15 +1919,16 @@
 "https://habr.com/ru/articles/1116540/",
 "https://habr.com/ru/articles/1116522/",
 "https://habr.com/ru/articles/1116530/",
-"https://habr.com/ru/articles/1116528/",
-"https://habr.com/ru/articles/1116524/",
-"https://habr.com/ru/articles/1116520/",
-"https://habr.com/ru/articles/1116518/"
+"https://habr.com/ru/articles/1116528/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_shkolniki_iz_detskogo_tehnoparka",
+"https://www.cnews.ru/news/line/2026-12-09_rd-laboratoriya_rtk-tsod",
+"https://www.cnews.ru/news/line/2026-12-09_v_rossii_razrabotali_ii-trenazher",
+"https://www.cnews.ru/news/line/2026-12-09_v_pt_dephaze_poyavilis_ataki_s",
 "https://www.cnews.ru/news/line/2026-12-09_angara_security_v_top-10_postavshchikov",
 "https://www.cnews.ru/news/line/2026-12-09_mts_obespechila_svyazyu_5g_vse",
 "https://www.cnews.ru/news/top/2026-12-09_v_rossii_novyj_defitsitotkuda",
@@ -2420,11 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_rossijskij_razrabotchik_programmnogo",
 "https://www.cnews.ru/news/top/2026-12-03_hakery_priruchili_nejroseti",
 "https://www.cnews.ru/news/line/2026-12-03_restart_i_safetech_lab_vypustili",
-"https://www.cnews.ru/news/line/2026-12-03_megafon_uskoril_mobilnyj",
-"https://www.cnews.ru/news/line/2026-12-03_servis_odnorazovyh_kodov",
-"https://www.cnews.ru/news/line/2026-12-03_rustore_i_f6_predupredili_o_moshennicheskih",
-"https://www.cnews.ru/news/top/2026-11-26_t-bank_dopustil_pokupku",
-"https://www.cnews.ru/news/line/2026-12-03_1serp_v_torgovo-proizvodstvennoj"
+"https://www.cnews.ru/news/line/2026-12-03_megafon_uskoril_mobilnyj"
 ],
 "fails": 0
 },
