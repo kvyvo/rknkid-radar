@@ -417,6 +417,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167519",
+"https://www.kommersant.ru/doc/9167516",
+"https://www.kommersant.ru/doc/9167506",
+"https://www.kommersant.ru/doc/9167447",
+"https://www.kommersant.ru/doc/9167509",
 "https://www.kommersant.ru/doc/9167571",
 "https://www.kommersant.ru/doc/9167570",
 "https://www.kommersant.ru/doc/9167556",
@@ -911,12 +916,7 @@
 "https://www.kommersant.ru/doc/9165079",
 "https://www.kommersant.ru/doc/9165048",
 "https://www.kommersant.ru/doc/9165067",
-"https://www.kommersant.ru/doc/9165052",
-"https://www.kommersant.ru/doc/9165065",
-"https://www.kommersant.ru/doc/9165038",
-"https://www.kommersant.ru/doc/9165046",
-"https://www.kommersant.ru/doc/9165035",
-"https://www.kommersant.ru/doc/9165025"
+"https://www.kommersant.ru/doc/9165052"
 ],
 "fails": 0
 },
@@ -1423,7 +1423,7 @@
 "rssexport.rbc.ru:quote:6b16784fbf6c0bddfdce71b7",
 "rssexport.rbc.ru:technology_and_media:6b16bd06ae051645f0729837"
 ],
-"fails": 1
+"fails": 0
 },
 "fontanka": {
 "seen": [],
