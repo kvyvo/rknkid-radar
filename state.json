@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166276",
+"https://www.kommersant.ru/doc/9166258",
+"https://www.kommersant.ru/doc/9166254",
 "https://www.kommersant.ru/doc/9166264",
 "https://www.kommersant.ru/doc/9166246",
 "https://www.kommersant.ru/doc/9166250",
@@ -902,15 +905,13 @@
 "https://www.kommersant.ru/doc/9164688",
 "https://www.kommersant.ru/doc/9164685",
 "https://www.kommersant.ru/doc/9164681",
-"https://www.kommersant.ru/doc/9164683",
-"https://www.kommersant.ru/doc/9164677",
-"https://www.kommersant.ru/doc/9164678",
-"https://www.kommersant.ru/doc/9164679"
+"https://www.kommersant.ru/doc/9164683"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b18dd7040abd98c7bf63766",
 "rssexport.rbc.ru:society:6b18e739651e80903410141f",
 "rssexport.rbc.ru:society:6b18e7e0ba8dd6092500cd9a",
 "rssexport.rbc.ru:society:6b18e45b0245a8dd95932b62",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b1532b163dd85c73c53b806",
 "rssexport.rbc.ru:politics:6b15319970ba36ef46e04af1",
 "rssexport.rbc.ru:politics:6b1526a06e2158d91796a495",
-"rssexport.rbc.ru:sport:6b1526e26ddd4af070d10db6",
-"rssexport.rbc.ru:society:6b1528a6a51b8cda62c7e699"
+"rssexport.rbc.ru:sport:6b1526e26ddd4af070d10db6"
 ],
 "fails": 0
 },
