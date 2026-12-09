@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166264",
+"https://www.kommersant.ru/doc/9166246",
+"https://www.kommersant.ru/doc/9166250",
 "https://www.kommersant.ru/doc/9166702",
 "https://www.kommersant.ru/doc/9166708",
 "https://www.kommersant.ru/doc/9166261",
@@ -902,15 +905,13 @@
 "https://www.kommersant.ru/doc/9164683",
 "https://www.kommersant.ru/doc/9164677",
 "https://www.kommersant.ru/doc/9164678",
-"https://www.kommersant.ru/doc/9164679",
-"https://www.kommersant.ru/doc/9166276",
-"https://www.kommersant.ru/doc/9166258",
-"https://www.kommersant.ru/doc/9166254"
+"https://www.kommersant.ru/doc/9164679"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b18e739651e80903410141f",
 "rssexport.rbc.ru:society:6b18e7e0ba8dd6092500cd9a",
 "rssexport.rbc.ru:society:6b18e45b0245a8dd95932b62",
 "rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b15319970ba36ef46e04af1",
 "rssexport.rbc.ru:politics:6b1526a06e2158d91796a495",
 "rssexport.rbc.ru:sport:6b1526e26ddd4af070d10db6",
-"rssexport.rbc.ru:society:6b1528a6a51b8cda62c7e699",
-"rssexport.rbc.ru:politics:6b15214e73432ad43d003931"
+"rssexport.rbc.ru:society:6b1528a6a51b8cda62c7e699"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117704/",
+"https://habr.com/ru/articles/1117734/",
 "https://habr.com/ru/companies/ggsel/articles/1117692/",
 "https://habr.com/ru/companies/dorfa/articles/1117230/",
 "https://habr.com/ru/articles/1117628/",
@@ -1917,14 +1919,14 @@
 "https://habr.com/ru/articles/1116416/",
 "https://habr.com/ru/articles/1116348/",
 "https://habr.com/ru/articles/1116436/",
-"https://habr.com/ru/articles/1116430/",
-"https://habr.com/ru/articles/1116428/",
-"https://habr.com/ru/articles/1116426/"
+"https://habr.com/ru/articles/1116430/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_polzovateli_smogut_vybrat",
+"https://www.cnews.ru/news/line/2026-12-09_mts_vpervye_zapustila_sverhskorostnuyu",
 "https://www.cnews.ru/news/line/2026-12-09_chukotka_lidiruet_v_rossii",
 "https://www.cnews.ru/news/line/2026-12-09_mts_rasshirila_set_na_trasse",
 "https://www.cnews.ru/news/line/2026-12-09_35_smartfonov_kolymchan_podderzhivayut",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_b2b-center_61_rossijskih_kompanij",
 "https://www.cnews.ru/news/line/2026-12-03_gruppa_t-tehnologii_predstavila",
 "https://www.cnews.ru/news/top/2026-11-26_rabotniki_vsemirno_izvestnogo",
-"https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij",
-"https://www.cnews.ru/news/line/2026-12-03_mts_obespechila_lte_eshche_odin",
-"https://www.cnews.ru/news/line/2026-12-03_primortsy_stali_v_pyat_raz"
+"https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij"
 ],
 "fails": 0
 },
