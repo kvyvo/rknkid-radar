@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 39
+"fails": 40
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167006",
+"https://www.kommersant.ru/doc/9166998",
+"https://www.kommersant.ru/doc/9167002",
 "https://www.kommersant.ru/doc/9166581",
 "https://www.kommersant.ru/doc/9166282",
 "https://www.kommersant.ru/doc/9166936",
@@ -902,15 +905,13 @@
 "https://www.kommersant.ru/doc/9164811",
 "https://www.kommersant.ru/doc/9164810",
 "https://www.kommersant.ru/doc/9164808",
-"https://www.kommersant.ru/doc/9164805",
-"https://www.kommersant.ru/doc/9164798",
-"https://www.kommersant.ru/doc/9164795",
-"https://www.kommersant.ru/doc/9164794"
+"https://www.kommersant.ru/doc/9164805"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b191e22de6ec21e912d90d9",
 "rssexport.rbc.ru:sport:6b1927b9f8175b6f8ce01102",
 "rssexport.rbc.ru:society:6b1929b6117ddfa2db665fb4",
 "rssexport.rbc.ru:politics:6b191a562af9e1ae922a888a",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b1593f872a04fcc08e05803",
 "rssexport.rbc.ru:sport:6b158ae2080b3e925a95e797",
 "rssexport.rbc.ru:society:6b159db5400dc11a72660a3c",
-"rssexport.rbc.ru:politics:6b159c8c0079384f4b866666",
-"rssexport.rbc.ru:politics:6b158a46400dc11a72660a35"
+"rssexport.rbc.ru:politics:6b159c8c0079384f4b866666"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117898/",
+"https://habr.com/ru/companies/habr_career/articles/1117920/",
 "https://habr.com/ru/companies/rudesktop/articles/1117914/",
 "https://habr.com/ru/articles/1117912/",
 "https://habr.com/ru/companies/ua-hosting/articles/1117820/",
@@ -1917,14 +1919,15 @@
 "https://habr.com/ru/articles/1116740/",
 "https://habr.com/ru/articles/1116738/",
 "https://habr.com/ru/companies/hexlet/articles/1116736/",
-"https://habr.com/ru/articles/1116670/",
-"https://habr.com/ru/companies/teamly/articles/1114962/",
-"https://habr.com/ru/articles/1116732/"
+"https://habr.com/ru/articles/1116670/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_itprotect_kazhdaya_tretya_kompaniya",
+"https://www.cnews.ru/news/line/2026-12-09_magnit_uskoryaet_zapusk",
+"https://www.cnews.ru/news/line/2026-12-09_sozdan_dataset_dlya_obucheniya",
 "https://www.cnews.ru/news/top/2026-12-03_iran_prigrozil_udarami_po",
 "https://www.cnews.ru/news/line/2026-12-09_amur_sistems_predstavila",
 "https://www.cnews.ru/news/line/2026-12-09_poisk_otvetov_vmesto_poiska",
@@ -2421,10 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_megafon_obespechil_uverennyj",
 "https://www.cnews.ru/news/line/2026-12-03_studenty_mgimo_odintsovo",
 "https://www.cnews.ru/news/line/2026-12-03_mts_link_sozdast_tsifrovuyu",
-"https://www.cnews.ru/news/line/2026-12-03_federalnoe_gosudarstvennoe",
-"https://www.cnews.ru/news/top/2026-11-27_putin_predlozhil_sozdavat",
-"https://www.cnews.ru/news/line/2026-12-03_platforma_deckhouse_observability_poluchila",
-"https://www.cnews.ru/news/line/2026-12-03_server_videokonferentssvyazi"
+"https://www.cnews.ru/news/line/2026-12-03_federalnoe_gosudarstvennoe"
 ],
 "fails": 0
 },
