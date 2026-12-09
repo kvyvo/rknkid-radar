@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 1
+"fails": 2
 },
 "minjust_extremist": {
 "seen": [
@@ -911,6 +911,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18f3c9c7eec9bac2b0f82e",
+"rssexport.rbc.ru:politics:6b18f477324eb58b5e18a87c",
+"rssexport.rbc.ru:society:6b18f148324eb58b5e18a860",
 "rssexport.rbc.ru:quote:6b18f3fa89cabbe2c1e0c76b",
 "rssexport.rbc.ru:politics:6b18f12e2aff0819d5db61ab",
 "rssexport.rbc.ru:politics:6b18efa3ba8dd6092500cdbf",
@@ -1407,10 +1410,7 @@
 "rssexport.rbc.ru:politics:6b1531980d2d921555b656b7",
 "rssexport.rbc.ru:politics:6b15361959a8bb285e5da9cf",
 "rssexport.rbc.ru:politics:6b1536ec73432ad43d003936",
-"rssexport.rbc.ru:sport:6b15303670ba36ef46e04aef",
-"rssexport.rbc.ru:society:6b15349bac42038f699a4994",
-"rssexport.rbc.ru:technology_and_media:6b15327c63dd85c73c53b804",
-"rssexport.rbc.ru:politics:6b152f77ada81f285da98dd6"
+"rssexport.rbc.ru:sport:6b15303670ba36ef46e04aef"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117752/",
+"https://habr.com/ru/articles/1117748/",
 "https://habr.com/ru/articles/1117716/",
 "https://habr.com/ru/companies/ggsel/articles/1117696/",
 "https://habr.com/ru/articles/1117746/",
@@ -1917,14 +1919,14 @@
 "https://habr.com/ru/articles/1116468/",
 "https://habr.com/ru/articles/1116312/",
 "https://habr.com/ru/articles/1116464/",
-"https://habr.com/ru/companies/aenix/articles/1116434/",
-"https://habr.com/ru/companies/selectel/articles/1115594/",
-"https://habr.com/ru/articles/1116462/"
+"https://habr.com/ru/companies/aenix/articles/1116434/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_peterburgskij_biznes_stal",
+"https://www.cnews.ru/news/line/2026-12-09_70_novyh_bazovyh_stantsij_mts",
 "https://www.cnews.ru/news/line/2026-12-09_astra_cloud_i_mont_otkryvayut_partneram",
 "https://www.cnews.ru/news/line/2026-12-09_novosibirtsy_v_tri_raza_chashche",
 "https://www.cnews.ru/news/line/2026-12-09_reliz_mis_qms_262_skorost",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_kompaniya_infoteks_vypustila",
 "https://www.cnews.ru/news/line/2026-12-03_bolee_200_kompanij_protestirovali",
 "https://www.cnews.ru/news/line/2026-12-03_v_novyh_zhilyh_kompleksah",
-"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_2",
-"https://www.cnews.ru/news/line/2026-12-03_mws_cloud_zapustila_decision-model",
-"https://www.cnews.ru/news/line/2026-12-03_b2b-center_61_rossijskih_kompanij"
+"https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_2"
 ],
 "fails": 0
 },
