@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 45
+"fails": 46
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167032",
+"https://www.kommersant.ru/doc/9167019",
+"https://www.kommersant.ru/doc/9166303",
+"https://www.kommersant.ru/doc/9166294",
+"https://www.kommersant.ru/doc/9166306",
+"https://www.kommersant.ru/doc/9164826",
+"https://www.kommersant.ru/doc/9164807",
 "https://www.kommersant.ru/doc/9166993",
 "https://www.kommersant.ru/doc/9167004",
 "https://www.kommersant.ru/doc/9166283",
@@ -898,14 +905,7 @@
 "https://www.kommersant.ru/doc/9164799",
 "https://www.kommersant.ru/doc/9164797",
 "https://www.kommersant.ru/doc/9164788",
-"https://www.kommersant.ru/doc/9164784",
-"https://www.kommersant.ru/doc/9164785",
-"https://www.kommersant.ru/doc/9164789",
-"https://www.kommersant.ru/doc/9164830",
-"https://www.kommersant.ru/doc/9164829",
-"https://www.kommersant.ru/doc/9164828",
-"https://www.kommersant.ru/doc/9164827",
-"https://www.kommersant.ru/doc/9164825"
+"https://www.kommersant.ru/doc/9164784"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117580/",
+"https://habr.com/ru/articles/1117928/",
 "https://habr.com/ru/companies/skbkontur/articles/1113876/",
 "https://habr.com/ru/companies/selectel/articles/1117916/",
 "https://habr.com/ru/companies/glowbyte/articles/1117922/",
@@ -1917,9 +1919,7 @@
 "https://habr.com/ru/articles/1116194/",
 "https://habr.com/ru/articles/1116752/",
 "https://habr.com/ru/companies/diasoft_company/articles/1116040/",
-"https://habr.com/ru/articles/1116748/",
-"https://habr.com/ru/articles/1116744/",
-"https://habr.com/ru/articles/1116734/"
+"https://habr.com/ru/articles/1116748/"
 ],
 "fails": 0
 },
