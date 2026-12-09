@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 9
+"fails": 10
 },
 "minjust_extremist": {
 "seen": [
@@ -911,6 +911,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1900d83840490aa569533a",
+"rssexport.rbc.ru:sport:6b18fed3ba8dd6092500ce34",
+"rssexport.rbc.ru:politics:6b1901d592706873caf555b0",
 "rssexport.rbc.ru:society:6b18fe2c2aff0819d5db620c",
 "rssexport.rbc.ru:politics:6b18fc8fba8dd6092500ce29",
 "rssexport.rbc.ru:politics:6b18fbec92706873caf555ad",
@@ -1407,10 +1410,7 @@
 "rssexport.rbc.ru:politics:6b153ee9ada81f285da98e11",
 "rssexport.rbc.ru:politics:6b153e4fe15de6eb26b17e65",
 "rssexport.rbc.ru:society:6b153d9dada81f285da98e0c",
-"rssexport.rbc.ru:sport:6b15407f96bd1e34d0151c1b",
-"rssexport.rbc.ru:politics:6b153e6d102b24e114f09ff3",
-"rssexport.rbc.ru:sport:6a46961e9a79472d40eac258",
-"rssexport.rbc.ru:society:6b1527056e2158d91796a497"
+"rssexport.rbc.ru:sport:6b15407f96bd1e34d0151c1b"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117784/",
+"https://habr.com/ru/companies/meta-catalog/articles/1116616/",
 "https://habr.com/ru/companies/teamly/articles/1117336/",
 "https://habr.com/ru/articles/1117778/",
 "https://habr.com/ru/articles/1117776/",
@@ -1917,14 +1919,14 @@
 "https://habr.com/ru/articles/1116550/",
 "https://habr.com/ru/companies/cloud_ru/articles/1115770/",
 "https://habr.com/ru/articles/1116548/",
-"https://habr.com/ru/articles/1116540/",
-"https://habr.com/ru/articles/1116522/",
-"https://habr.com/ru/articles/1116530/"
+"https://habr.com/ru/articles/1116540/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_matritsa_otsifrovala_pervichnyj",
+"https://www.cnews.ru/news/line/2026-12-09_bell_integrator_fabricaoneai_realizovala",
 "https://www.cnews.ru/news/line/2026-12-09_shkolniki_iz_detskogo_tehnoparka",
 "https://www.cnews.ru/news/line/2026-12-09_rd-laboratoriya_rtk-tsod",
 "https://www.cnews.ru/news/line/2026-12-09_v_rossii_razrabotali_ii-trenazher",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_sbermobajl_zapustil_oplatu",
 "https://www.cnews.ru/news/line/2026-12-03_spros_na_oblachnye_servisy",
 "https://www.cnews.ru/news/line/2026-12-03_rossijskij_razrabotchik_programmnogo",
-"https://www.cnews.ru/news/top/2026-12-03_hakery_priruchili_nejroseti",
-"https://www.cnews.ru/news/line/2026-12-03_restart_i_safetech_lab_vypustili",
-"https://www.cnews.ru/news/line/2026-12-03_megafon_uskoril_mobilnyj"
+"https://www.cnews.ru/news/top/2026-12-03_hakery_priruchili_nejroseti"
 ],
 "fails": 0
 },
@@ -4410,6 +4410,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102900",
 "shot_shot/102899",
 "shot_shot/102897",
 "shot_shot/102894",
@@ -4908,8 +4909,7 @@
 "shot_shot/102083",
 "shot_shot/102082",
 "shot_shot/102081",
-"shot_shot/102080",
-"shot_shot/102079"
+"shot_shot/102080"
 ],
 "fails": 0
 }
