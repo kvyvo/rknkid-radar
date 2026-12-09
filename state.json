@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 34
+"fails": 35
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166972",
+"https://www.kommersant.ru/doc/9166975",
+"https://www.kommersant.ru/doc/9166937",
+"https://www.kommersant.ru/doc/9166946",
 "https://www.kommersant.ru/doc/9166968",
 "https://www.kommersant.ru/doc/9166907",
 "https://www.kommersant.ru/doc/9166942",
@@ -901,16 +905,13 @@
 "https://www.kommersant.ru/doc/9164783",
 "https://www.kommersant.ru/doc/9166581",
 "https://www.kommersant.ru/doc/9166282",
-"https://www.kommersant.ru/doc/9164781",
-"https://www.kommersant.ru/doc/9164779",
-"https://www.kommersant.ru/doc/9164776",
-"https://www.kommersant.ru/doc/9164764",
-"https://www.kommersant.ru/doc/9164765"
+"https://www.kommersant.ru/doc/9164781"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:radio:6b18f69bdbdba696f59ba878",
 "rssexport.rbc.ru:sport:6b191b9e7793e798d0cccf74",
 "rssexport.rbc.ru::6b1922f7cee93eeb48150199",
 "rssexport.rbc.ru:politics:6b191ca311cb9e41b5cff978",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b158389d88d02335c7c6f52",
 "rssexport.rbc.ru:politics:6b15832e6ddd4af070d10df8",
 "rssexport.rbc.ru:sport:6b1582a6a51b8cda62c7e6c6",
-"rssexport.rbc.ru:sport:6b1570bc400dc11a726609d2",
-"rssexport.rbc.ru:society:6b1569ac400dc11a726609c5"
+"rssexport.rbc.ru:sport:6b1570bc400dc11a726609d2"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117894/",
 "https://habr.com/ru/articles/1117884/",
 "https://habr.com/ru/articles/1117878/",
 "https://habr.com/ru/articles/1117880/",
@@ -1918,8 +1919,7 @@
 "https://habr.com/ru/articles/1116720/",
 "https://habr.com/ru/companies/getaclass/articles/1116714/",
 "https://habr.com/ru/articles/1116712/",
-"https://habr.com/ru/articles/1116710/",
-"https://habr.com/ru/companies/okdesk/articles/1114750/"
+"https://habr.com/ru/articles/1116710/"
 ],
 "fails": 0
 },
@@ -3401,6 +3401,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79968",
 "mash/79967",
 "mash/79965",
 "mash/79963",
@@ -3899,13 +3900,13 @@
 "mash/79279",
 "mash/79277",
 "mash/79276",
-"mash/79275",
-"mash/79274"
+"mash/79275"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51490",
 "bazabazon/51489",
 "bazabazon/51488",
 "bazabazon/51487",
@@ -4404,13 +4405,13 @@
 "bazabazon/50778",
 "bazabazon/50777",
 "bazabazon/50775",
-"bazabazon/50774",
-"bazabazon/50773"
+"bazabazon/50774"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102903",
 "shot_shot/102902",
 "shot_shot/102901",
 "shot_shot/102900",
@@ -4909,8 +4910,7 @@
 "shot_shot/102086",
 "shot_shot/102085",
 "shot_shot/102084",
-"shot_shot/102083",
-"shot_shot/102082"
+"shot_shot/102083"
 ],
 "fails": 0
 }
