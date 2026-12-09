@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 2
+"fails": 3
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166738",
 "https://www.kommersant.ru/doc/9166724",
 "https://www.kommersant.ru/doc/9166276",
 "https://www.kommersant.ru/doc/9166258",
@@ -904,8 +905,7 @@
 "https://www.kommersant.ru/doc/9164686",
 "https://www.kommersant.ru/doc/9164689",
 "https://www.kommersant.ru/doc/9164688",
-"https://www.kommersant.ru/doc/9164685",
-"https://www.kommersant.ru/doc/9164681"
+"https://www.kommersant.ru/doc/9164685"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117754/",
 "https://habr.com/ru/articles/1117752/",
 "https://habr.com/ru/articles/1117748/",
 "https://habr.com/ru/articles/1117716/",
@@ -1918,8 +1919,7 @@
 "https://habr.com/ru/articles/1116414/",
 "https://habr.com/ru/articles/1116468/",
 "https://habr.com/ru/articles/1116312/",
-"https://habr.com/ru/articles/1116464/",
-"https://habr.com/ru/companies/aenix/articles/1116434/"
+"https://habr.com/ru/articles/1116464/"
 ],
 "fails": 0
 },
@@ -4410,6 +4410,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102899",
 "shot_shot/102897",
 "shot_shot/102894",
 "shot_shot/102890",
@@ -4908,8 +4909,7 @@
 "shot_shot/102082",
 "shot_shot/102081",
 "shot_shot/102080",
-"shot_shot/102079",
-"shot_shot/102073"
+"shot_shot/102079"
 ],
 "fails": 0
 }
