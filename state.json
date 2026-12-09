@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 5
+"fails": 6
 },
 "minjust_extremist": {
 "seen": [
@@ -1420,6 +1420,18 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ssp-soft/articles/1115224/",
+"https://habr.com/ru/articles/1117766/",
+"https://habr.com/ru/companies/lansoft_career/articles/1117552/",
+"https://habr.com/ru/articles/1117764/",
+"https://habr.com/ru/companies/finam_broker/articles/1117286/",
+"https://habr.com/ru/companies/ruvds/articles/1116692/",
+"https://habr.com/ru/companies/ggsel/articles/1117700/",
+"https://habr.com/ru/articles/1116958/",
+"https://habr.com/ru/articles/1115686/",
+"https://habr.com/ru/articles/1117762/",
+"https://habr.com/ru/articles/1117760/",
+"https://habr.com/ru/articles/1117758/",
 "https://habr.com/ru/articles/1117660/",
 "https://habr.com/ru/articles/1117202/",
 "https://habr.com/ru/companies/mclouds/articles/1115998/",
@@ -1907,19 +1919,7 @@
 "https://habr.com/ru/articles/1116520/",
 "https://habr.com/ru/articles/1116518/",
 "https://habr.com/ru/articles/1116516/",
-"https://habr.com/ru/articles/1116504/",
-"https://habr.com/ru/articles/1116502/",
-"https://habr.com/ru/articles/1116390/",
-"https://habr.com/ru/articles/1116500/",
-"https://habr.com/ru/articles/1116488/",
-"https://habr.com/ru/articles/1116482/",
-"https://habr.com/ru/articles/1116478/",
-"https://habr.com/ru/articles/1116480/",
-"https://habr.com/ru/companies/profi_ru/articles/1116466/",
-"https://habr.com/ru/companies/ru_mts/articles/1116052/",
-"https://habr.com/ru/companies/ruvds/articles/1115818/",
-"https://habr.com/ru/articles/1116474/",
-"https://habr.com/ru/articles/1116470/"
+"https://habr.com/ru/articles/1116504/"
 ],
 "fails": 0
 },
