@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 26
+"fails": 27
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166913",
+"https://www.kommersant.ru/doc/9166291",
 "https://www.kommersant.ru/doc/9166898",
 "https://www.kommersant.ru/doc/9166872",
 "https://www.kommersant.ru/doc/9166901",
@@ -903,14 +905,13 @@
 "https://www.kommersant.ru/doc/9164710",
 "https://www.kommersant.ru/doc/9164746",
 "https://www.kommersant.ru/doc/9164735",
-"https://www.kommersant.ru/doc/9164740",
-"https://www.kommersant.ru/doc/9166579",
-"https://www.kommersant.ru/doc/9165977"
+"https://www.kommersant.ru/doc/9164740"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:radio:6b191394fe6cbed72e33cd5a",
 "rssexport.rbc.ru:society:6b1917053840490aa5695392",
 "rssexport.rbc.ru:politics:6b1914f43680cc4bedb9ba2b",
 "rssexport.rbc.ru:society:6b19138009ef9a350cf01340",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b1564ced88d02335c7c6f3e",
 "rssexport.rbc.ru:sport:6b156be4400dc11a726609c9",
 "rssexport.rbc.ru:society:6b156b62d88d02335c7c6f41",
-"rssexport.rbc.ru:politics:6b15653c1d2eea77cd20a1a1",
-"rssexport.rbc.ru:politics:6b155a610a2388cc639708fc"
+"rssexport.rbc.ru:politics:6b15653c1d2eea77cd20a1a1"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117842/",
+"https://habr.com/ru/companies/ruvds/articles/1116682/",
+"https://habr.com/ru/articles/1117840/",
 "https://habr.com/ru/articles/1117838/",
 "https://habr.com/ru/articles/1116148/",
 "https://habr.com/ru/articles/1117836/",
@@ -1916,10 +1919,7 @@
 "https://habr.com/ru/articles/1116690/",
 "https://habr.com/ru/articles/1116674/",
 "https://habr.com/ru/articles/1116672/",
-"https://habr.com/ru/articles/1116666/",
-"https://habr.com/ru/articles/1116662/",
-"https://habr.com/ru/articles/1116646/",
-"https://habr.com/ru/articles/1116652/"
+"https://habr.com/ru/articles/1116666/"
 ],
 "fails": 0
 },
