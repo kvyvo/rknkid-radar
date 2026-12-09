@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 47
+"fails": 48
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166330",
+"https://www.kommersant.ru/doc/9166324",
+"https://www.kommersant.ru/doc/9164801",
+"https://www.kommersant.ru/doc/9164800",
+"https://www.kommersant.ru/doc/9164799",
+"https://www.kommersant.ru/doc/9164797",
+"https://www.kommersant.ru/doc/9164788",
+"https://www.kommersant.ru/doc/9164784",
 "https://www.kommersant.ru/doc/9167037",
 "https://www.kommersant.ru/doc/9164785",
 "https://www.kommersant.ru/doc/9164789",
@@ -897,20 +905,14 @@
 "https://www.kommersant.ru/doc/9164842",
 "https://www.kommersant.ru/doc/9164840",
 "https://www.kommersant.ru/doc/9164838",
-"https://www.kommersant.ru/doc/9164836",
-"https://www.kommersant.ru/doc/9164837",
-"https://www.kommersant.ru/doc/9164835",
-"https://www.kommersant.ru/doc/9164834",
-"https://www.kommersant.ru/doc/9164832",
-"https://www.kommersant.ru/doc/9164833",
-"https://www.kommersant.ru/doc/9164831",
-"https://www.kommersant.ru/doc/9164804",
-"https://www.kommersant.ru/doc/9164802"
+"https://www.kommersant.ru/doc/9164836"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1935e2fe6cbed72e33cdd3",
+"rssexport.rbc.ru:sport:6b192fa374ae7e073c813a09",
 "rssexport.rbc.ru:politics:6b1933bcd9024be90fceca4f",
 "rssexport.rbc.ru:quote:6b1922628de550051684e6e4",
 "rssexport.rbc.ru:technology_and_media:6b19340111cb9e41b5cff9d6",
@@ -1408,9 +1410,7 @@
 "rssexport.rbc.ru:society:6b1598cd0a2388cc63970936",
 "rssexport.rbc.ru:sport:6b15a7c9ecbdc61524bc2515",
 "rssexport.rbc.ru:politics:6b15b0d9ecbdc61524bc251e",
-"rssexport.rbc.ru:sport:6b15aae5e51d3d9c0afa53ff",
-"rssexport.rbc.ru:politics:6b15b133f6d1db2c2c501977",
-"rssexport.rbc.ru:finances:6b15a30a6ddd4af070d10e0a"
+"rssexport.rbc.ru:sport:6b15aae5e51d3d9c0afa53ff"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117672/",
 "https://habr.com/ru/articles/1117934/",
 "https://habr.com/ru/articles/1117580/",
 "https://habr.com/ru/articles/1117928/",
@@ -1918,13 +1919,14 @@
 "https://habr.com/ru/articles/1116750/",
 "https://habr.com/ru/companies/spacevm/articles/1114886/",
 "https://habr.com/ru/articles/1116194/",
-"https://habr.com/ru/articles/1116752/",
-"https://habr.com/ru/companies/diasoft_company/articles/1116040/"
+"https://habr.com/ru/articles/1116752/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-03_rossiyane_po-krupnomu_vzlomali",
+"https://www.cnews.ru/news/top/2026-12-03_novye_aktsionery_znamenitoj",
 "https://www.cnews.ru/news/line/2026-12-09_rozygrysh_novogodnego_milliarda",
 "https://www.cnews.ru/news/line/2026-12-09_aguikki_i_knomary_sozdadut_edinyj",
 "https://www.cnews.ru/news/line/2026-12-09_octo_unit_razvernula_v_timeweb_cloud",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/top/2026-11-27_putin_na_smartfonah_dolzhno",
 "https://www.cnews.ru/news/line/2026-12-03_vk_tech_dobavila_v_vk_object_storage",
 "https://www.cnews.ru/news/line/2026-12-03_mts_vnedrila_bystruyu_avtorizatsiyu",
-"https://www.cnews.ru/news/line/2026-12-03_tochka_bank_avtomatiziroval",
-"https://www.cnews.ru/news/line/2026-12-03_issledovanie_mws_rynok_po",
-"https://www.cnews.ru/news/line/2026-12-03_sdek_zapustil_tarif_posylka"
+"https://www.cnews.ru/news/line/2026-12-03_tochka_bank_avtomatiziroval"
 ],
 "fails": 0
 },
