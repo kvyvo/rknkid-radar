@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 0
+"fails": 1
 },
 "minjust_extremist": {
 "seen": [
@@ -911,6 +911,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b18f3fa89cabbe2c1e0c76b",
 "rssexport.rbc.ru:politics:6b18f12e2aff0819d5db61ab",
 "rssexport.rbc.ru:politics:6b18efa3ba8dd6092500cdbf",
 "rssexport.rbc.ru:politics:6b18ec0785cb43a29c2f3ed8",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:sport:6b15303670ba36ef46e04aef",
 "rssexport.rbc.ru:society:6b15349bac42038f699a4994",
 "rssexport.rbc.ru:technology_and_media:6b15327c63dd85c73c53b804",
-"rssexport.rbc.ru:politics:6b152f77ada81f285da98dd6",
-"rssexport.rbc.ru:politics:6b1532b163dd85c73c53b806"
+"rssexport.rbc.ru:politics:6b152f77ada81f285da98dd6"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117716/",
+"https://habr.com/ru/companies/ggsel/articles/1117696/",
+"https://habr.com/ru/articles/1117746/",
+"https://habr.com/ru/articles/1117744/",
 "https://habr.com/ru/articles/1117732/",
 "https://habr.com/ru/companies/otus/articles/1117122/",
 "https://habr.com/ru/articles/1117742/",
@@ -1915,11 +1919,7 @@
 "https://habr.com/ru/articles/1116464/",
 "https://habr.com/ru/companies/aenix/articles/1116434/",
 "https://habr.com/ru/companies/selectel/articles/1115594/",
-"https://habr.com/ru/articles/1116462/",
-"https://habr.com/ru/articles/1116422/",
-"https://habr.com/ru/companies/hostes/articles/1116448/",
-"https://habr.com/ru/articles/1116356/",
-"https://habr.com/ru/articles/1116344/"
+"https://habr.com/ru/articles/1116462/"
 ],
 "fails": 0
 },
