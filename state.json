@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166255",
 "https://www.kommersant.ru/doc/9166693",
 "https://www.kommersant.ru/doc/9166681",
 "https://www.kommersant.ru/doc/9166235",
@@ -904,8 +905,7 @@
 "https://www.kommersant.ru/doc/9166254",
 "https://www.kommersant.ru/doc/9166264",
 "https://www.kommersant.ru/doc/9166246",
-"https://www.kommersant.ru/doc/9166250",
-"https://www.kommersant.ru/doc/9166261"
+"https://www.kommersant.ru/doc/9166250"
 ],
 "fails": 0
 },
@@ -1925,6 +1925,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_chukotka_lidiruet_v_rossii",
 "https://www.cnews.ru/news/line/2026-12-09_mts_rasshirila_set_na_trasse",
 "https://www.cnews.ru/news/line/2026-12-09_35_smartfonov_kolymchan_podderzhivayut",
 "https://www.cnews.ru/news/line/2026-12-09_kazhdyj_tretij_smartfon_v",
@@ -2423,8 +2424,7 @@
 "https://www.cnews.ru/news/top/2026-11-26_rabotniki_vsemirno_izvestnogo",
 "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij",
 "https://www.cnews.ru/news/line/2026-12-03_mts_obespechila_lte_eshche_odin",
-"https://www.cnews.ru/news/line/2026-12-03_primortsy_stali_v_pyat_raz",
-"https://www.cnews.ru/news/line/2026-12-03_transportnye_i_torgovye"
+"https://www.cnews.ru/news/line/2026-12-03_primortsy_stali_v_pyat_raz"
 ],
 "fails": 0
 },
