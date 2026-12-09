@@ -403,6 +403,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166660",
 "https://www.kommersant.ru/doc/9166648",
 "https://www.kommersant.ru/doc/9166645",
 "https://www.kommersant.ru/doc/9166633",
@@ -901,8 +902,7 @@
 "https://www.kommersant.ru/doc/9166097",
 "https://www.kommersant.ru/doc/9166055",
 "https://www.kommersant.ru/doc/9164652",
-"https://www.kommersant.ru/doc/9164654",
-"https://www.kommersant.ru/doc/9164639"
+"https://www.kommersant.ru/doc/9164654"
 ],
 "fails": 0
 },
@@ -1417,6 +1417,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117604/",
 "https://habr.com/ru/companies/ispsystem/articles/1117720/",
 "https://habr.com/ru/articles/1117718/",
 "https://habr.com/ru/articles/1117426/",
@@ -1915,13 +1916,13 @@
 "https://habr.com/ru/articles/1116410/",
 "https://habr.com/ru/articles/1116408/",
 "https://habr.com/ru/articles/1116396/",
-"https://habr.com/ru/articles/1116394/",
-"https://habr.com/ru/articles/1116388/"
+"https://habr.com/ru/articles/1116394/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_sahalinskaya_oblast_voshla",
 "https://www.cnews.ru/news/line/2026-12-09_eltex_vypustil_versiyu_13_sistemu",
 "https://www.cnews.ru/news/line/2026-12-09_hakery_za_mesyats_vzlomali",
 "https://www.cnews.ru/news/line/2026-12-09_goznak_i_tokeon_gotovyat",
@@ -2420,8 +2421,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_transportnye_i_torgovye",
 "https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_1",
 "https://www.cnews.ru/news/line/2026-12-03_mniirs_razrabotal_aviatsionnuyu",
-"https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili",
-"https://www.cnews.ru/news/line/2026-12-03_turisty_na_altajskoj_ekotrope"
+"https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili"
 ],
 "fails": 0
 },
