@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 16
+"fails": 17
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166845",
+"https://www.kommersant.ru/doc/9166580",
+"https://www.kommersant.ru/doc/9166290",
+"https://www.kommersant.ru/doc/9166279",
 "https://www.kommersant.ru/doc/9166840",
 "https://www.kommersant.ru/doc/9166835",
 "https://www.kommersant.ru/doc/9166247",
@@ -901,16 +905,15 @@
 "https://www.kommersant.ru/doc/9164725",
 "https://www.kommersant.ru/doc/9164718",
 "https://www.kommersant.ru/doc/9164720",
-"https://www.kommersant.ru/doc/9164711",
-"https://www.kommersant.ru/doc/9164706",
-"https://www.kommersant.ru/doc/9164705",
-"https://www.kommersant.ru/doc/9164701",
-"https://www.kommersant.ru/doc/9164702"
+"https://www.kommersant.ru/doc/9164711"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b19069dc7eec9bac2b0f83d",
+"rssexport.rbc.ru:politics:6b19077a0086b5637c5d3fd8",
+"rssexport.rbc.ru:politics:6b190391031df434a559385b",
 "rssexport.rbc.ru:politics:6b190a6f32eb4efcdd1ac08d",
 "rssexport.rbc.ru:sport:6b1903b80b7cff29cdfde4f6",
 "rssexport.rbc.ru:politics:6b1907ff0b7cff29cdfde50a",
@@ -1407,10 +1410,7 @@
 "rssexport.rbc.ru:economics:6b154fcc6bd6aa3a732b3823",
 "rssexport.rbc.ru:sport:6b1549310079384f4b866619",
 "rssexport.rbc.ru:economics:6b15452763dd85c73c53b831",
-"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
-"rssexport.rbc.ru:politics:6b1547848f83e49bf525e0cd",
-"rssexport.rbc.ru:politics:6b15469d59a8bb285e5da9d9",
-"rssexport.rbc.ru:politics:6b15463563dd85c73c53b83f"
+"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/timeweb/articles/1107338/",
 "https://habr.com/ru/articles/1115476/",
 "https://habr.com/ru/companies/selectel/articles/1114742/",
 "https://habr.com/ru/companies/F6/articles/1117416/",
@@ -1918,13 +1919,14 @@
 "https://habr.com/ru/articles/1116584/",
 "https://habr.com/ru/articles/1116612/",
 "https://habr.com/ru/companies/ru_mts/articles/1115948/",
-"https://habr.com/ru/companies/bothub/articles/1116610/",
-"https://habr.com/ru/companies/globalsign/articles/1116606/"
+"https://habr.com/ru/companies/bothub/articles/1116610/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_mts_obyavila_o_zapuske_5g",
+"https://www.cnews.ru/news/line/2026-12-09_v_rustore_poyavilsya_keshbek_za",
 "https://www.cnews.ru/news/line/2026-12-09_v_bankomatah_mts_banka",
 "https://www.cnews.ru/news/top/2026-12-03_sobstvennaya_sotsset_sberbanka",
 "https://www.cnews.ru/news/line/2026-12-09_arenadata_narashchivaet_temp_sobstvennyh",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_volgogradskij_biznes_uvelichil",
 "https://www.cnews.ru/news/line/2026-12-03_hhru_za_god_v_62_rossijskih",
 "https://www.cnews.ru/news/line/2026-12-03_megafon_pomozhet_otsledit",
-"https://www.cnews.ru/news/line/2026-12-03_datark_i_yakutiya_dogovorilis",
-"https://www.cnews.ru/news/line/2026-12-03_sber_nachal_gotovit_ii-redaktorov",
-"https://www.cnews.ru/news/top/2026-11-27_lyudi_nam_bolshe_ne_nuzhny"
+"https://www.cnews.ru/news/line/2026-12-03_datark_i_yakutiya_dogovorilis"
 ],
 "fails": 0
 },
