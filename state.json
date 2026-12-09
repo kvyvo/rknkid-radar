@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 18
+"fails": 19
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166861",
+"https://www.kommersant.ru/doc/9166800",
 "https://www.kommersant.ru/doc/9166845",
 "https://www.kommersant.ru/doc/9166580",
 "https://www.kommersant.ru/doc/9166290",
@@ -903,14 +905,13 @@
 "https://www.kommersant.ru/doc/9164727",
 "https://www.kommersant.ru/doc/9164704",
 "https://www.kommersant.ru/doc/9164725",
-"https://www.kommersant.ru/doc/9164718",
-"https://www.kommersant.ru/doc/9164720",
-"https://www.kommersant.ru/doc/9164711"
+"https://www.kommersant.ru/doc/9164718"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
 "rssexport.rbc.ru:politics:6b18fba20525e4ffd4469efd",
 "rssexport.rbc.ru:politics:6b1902fd0086b5637c5d3fb5",
 "rssexport.rbc.ru:society:6b19069dc7eec9bac2b0f83d",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:politics:6b1553c2080b3e925a95e789",
 "rssexport.rbc.ru:society:6b1550690d2d921555b656c6",
 "rssexport.rbc.ru:sport:6b1547418f83e49bf525e0cb",
-"rssexport.rbc.ru:economics:6b154fcc6bd6aa3a732b3823",
-"rssexport.rbc.ru:sport:6b1549310079384f4b866619"
+"rssexport.rbc.ru:economics:6b154fcc6bd6aa3a732b3823"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/rgs_it/articles/1117814/",
 "https://habr.com/ru/articles/1117810/",
 "https://habr.com/ru/companies/innostage/articles/1117808/",
 "https://habr.com/ru/articles/1117806/",
@@ -1918,13 +1919,15 @@
 "https://habr.com/ru/articles/1116628/",
 "https://habr.com/ru/articles/1116626/",
 "https://habr.com/ru/articles/1116622/",
-"https://habr.com/ru/articles/1116618/",
-"https://habr.com/ru/articles/1116584/"
+"https://habr.com/ru/articles/1116618/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_diasoft_dobavil_novye",
+"https://www.cnews.ru/news/line/2026-12-09_bizone_pam_28_podderzhka_rutoken",
+"https://www.cnews.ru/news/line/2026-12-09_s-terra_shlyuz_obespechil",
 "https://www.cnews.ru/news/line/2026-12-09_mts_obyavila_o_zapuske_5g",
 "https://www.cnews.ru/news/line/2026-12-09_v_rustore_poyavilsya_keshbek_za",
 "https://www.cnews.ru/news/line/2026-12-09_v_bankomatah_mts_banka",
@@ -2421,10 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_stavropole_lider_po_vnedreniyu",
 "https://www.cnews.ru/news/line/2026-12-04_omnidata_rasshiryaet_otraslevoe",
 "https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval",
-"https://www.cnews.ru/news/line/2026-12-03_volgogradskij_biznes_uvelichil",
-"https://www.cnews.ru/news/line/2026-12-03_hhru_za_god_v_62_rossijskih",
-"https://www.cnews.ru/news/line/2026-12-03_megafon_pomozhet_otsledit",
-"https://www.cnews.ru/news/line/2026-12-03_datark_i_yakutiya_dogovorilis"
+"https://www.cnews.ru/news/line/2026-12-03_volgogradskij_biznes_uvelichil"
 ],
 "fails": 0
 },
