@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64692/",
 "http://duma.gov.ru/news/64690/",
 "http://duma.gov.ru/news/64684/",
 "http://duma.gov.ru/news/64682/",
@@ -403,6 +404,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166659",
+"https://www.kommersant.ru/doc/9166644",
+"https://www.kommersant.ru/doc/9166636",
+"https://www.kommersant.ru/doc/9166635",
+"https://www.kommersant.ru/doc/9166612",
 "https://www.kommersant.ru/doc/9166649",
 "https://www.kommersant.ru/doc/9166660",
 "https://www.kommersant.ru/doc/9166648",
@@ -897,12 +903,7 @@
 "https://www.kommersant.ru/doc/9166037",
 "https://www.kommersant.ru/doc/9166110",
 "https://www.kommersant.ru/doc/9166093",
-"https://www.kommersant.ru/doc/9164645",
-"https://www.kommersant.ru/doc/9164647",
-"https://www.kommersant.ru/doc/9166084",
-"https://www.kommersant.ru/doc/9166097",
-"https://www.kommersant.ru/doc/9166055",
-"https://www.kommersant.ru/doc/9164652"
+"https://www.kommersant.ru/doc/9164645"
 ],
 "fails": 0
 },
@@ -1417,6 +1418,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1116592/",
 "https://habr.com/ru/articles/1117702/",
 "https://habr.com/ru/articles/1117724/",
 "https://habr.com/ru/articles/1117604/",
@@ -1915,8 +1917,7 @@
 "https://habr.com/ru/companies/redatlas/articles/1116424/",
 "https://habr.com/ru/articles/1116418/",
 "https://habr.com/ru/articles/1116412/",
-"https://habr.com/ru/articles/1116410/",
-"https://habr.com/ru/articles/1116408/"
+"https://habr.com/ru/articles/1116410/"
 ],
 "fails": 0
 },
