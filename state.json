@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 20
+"fails": 21
 },
 "minjust_extremist": {
 "seen": [
@@ -911,6 +911,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8",
 "rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
 "rssexport.rbc.ru:sport:6b190c858de550051684e5f5",
 "rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:society:6b1555330079384f4b866622",
 "rssexport.rbc.ru:politics:6b1550f8400dc11a72660994",
 "rssexport.rbc.ru:politics:6b1548bc873c684a148e2405",
-"rssexport.rbc.ru:politics:6b1553c2080b3e925a95e789",
-"rssexport.rbc.ru:society:6b1550690d2d921555b656c6"
+"rssexport.rbc.ru:politics:6b1553c2080b3e925a95e789"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/kryptonite/articles/1117804/",
+"https://habr.com/ru/articles/1117822/",
+"https://habr.com/ru/companies/nanosoft/articles/1117818/",
 "https://habr.com/ru/articles/1117816/",
 "https://habr.com/ru/articles/1115120/",
 "https://habr.com/ru/companies/rgs_it/articles/1117814/",
@@ -1916,15 +1919,14 @@
 "https://habr.com/ru/articles/1116608/",
 "https://habr.com/ru/articles/1116636/",
 "https://habr.com/ru/articles/1116632/",
-"https://habr.com/ru/articles/1116402/",
-"https://habr.com/ru/articles/1116634/",
-"https://habr.com/ru/articles/1116628/",
-"https://habr.com/ru/articles/1116626/"
+"https://habr.com/ru/articles/1116402/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-08_sady_stavropolya_pereveli",
+"https://www.cnews.ru/news/line/2026-12-09_v_panorama_vision_uskorena_obrabotka",
 "https://www.cnews.ru/news/line/2026-12-09_diasoft_dobavil_novye",
 "https://www.cnews.ru/news/line/2026-12-09_bizone_pam_28_podderzhka_rutoken",
 "https://www.cnews.ru/news/line/2026-12-09_s-terra_shlyuz_obespechil",
@@ -2422,9 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_efsol_razrabotali_servis_korporativnogo",
 "https://www.cnews.ru/news/line/2026-12-03_astrahanskie_kompanii_narashchivayut",
 "https://www.cnews.ru/news/line/2026-12-03_stavropole_lider_po_vnedreniyu",
-"https://www.cnews.ru/news/line/2026-12-04_omnidata_rasshiryaet_otraslevoe",
-"https://www.cnews.ru/news/line/2026-12-03_rutsentr_konsolidiroval",
-"https://www.cnews.ru/news/line/2026-12-03_volgogradskij_biznes_uvelichil"
+"https://www.cnews.ru/news/line/2026-12-04_omnidata_rasshiryaet_otraslevoe"
 ],
 "fails": 0
 },
@@ -3400,6 +3400,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79962",
 "mash/79961",
 "mash/79958",
 "mash/79956",
@@ -3898,8 +3899,7 @@
 "mash/79274",
 "mash/79273",
 "mash/79272",
-"mash/79267",
-"mash/79265"
+"mash/79267"
 ],
 "fails": 0
 },
@@ -4410,6 +4410,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102902",
 "shot_shot/102901",
 "shot_shot/102900",
 "shot_shot/102899",
@@ -4908,8 +4909,7 @@
 "shot_shot/102085",
 "shot_shot/102084",
 "shot_shot/102083",
-"shot_shot/102082",
-"shot_shot/102081"
+"shot_shot/102082"
 ],
 "fails": 0
 }
