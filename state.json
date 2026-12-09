@@ -406,6 +406,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166724",
 "https://www.kommersant.ru/doc/9166276",
 "https://www.kommersant.ru/doc/9166258",
 "https://www.kommersant.ru/doc/9166254",
@@ -904,13 +905,13 @@
 "https://www.kommersant.ru/doc/9164689",
 "https://www.kommersant.ru/doc/9164688",
 "https://www.kommersant.ru/doc/9164685",
-"https://www.kommersant.ru/doc/9164681",
-"https://www.kommersant.ru/doc/9164683"
+"https://www.kommersant.ru/doc/9164681"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b18f12e2aff0819d5db61ab",
 "rssexport.rbc.ru:politics:6b18efa3ba8dd6092500cdbf",
 "rssexport.rbc.ru:politics:6b18ec0785cb43a29c2f3ed8",
 "rssexport.rbc.ru:business:6b18dd7040abd98c7bf63766",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:society:6b15349bac42038f699a4994",
 "rssexport.rbc.ru:technology_and_media:6b15327c63dd85c73c53b804",
 "rssexport.rbc.ru:politics:6b152f77ada81f285da98dd6",
-"rssexport.rbc.ru:politics:6b1532b163dd85c73c53b806",
-"rssexport.rbc.ru:politics:6b15319970ba36ef46e04af1"
+"rssexport.rbc.ru:politics:6b1532b163dd85c73c53b806"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117732/",
+"https://habr.com/ru/companies/otus/articles/1117122/",
+"https://habr.com/ru/articles/1117742/",
 "https://habr.com/ru/articles/1117740/",
 "https://habr.com/ru/articles/1117738/",
 "https://habr.com/ru/articles/1117224/",
@@ -1916,15 +1919,13 @@
 "https://habr.com/ru/articles/1116422/",
 "https://habr.com/ru/companies/hostes/articles/1116448/",
 "https://habr.com/ru/articles/1116356/",
-"https://habr.com/ru/articles/1116344/",
-"https://habr.com/ru/articles/1116444/",
-"https://habr.com/ru/articles/1116442/",
-"https://habr.com/ru/articles/1116438/"
+"https://habr.com/ru/articles/1116344/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_astra_cloud_i_mont_otkryvayut_partneram",
 "https://www.cnews.ru/news/line/2026-12-09_novosibirtsy_v_tri_raza_chashche",
 "https://www.cnews.ru/news/line/2026-12-09_reliz_mis_qms_262_skorost",
 "https://www.cnews.ru/news/line/2026-12-09_polzovateli_smogut_vybrat",
@@ -2423,13 +2424,13 @@
 "https://www.cnews.ru/news/line/2026-12-03_v_novyh_zhilyh_kompleksah",
 "https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_2",
 "https://www.cnews.ru/news/line/2026-12-03_mws_cloud_zapustila_decision-model",
-"https://www.cnews.ru/news/line/2026-12-03_b2b-center_61_rossijskih_kompanij",
-"https://www.cnews.ru/news/line/2026-12-03_gruppa_t-tehnologii_predstavila"
+"https://www.cnews.ru/news/line/2026-12-03_b2b-center_61_rossijskih_kompanij"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28867",
 "kod_ru/28866",
 "kod_ru/28865",
 "kod_ru/28864",
@@ -2928,8 +2929,7 @@
 "kod_ru/28356",
 "kod_ru/28355",
 "kod_ru/28354",
-"kod_ru/28353",
-"kod_ru/28352"
+"kod_ru/28353"
 ],
 "fails": 0
 },
@@ -3905,6 +3905,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51484",
 "bazabazon/51483",
 "bazabazon/51480",
 "bazabazon/51479",
@@ -4403,8 +4404,7 @@
 "bazabazon/50772",
 "bazabazon/50771",
 "bazabazon/50769",
-"bazabazon/50768",
-"bazabazon/50767"
+"bazabazon/50768"
 ],
 "fails": 0
 },
