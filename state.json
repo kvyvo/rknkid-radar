@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 43
+"fails": 44
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167026",
+"https://www.kommersant.ru/doc/9167028",
+"https://www.kommersant.ru/doc/9164809",
 "https://www.kommersant.ru/doc/9164811",
 "https://www.kommersant.ru/doc/9167015",
 "https://www.kommersant.ru/doc/9167013",
@@ -902,15 +905,13 @@
 "https://www.kommersant.ru/doc/9164807",
 "https://www.kommersant.ru/doc/9166303",
 "https://www.kommersant.ru/doc/9166294",
-"https://www.kommersant.ru/doc/9166306",
-"https://www.kommersant.ru/doc/9166283",
-"https://www.kommersant.ru/doc/9164790",
-"https://www.kommersant.ru/doc/9164796"
+"https://www.kommersant.ru/doc/9166306"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1930ddd9024be90fceca42",
 "rssexport.rbc.ru:politics:6b192ef6664d827ec37d8f9f",
 "rssexport.rbc.ru:politics:6b192e0364af1f7ec35cf7b7",
 "rssexport.rbc.ru:politics:6b191ff08de550051684e6b7",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:finances:6b15915919e3587de1c130ca",
 "rssexport.rbc.ru:politics:6b15a72c41973964e9c67d71",
 "rssexport.rbc.ru:sport:6b15a7a11d2eea77cd20a1e6",
-"rssexport.rbc.ru:business:6b15a721f6d1db2c2c50196f",
-"rssexport.rbc.ru:politics:6b15973441973964e9c67d6b"
+"rssexport.rbc.ru:business:6b15a721f6d1db2c2c50196f"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/skbkontur/articles/1113876/",
 "https://habr.com/ru/companies/selectel/articles/1117916/",
 "https://habr.com/ru/companies/glowbyte/articles/1117922/",
 "https://habr.com/ru/articles/1117876/",
@@ -1918,8 +1919,7 @@
 "https://habr.com/ru/companies/diasoft_company/articles/1116040/",
 "https://habr.com/ru/articles/1116748/",
 "https://habr.com/ru/articles/1116744/",
-"https://habr.com/ru/articles/1116734/",
-"https://habr.com/ru/articles/1116740/"
+"https://habr.com/ru/articles/1116734/"
 ],
 "fails": 0
 },
@@ -3402,6 +3402,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79978",
 "mash/79969",
 "mash/79968",
 "mash/79967",
@@ -3900,8 +3901,7 @@
 "mash/79282",
 "mash/79281",
 "mash/79279",
-"mash/79277",
-"mash/79276"
+"mash/79277"
 ],
 "fails": 0
 },
