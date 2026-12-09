@@ -282,7 +282,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 21
+"fails": 22
 },
 "minjust_extremist": {
 "seen": [
@@ -406,6 +406,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166869",
+"https://www.kommersant.ru/doc/9166856",
+"https://www.kommersant.ru/doc/9166885",
 "https://www.kommersant.ru/doc/9166867",
 "https://www.kommersant.ru/doc/9166861",
 "https://www.kommersant.ru/doc/9166800",
@@ -902,15 +905,13 @@
 "https://www.kommersant.ru/doc/9166291",
 "https://www.kommersant.ru/doc/9164733",
 "https://www.kommersant.ru/doc/9164734",
-"https://www.kommersant.ru/doc/9164732",
-"https://www.kommersant.ru/doc/9164727",
-"https://www.kommersant.ru/doc/9164704",
-"https://www.kommersant.ru/doc/9164725"
+"https://www.kommersant.ru/doc/9164732"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:finances:6b1910518de550051684e60a",
 "rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8",
 "rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
 "rssexport.rbc.ru:sport:6b190c858de550051684e5f5",
@@ -1409,8 +1410,7 @@
 "rssexport.rbc.ru:business:6b154ee38f83e49bf525e0da",
 "rssexport.rbc.ru:society:6b1555330079384f4b866622",
 "rssexport.rbc.ru:politics:6b1550f8400dc11a72660994",
-"rssexport.rbc.ru:politics:6b1548bc873c684a148e2405",
-"rssexport.rbc.ru:politics:6b1553c2080b3e925a95e789"
+"rssexport.rbc.ru:politics:6b1548bc873c684a148e2405"
 ],
 "fails": 0
 },
@@ -1420,6 +1420,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/selectel/articles/1117826/",
 "https://habr.com/ru/companies/kryptonite/articles/1117804/",
 "https://habr.com/ru/articles/1117822/",
 "https://habr.com/ru/companies/nanosoft/articles/1117818/",
@@ -1918,13 +1919,13 @@
 "https://habr.com/ru/articles/1116638/",
 "https://habr.com/ru/articles/1116608/",
 "https://habr.com/ru/articles/1116636/",
-"https://habr.com/ru/articles/1116632/",
-"https://habr.com/ru/articles/1116402/"
+"https://habr.com/ru/articles/1116632/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_verstaio_zapustil_dlya_korporativnyh",
 "https://www.cnews.ru/news/line/2026-12-08_sady_stavropolya_pereveli",
 "https://www.cnews.ru/news/line/2026-12-09_v_panorama_vision_uskorena_obrabotka",
 "https://www.cnews.ru/news/line/2026-12-09_diasoft_dobavil_novye",
@@ -2423,8 +2424,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_v_derevne_sibirskih_tatar",
 "https://www.cnews.ru/news/line/2026-12-03_efsol_razrabotali_servis_korporativnogo",
 "https://www.cnews.ru/news/line/2026-12-03_astrahanskie_kompanii_narashchivayut",
-"https://www.cnews.ru/news/line/2026-12-03_stavropole_lider_po_vnedreniyu",
-"https://www.cnews.ru/news/line/2026-12-04_omnidata_rasshiryaet_otraslevoe"
+"https://www.cnews.ru/news/line/2026-12-03_stavropole_lider_po_vnedreniyu"
 ],
 "fails": 0
 },
@@ -3905,6 +3905,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51488",
 "bazabazon/51487",
 "bazabazon/51486",
 "bazabazon/51484",
@@ -4403,8 +4404,7 @@
 "bazabazon/50775",
 "bazabazon/50774",
 "bazabazon/50773",
-"bazabazon/50772",
-"bazabazon/50771"
+"bazabazon/50772"
 ],
 "fails": 0
 },
