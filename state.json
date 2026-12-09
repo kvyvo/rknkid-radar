@@ -908,6 +908,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b175bcd30bbd9bc91e7b572",
 "rssexport.rbc.ru:society:6b18c8abf755711f535a6343",
 "rssexport.rbc.ru:politics:6b18c972ba8dd6092500cd71",
 "rssexport.rbc.ru:society:6b1839edef76a492f7332604",
@@ -1406,8 +1407,7 @@
 "rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
 "rssexport.rbc.ru:politics:6b150ae663dd85c73c53b7ba",
 "rssexport.rbc.ru:society:6b1505b2fde21a8ffc3b7ecf",
-"rssexport.rbc.ru:society:6b15082463dd85c73c53b7b6",
-"rssexport.rbc.ru:society:6b1504816e2158d91796a460"
+"rssexport.rbc.ru:society:6b15082463dd85c73c53b7b6"
 ],
 "fails": 0
 },
@@ -1922,6 +1922,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_eltex_vypustil_versiyu_13_sistemu",
 "https://www.cnews.ru/news/line/2026-12-09_hakery_za_mesyats_vzlomali",
 "https://www.cnews.ru/news/line/2026-12-09_goznak_i_tokeon_gotovyat",
 "https://www.cnews.ru/news/top/2026-12-08_investgruppa_iz_90-h_ishchet",
@@ -2420,8 +2421,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_chislo_nezhelatelnyh_zvonkov_1",
 "https://www.cnews.ru/news/line/2026-12-03_mniirs_razrabotal_aviatsionnuyu",
 "https://www.cnews.ru/news/top/2026-11-26_sozdateli_astra_linux_udvoili",
-"https://www.cnews.ru/news/line/2026-12-03_turisty_na_altajskoj_ekotrope",
-"https://www.cnews.ru/news/line/2026-12-03_mintsifry_uzhe_ispolzuemye"
+"https://www.cnews.ru/news/line/2026-12-03_turisty_na_altajskoj_ekotrope"
 ],
 "fails": 0
 },
