@@ -417,6 +417,41 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167171",
+"https://www.kommersant.ru/doc/9166808",
+"https://www.kommersant.ru/doc/9166786",
+"https://www.kommersant.ru/doc/9166763",
+"https://www.kommersant.ru/doc/9166754",
+"https://www.kommersant.ru/doc/9166767",
+"https://www.kommersant.ru/doc/9166738",
+"https://www.kommersant.ru/doc/9166724",
+"https://www.kommersant.ru/doc/9166702",
+"https://www.kommersant.ru/doc/9166708",
+"https://www.kommersant.ru/doc/9166693",
+"https://www.kommersant.ru/doc/9166681",
+"https://www.kommersant.ru/doc/9166682",
+"https://www.kommersant.ru/doc/9166571",
+"https://www.kommersant.ru/doc/9166576",
+"https://www.kommersant.ru/doc/9166276",
+"https://www.kommersant.ru/doc/9166258",
+"https://www.kommersant.ru/doc/9166254",
+"https://www.kommersant.ru/doc/9166264",
+"https://www.kommersant.ru/doc/9166246",
+"https://www.kommersant.ru/doc/9166250",
+"https://www.kommersant.ru/doc/9166261",
+"https://www.kommersant.ru/doc/9166255",
+"https://www.kommersant.ru/doc/9166235",
+"https://www.kommersant.ru/doc/9166233",
+"https://www.kommersant.ru/doc/9166205",
+"https://www.kommersant.ru/doc/9166232",
+"https://www.kommersant.ru/doc/9166154",
+"https://www.kommersant.ru/doc/9166207",
+"https://www.kommersant.ru/doc/9166223",
+"https://www.kommersant.ru/doc/9166217",
+"https://www.kommersant.ru/doc/9166186",
+"https://www.kommersant.ru/doc/9166225",
+"https://www.kommersant.ru/doc/9166189",
+"https://www.kommersant.ru/doc/9166204",
 "https://www.kommersant.ru/doc/9167144",
 "https://www.kommersant.ru/doc/9166676",
 "https://www.kommersant.ru/doc/9166663",
@@ -881,47 +916,13 @@
 "https://www.kommersant.ru/doc/9166936",
 "https://www.kommersant.ru/doc/9166966",
 "https://www.kommersant.ru/doc/9166897",
-"https://www.kommersant.ru/doc/9166980",
-"https://www.kommersant.ru/doc/9166972",
-"https://www.kommersant.ru/doc/9166975",
-"https://www.kommersant.ru/doc/9166937",
-"https://www.kommersant.ru/doc/9166946",
-"https://www.kommersant.ru/doc/9166968",
-"https://www.kommersant.ru/doc/9166907",
-"https://www.kommersant.ru/doc/9166942",
-"https://www.kommersant.ru/doc/9166925",
-"https://www.kommersant.ru/doc/9166886",
-"https://www.kommersant.ru/doc/9166922",
-"https://www.kommersant.ru/doc/9166899",
-"https://www.kommersant.ru/doc/9166911",
-"https://www.kommersant.ru/doc/9166579",
-"https://www.kommersant.ru/doc/9165977",
-"https://www.kommersant.ru/doc/9166913",
-"https://www.kommersant.ru/doc/9166291",
-"https://www.kommersant.ru/doc/9166898",
-"https://www.kommersant.ru/doc/9166872",
-"https://www.kommersant.ru/doc/9166901",
-"https://www.kommersant.ru/doc/9166877",
-"https://www.kommersant.ru/doc/9166869",
-"https://www.kommersant.ru/doc/9166856",
-"https://www.kommersant.ru/doc/9166885",
-"https://www.kommersant.ru/doc/9166867",
-"https://www.kommersant.ru/doc/9166861",
-"https://www.kommersant.ru/doc/9166800",
-"https://www.kommersant.ru/doc/9166845",
-"https://www.kommersant.ru/doc/9166580",
-"https://www.kommersant.ru/doc/9166290",
-"https://www.kommersant.ru/doc/9166279",
-"https://www.kommersant.ru/doc/9166840",
-"https://www.kommersant.ru/doc/9166835",
-"https://www.kommersant.ru/doc/9166247",
-"https://www.kommersant.ru/doc/9166838",
-"https://www.kommersant.ru/doc/9166806"
+"https://www.kommersant.ru/doc/9166980"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b19482d64af1f7ec35cf838",
 "rssexport.rbc.ru:technology_and_media:6b1948a68c4f6668b8a0b737",
 "rssexport.rbc.ru:radio:6b194baed08add21631a7812",
 "rssexport.rbc.ru:politics:6b1940acf2d1f9b05704f1be",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b161003a9f7b1c38b24e53a",
 "rssexport.rbc.ru:technology_and_media:6b15f78619e3587de1c13102",
 "rssexport.rbc.ru:politics:6b1607b3e0af7bfd445a4c5e",
-"rssexport.rbc.ru:politics:6b15ead1d8a06b554acfbb3c",
-"rssexport.rbc.ru:politics:6b11a8587c277e33c95e4e86"
+"rssexport.rbc.ru:politics:6b15ead1d8a06b554acfbb3c"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117974/",
+"https://habr.com/ru/articles/1117990/",
+"https://habr.com/ru/articles/1117988/",
+"https://habr.com/ru/articles/1117986/",
 "https://habr.com/ru/companies/infowatch/articles/1117656/",
 "https://habr.com/ru/articles/1117984/",
 "https://habr.com/ru/articles/1117976/",
@@ -1926,16 +1930,15 @@
 "https://habr.com/ru/companies/ruvds/articles/1111388/",
 "https://habr.com/ru/companies/tantor/articles/1115836/",
 "https://habr.com/ru/companies/F6/articles/1116790/",
-"https://habr.com/ru/articles/1116788/",
-"https://habr.com/ru/articles/1116786/",
-"https://habr.com/ru/articles/1116784/",
-"https://habr.com/ru/companies/sberbank/articles/1115480/",
-"https://habr.com/ru/companies/postgrespro/articles/1116594/"
+"https://habr.com/ru/articles/1116788/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-09_issledovanie_infosistemy",
+"https://www.cnews.ru/news/top/2026-12-09_poka_smartfony_dorozhayut",
+"https://www.cnews.ru/news/top/2026-12-09_kitajskie_mikroshemy_kak",
 "https://www.cnews.ru/news/line/2026-12-09_stormwall_v_2026_godu_v_rossii_nablyudayutsya",
 "https://www.cnews.ru/news/line/2026-12-09_usergate_razrabotala_reshenie",
 "https://www.cnews.ru/news/line/2026-12-09_yandeks_go_zapuskaet_tarif",
@@ -2432,10 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_sezon_ohoty_kiberprestupniki",
 "https://www.cnews.ru/news/line/2026-12-03_v_rossii_zapustili_besplatnogo",
 "https://www.cnews.ru/news/line/2026-12-03_privlechenie_tsentrov_issledovanij",
-"https://www.cnews.ru/news/top/2026-11-27_vasha_konfidentsialnost",
-"https://www.cnews.ru/news/line/2026-12-03_odna_iz_farmkompanij_rossii",
-"https://www.cnews.ru/news/line/2026-12-03_sberteh_podtverdila_sootvetstvie",
-"https://www.cnews.ru/news/line/2026-12-03_model_studio_cs_i_cadlib_ispolzovalis"
+"https://www.cnews.ru/news/top/2026-11-27_vasha_konfidentsialnost"
 ],
 "fails": 0
 },
@@ -3920,6 +3920,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51503",
 "bazabazon/51499",
 "bazabazon/51498",
 "bazabazon/51497",
@@ -4418,8 +4419,7 @@
 "bazabazon/50786",
 "bazabazon/50784",
 "bazabazon/50783",
-"bazabazon/50782",
-"bazabazon/50781"
+"bazabazon/50782"
 ],
 "fails": 0
 },
