@@ -417,6 +417,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167795",
+"https://www.kommersant.ru/doc/9167777",
 "https://www.kommersant.ru/doc/9167819",
 "https://www.kommersant.ru/doc/9167806",
 "https://www.kommersant.ru/doc/9167809",
@@ -914,14 +916,13 @@
 "https://www.kommersant.ru/doc/9165381",
 "https://www.kommersant.ru/doc/9165375",
 "https://www.kommersant.ru/doc/9165373",
-"https://www.kommersant.ru/doc/9165333",
-"https://www.kommersant.ru/doc/9165358",
-"https://www.kommersant.ru/doc/9165313"
+"https://www.kommersant.ru/doc/9165333"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a6625bda19483135d11e8",
 "rssexport.rbc.ru:politics:6b1a635a271fc436eb9170a3",
 "rssexport.rbc.ru:politics:6b1a640f40abd98c7bf63794",
 "rssexport.rbc.ru:politics:6b1a5cb8d37be0941ae9be4e",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:society:6b1755736c6bc10c1fc8b962",
 "rssexport.rbc.ru:society:6b17554430bbd9bc91e7b56e",
 "rssexport.rbc.ru:politics:6b174ec8a9ca6c8e00c1a8fa",
-"rssexport.rbc.ru:technology_and_media:6b16f8d13eb77ecc81c32731",
-"rssexport.rbc.ru:society:6b17415e4ed56f3fa9ce0ec1"
+"rssexport.rbc.ru:technology_and_media:6b16f8d13eb77ecc81c32731"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118290/",
+"https://habr.com/ru/articles/1118170/",
 "https://habr.com/ru/companies/safemobile/articles/1118278/",
 "https://habr.com/ru/companies/vk/articles/1117918/",
 "https://habr.com/ru/companies/fix_price/articles/1118276/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/articles/1117156/",
 "https://habr.com/ru/articles/1117152/",
 "https://habr.com/ru/articles/1115236/",
-"https://habr.com/ru/articles/1117150/",
-"https://habr.com/ru/articles/1117138/",
-"https://habr.com/ru/articles/1117142/"
+"https://habr.com/ru/articles/1117150/"
 ],
 "fails": 0
 },
@@ -3072,6 +3072,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21365",
 "ekaterina_mizulina/21355",
 "ekaterina_mizulina/21352",
 "ekaterina_mizulina/21350",
@@ -4430,6 +4431,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102948",
 "shot_shot/102943",
 "shot_shot/102938",
 "shot_shot/102937",
@@ -4928,8 +4930,7 @@
 "shot_shot/102124",
 "shot_shot/102123",
 "shot_shot/102122",
-"shot_shot/102121",
-"shot_shot/102120"
+"shot_shot/102121"
 ],
 "fails": 0
 }
