@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 33
+"fails": 34
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166279",
+"https://www.kommersant.ru/doc/9166247",
+"https://www.kommersant.ru/doc/9166276",
+"https://www.kommersant.ru/doc/9166258",
+"https://www.kommersant.ru/doc/9166254",
 "https://www.kommersant.ru/doc/9167640",
 "https://www.kommersant.ru/doc/9167634",
 "https://www.kommersant.ru/doc/9166264",
@@ -911,17 +916,15 @@
 "https://www.kommersant.ru/doc/9166465",
 "https://www.kommersant.ru/doc/9166470",
 "https://www.kommersant.ru/doc/9166462",
-"https://www.kommersant.ru/doc/9166453",
-"https://www.kommersant.ru/doc/9166455",
-"https://www.kommersant.ru/doc/9166457",
-"https://www.kommersant.ru/doc/9166439",
-"https://www.kommersant.ru/doc/9166291",
-"https://www.kommersant.ru/doc/9166290"
+"https://www.kommersant.ru/doc/9166453"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1a2ffcd0747adeabb58b10",
+"rssexport.rbc.ru:technology_and_media:6b194ffdd08add21631a782e",
+"rssexport.rbc.ru:politics:6b1a33209853db36a62b2648",
 "rssexport.rbc.ru:politics:6b1a363987166a4b4e3e5ace",
 "rssexport.rbc.ru:society:693804689a7947177ed8f69f",
 "rssexport.rbc.ru:politics:6b1a2b4d181081cfba941a05",
@@ -1418,10 +1421,7 @@
 "rssexport.rbc.ru:society:6b16e0e14dd715fc4c64dcd0",
 "rssexport.rbc.ru:radio:6b16c5f69546a626fb82ef7f",
 "rssexport.rbc.ru:quote:6b16b57f4dd715fc4c64dc83",
-"rssexport.rbc.ru:society:6b16da296c6bc10c1fc8b906",
-"rssexport.rbc.ru:politics:6b16d7c63eb77ecc81c326e5",
-"rssexport.rbc.ru:politics:6b16d6d60466c137abca3912",
-"rssexport.rbc.ru:politics:6b16d9d717bbe4c4e6315e41"
+"rssexport.rbc.ru:society:6b16da296c6bc10c1fc8b906"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_moshenniki_stali_zvonit",
 "https://www.cnews.ru/news/line/2026-12-10_mts_raskinula_lte-set_na",
 "https://www.cnews.ru/news/line/2026-12-10_mts_vklyuchila_5g_v_ulan-ude",
 "https://www.cnews.ru/news/top/2026-12-03_otkryt_priem_zayavok_na_ezhegodnuyu",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-12-03_kitajskaya_norinco_gotova_predstavit",
 "https://www.cnews.ru/news/top/2026-12-03_microsoft_otklyuchaet_v_windows_podderzhku",
 "https://www.cnews.ru/news/top/2026-12-03_pokupajte_novyjsamyj_populyarnyj",
-"https://www.cnews.ru/news/top/2026-12-03_internet_zhdet_raskol_odin",
-"https://www.cnews.ru/news/line/2026-12-03_malye_gruzoperevozchiki_vhodyat"
+"https://www.cnews.ru/news/top/2026-12-03_internet_zhdet_raskol_odin"
 ],
 "fails": 0
 },
