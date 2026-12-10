@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 35
+"fails": 36
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166467",
+"https://www.kommersant.ru/doc/9166465",
+"https://www.kommersant.ru/doc/9166470",
+"https://www.kommersant.ru/doc/9166462",
+"https://www.kommersant.ru/doc/9166453",
 "https://www.kommersant.ru/doc/9166455",
 "https://www.kommersant.ru/doc/9166457",
 "https://www.kommersant.ru/doc/9166439",
@@ -911,17 +916,13 @@
 "https://www.kommersant.ru/doc/9166520",
 "https://www.kommersant.ru/doc/9166518",
 "https://www.kommersant.ru/doc/9166517",
-"https://www.kommersant.ru/doc/9166511",
-"https://www.kommersant.ru/doc/9166499",
-"https://www.kommersant.ru/doc/9166495",
-"https://www.kommersant.ru/doc/9166475",
-"https://www.kommersant.ru/doc/9166466",
-"https://www.kommersant.ru/doc/9166491"
+"https://www.kommersant.ru/doc/9166511"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b1a285a9853db36a62b263c",
 "rssexport.rbc.ru:politics:6b1a338dd0747adeabb58b15",
 "rssexport.rbc.ru:economics:6b1a344cd0747adeabb58b18",
 "rssexport.rbc.ru:society:6b1a2ffcd0747adeabb58b10",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b16db6917bbe4c4e6315e48",
 "rssexport.rbc.ru:society:6b16dd5889a28a7c4eed33b7",
 "rssexport.rbc.ru::6b16e4e217bbe4c4e6315e66",
-"rssexport.rbc.ru:society:6b16e0e14dd715fc4c64dcd0",
-"rssexport.rbc.ru:radio:6b16c5f69546a626fb82ef7f"
+"rssexport.rbc.ru:society:6b16e0e14dd715fc4c64dcd0"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/otus/articles/1111912/",
+"https://habr.com/ru/articles/1118194/",
 "https://habr.com/ru/articles/1118192/",
 "https://habr.com/ru/articles/1118188/",
 "https://habr.com/ru/articles/1118110/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/companies/bothub/articles/1117006/",
 "https://habr.com/ru/companies/vkusvill/articles/1117004/",
 "https://habr.com/ru/companies/otus/articles/1084912/",
-"https://habr.com/ru/articles/1116800/",
-"https://habr.com/ru/articles/1116994/",
-"https://habr.com/ru/companies/jetinfosystems/articles/1116992/"
+"https://habr.com/ru/articles/1116800/"
 ],
 "fails": 0
 },
