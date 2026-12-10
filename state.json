@@ -417,6 +417,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167833",
+"https://www.kommersant.ru/doc/9167858",
+"https://www.kommersant.ru/doc/9167863",
 "https://www.kommersant.ru/doc/9167861",
 "https://www.kommersant.ru/doc/9167796",
 "https://www.kommersant.ru/doc/9167795",
@@ -913,15 +916,14 @@
 "https://www.kommersant.ru/doc/9165395",
 "https://www.kommersant.ru/doc/9165380",
 "https://www.kommersant.ru/doc/9165401",
-"https://www.kommersant.ru/doc/9165362",
-"https://www.kommersant.ru/doc/9165384",
-"https://www.kommersant.ru/doc/9165381",
-"https://www.kommersant.ru/doc/9165375"
+"https://www.kommersant.ru/doc/9165362"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b1a60169853db36a62b272d",
+"rssexport.rbc.ru:politics:6b17f0a3e1f27b0ff4876411",
 "rssexport.rbc.ru:politics:6b17b8df48ef6f4290499b0d",
 "rssexport.rbc.ru:society:6b1a6a6f4bb552eaaf9159bf",
 "rssexport.rbc.ru:quote:6ad1fc529a794764879477a6",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:politics:6b16920b18fc6c5673eacef4",
 "rssexport.rbc.ru:society:6b17819e69dc3579c82c1743",
 "rssexport.rbc.ru:economics:6b177e17c37449e5a97b51ae",
-"rssexport.rbc.ru:society:6b1779abf3f429c9cc83ffc2",
-"rssexport.rbc.ru:politics:6b16d49ee4b481f51eb6d4db",
-"rssexport.rbc.ru:politics:6b17707a2370140b438c35ec"
+"rssexport.rbc.ru:society:6b1779abf3f429c9cc83ffc2"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/X5Tech/articles/1118300/",
+"https://habr.com/ru/companies/selectel/articles/1117002/",
 "https://habr.com/ru/companies/otus/articles/1116680/",
 "https://habr.com/ru/companies/karpov_courses/articles/1118298/",
 "https://habr.com/ru/companies/basealtspo/articles/1118296/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/articles/1117174/",
 "https://habr.com/ru/articles/1117090/",
 "https://habr.com/ru/articles/1117140/",
-"https://habr.com/ru/articles/1117114/",
-"https://habr.com/ru/articles/1117172/",
-"https://habr.com/ru/articles/1116904/"
+"https://habr.com/ru/articles/1117114/"
 ],
 "fails": 0
 },
@@ -3421,6 +3421,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80015",
 "mash/80013",
 "mash/80014",
 "mash/80012",
@@ -3919,8 +3920,7 @@
 "mash/79318",
 "mash/79317",
 "mash/79312",
-"mash/79311",
-"mash/79308"
+"mash/79311"
 ],
 "fails": 0
 },
@@ -4431,6 +4431,8 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102955",
+"shot_shot/102961",
 "shot_shot/102954",
 "shot_shot/102950",
 "shot_shot/102951",
@@ -4928,9 +4930,7 @@
 "shot_shot/102133",
 "shot_shot/102132",
 "shot_shot/102131",
-"shot_shot/102128",
-"shot_shot/102127",
-"shot_shot/102125"
+"shot_shot/102128"
 ],
 "fails": 0
 }
