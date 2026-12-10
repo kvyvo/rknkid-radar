@@ -417,6 +417,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167885",
+"https://www.kommersant.ru/doc/9167881",
+"https://www.kommersant.ru/doc/9167871",
 "https://www.kommersant.ru/doc/9167884",
 "https://www.kommersant.ru/doc/9167880",
 "https://www.kommersant.ru/doc/9167879",
@@ -913,15 +916,14 @@
 "https://www.kommersant.ru/doc/9165334",
 "https://www.kommersant.ru/doc/9165439",
 "https://www.kommersant.ru/doc/9165427",
-"https://www.kommersant.ru/doc/9165411",
-"https://www.kommersant.ru/doc/9165428",
-"https://www.kommersant.ru/doc/9165410",
-"https://www.kommersant.ru/doc/9165404"
+"https://www.kommersant.ru/doc/9165411"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a72be404aeadb0b63f479",
+"rssexport.rbc.ru:politics:6b1a7301404aeadb0b63f47b",
 "rssexport.rbc.ru:politics:6b1a72156eee4adcb7da1865",
 "rssexport.rbc.ru:politics:6b1a6ffdd9d916cd556e025c",
 "rssexport.rbc.ru:politics:6b1a716e07be72d0534e917e",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:business:6b179f9ac37449e5a97b51c1",
 "rssexport.rbc.ru:finances:6b179ba169dc3579c82c1772",
 "rssexport.rbc.ru:politics:6b179aed6c6bc10c1fc8b973",
-"rssexport.rbc.ru:quote:6b16eb4a17bbe4c4e6315e7e",
-"rssexport.rbc.ru:politics:6b17975b77dfaf92b9c39424",
-"rssexport.rbc.ru:politics:6b179694cbf7f93b6506244a"
+"rssexport.rbc.ru:quote:6b16eb4a17bbe4c4e6315e7e"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,10 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_itfb_group_vnedrila_novye_instrumenty",
+"https://www.cnews.ru/news/line/2026-12-10_turbo_oblako_rasshirilo",
+"https://www.cnews.ru/news/line/2026-12-10_positive_technologies_priznala_trendovoj",
+"https://www.cnews.ru/news/top/2026-12-04_sanktsii_pobokupo_vsej_rossii",
 "https://www.cnews.ru/news/top/2026-12-04_evropejskij_alyans_airbusbmw",
 "https://www.cnews.ru/news/line/2026-12-10_podtverzhdena_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-10_megafon_prokachal_svyaz",
@@ -2431,11 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_rostelekom_razrabotal",
 "https://www.cnews.ru/news/line/2026-12-04_megafon_postroil_bolee",
 "https://www.cnews.ru/news/line/2026-12-04_issledovanie_bolee_60_kompanij",
-"https://www.cnews.ru/news/top/2026-12-04_novoe_krivoe_obnovlenie",
-"https://www.cnews.ru/news/line/2026-12-04_opros_vk_education_63_studentov",
-"https://www.cnews.ru/news/line/2026-12-04_krasnoyarskij_kraj_usilil",
-"https://www.cnews.ru/news/line/2026-12-04_akademiya_it-obrazovaniya",
-"https://www.cnews.ru/news/line/2026-12-04_megafon_i_gornozavodsktsement"
+"https://www.cnews.ru/news/top/2026-12-04_novoe_krivoe_obnovlenie"
 ],
 "fails": 0
 },
@@ -3072,6 +3072,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21367",
 "ekaterina_mizulina/21366",
 "ekaterina_mizulina/21365",
 "ekaterina_mizulina/21355",
@@ -4432,6 +4433,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102966",
 "shot_shot/102965",
 "shot_shot/102963",
 "shot_shot/102964",
@@ -4930,8 +4932,7 @@
 "shot_shot/102138",
 "shot_shot/102137",
 "shot_shot/102136",
-"shot_shot/102135",
-"shot_shot/102134"
+"shot_shot/102135"
 ],
 "fails": 0
 }
