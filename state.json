@@ -417,6 +417,22 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167991",
+"https://www.kommersant.ru/doc/9167983",
+"https://www.kommersant.ru/doc/9166629",
+"https://www.kommersant.ru/doc/9166630",
+"https://www.kommersant.ru/doc/9166628",
+"https://www.kommersant.ru/doc/9166627",
+"https://www.kommersant.ru/doc/9166625",
+"https://www.kommersant.ru/doc/9166626",
+"https://www.kommersant.ru/doc/9166622",
+"https://www.kommersant.ru/doc/9166621",
+"https://www.kommersant.ru/doc/9166620",
+"https://www.kommersant.ru/doc/9166619",
+"https://www.kommersant.ru/doc/9166618",
+"https://www.kommersant.ru/doc/9166614",
+"https://www.kommersant.ru/doc/9166550",
+"https://www.kommersant.ru/doc/9166549",
 "https://www.kommersant.ru/doc/9167981",
 "https://www.kommersant.ru/doc/9167968",
 "https://www.kommersant.ru/doc/9167957",
@@ -900,28 +916,15 @@
 "https://www.kommersant.ru/doc/9166702",
 "https://www.kommersant.ru/doc/9166708",
 "https://www.kommersant.ru/doc/9166693",
-"https://www.kommersant.ru/doc/9166681",
-"https://www.kommersant.ru/doc/9166682",
-"https://www.kommersant.ru/doc/9166676",
-"https://www.kommersant.ru/doc/9166663",
-"https://www.kommersant.ru/doc/9166671",
-"https://www.kommersant.ru/doc/9166669",
-"https://www.kommersant.ru/doc/9166649",
-"https://www.kommersant.ru/doc/9166659",
-"https://www.kommersant.ru/doc/9166660",
-"https://www.kommersant.ru/doc/9166648",
-"https://www.kommersant.ru/doc/9166644",
-"https://www.kommersant.ru/doc/9166645",
-"https://www.kommersant.ru/doc/9166633",
-"https://www.kommersant.ru/doc/9166636",
-"https://www.kommersant.ru/doc/9166635",
-"https://www.kommersant.ru/doc/9166632",
-"https://www.kommersant.ru/doc/9166631"
+"https://www.kommersant.ru/doc/9166681"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b1a8369181081cfba941a77",
+"rssexport.rbc.ru:politics:6b1a81bdeeb2b4cb5d1174ae",
+"rssexport.rbc.ru:politics:6b1a737b4f12df40a6429749",
 "rssexport.rbc.ru:politics:6b1a80d5423ed43b1b7a507a",
 "rssexport.rbc.ru:politics:6b1a8064423ed43b1b7a5077",
 "rssexport.rbc.ru:politics:6b1a7db25b0ddad1bc5eb429",
@@ -1418,10 +1421,7 @@
 "rssexport.rbc.ru:society:6b17b88d064988f8923ade82",
 "rssexport.rbc.ru:society:6b17a6893c508cba9ceb40d4",
 "rssexport.rbc.ru:politics:6b17b860afce315e36c9279f",
-"rssexport.rbc.ru:politics:6b17b3c54ed56f3fa9ce0ee2",
-"rssexport.rbc.ru:sport:6b17b6823d444c82b9b732f4",
-"rssexport.rbc.ru:politics:6b17b6ce753e932f76f66d5d",
-"rssexport.rbc.ru:sport:6b17b223f1bc166d49c7c675"
+"rssexport.rbc.ru:politics:6b17b3c54ed56f3fa9ce0ee2"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/avito/articles/1117968/",
+"https://habr.com/ru/companies/yougile/articles/1118358/",
 "https://habr.com/ru/articles/1118354/",
 "https://habr.com/ru/articles/1118016/",
 "https://habr.com/ru/companies/croc/articles/1118352/",
@@ -1928,14 +1930,14 @@
 "https://habr.com/ru/articles/1117206/",
 "https://habr.com/ru/articles/1117204/",
 "https://habr.com/ru/articles/1117170/",
-"https://habr.com/ru/articles/1117100/",
-"https://habr.com/ru/companies/ggsel/articles/1117144/",
-"https://habr.com/ru/articles/1115646/"
+"https://habr.com/ru/articles/1117100/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_bizone_80_tysyach_hostov_v_rossii",
+"https://www.cnews.ru/news/top/2026-12-10_kodak_vozobnovil_proizvodstvo",
 "https://www.cnews.ru/news/line/2026-12-10_46_rossiyan_nastroili_rezervnoe",
 "https://www.cnews.ru/news/line/2026-12-10_bank_ural_fd_zapustil_ausn",
 "https://www.cnews.ru/news/line/2026-12-10_korporatsiya_msp_i_rossijskij",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_sber_i_2gis_zapustili",
 "https://www.cnews.ru/news/line/2026-12-04_sitroniks_kt_i_rut_zaklyuchili",
 "https://www.cnews.ru/news/line/2026-12-04_sber_otkryvaet_ekosistemu",
-"https://www.cnews.ru/news/line/2026-12-04_novaya_audiosistema_hyundai_h-mc1238",
-"https://www.cnews.ru/news/top/2026-12-04_dnem_shkolniknochyu_groza",
-"https://www.cnews.ru/news/line/2026-12-04_sber_zapustil_prilozhenie"
+"https://www.cnews.ru/news/line/2026-12-04_novaya_audiosistema_hyundai_h-mc1238"
 ],
 "fails": 0
 },
@@ -3072,6 +3072,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21368",
 "ekaterina_mizulina/21367",
 "ekaterina_mizulina/21366",
 "ekaterina_mizulina/21365",
@@ -3928,6 +3929,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51536",
 "bazabazon/51535",
 "bazabazon/51534",
 "bazabazon/51533",
@@ -4426,8 +4428,7 @@
 "bazabazon/50814",
 "bazabazon/50813",
 "bazabazon/50812",
-"bazabazon/50811",
-"bazabazon/50810"
+"bazabazon/50811"
 ],
 "fails": 0
 },
