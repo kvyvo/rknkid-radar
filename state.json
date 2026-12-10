@@ -417,6 +417,17 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167976",
+"https://www.kommersant.ru/doc/9167967",
+"https://www.kommersant.ru/doc/9167964",
+"https://www.kommersant.ru/doc/9167945",
+"https://www.kommersant.ru/doc/9167929",
+"https://www.kommersant.ru/doc/9167950",
+"https://www.kommersant.ru/doc/9167952",
+"https://www.kommersant.ru/doc/9167951",
+"https://www.kommersant.ru/doc/9167927",
+"https://www.kommersant.ru/doc/9167941",
+"https://www.kommersant.ru/doc/9167903",
 "https://www.kommersant.ru/doc/9167937",
 "https://www.kommersant.ru/doc/9167920",
 "https://www.kommersant.ru/doc/9167926",
@@ -905,23 +916,15 @@
 "https://www.kommersant.ru/doc/9166618",
 "https://www.kommersant.ru/doc/9166614",
 "https://www.kommersant.ru/doc/9166550",
-"https://www.kommersant.ru/doc/9166549",
-"https://www.kommersant.ru/doc/9166543",
-"https://www.kommersant.ru/doc/9166566",
-"https://www.kommersant.ru/doc/9166539",
-"https://www.kommersant.ru/doc/9166612",
-"https://www.kommersant.ru/doc/9166613",
-"https://www.kommersant.ru/doc/9166610",
-"https://www.kommersant.ru/doc/9166579",
-"https://www.kommersant.ru/doc/9166580",
-"https://www.kommersant.ru/doc/9166571",
-"https://www.kommersant.ru/doc/9166576",
-"https://www.kommersant.ru/doc/9165977"
+"https://www.kommersant.ru/doc/9166549"
 ],
-"fails": 3
+"fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a8064423ed43b1b7a5077",
+"rssexport.rbc.ru:politics:6b1a7db25b0ddad1bc5eb429",
+"rssexport.rbc.ru:sport:6b1a7660404aeadb0b63f48b",
 "rssexport.rbc.ru:politics:6b1a7ea0eeb2b4cb5d11747d",
 "rssexport.rbc.ru:politics:6b1a7e7c0cc5d70705cfacf4",
 "rssexport.rbc.ru:politics:6b1a7e31d9d916cd556e02d6",
@@ -1418,10 +1421,7 @@
 "rssexport.rbc.ru:sport:6b17b6823d444c82b9b732f4",
 "rssexport.rbc.ru:politics:6b17b6ce753e932f76f66d5d",
 "rssexport.rbc.ru:sport:6b17b223f1bc166d49c7c675",
-"rssexport.rbc.ru:business:6b17ab473c508cba9ceb40fb",
-"rssexport.rbc.ru:politics:6b17ada42d170145035538c0",
-"rssexport.rbc.ru:radio:6b17ae362370140b438c367b",
-"rssexport.rbc.ru:society:6b17b01c753e932f76f66d23"
+"rssexport.rbc.ru:business:6b17ab473c508cba9ceb40fb"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118016/",
+"https://habr.com/ru/companies/croc/articles/1118352/",
+"https://habr.com/ru/companies/itglobalcom/articles/1118346/",
 "https://habr.com/ru/companies/night_street/articles/1118348/",
 "https://habr.com/ru/articles/1118346/",
 "https://habr.com/ru/articles/1118344/",
@@ -1927,10 +1930,7 @@
 "https://habr.com/ru/articles/1117100/",
 "https://habr.com/ru/companies/ggsel/articles/1117144/",
 "https://habr.com/ru/articles/1115646/",
-"https://habr.com/ru/articles/1116834/",
-"https://habr.com/ru/articles/1117198/",
-"https://habr.com/ru/companies/ggsel/articles/1117126/",
-"https://habr.com/ru/articles/1117124/"
+"https://habr.com/ru/articles/1116834/"
 ],
 "fails": 0
 },
@@ -3423,6 +3423,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80030",
 "mash/80029",
 "mash/80023",
 "mash/80028",
@@ -3921,13 +3922,13 @@
 "mash/79330",
 "mash/79329",
 "mash/79328",
-"mash/79327",
-"mash/79326"
+"mash/79327"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51534",
 "bazabazon/51533",
 "bazabazon/51532",
 "bazabazon/51531",
@@ -4426,8 +4427,7 @@
 "bazabazon/50812",
 "bazabazon/50811",
 "bazabazon/50810",
-"bazabazon/50808",
-"bazabazon/50806"
+"bazabazon/50808"
 ],
 "fails": 0
 },
