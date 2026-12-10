@@ -417,6 +417,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167799",
+"https://www.kommersant.ru/doc/9167786",
 "https://www.kommersant.ru/doc/9167787",
 "https://www.kommersant.ru/doc/9167782",
 "https://www.kommersant.ru/doc/9167780",
@@ -914,14 +916,13 @@
 "https://www.kommersant.ru/doc/9165291",
 "https://www.kommersant.ru/doc/9165295",
 "https://www.kommersant.ru/doc/9165289",
-"https://www.kommersant.ru/doc/9165279",
-"https://www.kommersant.ru/doc/9165248",
-"https://www.kommersant.ru/doc/9165278"
+"https://www.kommersant.ru/doc/9165279"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru::6b1a5f55d9d916cd556e0229",
 "rssexport.rbc.ru:society:6b1a56fe5b0ddad1bc5eb414",
 "rssexport.rbc.ru:politics:6b1a5d99271fc436eb917077",
 "rssexport.rbc.ru:politics:6b1a53a9d0747adeabb58bbb",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b171a9d69dc3579c82c170c",
 "rssexport.rbc.ru:technology_and_media:6b1719e93c508cba9ceb3fff",
 "rssexport.rbc.ru:technology_and_media:6b17041f4d5afdfc9e956f37",
-"rssexport.rbc.ru:politics:6b170fd469dc3579c82c1707",
-"rssexport.rbc.ru:society:6b171426a038a61995bbf79f"
+"rssexport.rbc.ru:politics:6b170fd469dc3579c82c1707"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yadro/articles/1118266/",
+"https://habr.com/ru/articles/1118162/",
 "https://habr.com/ru/companies/profi_ru/articles/1116650/",
 "https://habr.com/ru/articles/1118216/",
 "https://habr.com/ru/articles/1118250/",
@@ -1928,14 +1930,16 @@
 "https://habr.com/ru/articles/1117128/",
 "https://habr.com/ru/articles/1117120/",
 "https://habr.com/ru/articles/1117118/",
-"https://habr.com/ru/articles/1117116/",
-"https://habr.com/ru/companies/otus/articles/1110866/",
-"https://habr.com/ru/articles/1117098/"
+"https://habr.com/ru/articles/1117116/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_starinnomu_selu_v_chuvashii",
+"https://www.cnews.ru/news/line/2026-12-10_v_f3_tail_web_poyavilas_proverka",
+"https://www.cnews.ru/news/line/2026-12-10_megafon_uluchshil_set_dlya",
+"https://www.cnews.ru/news/top/2026-12-10_minpromtorg_rossii_otkazal",
 "https://www.cnews.ru/news/line/2026-12-10_rasprodazhi_rastyanulis_na",
 "https://www.cnews.ru/news/line/2026-12-10_do_milliona_chekov_v_den",
 "https://www.cnews.ru/news/line/2026-12-10_yandeks_vozvrashchaet_prognoz",
@@ -2431,11 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_kompaniya_smartdev_otkryla_dostup",
 "https://www.cnews.ru/news/line/2026-12-04_yakutskij_gaz_mozhet_stat",
 "https://www.cnews.ru/news/top/2026-12-04_tormozit_internet_vinovata",
-"https://www.cnews.ru/news/line/2026-12-04_yandex_b2b_tech_predstavila_ii-pentestera",
-"https://www.cnews.ru/news/line/2026-12-04_korus_konsalting_obedinil",
-"https://www.cnews.ru/news/line/2026-12-04_uchenye_pnipu_sozdali_programmu",
-"https://www.cnews.ru/news/line/2026-12-04_sovet_po_generativnoj_razrabotke",
-"https://www.cnews.ru/news/line/2026-12-04_mts_razvernula_gigabitnuyu"
+"https://www.cnews.ru/news/line/2026-12-04_yandex_b2b_tech_predstavila_ii-pentestera"
 ],
 "fails": 0
 },
@@ -3420,6 +3420,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80012",
 "mash/80010",
 "mash/80009",
 "mash/80008",
@@ -3918,13 +3919,13 @@
 "mash/79311",
 "mash/79308",
 "mash/79305",
-"mash/79304",
-"mash/79303"
+"mash/79304"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51519",
 "bazabazon/51517",
 "bazabazon/51516",
 "bazabazon/51514",
@@ -4423,13 +4424,13 @@
 "bazabazon/50801",
 "bazabazon/50799",
 "bazabazon/50798",
-"bazabazon/50797",
-"bazabazon/50792"
+"bazabazon/50797"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102938",
 "shot_shot/102937",
 "shot_shot/102932",
 "shot_shot/102929",
@@ -4928,8 +4929,7 @@
 "shot_shot/102122",
 "shot_shot/102121",
 "shot_shot/102120",
-"shot_shot/102117",
-"shot_shot/102116"
+"shot_shot/102117"
 ],
 "fails": 0
 }
