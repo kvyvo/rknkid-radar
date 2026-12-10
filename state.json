@@ -922,6 +922,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a6fa68c8c7045b4e07d1b",
+"rssexport.rbc.ru:politics:6b1a6f1dd37be0941ae9bed5",
 "rssexport.rbc.ru:politics:6b1a6ea60cc5d70705cfac98",
 "rssexport.rbc.ru:sport:6b1a60169853db36a62b272d",
 "rssexport.rbc.ru:politics:6b17f0a3e1f27b0ff4876411",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:society:6b17893f6c6bc10c1fc8b967",
 "rssexport.rbc.ru:politics:6b1793332370140b438c3606",
 "rssexport.rbc.ru:politics:6b16daec39e1ff3ba8807d62",
-"rssexport.rbc.ru:politics:6b16920b18fc6c5673eacef4",
-"rssexport.rbc.ru:society:6b17819e69dc3579c82c1743",
-"rssexport.rbc.ru:economics:6b177e17c37449e5a97b51ae"
+"rssexport.rbc.ru:politics:6b16920b18fc6c5673eacef4"
 ],
 "fails": 0
 },
@@ -3072,6 +3072,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21366",
 "ekaterina_mizulina/21365",
 "ekaterina_mizulina/21355",
 "ekaterina_mizulina/21352",
@@ -3421,6 +3422,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80017",
 "mash/80016",
 "mash/80015",
 "mash/80013",
@@ -3919,13 +3921,13 @@
 "mash/79321",
 "mash/79320",
 "mash/79318",
-"mash/79317",
-"mash/79312"
+"mash/79317"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51522",
 "bazabazon/51521",
 "bazabazon/51519",
 "bazabazon/51517",
@@ -4424,13 +4426,14 @@
 "bazabazon/50803",
 "bazabazon/50802",
 "bazabazon/50801",
-"bazabazon/50799",
-"bazabazon/50798"
+"bazabazon/50799"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102963",
+"shot_shot/102964",
 "shot_shot/102962",
 "shot_shot/102955",
 "shot_shot/102961",
@@ -4928,9 +4931,7 @@
 "shot_shot/102136",
 "shot_shot/102135",
 "shot_shot/102134",
-"shot_shot/102133",
-"shot_shot/102132",
-"shot_shot/102131"
+"shot_shot/102133"
 ],
 "fails": 0
 }
