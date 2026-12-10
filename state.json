@@ -922,6 +922,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a467fbaac49e35968296c",
 "rssexport.rbc.ru:politics:6b1a42697119ff95ac067235",
 "rssexport.rbc.ru:sport:6b1a3df3181081cfba941a19",
 "rssexport.rbc.ru:society:6b1a3fb6404aeadb0b63f37f",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:sport:6b16e79889a28a7c4eed33d3",
 "rssexport.rbc.ru:society:6b16d7cbdc42540a26746ed3",
 "rssexport.rbc.ru:politics:6b16ee6317bbe4c4e6315e84",
-"rssexport.rbc.ru:politics:6b16c61a880a46591bc95402",
-"rssexport.rbc.ru:society:6b16e93289a28a7c4eed33e6"
+"rssexport.rbc.ru:politics:6b16c61a880a46591bc95402"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_rostelekom_zapuskaet_v",
+"https://www.cnews.ru/news/top/2026-12-03_yandeks_otpravit_milliardy",
 "https://www.cnews.ru/news/top/2026-12-03_ot_prezidenta_do_dizajn-tsentra",
 "https://www.cnews.ru/news/line/2026-12-10_rukontekst_obuchil_ii-detektor",
 "https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_google_massovo_banit_rossiyan",
 "https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih_1",
 "https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih",
-"https://www.cnews.ru/news/line/2026-12-04_zhiteli_habarovskogo_kraya",
-"https://www.cnews.ru/news/line/2026-12-04_mts_usilila_set_lte_v_kazachem",
-"https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj"
+"https://www.cnews.ru/news/line/2026-12-04_zhiteli_habarovskogo_kraya"
 ],
 "fails": 0
 },
