@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 40
+"fails": 41
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,15 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167679",
+"https://www.kommersant.ru/doc/9166609",
+"https://www.kommersant.ru/doc/9166591",
+"https://www.kommersant.ru/doc/9166545",
+"https://www.kommersant.ru/doc/9166541",
+"https://www.kommersant.ru/doc/9166509",
+"https://www.kommersant.ru/doc/9166586",
+"https://www.kommersant.ru/doc/9166584",
+"https://www.kommersant.ru/doc/9166583",
 "https://www.kommersant.ru/doc/9167624",
 "https://www.kommersant.ru/doc/9167652",
 "https://www.kommersant.ru/doc/9166570",
@@ -907,16 +916,7 @@
 "https://www.kommersant.ru/doc/9167293",
 "https://www.kommersant.ru/doc/9167276",
 "https://www.kommersant.ru/doc/9167153",
-"https://www.kommersant.ru/doc/9167105",
-"https://www.kommersant.ru/doc/9167048",
-"https://www.kommersant.ru/doc/9167066",
-"https://www.kommersant.ru/doc/9167068",
-"https://www.kommersant.ru/doc/9167069",
-"https://www.kommersant.ru/doc/9167050",
-"https://www.kommersant.ru/doc/9167056",
-"https://www.kommersant.ru/doc/9167057",
-"https://www.kommersant.ru/doc/9167003",
-"https://www.kommersant.ru/doc/9167045"
+"https://www.kommersant.ru/doc/9167105"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/raft/articles/1117932/",
+"https://habr.com/ru/companies/ggsel/articles/1118144/",
+"https://habr.com/ru/articles/1117304/",
 "https://habr.com/ru/articles/1118184/",
 "https://habr.com/ru/companies/otus/articles/1111912/",
 "https://habr.com/ru/articles/1118194/",
@@ -1927,15 +1930,13 @@
 "https://habr.com/ru/companies/neoflex/articles/1117012/",
 "https://habr.com/ru/articles/1117010/",
 "https://habr.com/ru/specials/1115988/",
-"https://habr.com/ru/companies/bhv_publishing/articles/1117008/",
-"https://habr.com/ru/companies/bothub/articles/1117006/",
-"https://habr.com/ru/companies/vkusvill/articles/1117004/",
-"https://habr.com/ru/companies/otus/articles/1084912/"
+"https://habr.com/ru/companies/bhv_publishing/articles/1117008/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_v_28_derevnyah_i_selah_novosibirskoj",
 "https://www.cnews.ru/news/line/2026-12-10_mts_razvernula_rossijskuyu",
 "https://www.cnews.ru/news/top/2026-12-03_kitajskaya_norinco_gotova_predstavit",
 "https://www.cnews.ru/news/top/2026-12-03_microsoft_otklyuchaet_v_windows_podderzhku",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj",
 "https://www.cnews.ru/news/top/2026-12-03_yandeks_otpravit_milliardy",
 "https://www.cnews.ru/news/top/2026-12-03_ot_prezidenta_do_dizajn-tsentra",
-"https://www.cnews.ru/news/line/2026-12-03_orion_soft_zapustil_programmu",
-"https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj"
+"https://www.cnews.ru/news/line/2026-12-03_orion_soft_zapustil_programmu"
 ],
 "fails": 0
 },
@@ -3419,6 +3419,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80009",
 "mash/80008",
 "mash/80006",
 "mash/79999",
@@ -3917,8 +3918,7 @@
 "mash/79305",
 "mash/79304",
 "mash/79303",
-"mash/79302",
-"mash/79299"
+"mash/79302"
 ],
 "fails": 0
 },
