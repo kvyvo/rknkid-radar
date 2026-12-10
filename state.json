@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 25
+"fails": 26
 },
 "minjust_extremist": {
 "seen": [
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_rostelekom_zapuskaet_domashnij",
+"https://www.cnews.ru/news/line/2026-12-10_megafon_vklyuchil_lte_v_dvuh",
 "https://www.cnews.ru/news/line/2026-12-10_curator_v_2026_gchislo_ddos-atak",
 "https://www.cnews.ru/news/line/2026-12-10_f6_zafiksiroval_ekspluatatsiyu",
 "https://www.cnews.ru/news/line/2026-12-10_uk_terra_razvernula_ii-dispetcherskuyu",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_v_ryazani_otkrylas_shkola",
 "https://www.cnews.ru/news/top/2026-12-03_otkryt_priem_zayavok_na_ezhegodnuyu",
 "https://www.cnews.ru/news/top/2026-11-27_minzdrav_potratit_bolshe",
-"https://www.cnews.ru/news/top/2026-11-27_tsian_polnostyu_smenil_sostav",
-"https://www.cnews.ru/news/line/2026-12-03_ngr_softlab_integrirovala_alertix",
-"https://www.cnews.ru/news/line/2026-12-03_domrf_provedena_otsenka"
+"https://www.cnews.ru/news/top/2026-11-27_tsian_polnostyu_smenil_sostav"
 ],
 "fails": 0
 },
