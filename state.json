@@ -929,6 +929,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1b21f6117ddfa2db665fd1",
 "rssexport.rbc.ru:politics:6b1b2160930d060b6dbcadc1",
 "rssexport.rbc.ru:politics:6b1b171cdcb62d33bc417caa",
 "rssexport.rbc.ru:politics:6b1b09cff0dd538136e78329",
@@ -1427,8 +1428,7 @@
 "rssexport.rbc.ru:politics:6b18efa3ba8dd6092500cdbf",
 "rssexport.rbc.ru:politics:6b18ec0785cb43a29c2f3ed8",
 "rssexport.rbc.ru:business:6b18dd7040abd98c7bf63766",
-"rssexport.rbc.ru:society:6b18e739651e80903410141f",
-"rssexport.rbc.ru:society:6b18e7e0ba8dd6092500cd9a"
+"rssexport.rbc.ru:society:6b18e739651e80903410141f"
 ],
 "fails": 0
 },
@@ -1438,6 +1438,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118172/",
 "https://habr.com/ru/articles/1118678/",
 "https://habr.com/ru/articles/1118676/",
 "https://habr.com/ru/articles/1118666/",
@@ -1936,8 +1937,7 @@
 "https://habr.com/ru/companies/swordfish_security/articles/1117500/",
 "https://habr.com/ru/articles/1117498/",
 "https://habr.com/ru/companies/ru_mts/articles/1111638/",
-"https://habr.com/ru/articles/1117496/",
-"https://habr.com/ru/companies/ruvds/articles/1114588/"
+"https://habr.com/ru/articles/1117496/"
 ],
 "fails": 0
 },
