@@ -417,6 +417,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167901",
+"https://www.kommersant.ru/doc/9167904",
+"https://www.kommersant.ru/doc/9167897",
+"https://www.kommersant.ru/doc/9167895",
 "https://www.kommersant.ru/doc/9167887",
 "https://www.kommersant.ru/doc/9167893",
 "https://www.kommersant.ru/doc/9167885",
@@ -912,16 +916,15 @@
 "https://www.kommersant.ru/doc/9165433",
 "https://www.kommersant.ru/doc/9165443",
 "https://www.kommersant.ru/doc/9165474",
-"https://www.kommersant.ru/doc/9165471",
-"https://www.kommersant.ru/doc/9165425",
-"https://www.kommersant.ru/doc/9165468",
-"https://www.kommersant.ru/doc/9165334",
-"https://www.kommersant.ru/doc/9165439"
+"https://www.kommersant.ru/doc/9165471"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a7650a7c1f0bd810aaa1e",
+"rssexport.rbc.ru:politics:6b1a749b6102b4bed1caed0d",
+"rssexport.rbc.ru:politics:6b1a75dbd9d916cd556e029a",
 "rssexport.rbc.ru:politics:6b1a7480d9d916cd556e028c",
 "rssexport.rbc.ru:radio:6b1a74866102b4bed1caed09",
 "rssexport.rbc.ru:politics:6b1a72be404aeadb0b63f479",
@@ -1418,10 +1421,7 @@
 "rssexport.rbc.ru:business:6b179f97e85286681f56c830",
 "rssexport.rbc.ru:society:6b17a9fa3c508cba9ceb40e6",
 "rssexport.rbc.ru:politics:6b17a3fa2370140b438c365a",
-"rssexport.rbc.ru:quote:6b17a480064988f8923ade02",
-"rssexport.rbc.ru::6b17a4a5064988f8923ade03",
-"rssexport.rbc.ru:business:6b179f9ac37449e5a97b51c1",
-"rssexport.rbc.ru:finances:6b179ba169dc3579c82c1772"
+"rssexport.rbc.ru:quote:6b17a480064988f8923ade02"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_eshche_odno_selo_v_ulyanovskoj",
+"https://www.cnews.ru/news/line/2026-12-10_oven_predstavil_rossijskuyu",
+"https://www.cnews.ru/news/top/2026-12-10_prodavtsy_ozon_poluchili_11_milliardov",
 "https://www.cnews.ru/news/line/2026-12-10_itfb_group_vnedrila_novye_instrumenty",
 "https://www.cnews.ru/news/line/2026-12-10_turbo_oblako_rasshirilo",
 "https://www.cnews.ru/news/line/2026-12-10_positive_technologies_priznala_trendovoj",
@@ -2432,10 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_effekt_ot_tsifrovoj_transformatsii",
 "https://www.cnews.ru/news/line/2026-12-04_lanit_predstavil_opyt",
 "https://www.cnews.ru/news/line/2026-12-04_na_yuzhnom_urale_vyroslo_chislo",
-"https://www.cnews.ru/news/line/2026-12-04_rostelekom_razrabotal",
-"https://www.cnews.ru/news/line/2026-12-04_megafon_postroil_bolee",
-"https://www.cnews.ru/news/line/2026-12-04_issledovanie_bolee_60_kompanij",
-"https://www.cnews.ru/news/top/2026-12-04_novoe_krivoe_obnovlenie"
+"https://www.cnews.ru/news/line/2026-12-04_rostelekom_razrabotal"
 ],
 "fails": 0
 },
@@ -3928,6 +3928,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51531",
 "bazabazon/51530",
 "bazabazon/51528",
 "bazabazon/51529",
@@ -4426,13 +4427,13 @@
 "bazabazon/50808",
 "bazabazon/50806",
 "bazabazon/50805",
-"bazabazon/50804",
-"bazabazon/50803"
+"bazabazon/50804"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102968",
 "shot_shot/102967",
 "shot_shot/102966",
 "shot_shot/102965",
@@ -4931,8 +4932,7 @@
 "shot_shot/102142",
 "shot_shot/102141",
 "shot_shot/102138",
-"shot_shot/102137",
-"shot_shot/102136"
+"shot_shot/102137"
 ],
 "fails": 0
 }
