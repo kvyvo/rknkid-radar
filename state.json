@@ -922,6 +922,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a78ad6eee4adcb7da187a",
+"rssexport.rbc.ru:politics:6b1a7490d37be0941ae9bef1",
+"rssexport.rbc.ru:politics:6b1a76c021db9c84ba860079",
 "rssexport.rbc.ru:politics:6b1a767349b1386e27e0838b",
 "rssexport.rbc.ru:politics:6b1a7650a7c1f0bd810aaa1e",
 "rssexport.rbc.ru:politics:6b1a749b6102b4bed1caed0d",
@@ -1418,10 +1421,7 @@
 "rssexport.rbc.ru:technology_and_media:6b178fea73432ad43d00397f",
 "rssexport.rbc.ru:politics:6b17a730c37449e5a97b51d4",
 "rssexport.rbc.ru:sport:6b17a0266c6bc10c1fc8b97d",
-"rssexport.rbc.ru:economics:6b166c32730f80f62273d29e",
-"rssexport.rbc.ru:business:6b179f97e85286681f56c830",
-"rssexport.rbc.ru:society:6b17a9fa3c508cba9ceb40e6",
-"rssexport.rbc.ru:politics:6b17a3fa2370140b438c365a"
+"rssexport.rbc.ru:economics:6b166c32730f80f62273d29e"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/selectel/articles/1117970/",
+"https://habr.com/ru/articles/1112304/",
 "https://habr.com/ru/articles/1118332/",
 "https://habr.com/ru/companies/haulmont/articles/1118010/",
 "https://habr.com/ru/articles/1118326/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/companies/okdesk/articles/1114746/",
 "https://habr.com/ru/companies/productradar/articles/1117028/",
 "https://habr.com/ru/articles/1116972/",
-"https://habr.com/ru/companies/habr_moneta/articles/1117188/",
-"https://habr.com/ru/companies/flant/articles/1116716/",
-"https://habr.com/ru/articles/1117186/"
+"https://habr.com/ru/companies/habr_moneta/articles/1117188/"
 ],
 "fails": 0
 },
@@ -3423,6 +3423,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80022",
 "mash/80021",
 "mash/80020",
 "mash/80019",
@@ -3921,8 +3922,7 @@
 "mash/79326",
 "mash/79325",
 "mash/79324",
-"mash/79323",
-"mash/79322"
+"mash/79323"
 ],
 "fails": 0
 },
@@ -4433,6 +4433,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102970",
 "shot_shot/102969",
 "shot_shot/102968",
 "shot_shot/102967",
@@ -4931,8 +4932,7 @@
 "shot_shot/102149",
 "shot_shot/102145",
 "shot_shot/102142",
-"shot_shot/102141",
-"shot_shot/102138"
+"shot_shot/102141"
 ],
 "fails": 0
 }
