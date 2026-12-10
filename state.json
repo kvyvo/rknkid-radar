@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 24
+"fails": 25
 },
 "minjust_extremist": {
 "seen": [
@@ -922,6 +922,9 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b183af048e48c57755d5494",
+"rssexport.rbc.ru:politics:6b1a28be7119ff95ac0671d1",
+"rssexport.rbc.ru:quote:6b1825b5bd442d34f8793211",
 "rssexport.rbc.ru:society:6b1a21e59853db36a62b2629",
 "rssexport.rbc.ru:politics:6b1a1718d0747adeabb58af6",
 "rssexport.rbc.ru:society:6b1a1c327119ff95ac0671c0",
@@ -1418,10 +1421,7 @@
 "rssexport.rbc.ru:sport:6b16d91417bbe4c4e6315e3e",
 "rssexport.rbc.ru:society:6b16d20adb0283aa26628211",
 "rssexport.rbc.ru:sport:6b1697d518fc6c5673eacf1b",
-"rssexport.rbc.ru:technology_and_media:6b16d85639e1ff3ba8807d54",
-"rssexport.rbc.ru:society:6b16cf359986d10f3a915548",
-"rssexport.rbc.ru:sport:6b16d745cbf7f93b650623e3",
-"rssexport.rbc.ru:politics:6b16d58cee839dacf39f109c"
+"rssexport.rbc.ru:technology_and_media:6b16d85639e1ff3ba8807d54"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_curator_v_2026_gchislo_ddos-atak",
 "https://www.cnews.ru/news/line/2026-12-10_f6_zafiksiroval_ekspluatatsiyu",
 "https://www.cnews.ru/news/line/2026-12-10_uk_terra_razvernula_ii-dispetcherskuyu",
 "https://www.cnews.ru/news/line/2026-12-10_ii-karernyj_portal_dzhobun",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-11-27_minzdrav_potratit_bolshe",
 "https://www.cnews.ru/news/top/2026-11-27_tsian_polnostyu_smenil_sostav",
 "https://www.cnews.ru/news/line/2026-12-03_ngr_softlab_integrirovala_alertix",
-"https://www.cnews.ru/news/line/2026-12-03_domrf_provedena_otsenka",
-"https://www.cnews.ru/news/line/2026-12-03_spros_na_oblachnye_servisy_1"
+"https://www.cnews.ru/news/line/2026-12-03_domrf_provedena_otsenka"
 ],
 "fails": 0
 },
@@ -3924,6 +3924,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51514",
 "bazabazon/51513",
 "bazabazon/51512",
 "bazabazon/51511",
@@ -4422,8 +4423,7 @@
 "bazabazon/50797",
 "bazabazon/50792",
 "bazabazon/50791",
-"bazabazon/50790",
-"bazabazon/50789"
+"bazabazon/50790"
 ],
 "fails": 0
 },
