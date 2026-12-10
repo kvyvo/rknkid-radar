@@ -417,6 +417,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167880",
+"https://www.kommersant.ru/doc/9167879",
 "https://www.kommersant.ru/doc/9167831",
 "https://www.kommersant.ru/doc/9167833",
 "https://www.kommersant.ru/doc/9167858",
@@ -914,14 +916,17 @@
 "https://www.kommersant.ru/doc/9165428",
 "https://www.kommersant.ru/doc/9165410",
 "https://www.kommersant.ru/doc/9165404",
-"https://www.kommersant.ru/doc/9165395",
-"https://www.kommersant.ru/doc/9165380",
-"https://www.kommersant.ru/doc/9165401"
+"https://www.kommersant.ru/doc/9165395"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a4bc321db9c84ba85fff7",
+"rssexport.rbc.ru:sport:6b1a687dbda19483135d11fe",
+"rssexport.rbc.ru:finances:6b1a6b5621db9c84ba860040",
+"rssexport.rbc.ru:politics:6b1a7027ea2d2ffd512d2670",
+"rssexport.rbc.ru:politics:6b1a6eba4bb552eaaf9159cd",
 "rssexport.rbc.ru:politics:6b1a6fa68c8c7045b4e07d1b",
 "rssexport.rbc.ru:politics:6b1a6f1dd37be0941ae9bed5",
 "rssexport.rbc.ru:politics:6b1a6ea60cc5d70705cfac98",
@@ -1416,12 +1421,7 @@
 "rssexport.rbc.ru:politics:6b179694cbf7f93b6506244a",
 "rssexport.rbc.ru:quote:6b1789bdf0a473707f6c0456",
 "rssexport.rbc.ru:society:6b17922c30bbd9bc91e7b59e",
-"rssexport.rbc.ru:society:6b179188e85286681f56c7ef",
-"rssexport.rbc.ru:politics:6b1709b94d5afdfc9e956f3f",
-"rssexport.rbc.ru:society:6b17893f6c6bc10c1fc8b967",
-"rssexport.rbc.ru:politics:6b1793332370140b438c3606",
-"rssexport.rbc.ru:politics:6b16daec39e1ff3ba8807d62",
-"rssexport.rbc.ru:politics:6b16920b18fc6c5673eacef4"
+"rssexport.rbc.ru:society:6b179188e85286681f56c7ef"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/x-com/articles/1118312/",
+"https://habr.com/ru/companies/spacevm/articles/1118310/",
+"https://habr.com/ru/articles/1118308/",
 "https://habr.com/ru/companies/first/articles/1116816/",
 "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117542/",
 "https://habr.com/ru/companies/X5Tech/articles/1118300/",
@@ -1927,15 +1930,17 @@
 "https://habr.com/ru/articles/1117180/",
 "https://habr.com/ru/articles/1117178/",
 "https://habr.com/ru/articles/1117058/",
-"https://habr.com/ru/articles/1117104/",
-"https://habr.com/ru/articles/1117176/",
-"https://habr.com/ru/articles/1117174/",
-"https://habr.com/ru/articles/1117090/"
+"https://habr.com/ru/articles/1117104/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_podtverzhdena_sovmestimost",
+"https://www.cnews.ru/news/line/2026-12-10_megafon_prokachal_svyaz",
+"https://www.cnews.ru/news/line/2026-12-10_it-holding_t1_pomozhet_biznesu",
+"https://www.cnews.ru/news/line/2026-12-10_axenix_stal_tehnologicheskim",
+"https://www.cnews.ru/news/top/2026-12-10_apple_zhestko_nakazhet_kupivshih",
 "https://www.cnews.ru/news/line/2026-12-10_rosa_virtualizatsiya_uskorila",
 "https://www.cnews.ru/news/line/2026-12-10_operatsionnaya_sistema_alt",
 "https://www.cnews.ru/news/line/2026-12-10_space_vypustil_rossijskuyu_alternativu",
@@ -2430,12 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_krasnoyarskij_kraj_usilil",
 "https://www.cnews.ru/news/line/2026-12-04_akademiya_it-obrazovaniya",
 "https://www.cnews.ru/news/line/2026-12-04_megafon_i_gornozavodsktsement",
-"https://www.cnews.ru/news/top/2026-12-04_sanktsii_pobokupo_vsej_rossii",
-"https://www.cnews.ru/news/line/2026-12-04_gk_softline_riski_postavshchikov",
-"https://www.cnews.ru/news/line/2026-12-04_alfastrahovanie_zastrahovala",
-"https://www.cnews.ru/news/top/2026-12-04_evropejskij_alyans_airbusbmw",
-"https://www.cnews.ru/news/line/2026-12-04_hajtek_i_k2_nejroteh",
-"https://www.cnews.ru/news/line/2026-12-04_megafon_obespechil_svyazyu"
+"https://www.cnews.ru/news/top/2026-12-04_sanktsii_pobokupo_vsej_rossii"
 ],
 "fails": 0
 },
@@ -3422,6 +3422,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80018",
 "mash/80017",
 "mash/80016",
 "mash/80015",
@@ -3920,13 +3921,14 @@
 "mash/79322",
 "mash/79321",
 "mash/79320",
-"mash/79318",
-"mash/79317"
+"mash/79318"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51528",
+"bazabazon/51529",
 "bazabazon/51522",
 "bazabazon/51521",
 "bazabazon/51519",
@@ -4424,9 +4426,7 @@
 "bazabazon/50805",
 "bazabazon/50804",
 "bazabazon/50803",
-"bazabazon/50802",
-"bazabazon/50801",
-"bazabazon/50799"
+"bazabazon/50802"
 ],
 "fails": 0
 },
