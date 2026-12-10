@@ -1431,6 +1431,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118204/",
+"https://habr.com/ru/articles/1118098/",
+"https://habr.com/ru/companies/ggsel/articles/1118150/",
 "https://habr.com/ru/companies/raft/articles/1117932/",
 "https://habr.com/ru/companies/ggsel/articles/1118144/",
 "https://habr.com/ru/articles/1117304/",
@@ -1927,10 +1930,7 @@
 "https://habr.com/ru/companies/361robotics/articles/1117020/",
 "https://habr.com/ru/companies/amiga_ru/articles/1117018/",
 "https://habr.com/ru/companies/kaspersky/articles/1116796/",
-"https://habr.com/ru/companies/neoflex/articles/1117012/",
-"https://habr.com/ru/articles/1117010/",
-"https://habr.com/ru/specials/1115988/",
-"https://habr.com/ru/companies/bhv_publishing/articles/1117008/"
+"https://habr.com/ru/companies/neoflex/articles/1117012/"
 ],
 "fails": 0
 },
