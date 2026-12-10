@@ -417,6 +417,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167787",
+"https://www.kommersant.ru/doc/9167782",
+"https://www.kommersant.ru/doc/9167780",
 "https://www.kommersant.ru/doc/9167766",
 "https://www.kommersant.ru/doc/9167709",
 "https://www.kommersant.ru/doc/9167761",
@@ -913,15 +916,14 @@
 "https://www.kommersant.ru/doc/9165289",
 "https://www.kommersant.ru/doc/9165279",
 "https://www.kommersant.ru/doc/9165248",
-"https://www.kommersant.ru/doc/9165278",
-"https://www.kommersant.ru/doc/9165276",
-"https://www.kommersant.ru/doc/9165261",
-"https://www.kommersant.ru/doc/9165256"
+"https://www.kommersant.ru/doc/9165278"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a4bc77119ff95ac067251",
+"rssexport.rbc.ru:politics:6b190f090b7cff29cdfde548",
 "rssexport.rbc.ru::6b1a5aa8a7c1f0bd810aa9d2",
 "rssexport.rbc.ru:finances:6b1a55044bb552eaaf915944",
 "rssexport.rbc.ru:politics:6b1a5524d9d916cd556e01fc",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:society:6b16ff3cc814c15a5e5e75d7",
 "rssexport.rbc.ru:politics:6b170bee17bbe4c4e6315eb5",
 "rssexport.rbc.ru:politics:6b1705683d444c82b9b73269",
-"rssexport.rbc.ru:politics:6b1707f02370140b438c35db",
-"rssexport.rbc.ru:business:6b16fe1b4d5afdfc9e956f31",
-"rssexport.rbc.ru:politics:6b16f8f04d5afdfc9e956f28"
+"rssexport.rbc.ru:politics:6b1707f02370140b438c35db"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_do_milliona_chekov_v_den",
+"https://www.cnews.ru/news/line/2026-12-10_yandeks_vozvrashchaet_prognoz",
 "https://www.cnews.ru/news/line/2026-12-10_ulybka_radugi_vnedrila",
 "https://www.cnews.ru/news/line/2026-12-10_usergate_factor_nelitsenzionnye",
 "https://www.cnews.ru/news/line/2026-12-10_f6_i_zolotoe_yabloko_vyyavili",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_uchenye_pnipu_sozdali_programmu",
 "https://www.cnews.ru/news/line/2026-12-04_sovet_po_generativnoj_razrabotke",
 "https://www.cnews.ru/news/line/2026-12-04_mts_razvernula_gigabitnuyu",
-"https://www.cnews.ru/news/line/2026-12-04_niu_vshe_i_positive_technologies_predstavili",
-"https://www.cnews.ru/news/line/2026-12-04_mts_vklyuchila_5g_na_glavnyh",
-"https://www.cnews.ru/news/line/2026-12-04_zhiteli_ekaterinburga_protestirovali"
+"https://www.cnews.ru/news/line/2026-12-04_niu_vshe_i_positive_technologies_predstavili"
 ],
 "fails": 0
 },
@@ -4429,6 +4429,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102937",
 "shot_shot/102932",
 "shot_shot/102929",
 "shot_shot/102928",
@@ -4927,8 +4928,7 @@
 "shot_shot/102121",
 "shot_shot/102120",
 "shot_shot/102117",
-"shot_shot/102116",
-"shot_shot/102114"
+"shot_shot/102116"
 ],
 "fails": 0
 }
