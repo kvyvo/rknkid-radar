@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 27
+"fails": 28
 },
 "minjust_extremist": {
 "seen": [
@@ -1431,6 +1431,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118186/",
 "https://habr.com/ru/articles/1117578/",
 "https://habr.com/ru/articles/1118182/",
 "https://habr.com/ru/articles/1118154/",
@@ -1929,13 +1930,14 @@
 "https://habr.com/ru/companies/jetinfosystems/articles/1116992/",
 "https://habr.com/ru/articles/1116990/",
 "https://habr.com/ru/articles/1116988/",
-"https://habr.com/ru/articles/1116986/",
-"https://habr.com/ru/companies/ru_mts/articles/1115944/"
+"https://habr.com/ru/articles/1116986/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_mts_usilila_set_v_buddijskom",
+"https://www.cnews.ru/news/line/2026-12-10_permskij_krajvstrechaj_rostelekom",
 "https://www.cnews.ru/news/line/2026-12-10_rostelekom_zapuskaet_domashnij",
 "https://www.cnews.ru/news/line/2026-12-10_megafon_vklyuchil_lte_v_dvuh",
 "https://www.cnews.ru/news/line/2026-12-10_curator_v_2026_gchislo_ddos-atak",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_t2_i_magnit_sozdali_ekosistemu",
 "https://www.cnews.ru/news/line/2026-12-03_yadro_lidiruet_v_segmente_kompleksnyh",
 "https://www.cnews.ru/news/line/2026-12-03_v_ryazani_otkrylas_shkola",
-"https://www.cnews.ru/news/top/2026-12-03_otkryt_priem_zayavok_na_ezhegodnuyu",
-"https://www.cnews.ru/news/top/2026-11-27_minzdrav_potratit_bolshe",
-"https://www.cnews.ru/news/top/2026-11-27_tsian_polnostyu_smenil_sostav"
+"https://www.cnews.ru/news/top/2026-12-03_otkryt_priem_zayavok_na_ezhegodnuyu"
 ],
 "fails": 0
 },
@@ -3419,6 +3419,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80006",
 "mash/79999",
 "mash/79998",
 "mash/79997",
@@ -3917,8 +3918,7 @@
 "mash/79303",
 "mash/79302",
 "mash/79299",
-"mash/79297",
-"mash/79296"
+"mash/79297"
 ],
 "fails": 0
 },
