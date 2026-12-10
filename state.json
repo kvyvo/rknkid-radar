@@ -918,10 +918,14 @@
 "https://www.kommersant.ru/doc/9166576",
 "https://www.kommersant.ru/doc/9165977"
 ],
-"fails": 1
+"fails": 2
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a7e7c0cc5d70705cfacf4",
+"rssexport.rbc.ru:politics:6b1a7e31d9d916cd556e02d6",
+"rssexport.rbc.ru:sport:6b1a78f0404aeadb0b63f498",
+"rssexport.rbc.ru:politics:6b1a7c4419ff3fa5008309d7",
 "rssexport.rbc.ru:politics:6b1a7c0b49b1386e27e083ba",
 "rssexport.rbc.ru:economics:6b1a7a57a7c1f0bd810aaa2b",
 "rssexport.rbc.ru:politics:6b1a7a5af6a5461dba6186df",
@@ -1417,11 +1421,7 @@
 "rssexport.rbc.ru:politics:6b17ada42d170145035538c0",
 "rssexport.rbc.ru:radio:6b17ae362370140b438c367b",
 "rssexport.rbc.ru:society:6b17b01c753e932f76f66d23",
-"rssexport.rbc.ru:sport:6b17ad710466c137abca3946",
-"rssexport.rbc.ru:politics:6b17a6b5bba8e2ead9b84f11",
-"rssexport.rbc.ru:economics:6b167dbc873c684a148e2438",
-"rssexport.rbc.ru:sport:6b17a54c30bbd9bc91e7b5e1",
-"rssexport.rbc.ru:radio:6b17aabb77dfaf92b9c3946a"
+"rssexport.rbc.ru:sport:6b17ad710466c137abca3946"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/multifactor/articles/1118340/",
+"https://habr.com/ru/companies/mobileproxy/articles/1118338/",
 "https://habr.com/ru/companies/selectel/articles/1117970/",
 "https://habr.com/ru/articles/1112304/",
 "https://habr.com/ru/articles/1118332/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/articles/1117194/",
 "https://habr.com/ru/companies/otus/articles/1101928/",
 "https://habr.com/ru/companies/okdesk/articles/1114746/",
-"https://habr.com/ru/companies/productradar/articles/1117028/",
-"https://habr.com/ru/articles/1116972/",
-"https://habr.com/ru/companies/habr_moneta/articles/1117188/"
+"https://habr.com/ru/companies/productradar/articles/1117028/"
 ],
 "fails": 0
 },
@@ -3423,6 +3423,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80029",
 "mash/80023",
 "mash/80028",
 "mash/80022",
@@ -3921,13 +3922,13 @@
 "mash/79329",
 "mash/79328",
 "mash/79327",
-"mash/79326",
-"mash/79325"
+"mash/79326"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51533",
 "bazabazon/51532",
 "bazabazon/51531",
 "bazabazon/51530",
@@ -4426,13 +4427,13 @@
 "bazabazon/50811",
 "bazabazon/50810",
 "bazabazon/50808",
-"bazabazon/50806",
-"bazabazon/50805"
+"bazabazon/50806"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102975",
 "shot_shot/102973",
 "shot_shot/102972",
 "shot_shot/102970",
@@ -4931,8 +4932,7 @@
 "shot_shot/102154",
 "shot_shot/102153",
 "shot_shot/102150",
-"shot_shot/102149",
-"shot_shot/102145"
+"shot_shot/102149"
 ],
 "fails": 0
 }
