@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 29
+"fails": 30
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167621",
+"https://www.kommersant.ru/doc/9167596",
+"https://www.kommersant.ru/doc/9167589",
 "https://www.kommersant.ru/doc/9167616",
 "https://www.kommersant.ru/doc/9167609",
 "https://www.kommersant.ru/doc/9167598",
@@ -913,10 +916,7 @@
 "https://www.kommersant.ru/doc/9166250",
 "https://www.kommersant.ru/doc/9166261",
 "https://www.kommersant.ru/doc/9166255",
-"https://www.kommersant.ru/doc/9166235",
-"https://www.kommersant.ru/doc/9166233",
-"https://www.kommersant.ru/doc/9166205",
-"https://www.kommersant.ru/doc/9166232"
+"https://www.kommersant.ru/doc/9166235"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-03_otkryt_priem_zayavok_na_ezhegodnuyu",
 "https://www.cnews.ru/news/line/2026-12-10_mts_usilila_set_v_rajone",
 "https://www.cnews.ru/news/line/2026-12-10_mts_usilila_set_v_buddijskom",
 "https://www.cnews.ru/news/line/2026-12-10_permskij_krajvstrechaj_rostelekom",
@@ -2434,13 +2435,13 @@
 "https://www.cnews.ru/news/top/2026-12-03_internet_zhdet_raskol_odin",
 "https://www.cnews.ru/news/line/2026-12-03_malye_gruzoperevozchiki_vhodyat",
 "https://www.cnews.ru/news/line/2026-12-03_t2_i_magnit_sozdali_ekosistemu",
-"https://www.cnews.ru/news/line/2026-12-03_yadro_lidiruet_v_segmente_kompleksnyh",
-"https://www.cnews.ru/news/line/2026-12-03_v_ryazani_otkrylas_shkola"
+"https://www.cnews.ru/news/line/2026-12-03_yadro_lidiruet_v_segmente_kompleksnyh"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28879",
 "kod_ru/28878",
 "kod_ru/28877",
 "kod_ru/28876",
@@ -2939,8 +2940,7 @@
 "kod_ru/28368",
 "kod_ru/28367",
 "kod_ru/28366",
-"kod_ru/28365",
-"kod_ru/28364"
+"kod_ru/28365"
 ],
 "fails": 0
 },
@@ -3419,6 +3419,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80008",
 "mash/80006",
 "mash/79999",
 "mash/79998",
@@ -3917,8 +3918,7 @@
 "mash/79304",
 "mash/79303",
 "mash/79302",
-"mash/79299",
-"mash/79297"
+"mash/79299"
 ],
 "fails": 0
 },
