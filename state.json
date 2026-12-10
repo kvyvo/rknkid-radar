@@ -417,6 +417,33 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168006",
+"https://www.kommersant.ru/doc/9168053",
+"https://www.kommersant.ru/doc/9168038",
+"https://www.kommersant.ru/doc/9168051",
+"https://www.kommersant.ru/doc/9167550",
+"https://www.kommersant.ru/doc/9167541",
+"https://www.kommersant.ru/doc/9167522",
+"https://www.kommersant.ru/doc/9167531",
+"https://www.kommersant.ru/doc/9167524",
+"https://www.kommersant.ru/doc/9167507",
+"https://www.kommersant.ru/doc/9167501",
+"https://www.kommersant.ru/doc/9167482",
+"https://www.kommersant.ru/doc/9167485",
+"https://www.kommersant.ru/doc/9167460",
+"https://www.kommersant.ru/doc/9167411",
+"https://www.kommersant.ru/doc/9167382",
+"https://www.kommersant.ru/doc/9167390",
+"https://www.kommersant.ru/doc/9165677",
+"https://www.kommersant.ru/doc/9165678",
+"https://www.kommersant.ru/doc/9165672",
+"https://www.kommersant.ru/doc/9165670",
+"https://www.kommersant.ru/doc/9165713",
+"https://www.kommersant.ru/doc/9165714",
+"https://www.kommersant.ru/doc/9165712",
+"https://www.kommersant.ru/doc/9165711",
+"https://www.kommersant.ru/doc/9165696",
+"https://www.kommersant.ru/doc/9165676",
 "https://www.kommersant.ru/doc/9167999",
 "https://www.kommersant.ru/doc/9167389",
 "https://www.kommersant.ru/doc/9167240",
@@ -889,39 +916,13 @@
 "https://www.kommersant.ru/doc/9165823",
 "https://www.kommersant.ru/doc/9165793",
 "https://www.kommersant.ru/doc/9165790",
-"https://www.kommersant.ru/doc/9165796",
-"https://www.kommersant.ru/doc/9165783",
-"https://www.kommersant.ru/doc/9165777",
-"https://www.kommersant.ru/doc/9165757",
-"https://www.kommersant.ru/doc/9165770",
-"https://www.kommersant.ru/doc/9165758",
-"https://www.kommersant.ru/doc/9165755",
-"https://www.kommersant.ru/doc/9165751",
-"https://www.kommersant.ru/doc/9165750",
-"https://www.kommersant.ru/doc/9165746",
-"https://www.kommersant.ru/doc/9165732",
-"https://www.kommersant.ru/doc/9165726",
-"https://www.kommersant.ru/doc/9165733",
-"https://www.kommersant.ru/doc/9165731",
-"https://www.kommersant.ru/doc/9165729",
-"https://www.kommersant.ru/doc/9165730",
-"https://www.kommersant.ru/doc/9165728",
-"https://www.kommersant.ru/doc/9165727",
-"https://www.kommersant.ru/doc/9165725",
-"https://www.kommersant.ru/doc/9165724",
-"https://www.kommersant.ru/doc/9165723",
-"https://www.kommersant.ru/doc/9165722",
-"https://www.kommersant.ru/doc/9165719",
-"https://www.kommersant.ru/doc/9165718",
-"https://www.kommersant.ru/doc/9165717",
-"https://www.kommersant.ru/doc/9165716",
-"https://www.kommersant.ru/doc/9165715",
-"https://www.kommersant.ru/doc/9165675"
+"https://www.kommersant.ru/doc/9165796"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a899b719a84bb69acbf7b",
 "rssexport.rbc.ru:politics:6b1a8a12181081cfba941aa9",
 "rssexport.rbc.ru:society:6b1a87ef0cc5d70705cfad3d",
 "rssexport.rbc.ru:society:6b1a801019ff3fa5008309f4",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru::6b17c1d45096b10b6be79e43",
 "rssexport.rbc.ru:society:6b17bcf377dfaf92b9c39503",
 "rssexport.rbc.ru:society:6b17bb6f3e0322835814476d",
-"rssexport.rbc.ru:sport:6b17be466c6bc10c1fc8b99a",
-"rssexport.rbc.ru:radio:6b167254123f9e750763edba"
+"rssexport.rbc.ru:sport:6b17be466c6bc10c1fc8b99a"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_megafon_obnovil_set_v",
+"https://www.cnews.ru/news/line/2026-12-10_diasoft_realizovala_podderzhku",
 "https://www.cnews.ru/news/line/2026-12-10_simpleone_esm_pozvolyaet_servisnym",
 "https://www.cnews.ru/news/top/2026-12-04_dnem_shkolniknochyu_groza",
 "https://www.cnews.ru/news/line/2026-12-10_bizone_80_tysyach_hostov_v_rossii",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_tyumentsy_stali_v_pyat_raz",
 "https://www.cnews.ru/news/top/2026-12-04_rossijskij_proizvoditel",
 "https://www.cnews.ru/news/top/2026-12-04_novyj_instrument_yandeksa",
-"https://www.cnews.ru/news/line/2026-12-04_uveon_20_oproshennyh_soobshchili",
-"https://www.cnews.ru/news/line/2026-12-04_sber_i_2gis_zapustili",
-"https://www.cnews.ru/news/line/2026-12-04_sitroniks_kt_i_rut_zaklyuchili"
+"https://www.cnews.ru/news/line/2026-12-04_uveon_20_oproshennyh_soobshchili"
 ],
 "fails": 0
 },
@@ -3425,6 +3425,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80034",
 "mash/80033",
 "mash/80032",
 "mash/80031",
@@ -3923,8 +3924,7 @@
 "mash/79334",
 "mash/79333",
 "mash/79332",
-"mash/79331",
-"mash/79330"
+"mash/79331"
 ],
 "fails": 0
 },
@@ -4435,6 +4435,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102985",
 "shot_shot/102984",
 "shot_shot/102982",
 "shot_shot/102983",
@@ -4933,8 +4934,7 @@
 "shot_shot/102163",
 "shot_shot/102162",
 "shot_shot/102161",
-"shot_shot/102160",
-"shot_shot/102159"
+"shot_shot/102160"
 ],
 "fails": 0
 }
