@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 38
+"fails": 39
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166542",
+"https://www.kommersant.ru/doc/9166534",
+"https://www.kommersant.ru/doc/9166531",
+"https://www.kommersant.ru/doc/9166504",
+"https://www.kommersant.ru/doc/9166515",
+"https://www.kommersant.ru/doc/9166523",
 "https://www.kommersant.ru/doc/9167654",
 "https://www.kommersant.ru/doc/9166286",
 "https://www.kommersant.ru/doc/9166520",
@@ -910,18 +916,13 @@
 "https://www.kommersant.ru/doc/9166509",
 "https://www.kommersant.ru/doc/9166586",
 "https://www.kommersant.ru/doc/9166584",
-"https://www.kommersant.ru/doc/9166583",
-"https://www.kommersant.ru/doc/9166570",
-"https://www.kommersant.ru/doc/9166565",
-"https://www.kommersant.ru/doc/9166567",
-"https://www.kommersant.ru/doc/9166561",
-"https://www.kommersant.ru/doc/9166547",
-"https://www.kommersant.ru/doc/9166552"
+"https://www.kommersant.ru/doc/9166583"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b1a3cdc9853db36a62b265e",
 "rssexport.rbc.ru:society:6b1a39a2181081cfba941a14",
 "rssexport.rbc.ru:business:6b1a3b90d0747adeabb58b34",
 "rssexport.rbc.ru:technology_and_media:6b1a3701f8e1c10b29718c7b",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b16c1157cf0b2fbb85bce84",
 "rssexport.rbc.ru:sport:6b16e3a5f02472b1defd45c5",
 "rssexport.rbc.ru:society:6b16df6839e1ff3ba8807d7e",
-"rssexport.rbc.ru:technology_and_media:6b16d0cf39e1ff3ba8807d3c",
-"rssexport.rbc.ru:technology_and_media:6b16b9b5880a46591bc953c5"
+"rssexport.rbc.ru:technology_and_media:6b16d0cf39e1ff3ba8807d3c"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-03_pokupajte_novyjsamyj_populyarnyj",
+"https://www.cnews.ru/news/top/2026-12-03_internet_zhdet_raskol_odin",
 "https://www.cnews.ru/news/line/2026-12-10_rajonysoedinennye_skorostyu",
 "https://www.cnews.ru/news/line/2026-12-10_megafon_razvernul_set",
 "https://www.cnews.ru/news/line/2026-12-10_moshenniki_stali_zvonit",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj",
 "https://www.cnews.ru/news/line/2026-12-03_tecno_predstavila_tri_novye",
 "https://www.cnews.ru/news/line/2026-12-03_vkusvill_zapustil_servis",
-"https://www.cnews.ru/news/line/2026-12-03_ii-pomoshchnik_alfastrahovanie",
-"https://www.cnews.ru/news/top/2026-12-03_kitajskaya_norinco_gotova_predstavit",
-"https://www.cnews.ru/news/top/2026-12-03_microsoft_otklyuchaet_v_windows_podderzhku"
+"https://www.cnews.ru/news/line/2026-12-03_ii-pomoshchnik_alfastrahovanie"
 ],
 "fails": 0
 },
