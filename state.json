@@ -922,6 +922,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b1a4bf2a7c1f0bd810aa9a9",
 "rssexport.rbc.ru:politics:6b1a4db06eee4adcb7da17f6",
 "rssexport.rbc.ru:sport:6b193ff38c4f6668b8a0b707",
 "rssexport.rbc.ru:politics:6b1a441e6eee4adcb7da17cd",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:society:6b16def0e4b481f51eb6d513",
 "rssexport.rbc.ru:sport:6b16f1d83da7f097334862bd",
 "rssexport.rbc.ru:base:6b169eb6d8a06b554acfbc57",
-"rssexport.rbc.ru:politics:6b16f43e5e347973a9621253",
-"rssexport.rbc.ru:politics:6b16efb317bbe4c4e6315e87"
+"rssexport.rbc.ru:politics:6b16f43e5e347973a9621253"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yandex/articles/1118054/",
 "https://habr.com/ru/companies/ggsel/articles/1118152/",
 "https://habr.com/ru/companies/selectel/articles/1118200/",
 "https://habr.com/ru/companies/searchinform/articles/1117536/",
@@ -1929,13 +1930,15 @@
 "https://habr.com/ru/articles/1117030/",
 "https://habr.com/ru/companies/hisense_tv/articles/1117040/",
 "https://habr.com/ru/companies/selectel/articles/1117034/",
-"https://habr.com/ru/companies/gazprombank/articles/1117038/",
-"https://habr.com/ru/companies/speshu_ai/articles/1117036/"
+"https://habr.com/ru/companies/gazprombank/articles/1117038/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_megafon_vnedrit_intellektualnuyu",
+"https://www.cnews.ru/news/line/2026-12-10_gazprom_neft_otmetila",
+"https://www.cnews.ru/news/line/2026-12-10_v_samarskoj_oblasti_molodezh",
 "https://www.cnews.ru/news/line/2026-12-10_megafon_obespechil_4g-internetom",
 "https://www.cnews.ru/news/top/2026-12-10_povysit_uroven_zashchity",
 "https://www.cnews.ru/news/line/2026-12-10_kaliningradtsy_v_vosem_raz",
@@ -2432,10 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_pochti_60_ofisnyh_sotrudnikov",
 "https://www.cnews.ru/news/line/2026-12-04_sfery_gostepriimstva_i_transporta",
 "https://www.cnews.ru/news/line/2026-12-04_torgovye_i_finansovye_kompanii",
-"https://www.cnews.ru/news/line/2026-12-04_hhru_dolya_priglashenij_soiskatelyam",
-"https://www.cnews.ru/news/line/2026-12-04_podklyuchit_sberbiznes",
-"https://www.cnews.ru/news/line/2026-12-04_arktiktelekom_i_megafon",
-"https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih_2"
+"https://www.cnews.ru/news/line/2026-12-04_hhru_dolya_priglashenij_soiskatelyam"
 ],
 "fails": 0
 },
