@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 41
+"fails": 42
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167672",
+"https://www.kommersant.ru/doc/9167048",
+"https://www.kommersant.ru/doc/9167066",
+"https://www.kommersant.ru/doc/9167068",
+"https://www.kommersant.ru/doc/9167069",
+"https://www.kommersant.ru/doc/9167050",
+"https://www.kommersant.ru/doc/9167056",
+"https://www.kommersant.ru/doc/9167057",
+"https://www.kommersant.ru/doc/9167003",
+"https://www.kommersant.ru/doc/9167045",
 "https://www.kommersant.ru/doc/9167679",
 "https://www.kommersant.ru/doc/9166609",
 "https://www.kommersant.ru/doc/9166591",
@@ -906,17 +916,7 @@
 "https://www.kommersant.ru/doc/9167392",
 "https://www.kommersant.ru/doc/9167405",
 "https://www.kommersant.ru/doc/9167375",
-"https://www.kommersant.ru/doc/9167376",
-"https://www.kommersant.ru/doc/9167380",
-"https://www.kommersant.ru/doc/9167331",
-"https://www.kommersant.ru/doc/9167340",
-"https://www.kommersant.ru/doc/9167339",
-"https://www.kommersant.ru/doc/9167336",
-"https://www.kommersant.ru/doc/9167289",
-"https://www.kommersant.ru/doc/9167293",
-"https://www.kommersant.ru/doc/9167276",
-"https://www.kommersant.ru/doc/9167153",
-"https://www.kommersant.ru/doc/9167105"
+"https://www.kommersant.ru/doc/9167376"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj",
 "https://www.cnews.ru/news/line/2026-12-10_v_28_derevnyah_i_selah_novosibirskoj",
 "https://www.cnews.ru/news/line/2026-12-10_mts_razvernula_rossijskuyu",
 "https://www.cnews.ru/news/top/2026-12-03_kitajskaya_norinco_gotova_predstavit",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_mts_usilila_set_lte_v_kazachem",
 "https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj",
 "https://www.cnews.ru/news/top/2026-12-03_yandeks_otpravit_milliardy",
-"https://www.cnews.ru/news/top/2026-12-03_ot_prezidenta_do_dizajn-tsentra",
-"https://www.cnews.ru/news/line/2026-12-03_orion_soft_zapustil_programmu"
+"https://www.cnews.ru/news/top/2026-12-03_ot_prezidenta_do_dizajn-tsentra"
 ],
 "fails": 0
 },
@@ -3924,6 +3924,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51517",
 "bazabazon/51516",
 "bazabazon/51514",
 "bazabazon/51513",
@@ -4422,13 +4423,13 @@
 "bazabazon/50799",
 "bazabazon/50798",
 "bazabazon/50797",
-"bazabazon/50792",
-"bazabazon/50791"
+"bazabazon/50792"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102929",
 "shot_shot/102928",
 "shot_shot/102927",
 "shot_shot/102926",
@@ -4927,8 +4928,7 @@
 "shot_shot/102117",
 "shot_shot/102116",
 "shot_shot/102114",
-"shot_shot/102111",
-"shot_shot/102110"
+"shot_shot/102111"
 ],
 "fails": 0
 }
