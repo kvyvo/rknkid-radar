@@ -417,6 +417,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167714",
 "https://www.kommersant.ru/doc/9167728",
 "https://www.kommersant.ru/doc/9167626",
 "https://www.kommersant.ru/doc/9167721",
@@ -915,13 +916,13 @@
 "https://www.kommersant.ru/doc/9165199",
 "https://www.kommersant.ru/doc/9165236",
 "https://www.kommersant.ru/doc/9165233",
-"https://www.kommersant.ru/doc/9165183",
-"https://www.kommersant.ru/doc/9165201"
+"https://www.kommersant.ru/doc/9165183"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a525c404aeadb0b63f3aa",
 "rssexport.rbc.ru:sport:6b1a4a4c4bb552eaaf9158fd",
 "rssexport.rbc.ru:society:6b1a4affd9d916cd556e01cd",
 "rssexport.rbc.ru:politics:6b1a4e784bb552eaaf91590e",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b16ff246d063e46a220e802",
 "rssexport.rbc.ru:politics:6b16f00d6c6bc10c1fc8b932",
 "rssexport.rbc.ru:politics:6b16fc5e0466c137abca392e",
-"rssexport.rbc.ru:politics:6b16fada17bbe4c4e6315e98",
-"rssexport.rbc.ru:radio:6b16a005d6fb83a91accdcc7"
+"rssexport.rbc.ru:politics:6b16fada17bbe4c4e6315e98"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/bothub/articles/1118236/",
+"https://habr.com/ru/companies/vtb/articles/1117864/",
 "https://habr.com/ru/companies/onlinepatent/articles/1118226/",
 "https://habr.com/ru/articles/1118222/",
 "https://habr.com/ru/companies/bear_pass/articles/1118220/",
@@ -1928,14 +1930,14 @@
 "https://habr.com/ru/companies/syntx_ai/articles/1116998/",
 "https://habr.com/ru/companies/bothub/articles/1117054/",
 "https://habr.com/ru/companies/uzum/articles/1094380/",
-"https://habr.com/ru/articles/1117050/",
-"https://habr.com/ru/articles/1116908/",
-"https://habr.com/ru/companies/vktech/articles/1117046/"
+"https://habr.com/ru/articles/1117050/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_f6_i_zolotoe_yabloko_vyyavili",
+"https://www.cnews.ru/news/line/2026-12-10_angara_security_obhod_ogranichenij",
 "https://www.cnews.ru/news/line/2026-12-10_infoteks_i_tsifrovye_resheniya",
 "https://www.cnews.ru/news/line/2026-12-10_megafon_vnedrit_intellektualnuyu",
 "https://www.cnews.ru/news/line/2026-12-10_gazprom_neft_otmetila",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_mts_vklyuchila_5g_na_glavnyh",
 "https://www.cnews.ru/news/line/2026-12-04_zhiteli_ekaterinburga_protestirovali",
 "https://www.cnews.ru/news/line/2026-12-04_megafon_dobavil_4g-skorosti",
-"https://www.cnews.ru/news/line/2026-12-04_pochti_60_ofisnyh_sotrudnikov",
-"https://www.cnews.ru/news/line/2026-12-04_sfery_gostepriimstva_i_transporta",
-"https://www.cnews.ru/news/line/2026-12-04_torgovye_i_finansovye_kompanii"
+"https://www.cnews.ru/news/line/2026-12-04_pochti_60_ofisnyh_sotrudnikov"
 ],
 "fails": 0
 },
