@@ -417,6 +417,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167796",
 "https://www.kommersant.ru/doc/9167795",
 "https://www.kommersant.ru/doc/9167777",
 "https://www.kommersant.ru/doc/9167819",
@@ -915,13 +916,16 @@
 "https://www.kommersant.ru/doc/9165384",
 "https://www.kommersant.ru/doc/9165381",
 "https://www.kommersant.ru/doc/9165375",
-"https://www.kommersant.ru/doc/9165373",
-"https://www.kommersant.ru/doc/9165333"
+"https://www.kommersant.ru/doc/9165373"
 ],
-"fails": 1
+"fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1a6a6f4bb552eaaf9159bf",
+"rssexport.rbc.ru:quote:6ad1fc529a794764879477a6",
+"rssexport.rbc.ru:politics:6b1a6154bda19483135d11c7",
+"rssexport.rbc.ru:politics:6b193cd5664d827ec37d9018",
 "rssexport.rbc.ru:politics:6b1a679221db9c84ba860035",
 "rssexport.rbc.ru:politics:6b1a63e04bb552eaaf915991",
 "rssexport.rbc.ru:technology_and_media:6b1a5d62271fc436eb917074",
@@ -1417,11 +1421,7 @@
 "rssexport.rbc.ru:society:6b1779abf3f429c9cc83ffc2",
 "rssexport.rbc.ru:politics:6b16d49ee4b481f51eb6d4db",
 "rssexport.rbc.ru:politics:6b17707a2370140b438c35ec",
-"rssexport.rbc.ru:politics:6b17746cfe86c047542c3e67",
-"rssexport.rbc.ru:politics:6b1669cad8a06b554acfbbd1",
-"rssexport.rbc.ru:finances:6b1769f148ef6f4290499a42",
-"rssexport.rbc.ru:politics:6b1764c8a038a61995bbf7c6",
-"rssexport.rbc.ru:business:6b16e04f3eb77ecc81c32708"
+"rssexport.rbc.ru:politics:6b17746cfe86c047542c3e67"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117730/",
+"https://habr.com/ru/companies/grangroup/articles/1100636/",
 "https://habr.com/ru/companies/nspk/articles/1108632/",
 "https://habr.com/ru/articles/1118290/",
 "https://habr.com/ru/articles/1118170/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/articles/1117164/",
 "https://habr.com/ru/articles/1117162/",
 "https://habr.com/ru/articles/1116166/",
-"https://habr.com/ru/articles/1117156/",
-"https://habr.com/ru/articles/1117152/",
-"https://habr.com/ru/articles/1115236/"
+"https://habr.com/ru/articles/1117156/"
 ],
 "fails": 0
 },
@@ -4431,6 +4431,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102954",
 "shot_shot/102950",
 "shot_shot/102951",
 "shot_shot/102949",
@@ -4929,8 +4930,7 @@
 "shot_shot/102131",
 "shot_shot/102128",
 "shot_shot/102127",
-"shot_shot/102125",
-"shot_shot/102124"
+"shot_shot/102125"
 ],
 "fails": 0
 }
