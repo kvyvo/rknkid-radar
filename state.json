@@ -918,10 +918,11 @@
 "https://www.kommersant.ru/doc/9166576",
 "https://www.kommersant.ru/doc/9165977"
 ],
-"fails": 2
+"fails": 3
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a7ea0eeb2b4cb5d11747d",
 "rssexport.rbc.ru:politics:6b1a7e7c0cc5d70705cfacf4",
 "rssexport.rbc.ru:politics:6b1a7e31d9d916cd556e02d6",
 "rssexport.rbc.ru:sport:6b1a78f0404aeadb0b63f498",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:business:6b17ab473c508cba9ceb40fb",
 "rssexport.rbc.ru:politics:6b17ada42d170145035538c0",
 "rssexport.rbc.ru:radio:6b17ae362370140b438c367b",
-"rssexport.rbc.ru:society:6b17b01c753e932f76f66d23",
-"rssexport.rbc.ru:sport:6b17ad710466c137abca3946"
+"rssexport.rbc.ru:society:6b17b01c753e932f76f66d23"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/night_street/articles/1118348/",
+"https://habr.com/ru/articles/1118346/",
+"https://habr.com/ru/articles/1118344/",
+"https://habr.com/ru/companies/infostart/articles/1118342/",
 "https://habr.com/ru/companies/multifactor/articles/1118340/",
 "https://habr.com/ru/companies/mobileproxy/articles/1118338/",
 "https://habr.com/ru/companies/selectel/articles/1117970/",
@@ -1926,16 +1930,17 @@
 "https://habr.com/ru/articles/1116834/",
 "https://habr.com/ru/articles/1117198/",
 "https://habr.com/ru/companies/ggsel/articles/1117126/",
-"https://habr.com/ru/articles/1117124/",
-"https://habr.com/ru/articles/1117194/",
-"https://habr.com/ru/companies/otus/articles/1101928/",
-"https://habr.com/ru/companies/okdesk/articles/1114746/",
-"https://habr.com/ru/companies/productradar/articles/1117028/"
+"https://habr.com/ru/articles/1117124/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_bank_ural_fd_zapustil_ausn",
+"https://www.cnews.ru/news/line/2026-12-10_korporatsiya_msp_i_rossijskij",
+"https://www.cnews.ru/news/line/2026-12-10_communigate_pro_rossijskij_rynok",
+"https://www.cnews.ru/news/line/2026-12-10_uchenye_spbgu_razrabotali",
+"https://www.cnews.ru/news/line/2026-12-10_oborudovanie_elektroshchit-k",
 "https://www.cnews.ru/news/line/2026-12-10_blagodarya_directum_esm_kompaniya",
 "https://www.cnews.ru/news/line/2026-12-10_kiberprotekt_predstavila",
 "https://www.cnews.ru/news/line/2026-12-10_gazinformservis_rassledoval",
@@ -2430,12 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_novaya_audiosistema_hyundai_h-mc1238",
 "https://www.cnews.ru/news/top/2026-12-04_dnem_shkolniknochyu_groza",
 "https://www.cnews.ru/news/line/2026-12-04_sber_zapustil_prilozhenie",
-"https://www.cnews.ru/news/line/2026-12-04_megafon_zapustil_4g_na_beregu",
-"https://www.cnews.ru/news/line/2026-12-04_garant_uluchshil_servis",
-"https://www.cnews.ru/news/line/2026-12-04_rosa_messendzher_teper",
-"https://www.cnews.ru/news/line/2026-12-04_v_rostelekome_ii-agenty",
-"https://www.cnews.ru/news/line/2026-12-04_yugorchane_stali_v_25_raza_chashche",
-"https://www.cnews.ru/news/line/2026-12-04_evrohim_masshtabiruet_ii-sistemu"
+"https://www.cnews.ru/news/line/2026-12-04_megafon_zapustil_4g_na_beregu"
 ],
 "fails": 0
 },
@@ -4433,6 +4433,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102976",
 "shot_shot/102975",
 "shot_shot/102973",
 "shot_shot/102972",
@@ -4931,8 +4932,7 @@
 "shot_shot/102155",
 "shot_shot/102154",
 "shot_shot/102153",
-"shot_shot/102150",
-"shot_shot/102149"
+"shot_shot/102150"
 ],
 "fails": 0
 }
