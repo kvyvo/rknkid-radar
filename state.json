@@ -922,6 +922,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a628c404aeadb0b63f3f1",
 "rssexport.rbc.ru:politics:6b1a6625bda19483135d11e8",
 "rssexport.rbc.ru:politics:6b1a635a271fc436eb9170a3",
 "rssexport.rbc.ru:politics:6b1a640f40abd98c7bf63794",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b175cb0f3f429c9cc83ffb5",
 "rssexport.rbc.ru:society:6b1755736c6bc10c1fc8b962",
 "rssexport.rbc.ru:society:6b17554430bbd9bc91e7b56e",
-"rssexport.rbc.ru:politics:6b174ec8a9ca6c8e00c1a8fa",
-"rssexport.rbc.ru:technology_and_media:6b16f8d13eb77ecc81c32731"
+"rssexport.rbc.ru:politics:6b174ec8a9ca6c8e00c1a8fa"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/nspk/articles/1108632/",
 "https://habr.com/ru/articles/1118290/",
 "https://habr.com/ru/articles/1118170/",
 "https://habr.com/ru/companies/safemobile/articles/1118278/",
@@ -1929,13 +1930,14 @@
 "https://habr.com/ru/articles/1116166/",
 "https://habr.com/ru/articles/1117156/",
 "https://habr.com/ru/articles/1117152/",
-"https://habr.com/ru/articles/1115236/",
-"https://habr.com/ru/articles/1117150/"
+"https://habr.com/ru/articles/1115236/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_ozon_zapuskaet_platformu_po",
+"https://www.cnews.ru/news/line/2026-12-10_garda_zashchishchaet_korporativnye",
 "https://www.cnews.ru/news/line/2026-12-10_v_rossii_zapustili_novyj",
 "https://www.cnews.ru/news/line/2026-12-10_sistema_multifactor_usilila_upravlenie",
 "https://www.cnews.ru/news/line/2026-12-10_kombinat_sveza_na_vologodchine",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
 "https://www.cnews.ru/news/line/2026-12-04_sochineniya_ege_vpervye_v_rossii",
 "https://www.cnews.ru/news/line/2026-12-04_veryat_iino_otvetstvennost",
-"https://www.cnews.ru/news/line/2026-12-04_rossiyane_rasskazalikakie",
-"https://www.cnews.ru/news/line/2026-12-04_vdnh_otkryla_sezon_katka",
-"https://www.cnews.ru/news/line/2026-12-04_greenmdc_i_ministerstvo_innovatsij"
+"https://www.cnews.ru/news/line/2026-12-04_rossiyane_rasskazalikakie"
 ],
 "fails": 0
 },
@@ -4431,6 +4431,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102949",
 "shot_shot/102948",
 "shot_shot/102943",
 "shot_shot/102938",
@@ -4929,8 +4930,7 @@
 "shot_shot/102125",
 "shot_shot/102124",
 "shot_shot/102123",
-"shot_shot/102122",
-"shot_shot/102121"
+"shot_shot/102122"
 ],
 "fails": 0
 }
