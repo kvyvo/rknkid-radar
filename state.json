@@ -922,6 +922,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a5af9c54438faf043535d",
+"rssexport.rbc.ru:society:6b1a59b6a7c1f0bd810aa9cf",
 "rssexport.rbc.ru:politics:6b1a4bc77119ff95ac067251",
 "rssexport.rbc.ru:politics:6b190f090b7cff29cdfde548",
 "rssexport.rbc.ru::6b1a5aa8a7c1f0bd810aa9d2",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:society:6b171426a038a61995bbf79f",
 "rssexport.rbc.ru:sport:6b170bdf39e1ff3ba8807dc1",
 "rssexport.rbc.ru:society:6b16ff3cc814c15a5e5e75d7",
-"rssexport.rbc.ru:politics:6b170bee17bbe4c4e6315eb5",
-"rssexport.rbc.ru:politics:6b1705683d444c82b9b73269",
-"rssexport.rbc.ru:politics:6b1707f02370140b438c35db"
+"rssexport.rbc.ru:politics:6b170bee17bbe4c4e6315eb5"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118250/",
+"https://habr.com/ru/articles/1118260/",
+"https://habr.com/ru/articles/1118258/",
+"https://habr.com/ru/companies/ru_mts/articles/1118140/",
 "https://habr.com/ru/articles/1118248/",
 "https://habr.com/ru/articles/1118246/",
 "https://habr.com/ru/articles/1118242/",
@@ -1926,16 +1930,13 @@
 "https://habr.com/ru/companies/otus/articles/1110866/",
 "https://habr.com/ru/articles/1117098/",
 "https://habr.com/ru/companies/bothub/articles/1117084/",
-"https://habr.com/ru/articles/1117088/",
-"https://habr.com/ru/articles/1117086/",
-"https://habr.com/ru/articles/1117078/",
-"https://habr.com/ru/articles/1116942/",
-"https://habr.com/ru/articles/1117064/"
+"https://habr.com/ru/articles/1117088/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_rasprodazhi_rastyanulis_na",
 "https://www.cnews.ru/news/line/2026-12-10_do_milliona_chekov_v_den",
 "https://www.cnews.ru/news/line/2026-12-10_yandeks_vozvrashchaet_prognoz",
 "https://www.cnews.ru/news/line/2026-12-10_ulybka_radugi_vnedrila",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_korus_konsalting_obedinil",
 "https://www.cnews.ru/news/line/2026-12-04_uchenye_pnipu_sozdali_programmu",
 "https://www.cnews.ru/news/line/2026-12-04_sovet_po_generativnoj_razrabotke",
-"https://www.cnews.ru/news/line/2026-12-04_mts_razvernula_gigabitnuyu",
-"https://www.cnews.ru/news/line/2026-12-04_niu_vshe_i_positive_technologies_predstavili"
+"https://www.cnews.ru/news/line/2026-12-04_mts_razvernula_gigabitnuyu"
 ],
 "fails": 0
 },
@@ -2987,6 +2987,7 @@
 },
 "gorelkin_tg": {
 "seen": [
+"webstrangler/5098",
 "webstrangler/5097",
 "webstrangler/5096",
 "webstrangler/5095",
