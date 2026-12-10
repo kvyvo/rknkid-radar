@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 17
+"fails": 18
 },
 "minjust_extremist": {
 "seen": [
@@ -922,6 +922,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a2115bef0c976b8894256",
 "rssexport.rbc.ru:technology_and_media:6b1a1d9493a7146d9ffc02d8",
 "rssexport.rbc.ru:economics:6b1a0fa8baac49e35968286a",
 "rssexport.rbc.ru:society:6b1a09a3b2f1661b96eb4fc2",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b16d58cee839dacf39f109c",
 "rssexport.rbc.ru:society:6b16cbe5123f9e750763eef1",
 "rssexport.rbc.ru:politics:6b16d4a36e4aa5f945a6a66f",
-"rssexport.rbc.ru:sport:6b16933622785845bf19c925",
-"rssexport.rbc.ru:quote:6b0fdbef5521c9e9f6e36f8f"
+"rssexport.rbc.ru:sport:6b16933622785845bf19c925"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_ot_podezda_do_vannoj_gk",
+"https://www.cnews.ru/news/line/2026-12-10_ot_mikroprotsessora_do_zashchishchennogo",
 "https://www.cnews.ru/news/line/2026-12-09_v_2026_godu_kiberataki_s_ii-agentami",
 "https://www.cnews.ru/news/line/2026-12-09_ii-razrabotchik_smenil_rukovodstvo",
 "https://www.cnews.ru/news/line/2026-12-09_bitriks24_chashche_vsego_skilly",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-11-27_v_velikobritanii_vyyavleny",
 "https://www.cnews.ru/news/top/2026-11-27_opasnaya_uyazvimost_v_cisco",
 "https://www.cnews.ru/news/line/2026-12-03_bpmsoft_i_subd_tantor_persey_podtverdili",
-"https://www.cnews.ru/news/line/2026-12-03_nornikel_vnedril_nanocad",
-"https://www.cnews.ru/news/line/2026-12-03_yandeks_pej_zapustil_platformu",
-"https://www.cnews.ru/news/top/2026-12-03_rossijskij_promyshlennyj"
+"https://www.cnews.ru/news/line/2026-12-03_nornikel_vnedril_nanocad"
 ],
 "fails": 0
 },
