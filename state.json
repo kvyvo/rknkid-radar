@@ -417,6 +417,24 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167290",
+"https://www.kommersant.ru/doc/9167278",
+"https://www.kommersant.ru/doc/9167302",
+"https://www.kommersant.ru/doc/9167201",
+"https://www.kommersant.ru/doc/9167237",
+"https://www.kommersant.ru/doc/9167000",
+"https://www.kommersant.ru/doc/9167206",
+"https://www.kommersant.ru/doc/9167063",
+"https://www.kommersant.ru/doc/9167062",
+"https://www.kommersant.ru/doc/9167101",
+"https://www.kommersant.ru/doc/9166754",
+"https://www.kommersant.ru/doc/9166767",
+"https://www.kommersant.ru/doc/9166738",
+"https://www.kommersant.ru/doc/9166724",
+"https://www.kommersant.ru/doc/9166702",
+"https://www.kommersant.ru/doc/9166708",
+"https://www.kommersant.ru/doc/9166693",
+"https://www.kommersant.ru/doc/9166681",
 "https://www.kommersant.ru/doc/9167966",
 "https://www.kommersant.ru/doc/9167987",
 "https://www.kommersant.ru/doc/9166682",
@@ -898,30 +916,14 @@
 "https://www.kommersant.ru/doc/9166763",
 "https://www.kommersant.ru/doc/9166581",
 "https://www.kommersant.ru/doc/9166303",
-"https://www.kommersant.ru/doc/9166294",
-"https://www.kommersant.ru/doc/9166306",
-"https://www.kommersant.ru/doc/9166283",
-"https://www.kommersant.ru/doc/9166282",
-"https://www.kommersant.ru/doc/9167545",
-"https://www.kommersant.ru/doc/9167542",
-"https://www.kommersant.ru/doc/9167540",
-"https://www.kommersant.ru/doc/9167534",
-"https://www.kommersant.ru/doc/9167518",
-"https://www.kommersant.ru/doc/9167454",
-"https://www.kommersant.ru/doc/9167481",
-"https://www.kommersant.ru/doc/9167474",
-"https://www.kommersant.ru/doc/9167429",
-"https://www.kommersant.ru/doc/9167416",
-"https://www.kommersant.ru/doc/9167417",
-"https://www.kommersant.ru/doc/9167385",
-"https://www.kommersant.ru/doc/9167349",
-"https://www.kommersant.ru/doc/9167383",
-"https://www.kommersant.ru/doc/9167353"
+"https://www.kommersant.ru/doc/9166294"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a84c5f6a5461dba618767",
+"rssexport.rbc.ru:sport:6b1a55e3181081cfba941a26",
 "rssexport.rbc.ru:politics:6b1a8353a6f1d8f1ae251df4",
 "rssexport.rbc.ru:politics:6b1a818f19ff3fa5008309fc",
 "rssexport.rbc.ru:technology_and_media:6b1a8369181081cfba941a77",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:sport:6b17b6292d170145035538f7",
 "rssexport.rbc.ru:politics:6b17ae8639e1ff3ba8807e12",
 "rssexport.rbc.ru:politics:6b17b13977dfaf92b9c3949c",
-"rssexport.rbc.ru:politics:6b17b23f753e932f76f66d33",
-"rssexport.rbc.ru:society:6b17b88d064988f8923ade82",
-"rssexport.rbc.ru:society:6b17a6893c508cba9ceb40d4"
+"rssexport.rbc.ru:politics:6b17b23f753e932f76f66d33"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117930/",
 "https://habr.com/ru/companies/avito/articles/1117968/",
 "https://habr.com/ru/companies/yougile/articles/1118358/",
 "https://habr.com/ru/articles/1118354/",
@@ -1929,13 +1930,13 @@
 "https://habr.com/ru/articles/1116228/",
 "https://habr.com/ru/articles/1117206/",
 "https://habr.com/ru/articles/1117204/",
-"https://habr.com/ru/articles/1117170/",
-"https://habr.com/ru/articles/1117100/"
+"https://habr.com/ru/articles/1117170/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_simpleone_esm_pozvolyaet_servisnym",
 "https://www.cnews.ru/news/top/2026-12-04_dnem_shkolniknochyu_groza",
 "https://www.cnews.ru/news/line/2026-12-10_bizone_80_tysyach_hostov_v_rossii",
 "https://www.cnews.ru/news/top/2026-12-10_kodak_vozobnovil_proizvodstvo",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-12-04_novyj_instrument_yandeksa",
 "https://www.cnews.ru/news/line/2026-12-04_uveon_20_oproshennyh_soobshchili",
 "https://www.cnews.ru/news/line/2026-12-04_sber_i_2gis_zapustili",
-"https://www.cnews.ru/news/line/2026-12-04_sitroniks_kt_i_rut_zaklyuchili",
-"https://www.cnews.ru/news/line/2026-12-04_sber_otkryvaet_ekosistemu"
+"https://www.cnews.ru/news/line/2026-12-04_sitroniks_kt_i_rut_zaklyuchili"
 ],
 "fails": 0
 },
@@ -3424,6 +3424,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80032",
 "mash/80031",
 "mash/80030",
 "mash/80029",
@@ -3922,13 +3923,13 @@
 "mash/79332",
 "mash/79331",
 "mash/79330",
-"mash/79329",
-"mash/79328"
+"mash/79329"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51538",
 "bazabazon/51537",
 "bazabazon/51536",
 "bazabazon/51535",
@@ -4427,8 +4428,7 @@
 "bazabazon/50816",
 "bazabazon/50815",
 "bazabazon/50814",
-"bazabazon/50813",
-"bazabazon/50812"
+"bazabazon/50813"
 ],
 "fails": 0
 },
