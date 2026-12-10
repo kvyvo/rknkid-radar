@@ -409,7 +409,7 @@
 "ec5e18f75a17f0bc",
 "5b768f89f8ac81a4"
 ],
-"fails": 1
+"fails": 0
 },
 "ya_music_transparency": {
 "seen": [],
@@ -918,10 +918,11 @@
 "https://www.kommersant.ru/doc/9166576",
 "https://www.kommersant.ru/doc/9165977"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a7c0b49b1386e27e083ba",
 "rssexport.rbc.ru:economics:6b1a7a57a7c1f0bd810aaa2b",
 "rssexport.rbc.ru:politics:6b1a7a5af6a5461dba6186df",
 "rssexport.rbc.ru:politics:6b1a77c6f6a5461dba6186ba",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:politics:6b17a6b5bba8e2ead9b84f11",
 "rssexport.rbc.ru:economics:6b167dbc873c684a148e2438",
 "rssexport.rbc.ru:sport:6b17a54c30bbd9bc91e7b5e1",
-"rssexport.rbc.ru:radio:6b17aabb77dfaf92b9c3946a",
-"rssexport.rbc.ru:technology_and_media:6b178fea73432ad43d00397f"
+"rssexport.rbc.ru:radio:6b17aabb77dfaf92b9c3946a"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,10 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_blagodarya_directum_esm_kompaniya",
+"https://www.cnews.ru/news/line/2026-12-10_kiberprotekt_predstavila",
+"https://www.cnews.ru/news/line/2026-12-10_gazinformservis_rassledoval",
+"https://www.cnews.ru/news/top/2026-12-10_samaya_vazhnaya_v_mire_kompaniya",
 "https://www.cnews.ru/news/top/2026-12-04_razrabotan_besplatnyj_shrift",
 "https://www.cnews.ru/news/line/2026-12-10_realme_anonsirovala_igrovoj",
 "https://www.cnews.ru/news/line/2026-12-10_tri_modeli_rossijskih_gazoanalizatorov",
@@ -2431,11 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_rosa_messendzher_teper",
 "https://www.cnews.ru/news/line/2026-12-04_v_rostelekome_ii-agenty",
 "https://www.cnews.ru/news/line/2026-12-04_yugorchane_stali_v_25_raza_chashche",
-"https://www.cnews.ru/news/line/2026-12-04_evrohim_masshtabiruet_ii-sistemu",
-"https://www.cnews.ru/news/top/2026-11-30_banki_evropy_i_azii_rezko",
-"https://www.cnews.ru/news/line/2026-12-04_positive_technologies_dobavila_v_pt",
-"https://www.cnews.ru/news/line/2026-12-04_v_yandeks_360_poyavilis_obnovlennye",
-"https://www.cnews.ru/news/line/2026-12-04_pravitelstvo_respubliki"
+"https://www.cnews.ru/news/line/2026-12-04_evrohim_masshtabiruet_ii-sistemu"
 ],
 "fails": 0
 },
@@ -4433,6 +4433,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102973",
 "shot_shot/102972",
 "shot_shot/102970",
 "shot_shot/102969",
@@ -4931,8 +4932,7 @@
 "shot_shot/102153",
 "shot_shot/102150",
 "shot_shot/102149",
-"shot_shot/102145",
-"shot_shot/102142"
+"shot_shot/102145"
 ],
 "fails": 0
 }
