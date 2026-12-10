@@ -918,10 +918,14 @@
 "https://www.kommersant.ru/doc/9165373",
 "https://www.kommersant.ru/doc/9165333"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a679221db9c84ba860035",
+"rssexport.rbc.ru:politics:6b1a63e04bb552eaaf915991",
+"rssexport.rbc.ru:technology_and_media:6b1a5d62271fc436eb917074",
+"rssexport.rbc.ru:politics:6a5f472a9a794780a4c13e96",
 "rssexport.rbc.ru:politics:6b1a628c404aeadb0b63f3f1",
 "rssexport.rbc.ru:politics:6b1a6625bda19483135d11e8",
 "rssexport.rbc.ru:politics:6b1a635a271fc436eb9170a3",
@@ -1417,11 +1421,7 @@
 "rssexport.rbc.ru:politics:6b1669cad8a06b554acfbbd1",
 "rssexport.rbc.ru:finances:6b1769f148ef6f4290499a42",
 "rssexport.rbc.ru:politics:6b1764c8a038a61995bbf7c6",
-"rssexport.rbc.ru:business:6b16e04f3eb77ecc81c32708",
-"rssexport.rbc.ru:politics:6b175cb0f3f429c9cc83ffb5",
-"rssexport.rbc.ru:society:6b1755736c6bc10c1fc8b962",
-"rssexport.rbc.ru:society:6b17554430bbd9bc91e7b56e",
-"rssexport.rbc.ru:politics:6b174ec8a9ca6c8e00c1a8fa"
+"rssexport.rbc.ru:business:6b16e04f3eb77ecc81c32708"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_utssb_provel_kompleksnyj",
+"https://www.cnews.ru/news/line/2026-12-10_rt_mis_podtverdila_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-10_ozon_zapuskaet_platformu_po",
 "https://www.cnews.ru/news/line/2026-12-10_garda_zashchishchaet_korporativnye",
 "https://www.cnews.ru/news/line/2026-12-10_v_rossii_zapustili_novyj",
@@ -2433,9 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_v_kolledzhe_itmoskva_nachali",
 "https://www.cnews.ru/news/line/2026-12-04_sberbank_vernul_beskontaktnuyu",
 "https://www.cnews.ru/news/top/2026-11-30_v_rossii_sozdadut_edinyj",
-"https://www.cnews.ru/news/line/2026-12-04_sochineniya_ege_vpervye_v_rossii",
-"https://www.cnews.ru/news/line/2026-12-04_veryat_iino_otvetstvennost",
-"https://www.cnews.ru/news/line/2026-12-04_rossiyane_rasskazalikakie"
+"https://www.cnews.ru/news/line/2026-12-04_sochineniya_ege_vpervye_v_rossii"
 ],
 "fails": 0
 },
@@ -3421,6 +3421,8 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80013",
+"mash/80014",
 "mash/80012",
 "mash/80010",
 "mash/80009",
@@ -3918,9 +3920,7 @@
 "mash/79317",
 "mash/79312",
 "mash/79311",
-"mash/79308",
-"mash/79305",
-"mash/79304"
+"mash/79308"
 ],
 "fails": 0
 },
@@ -4431,6 +4431,8 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/102950",
+"shot_shot/102951",
 "shot_shot/102949",
 "shot_shot/102948",
 "shot_shot/102943",
@@ -4928,9 +4930,7 @@
 "shot_shot/102128",
 "shot_shot/102127",
 "shot_shot/102125",
-"shot_shot/102124",
-"shot_shot/102123",
-"shot_shot/102122"
+"shot_shot/102124"
 ],
 "fails": 0
 }
