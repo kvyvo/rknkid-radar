@@ -1438,6 +1438,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118678/",
+"https://habr.com/ru/articles/1118676/",
 "https://habr.com/ru/articles/1118666/",
 "https://habr.com/ru/companies/postgrespro/articles/1110760/",
 "https://habr.com/ru/articles/1118658/",
@@ -1935,9 +1937,7 @@
 "https://habr.com/ru/articles/1117498/",
 "https://habr.com/ru/companies/ru_mts/articles/1111638/",
 "https://habr.com/ru/articles/1117496/",
-"https://habr.com/ru/companies/ruvds/articles/1114588/",
-"https://habr.com/ru/companies/selectel/articles/1117382/",
-"https://habr.com/ru/companies/bothub/articles/1117478/"
+"https://habr.com/ru/companies/ruvds/articles/1114588/"
 ],
 "fails": 0
 },
