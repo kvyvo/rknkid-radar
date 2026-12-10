@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 43
+"fails": 0
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167658",
+"https://www.kommersant.ru/doc/9167464",
+"https://www.kommersant.ru/doc/9167467",
+"https://www.kommersant.ru/doc/9167441",
+"https://www.kommersant.ru/doc/9167392",
+"https://www.kommersant.ru/doc/9167405",
+"https://www.kommersant.ru/doc/9167375",
+"https://www.kommersant.ru/doc/9167376",
 "https://www.kommersant.ru/doc/9167681",
 "https://www.kommersant.ru/doc/9167380",
 "https://www.kommersant.ru/doc/9167331",
@@ -908,20 +916,13 @@
 "https://www.kommersant.ru/doc/9165201",
 "https://www.kommersant.ru/doc/9165208",
 "https://www.kommersant.ru/doc/9165210",
-"https://www.kommersant.ru/doc/9165181",
-"https://www.kommersant.ru/doc/9165189",
-"https://www.kommersant.ru/doc/9165173",
-"https://www.kommersant.ru/doc/9165198",
-"https://www.kommersant.ru/doc/9165186",
-"https://www.kommersant.ru/doc/9165167",
-"https://www.kommersant.ru/doc/9164789",
-"https://www.kommersant.ru/doc/9164830",
-"https://www.kommersant.ru/doc/9164829"
+"https://www.kommersant.ru/doc/9165181"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a42697119ff95ac067235",
 "rssexport.rbc.ru:sport:6b1a3df3181081cfba941a19",
 "rssexport.rbc.ru:society:6b1a3fb6404aeadb0b63f37f",
 "rssexport.rbc.ru:sport:6b194be7b2f1661b96eb4f5a",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:society:6b16d7cbdc42540a26746ed3",
 "rssexport.rbc.ru:politics:6b16ee6317bbe4c4e6315e84",
 "rssexport.rbc.ru:politics:6b16c61a880a46591bc95402",
-"rssexport.rbc.ru:society:6b16e93289a28a7c4eed33e6",
-"rssexport.rbc.ru:society:6b16cdcabf77d9be72202495"
+"rssexport.rbc.ru:society:6b16e93289a28a7c4eed33e6"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-03_ot_prezidenta_do_dizajn-tsentra",
 "https://www.cnews.ru/news/line/2026-12-10_rukontekst_obuchil_ii-detektor",
 "https://www.cnews.ru/news/top/2026-12-03_sozdannyj_rossiyanami_igrovoj",
 "https://www.cnews.ru/news/line/2026-12-10_v_28_derevnyah_i_selah_novosibirskoj",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_kolichestvo_moshennicheskih",
 "https://www.cnews.ru/news/line/2026-12-04_zhiteli_habarovskogo_kraya",
 "https://www.cnews.ru/news/line/2026-12-04_mts_usilila_set_lte_v_kazachem",
-"https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj",
-"https://www.cnews.ru/news/top/2026-12-03_yandeks_otpravit_milliardy"
+"https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj"
 ],
 "fails": 0
 },
