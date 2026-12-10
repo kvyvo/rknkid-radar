@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 31
+"fails": 32
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166261",
+"https://www.kommersant.ru/doc/9166255",
+"https://www.kommersant.ru/doc/9166235",
 "https://www.kommersant.ru/doc/9166233",
 "https://www.kommersant.ru/doc/9166205",
 "https://www.kommersant.ru/doc/9166232",
@@ -913,10 +916,7 @@
 "https://www.kommersant.ru/doc/9166247",
 "https://www.kommersant.ru/doc/9166276",
 "https://www.kommersant.ru/doc/9166258",
-"https://www.kommersant.ru/doc/9166254",
-"https://www.kommersant.ru/doc/9166264",
-"https://www.kommersant.ru/doc/9166246",
-"https://www.kommersant.ru/doc/9166250"
+"https://www.kommersant.ru/doc/9166254"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118188/",
 "https://habr.com/ru/articles/1118110/",
 "https://habr.com/ru/articles/1118186/",
 "https://habr.com/ru/articles/1117578/",
@@ -1929,8 +1930,7 @@
 "https://habr.com/ru/articles/1116800/",
 "https://habr.com/ru/articles/1116994/",
 "https://habr.com/ru/companies/jetinfosystems/articles/1116992/",
-"https://habr.com/ru/articles/1116990/",
-"https://habr.com/ru/articles/1116988/"
+"https://habr.com/ru/articles/1116990/"
 ],
 "fails": 0
 },
@@ -3924,6 +3924,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51516",
 "bazabazon/51514",
 "bazabazon/51513",
 "bazabazon/51512",
@@ -4422,8 +4423,7 @@
 "bazabazon/50798",
 "bazabazon/50797",
 "bazabazon/50792",
-"bazabazon/50791",
-"bazabazon/50790"
+"bazabazon/50791"
 ],
 "fails": 0
 },
