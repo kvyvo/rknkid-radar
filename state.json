@@ -293,7 +293,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 19
+"fails": 20
 },
 "minjust_extremist": {
 "seen": [
@@ -417,6 +417,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167594",
 "https://www.kommersant.ru/doc/9167591",
 "https://www.kommersant.ru/doc/9167590",
 "https://www.kommersant.ru/doc/9167588",
@@ -915,8 +916,7 @@
 "https://www.kommersant.ru/doc/9165159",
 "https://www.kommersant.ru/doc/9165160",
 "https://www.kommersant.ru/doc/9165138",
-"https://www.kommersant.ru/doc/9165139",
-"https://www.kommersant.ru/doc/9165126"
+"https://www.kommersant.ru/doc/9165139"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_ii-karernyj_portal_dzhobun",
 "https://www.cnews.ru/news/top/2026-12-03_rossijskij_promyshlennyj",
 "https://www.cnews.ru/news/line/2026-12-10_ot_podezda_do_vannoj_gk",
 "https://www.cnews.ru/news/line/2026-12-10_ot_mikroprotsessora_do_zashchishchennogo",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-03_domrf_provedena_otsenka",
 "https://www.cnews.ru/news/line/2026-12-03_spros_na_oblachnye_servisy_1",
 "https://www.cnews.ru/news/top/2026-11-27_v_velikobritanii_vyyavleny",
-"https://www.cnews.ru/news/top/2026-11-27_opasnaya_uyazvimost_v_cisco",
-"https://www.cnews.ru/news/line/2026-12-03_bpmsoft_i_subd_tantor_persey_podtverdili"
+"https://www.cnews.ru/news/top/2026-11-27_opasnaya_uyazvimost_v_cisco"
 ],
 "fails": 0
 },
@@ -3419,6 +3419,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/79999",
 "mash/79998",
 "mash/79997",
 "mash/79994",
@@ -3917,8 +3918,7 @@
 "mash/79302",
 "mash/79299",
 "mash/79297",
-"mash/79296",
-"mash/79294"
+"mash/79296"
 ],
 "fails": 0
 },
