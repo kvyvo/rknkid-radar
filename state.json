@@ -417,6 +417,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167819",
+"https://www.kommersant.ru/doc/9167806",
+"https://www.kommersant.ru/doc/9167809",
 "https://www.kommersant.ru/doc/9167810",
 "https://www.kommersant.ru/doc/9167808",
 "https://www.kommersant.ru/doc/9167804",
@@ -913,15 +916,13 @@
 "https://www.kommersant.ru/doc/9165373",
 "https://www.kommersant.ru/doc/9165333",
 "https://www.kommersant.ru/doc/9165358",
-"https://www.kommersant.ru/doc/9165313",
-"https://www.kommersant.ru/doc/9165262",
-"https://www.kommersant.ru/doc/9165288",
-"https://www.kommersant.ru/doc/9165305"
+"https://www.kommersant.ru/doc/9165313"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1a635a271fc436eb9170a3",
 "rssexport.rbc.ru:politics:6b1a640f40abd98c7bf63794",
 "rssexport.rbc.ru:politics:6b1a5cb8d37be0941ae9be4e",
 "rssexport.rbc.ru:politics:6b1a6051271fc436eb917092",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:society:6b17554430bbd9bc91e7b56e",
 "rssexport.rbc.ru:politics:6b174ec8a9ca6c8e00c1a8fa",
 "rssexport.rbc.ru:technology_and_media:6b16f8d13eb77ecc81c32731",
-"rssexport.rbc.ru:society:6b17415e4ed56f3fa9ce0ec1",
-"rssexport.rbc.ru:politics:6b173e0f48ef6f4290499a24"
+"rssexport.rbc.ru:society:6b17415e4ed56f3fa9ce0ec1"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/safemobile/articles/1118278/",
+"https://habr.com/ru/companies/vk/articles/1117918/",
 "https://habr.com/ru/companies/fix_price/articles/1118276/",
 "https://habr.com/ru/articles/1118274/",
 "https://habr.com/ru/companies/ydb/articles/1117542/",
@@ -1928,14 +1930,15 @@
 "https://habr.com/ru/articles/1115236/",
 "https://habr.com/ru/articles/1117150/",
 "https://habr.com/ru/articles/1117138/",
-"https://habr.com/ru/articles/1117142/",
-"https://habr.com/ru/articles/1117130/",
-"https://habr.com/ru/articles/1117128/"
+"https://habr.com/ru/articles/1117142/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-10_v_rossii_zapustili_novyj",
+"https://www.cnews.ru/news/line/2026-12-10_sistema_multifactor_usilila_upravlenie",
+"https://www.cnews.ru/news/line/2026-12-10_kombinat_sveza_na_vologodchine",
 "https://www.cnews.ru/news/top/2026-12-04_tormozit_internet_vinovata",
 "https://www.cnews.ru/news/line/2026-12-10_dva_plm-resheniya_rajteka",
 "https://www.cnews.ru/news/line/2026-12-10_inzhenery_megafona_proveli",
@@ -2432,10 +2435,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_veryat_iino_otvetstvennost",
 "https://www.cnews.ru/news/line/2026-12-04_rossiyane_rasskazalikakie",
 "https://www.cnews.ru/news/line/2026-12-04_vdnh_otkryla_sezon_katka",
-"https://www.cnews.ru/news/line/2026-12-04_greenmdc_i_ministerstvo_innovatsij",
-"https://www.cnews.ru/news/line/2026-12-04_gptunnel_razrabotala_ii-agenta",
-"https://www.cnews.ru/news/line/2026-12-04_dpd_sokratila_put_klienta",
-"https://www.cnews.ru/news/line/2026-12-04_kompaniya_smartdev_otkryla_dostup"
+"https://www.cnews.ru/news/line/2026-12-04_greenmdc_i_ministerstvo_innovatsij"
 ],
 "fails": 0
 },
