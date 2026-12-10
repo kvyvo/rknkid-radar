@@ -922,6 +922,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1a513793a7146d9ffc0316",
 "rssexport.rbc.ru:business:6b1a4bf2a7c1f0bd810aa9a9",
 "rssexport.rbc.ru:politics:6b1a4db06eee4adcb7da17f6",
 "rssexport.rbc.ru:sport:6b193ff38c4f6668b8a0b707",
@@ -1420,8 +1421,7 @@
 "rssexport.rbc.ru:radio:6b16a005d6fb83a91accdcc7",
 "rssexport.rbc.ru:society:6b16def0e4b481f51eb6d513",
 "rssexport.rbc.ru:sport:6b16f1d83da7f097334862bd",
-"rssexport.rbc.ru:base:6b169eb6d8a06b554acfbc57",
-"rssexport.rbc.ru:politics:6b16f43e5e347973a9621253"
+"rssexport.rbc.ru:base:6b169eb6d8a06b554acfbc57"
 ],
 "fails": 0
 },
@@ -1431,6 +1431,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118218/",
+"https://habr.com/ru/articles/1118084/",
 "https://habr.com/ru/companies/yandex/articles/1118054/",
 "https://habr.com/ru/companies/ggsel/articles/1118152/",
 "https://habr.com/ru/companies/selectel/articles/1118200/",
@@ -1928,9 +1930,7 @@
 "https://habr.com/ru/articles/1117044/",
 "https://habr.com/ru/companies/ssp-soft/articles/1117042/",
 "https://habr.com/ru/articles/1117030/",
-"https://habr.com/ru/companies/hisense_tv/articles/1117040/",
-"https://habr.com/ru/companies/selectel/articles/1117034/",
-"https://habr.com/ru/companies/gazprombank/articles/1117038/"
+"https://habr.com/ru/companies/hisense_tv/articles/1117040/"
 ],
 "fails": 0
 },
@@ -3419,6 +3419,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80010",
 "mash/80009",
 "mash/80008",
 "mash/80006",
@@ -3917,8 +3918,7 @@
 "mash/79308",
 "mash/79305",
 "mash/79304",
-"mash/79303",
-"mash/79302"
+"mash/79303"
 ],
 "fails": 0
 },
