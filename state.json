@@ -409,7 +409,7 @@
 "ec5e18f75a17f0bc",
 "5b768f89f8ac81a4"
 ],
-"fails": 0
+"fails": 1
 },
 "ya_music_transparency": {
 "seen": [],
@@ -417,6 +417,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167937",
+"https://www.kommersant.ru/doc/9167920",
 "https://www.kommersant.ru/doc/9167926",
 "https://www.kommersant.ru/doc/9167911",
 "https://www.kommersant.ru/doc/9167901",
@@ -914,14 +916,14 @@
 "https://www.kommersant.ru/doc/9166580",
 "https://www.kommersant.ru/doc/9166571",
 "https://www.kommersant.ru/doc/9166576",
-"https://www.kommersant.ru/doc/9165977",
-"https://www.kommersant.ru/doc/9165433",
-"https://www.kommersant.ru/doc/9165443"
+"https://www.kommersant.ru/doc/9165977"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b1a7a57a7c1f0bd810aaa2b",
+"rssexport.rbc.ru:politics:6b1a7a5af6a5461dba6186df",
 "rssexport.rbc.ru:politics:6b1a77c6f6a5461dba6186ba",
 "rssexport.rbc.ru:politics:6b1a78ad6eee4adcb7da187a",
 "rssexport.rbc.ru:politics:6b1a7490d37be0941ae9bef1",
@@ -1419,9 +1421,7 @@
 "rssexport.rbc.ru:economics:6b167dbc873c684a148e2438",
 "rssexport.rbc.ru:sport:6b17a54c30bbd9bc91e7b5e1",
 "rssexport.rbc.ru:radio:6b17aabb77dfaf92b9c3946a",
-"rssexport.rbc.ru:technology_and_media:6b178fea73432ad43d00397f",
-"rssexport.rbc.ru:politics:6b17a730c37449e5a97b51d4",
-"rssexport.rbc.ru:sport:6b17a0266c6bc10c1fc8b97d"
+"rssexport.rbc.ru:technology_and_media:6b178fea73432ad43d00397f"
 ],
 "fails": 0
 },
@@ -1936,6 +1936,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-04_razrabotan_besplatnyj_shrift",
 "https://www.cnews.ru/news/line/2026-12-10_realme_anonsirovala_igrovoj",
 "https://www.cnews.ru/news/line/2026-12-10_tri_modeli_rossijskih_gazoanalizatorov",
 "https://www.cnews.ru/news/line/2026-12-10_sverdlovskaya_oblast_opredelila",
@@ -2434,8 +2435,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_banki_evropy_i_azii_rezko",
 "https://www.cnews.ru/news/line/2026-12-04_positive_technologies_dobavila_v_pt",
 "https://www.cnews.ru/news/line/2026-12-04_v_yandeks_360_poyavilis_obnovlennye",
-"https://www.cnews.ru/news/line/2026-12-04_pravitelstvo_respubliki",
-"https://www.cnews.ru/news/line/2026-12-04_v_mah_poyavilas_vozmozhnost"
+"https://www.cnews.ru/news/line/2026-12-04_pravitelstvo_respubliki"
 ],
 "fails": 0
 },
