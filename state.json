@@ -425,6 +425,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168577",
+"https://www.kommersant.ru/doc/9168576",
+"https://www.kommersant.ru/doc/9168561",
+"https://www.kommersant.ru/doc/9168560",
+"https://www.kommersant.ru/doc/9168558",
+"https://www.kommersant.ru/doc/9168543",
 "https://www.kommersant.ru/doc/9168593",
 "https://www.kommersant.ru/doc/9168582",
 "https://www.kommersant.ru/doc/9168578",
@@ -918,18 +924,14 @@
 "https://www.kommersant.ru/doc/9166509",
 "https://www.kommersant.ru/doc/9166586",
 "https://www.kommersant.ru/doc/9166584",
-"https://www.kommersant.ru/doc/9166583",
-"https://www.kommersant.ru/doc/9166579",
-"https://www.kommersant.ru/doc/9166580",
-"https://www.kommersant.ru/doc/9166571",
-"https://www.kommersant.ru/doc/9166576",
-"https://www.kommersant.ru/doc/9166570",
-"https://www.kommersant.ru/doc/9166565"
+"https://www.kommersant.ru/doc/9166583"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1b824954703d6350deffff",
+"rssexport.rbc.ru:politics:6b1b843a930d060b6dbcadc5",
 "rssexport.rbc.ru:society:6b1b2e1aacd8776e3bb28c21",
 "rssexport.rbc.ru:quote:6b1acb483b517e48943ef731",
 "rssexport.rbc.ru:politics:6b1b7994e4640aed98859c28",
@@ -1427,9 +1429,7 @@
 "rssexport.rbc.ru:society:6b190ead15bcf595dff28210",
 "rssexport.rbc.ru:business:6b1913172af9e1ae922a8849",
 "rssexport.rbc.ru:finances:6b1910518de550051684e60a",
-"rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8",
-"rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
-"rssexport.rbc.ru:sport:6b190c858de550051684e5f5"
+"rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8"
 ],
 "fails": 0
 },
@@ -1944,6 +1944,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_chislo_nezhelatelnyh_zvonkov_1",
+"https://www.cnews.ru/news/line/2026-12-11_za_god_chislo_nezhelatelnyh",
+"https://www.cnews.ru/news/line/2026-12-11_chislo_nezhelatelnyh_zvonkov",
 "https://www.cnews.ru/news/line/2026-12-11_v_yakutii_v_15_raz_chashche_stali",
 "https://www.cnews.ru/news/line/2026-12-11_zvonki_na_pryamuyu_liniyu_s",
 "https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo",
@@ -2440,10 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_prozrachnoe_shifrovanie_dannyh",
 "https://www.cnews.ru/news/line/2026-12-07_mts_obespechila_svyazyu_poselok",
 "https://www.cnews.ru/news/top/2026-11-30_rossijskij_razrabotchik_subd",
-"https://www.cnews.ru/news/top/2026-11-30_pechatnye_platy_iz_importnyh",
-"https://www.cnews.ru/news/top/2026-11-30_lyubimye_milliardami_windows",
-"https://www.cnews.ru/news/top/2026-11-30_hakery_vzlomali_oblachnuyu",
-"https://www.cnews.ru/news/line/2026-12-07_v_oez_tehnopolis_moskva"
+"https://www.cnews.ru/news/top/2026-11-30_pechatnye_platy_iz_importnyh"
 ],
 "fails": 0
 },
