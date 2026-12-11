@@ -425,6 +425,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168722",
+"https://www.kommersant.ru/doc/9168720",
 "https://www.kommersant.ru/doc/9168703",
 "https://www.kommersant.ru/doc/9168474",
 "https://www.kommersant.ru/doc/9168462",
@@ -922,14 +924,17 @@
 "https://www.kommersant.ru/doc/9165793",
 "https://www.kommersant.ru/doc/9165790",
 "https://www.kommersant.ru/doc/9165796",
-"https://www.kommersant.ru/doc/9165783",
-"https://www.kommersant.ru/doc/9165777",
-"https://www.kommersant.ru/doc/9165757"
+"https://www.kommersant.ru/doc/9165783"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b1ba2af1b2ae9defb2d9427",
+"rssexport.rbc.ru:politics:6b1ba8bdc410cc0d102391d1",
+"rssexport.rbc.ru:sport:6b1ba560e4640aed98859c9c",
+"rssexport.rbc.ru:quote:6b1a684287166a4b4e3e5aed",
+"rssexport.rbc.ru:politics:6b1ba3750a52e5a893015663",
 "rssexport.rbc.ru:sport:6b1ba9482f6ef71a7f75c006",
 "rssexport.rbc.ru:politics:6b1ba0fd9be84afab51b01a6",
 "rssexport.rbc.ru:sport:6b1ba4500a52e5a893015665",
@@ -1424,12 +1429,7 @@
 "rssexport.rbc.ru:technology_and_media:6b19340111cb9e41b5cff9d6",
 "rssexport.rbc.ru:technology_and_media:6b19287f7793e798d0cccfd9",
 "rssexport.rbc.ru:politics:6b192dc074ae7e073c813a01",
-"rssexport.rbc.ru:politics:6b1930ddd9024be90fceca42",
-"rssexport.rbc.ru:politics:6b192ef6664d827ec37d8f9f",
-"rssexport.rbc.ru:politics:6b192e0364af1f7ec35cf7b7",
-"rssexport.rbc.ru:politics:6b191ff08de550051684e6b7",
-"rssexport.rbc.ru:politics:6b192d9974ae7e073c8139fe",
-"rssexport.rbc.ru:technology_and_media:6b19221c32eb4efcdd1ac0f3"
+"rssexport.rbc.ru:politics:6b1930ddd9024be90fceca42"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118750/",
 "https://habr.com/ru/companies/dododev/articles/1118198/",
 "https://habr.com/ru/articles/1118674/",
 "https://habr.com/ru/articles/1118748/",
@@ -1937,13 +1938,15 @@
 "https://habr.com/ru/articles/1117610/",
 "https://habr.com/ru/articles/1117608/",
 "https://habr.com/ru/articles/1117356/",
-"https://habr.com/ru/articles/1117606/",
-"https://habr.com/ru/articles/1117600/"
+"https://habr.com/ru/articles/1117606/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_v_nizhegorodskoj_oblasti",
+"https://www.cnews.ru/news/line/2026-12-11_gk_softline_vozglavila_rejting",
+"https://www.cnews.ru/news/top/2026-12-11_v_zonah_ru_i_rf_chislo_fishingovyh",
 "https://www.cnews.ru/news/line/2026-12-11_uchenye_itmo_predlozhili_ii-podhod",
 "https://www.cnews.ru/news/line/2026-12-11_step_logic_vnedril_kompleksnuyu",
 "https://www.cnews.ru/news/line/2026-12-11_48_zayavlenij_o_sovmestimosti",
@@ -2440,10 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_obrazovanie_budushchego_rostelekom",
 "https://www.cnews.ru/news/line/2026-12-07_kak_bystro_znakomit_prodavtsov",
 "https://www.cnews.ru/news/top/2026-11-30_na_konferentsii_isp_ran_predstavyat",
-"https://www.cnews.ru/news/line/2026-12-07_v_rossii_zapustili_proizvodstvo",
-"https://www.cnews.ru/news/line/2026-12-07_icl_tehno_osnastil_uchebnyj",
-"https://www.cnews.ru/news/line/2026-12-07_promyshlennye_kompyutery",
-"https://www.cnews.ru/news/line/2026-12-07_crafttalk_rasshiryaet_omnikanalnuyu"
+"https://www.cnews.ru/news/line/2026-12-07_v_rossii_zapustili_proizvodstvo"
 ],
 "fails": 0
 },
@@ -3446,6 +3446,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80079",
 "mash/80076",
 "mash/80073",
 "mash/80072",
@@ -3944,13 +3945,13 @@
 "mash/79363",
 "mash/79362",
 "mash/79361",
-"mash/79360",
-"mash/79359"
+"mash/79360"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51585",
 "bazabazon/51584",
 "bazabazon/51583",
 "bazabazon/51581",
@@ -4449,13 +4450,13 @@
 "bazabazon/50855",
 "bazabazon/50854",
 "bazabazon/50853",
-"bazabazon/50852",
-"bazabazon/50851"
+"bazabazon/50852"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103029",
 "shot_shot/103028",
 "shot_shot/103027",
 "shot_shot/103026",
@@ -4954,8 +4955,7 @@
 "shot_shot/102208",
 "shot_shot/102207",
 "shot_shot/102205",
-"shot_shot/102204",
-"shot_shot/102203"
+"shot_shot/102204"
 ],
 "fails": 0
 }
