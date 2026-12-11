@@ -425,6 +425,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168764",
+"https://www.kommersant.ru/doc/9168738",
 "https://www.kommersant.ru/doc/9168758",
 "https://www.kommersant.ru/doc/9168746",
 "https://www.kommersant.ru/doc/9168742",
@@ -922,9 +924,7 @@
 "https://www.kommersant.ru/doc/9165836",
 "https://www.kommersant.ru/doc/9165848",
 "https://www.kommersant.ru/doc/9165822",
-"https://www.kommersant.ru/doc/9165811",
-"https://www.kommersant.ru/doc/9165823",
-"https://www.kommersant.ru/doc/9165793"
+"https://www.kommersant.ru/doc/9165811"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118774/",
+"https://habr.com/ru/articles/1118772/",
 "https://habr.com/ru/articles/1118766/",
 "https://habr.com/ru/articles/1118762/",
 "https://habr.com/ru/companies/yandex/articles/1117550/",
@@ -1936,14 +1938,14 @@
 "https://habr.com/ru/articles/1117668/",
 "https://habr.com/ru/articles/1117664/",
 "https://habr.com/ru/companies/otus/articles/1115164/",
-"https://habr.com/ru/articles/1117654/",
-"https://habr.com/ru/articles/1117652/",
-"https://habr.com/ru/companies/bothub/articles/1117650/"
+"https://habr.com/ru/articles/1117654/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_bizone_preduprezhdaet_ob_uyazvimosti",
+"https://www.cnews.ru/news/line/2026-12-11_eksperty_po_kiberbezopasnosti",
 "https://www.cnews.ru/news/line/2026-12-11_kak_menyaetsya_telemeditsina",
 "https://www.cnews.ru/news/line/2026-12-11_u_88_proverennyh_kompanij",
 "https://www.cnews.ru/news/line/2026-12-11_ii-agent_dlya_platformy_simpleone",
@@ -2441,9 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_rossijskaya_it-kompaniya_vyvedet",
 "https://www.cnews.ru/news/line/2026-12-07_flant_i_nexign_podtverdili",
 "https://www.cnews.ru/news/line/2026-12-07_ryazanskaya_torgovlya_i_promyshlennost",
-"https://www.cnews.ru/news/line/2026-12-07_ultimatek_i_dis_group_budut",
-"https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
-"https://www.cnews.ru/news/line/2026-12-07_ekspert_positive_technologies_obnaruzhil"
+"https://www.cnews.ru/news/line/2026-12-07_ultimatek_i_dis_group_budut"
 ],
 "fails": 0
 },
@@ -3951,6 +3951,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51586",
 "bazabazon/51585",
 "bazabazon/51584",
 "bazabazon/51583",
@@ -4449,13 +4450,13 @@
 "bazabazon/50856",
 "bazabazon/50855",
 "bazabazon/50854",
-"bazabazon/50853",
-"bazabazon/50852"
+"bazabazon/50853"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103030",
 "shot_shot/103029",
 "shot_shot/103028",
 "shot_shot/103027",
@@ -4954,8 +4955,7 @@
 "shot_shot/102209",
 "shot_shot/102208",
 "shot_shot/102207",
-"shot_shot/102205",
-"shot_shot/102204"
+"shot_shot/102205"
 ],
 "fails": 0
 }
