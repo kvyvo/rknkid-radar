@@ -428,6 +428,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9182532",
+"https://www.kommersant.ru/doc/9182545",
+"https://www.kommersant.ru/doc/9182541",
+"https://www.kommersant.ru/doc/9168133",
+"https://www.kommersant.ru/doc/9167999",
+"https://www.kommersant.ru/doc/9168040",
+"https://www.kommersant.ru/doc/9167508",
+"https://www.kommersant.ru/doc/9167504",
+"https://www.kommersant.ru/doc/9167510",
+"https://www.kommersant.ru/doc/9167497",
+"https://www.kommersant.ru/doc/9167507",
+"https://www.kommersant.ru/doc/9167501",
+"https://www.kommersant.ru/doc/9167495",
 "https://www.kommersant.ru/doc/9182513",
 "https://www.kommersant.ru/doc/9167490",
 "https://www.kommersant.ru/doc/9167482",
@@ -914,25 +927,14 @@
 "https://www.kommersant.ru/doc/9168249",
 "https://www.kommersant.ru/doc/9168250",
 "https://www.kommersant.ru/doc/9168248",
-"https://www.kommersant.ru/doc/9168239",
-"https://www.kommersant.ru/doc/9168186",
-"https://www.kommersant.ru/doc/9168237",
-"https://www.kommersant.ru/doc/9168219",
-"https://www.kommersant.ru/doc/9168220",
-"https://www.kommersant.ru/doc/9168146",
-"https://www.kommersant.ru/doc/9168143",
-"https://www.kommersant.ru/doc/9168214",
-"https://www.kommersant.ru/doc/9168181",
-"https://www.kommersant.ru/doc/9168180",
-"https://www.kommersant.ru/doc/9168149",
-"https://www.kommersant.ru/doc/9168130",
-"https://www.kommersant.ru/doc/9168137",
-"https://www.kommersant.ru/doc/9168135"
+"https://www.kommersant.ru/doc/9168239"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b1bcb854841177d15299624",
+"rssexport.rbc.ru:society:6b1bcf8c9be84afab51b023c",
 "rssexport.rbc.ru:politics:6b1bc6a2e9661600ffbb67ca",
 "rssexport.rbc.ru:quote:6b1bc9ff12ba710d2fbe355c",
 "rssexport.rbc.ru:politics:6b1bcc1eacf87734375da252",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru:radio:6b195f54b2f1661b96eb4f89",
 "rssexport.rbc.ru:business:6b19405d028ae1765e8434e1",
 "rssexport.rbc.ru:technology_and_media:6b193508d9024be90fceca59",
-"rssexport.rbc.ru:society:6b194cf2569158bf4fee4785",
-"rssexport.rbc.ru:politics:6b19438fbb54d1e7ff5f3c3f",
-"rssexport.rbc.ru:technology_and_media:6b192bb4de6ec21e912d9114"
+"rssexport.rbc.ru:society:6b194cf2569158bf4fee4785"
 ],
 "fails": 0
 },
@@ -1947,6 +1947,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_obrazovatelnye_uchrezhdeniya",
 "https://www.cnews.ru/news/line/2026-12-11_razrabotan_mcp-server_dlya",
 "https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj",
 "https://www.cnews.ru/news/top/2026-12-07_v_rossii_vpervye_zapustili",
@@ -2445,8 +2446,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_testirovanie_k2teh_postgres",
 "https://www.cnews.ru/news/line/2026-12-07_vejvaksess_realizovala",
 "https://www.cnews.ru/news/line/2026-12-07_turbo_oblako_na_it_i_telekom",
-"https://www.cnews.ru/news/line/2026-12-07_ves_dilerskij_tsentr_v_odnoj",
-"https://www.cnews.ru/news/line/2026-12-07_bitriks24_obnovil_messendzher"
+"https://www.cnews.ru/news/line/2026-12-07_ves_dilerskij_tsentr_v_odnoj"
 ],
 "fails": 0
 },
