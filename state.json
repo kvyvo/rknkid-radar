@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64715/",
 "http://duma.gov.ru/news/64714/",
 "http://duma.gov.ru/news/64713/",
 "http://duma.gov.ru/news/64712/",
@@ -932,6 +933,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b1bb67589655714b277ef5a",
+"rssexport.rbc.ru:politics:6b1bbeff6b2936ff3ae788ac",
 "rssexport.rbc.ru:politics:6b1bb3686cf4333089278341",
 "rssexport.rbc.ru:economics:6b1bb3a789655714b277ef41",
 "rssexport.rbc.ru:politics:6b1bb1edfd356721fbb30a8f",
@@ -1429,9 +1432,7 @@
 "rssexport.rbc.ru:politics:6b19418e7793e798d0ccd06a",
 "rssexport.rbc.ru:sport:6b19403b7793e798d0ccd066",
 "rssexport.rbc.ru:business:6b192dbcfe6cbed72e33cdb2",
-"rssexport.rbc.ru:technology_and_media:6b193714bef0c976b88941e6",
-"rssexport.rbc.ru:politics:6b1943dc6a8e64586489b062",
-"rssexport.rbc.ru:technology_and_media:6b193a33dc23672f97ebd11f"
+"rssexport.rbc.ru:technology_and_media:6b193714bef0c976b88941e6"
 ],
 "fails": 0
 },
@@ -1441,6 +1442,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yadro/articles/1118018/",
+"https://habr.com/ru/articles/1118640/",
 "https://habr.com/ru/articles/1118828/",
 "https://habr.com/ru/companies/ruvds/articles/1114574/",
 "https://habr.com/ru/companies/selectel/articles/1118370/",
@@ -1938,14 +1941,16 @@
 "https://habr.com/ru/articles/1117708/",
 "https://habr.com/ru/articles/1117706/",
 "https://habr.com/ru/articles/1117686/",
-"https://habr.com/ru/articles/1117690/",
-"https://habr.com/ru/articles/1117688/",
-"https://habr.com/ru/articles/1117632/"
+"https://habr.com/ru/articles/1117690/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_megafon_uluchshil_svyaz",
+"https://www.cnews.ru/news/line/2026-12-11_yakutiya_podpisala_soglashenie",
+"https://www.cnews.ru/news/line/2026-12-11_bolee_1_mln_abonentov_t2_vospolzovalis",
+"https://www.cnews.ru/news/line/2026-12-11_kurgantsy_v_tri_raza_chashche",
 "https://www.cnews.ru/news/line/2026-12-11_bolee_15_tyspredprinimatelej",
 "https://www.cnews.ru/news/line/2026-12-11_vk_tech_dobavil_v_vk_data_platform_servisy",
 "https://www.cnews.ru/news/line/2026-12-11_bft-holdingid_byudzhet",
@@ -2441,11 +2446,7 @@
 "https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
 "https://www.cnews.ru/news/line/2026-12-07_mts_tulskie_stroitelnye",
 "https://www.cnews.ru/news/line/2026-12-07_directum_13_mln_rubv_god_v_srednem",
-"https://www.cnews.ru/news/line/2026-12-07_solar_pochti_kazhdaya_vtoraya",
-"https://www.cnews.ru/news/line/2026-12-07_issledovanie_krok_it-byudzhety",
-"https://www.cnews.ru/news/line/2026-12-07_nejroservis_chad_zapustil",
-"https://www.cnews.ru/news/line/2026-12-07_vk_tech_predstavil_konstruktor",
-"https://www.cnews.ru/news/line/2026-12-07_t2_obespechil_svyaz_dlya_26_tys"
+"https://www.cnews.ru/news/line/2026-12-07_solar_pochti_kazhdaya_vtoraya"
 ],
 "fails": 0
 },
@@ -3448,6 +3449,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80082",
 "mash/80081",
 "mash/80080",
 "mash/80079",
@@ -3946,8 +3948,7 @@
 "mash/79367",
 "mash/79365",
 "mash/79364",
-"mash/79363",
-"mash/79362"
+"mash/79363"
 ],
 "fails": 0
 },
