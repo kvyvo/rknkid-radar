@@ -425,6 +425,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168606",
+"https://www.kommersant.ru/doc/9168580",
+"https://www.kommersant.ru/doc/9168579",
 "https://www.kommersant.ru/doc/9168577",
 "https://www.kommersant.ru/doc/9168576",
 "https://www.kommersant.ru/doc/9168561",
@@ -921,15 +924,14 @@
 "https://www.kommersant.ru/doc/9166591",
 "https://www.kommersant.ru/doc/9166545",
 "https://www.kommersant.ru/doc/9166541",
-"https://www.kommersant.ru/doc/9166509",
-"https://www.kommersant.ru/doc/9166586",
-"https://www.kommersant.ru/doc/9166584",
-"https://www.kommersant.ru/doc/9166583"
+"https://www.kommersant.ru/doc/9166509"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1b858954703d6350df0008",
+"rssexport.rbc.ru:sport:6b167777123f9e750763ede9",
 "rssexport.rbc.ru:sport:6b12e8a5ca44e1b03319001b",
 "rssexport.rbc.ru:quote:6b1b1bc9dcb62d33bc417cac",
 "rssexport.rbc.ru:society:6b1b824954703d6350deffff",
@@ -1427,9 +1429,7 @@
 "rssexport.rbc.ru:society:6b19138009ef9a350cf01340",
 "rssexport.rbc.ru::6b1913873680cc4bedb9ba18",
 "rssexport.rbc.ru:quote:6b16bfc8ae051645f0729851",
-"rssexport.rbc.ru:society:6b190ffa569158bf4fee46f1",
-"rssexport.rbc.ru:society:6b190ead15bcf595dff28210",
-"rssexport.rbc.ru:business:6b1913172af9e1ae922a8849"
+"rssexport.rbc.ru:society:6b190ffa569158bf4fee46f1"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/amiga_ru/articles/1118660/",
+"https://habr.com/ru/articles/1118714/",
+"https://habr.com/ru/articles/1118314/",
 "https://habr.com/ru/articles/1118712/",
 "https://habr.com/ru/articles/1118708/",
 "https://habr.com/ru/articles/1118706/",
@@ -1935,10 +1938,7 @@
 "https://habr.com/ru/articles/1117548/",
 "https://habr.com/ru/companies/aquaphor/articles/1111990/",
 "https://habr.com/ru/articles/1117544/",
-"https://habr.com/ru/companies/ru_mts/articles/1117512/",
-"https://habr.com/ru/companies/selectel/articles/1117516/",
-"https://habr.com/ru/specials/1117434/",
-"https://habr.com/ru/companies/pt/articles/1117360/"
+"https://habr.com/ru/companies/ru_mts/articles/1117512/"
 ],
 "fails": 0
 },
