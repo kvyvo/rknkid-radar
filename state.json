@@ -931,6 +931,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:radio:6b1bb6d4254827adc717dc34",
+"rssexport.rbc.ru:sport:6b1bb243acf87734375da19e",
 "rssexport.rbc.ru:society:6b1bac14acf87734375da15f",
 "rssexport.rbc.ru:society:6b1ba50ee4640aed98859c9a",
 "rssexport.rbc.ru:sport:6b1baf77e4640aed98859cae",
@@ -1428,9 +1430,7 @@
 "rssexport.rbc.ru:politics:6b193cbedc23672f97ebd12f",
 "rssexport.rbc.ru:sport:6b193491d9024be90fceca53",
 "rssexport.rbc.ru:politics:6b1939420525e4ffd4469f8b",
-"rssexport.rbc.ru:politics:6b1935e2fe6cbed72e33cdd3",
-"rssexport.rbc.ru:sport:6b192fa374ae7e073c813a09",
-"rssexport.rbc.ru:politics:6b1933bcd9024be90fceca4f"
+"rssexport.rbc.ru:politics:6b1935e2fe6cbed72e33cdd3"
 ],
 "fails": 0
 },
@@ -1440,6 +1440,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/spring_aio/articles/1102198/",
 "https://habr.com/ru/articles/1118768/",
 "https://habr.com/ru/companies/selectel/articles/1118760/",
 "https://habr.com/ru/articles/1118774/",
@@ -1938,13 +1939,14 @@
 "https://habr.com/ru/articles/1117676/",
 "https://habr.com/ru/articles/1117678/",
 "https://habr.com/ru/articles/1117666/",
-"https://habr.com/ru/articles/1117668/",
-"https://habr.com/ru/articles/1117664/"
+"https://habr.com/ru/articles/1117668/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_dexp_vyvodit_na_rynok_kompyutery",
+"https://www.cnews.ru/news/line/2026-12-11_uchenye_sozdali_platformu",
 "https://www.cnews.ru/news/line/2026-12-11_bizone_preduprezhdaet_ob_uyazvimosti",
 "https://www.cnews.ru/news/line/2026-12-11_eksperty_po_kiberbezopasnosti",
 "https://www.cnews.ru/news/line/2026-12-11_kak_menyaetsya_telemeditsina",
@@ -2442,9 +2444,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_simpleone_137_pomogaet_servisnym",
 "https://www.cnews.ru/news/line/2026-12-07_qlever_solutions_predlozhit_resheniya",
 "https://www.cnews.ru/news/line/2026-12-07_rossijskaya_it-kompaniya_vyvedet",
-"https://www.cnews.ru/news/line/2026-12-07_flant_i_nexign_podtverdili",
-"https://www.cnews.ru/news/line/2026-12-07_ryazanskaya_torgovlya_i_promyshlennost",
-"https://www.cnews.ru/news/line/2026-12-07_ultimatek_i_dis_group_budut"
+"https://www.cnews.ru/news/line/2026-12-07_flant_i_nexign_podtverdili"
 ],
 "fails": 0
 },
