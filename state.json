@@ -428,6 +428,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9180152",
+"https://www.kommersant.ru/doc/9166627",
+"https://www.kommersant.ru/doc/9166625",
+"https://www.kommersant.ru/doc/9166626",
 "https://www.kommersant.ru/doc/9166622",
 "https://www.kommersant.ru/doc/9166621",
 "https://www.kommersant.ru/doc/9166620",
@@ -923,11 +927,7 @@
 "https://www.kommersant.ru/doc/9166633",
 "https://www.kommersant.ru/doc/9166636",
 "https://www.kommersant.ru/doc/9166635",
-"https://www.kommersant.ru/doc/9166632",
-"https://www.kommersant.ru/doc/9166631",
-"https://www.kommersant.ru/doc/9166629",
-"https://www.kommersant.ru/doc/9166630",
-"https://www.kommersant.ru/doc/9166628"
+"https://www.kommersant.ru/doc/9166632"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118854/",
 "https://habr.com/ru/companies/spacevm/articles/1118720/",
 "https://habr.com/ru/companies/skbkontur/articles/1118524/",
 "https://habr.com/ru/articles/1118842/",
@@ -1940,8 +1941,7 @@
 "https://habr.com/ru/articles/1117724/",
 "https://habr.com/ru/articles/1117604/",
 "https://habr.com/ru/companies/ispsystem/articles/1117720/",
-"https://habr.com/ru/articles/1117718/",
-"https://habr.com/ru/articles/1117426/"
+"https://habr.com/ru/articles/1117718/"
 ],
 "fails": 0
 },
@@ -3084,6 +3084,7 @@
 },
 "mizulina_tg": {
 "seen": [
+"ekaterina_mizulina/21394",
 "ekaterina_mizulina/21393",
 "ekaterina_mizulina/21392",
 "ekaterina_mizulina/21391",
@@ -3449,6 +3450,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80084",
 "mash/80083",
 "mash/80082",
 "mash/80081",
@@ -3947,13 +3949,13 @@
 "mash/79369",
 "mash/79368",
 "mash/79367",
-"mash/79365",
-"mash/79364"
+"mash/79365"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51592",
 "bazabazon/51591",
 "bazabazon/51587",
 "bazabazon/51586",
@@ -4452,13 +4454,13 @@
 "bazabazon/50859",
 "bazabazon/50858",
 "bazabazon/50857",
-"bazabazon/50856",
-"bazabazon/50855"
+"bazabazon/50856"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103039",
 "shot_shot/103038",
 "shot_shot/103037",
 "shot_shot/103034",
@@ -4957,8 +4959,7 @@
 "shot_shot/102215",
 "shot_shot/102214",
 "shot_shot/102213",
-"shot_shot/102210",
-"shot_shot/102209"
+"shot_shot/102210"
 ],
 "fails": 0
 }
