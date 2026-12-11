@@ -429,6 +429,41 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9182740",
+"https://www.kommersant.ru/doc/9182603",
+"https://www.kommersant.ru/doc/9182557",
+"https://www.kommersant.ru/doc/9167596",
+"https://www.kommersant.ru/doc/9167594",
+"https://www.kommersant.ru/doc/9167591",
+"https://www.kommersant.ru/doc/9167590",
+"https://www.kommersant.ru/doc/9167589",
+"https://www.kommersant.ru/doc/9167588",
+"https://www.kommersant.ru/doc/9167587",
+"https://www.kommersant.ru/doc/9167586",
+"https://www.kommersant.ru/doc/9167585",
+"https://www.kommersant.ru/doc/9167584",
+"https://www.kommersant.ru/doc/9167583",
+"https://www.kommersant.ru/doc/9167582",
+"https://www.kommersant.ru/doc/9167581",
+"https://www.kommersant.ru/doc/9167580",
+"https://www.kommersant.ru/doc/9167576",
+"https://www.kommersant.ru/doc/9167575",
+"https://www.kommersant.ru/doc/9167520",
+"https://www.kommersant.ru/doc/9167519",
+"https://www.kommersant.ru/doc/9167516",
+"https://www.kommersant.ru/doc/9167506",
+"https://www.kommersant.ru/doc/9167447",
+"https://www.kommersant.ru/doc/9167509",
+"https://www.kommersant.ru/doc/9167571",
+"https://www.kommersant.ru/doc/9167570",
+"https://www.kommersant.ru/doc/9167556",
+"https://www.kommersant.ru/doc/9167555",
+"https://www.kommersant.ru/doc/9167554",
+"https://www.kommersant.ru/doc/9167553",
+"https://www.kommersant.ru/doc/9167552",
+"https://www.kommersant.ru/doc/9167550",
+"https://www.kommersant.ru/doc/9167547",
+"https://www.kommersant.ru/doc/9167543",
 "https://www.kommersant.ru/doc/9168518",
 "https://www.kommersant.ru/doc/9167541",
 "https://www.kommersant.ru/doc/9167532",
@@ -893,42 +928,7 @@
 "https://www.kommersant.ru/doc/9167206",
 "https://www.kommersant.ru/doc/9167063",
 "https://www.kommersant.ru/doc/9167062",
-"https://www.kommersant.ru/doc/9167101",
-"https://www.kommersant.ru/doc/9166901",
-"https://www.kommersant.ru/doc/9182564",
-"https://www.kommersant.ru/doc/9168516",
-"https://www.kommersant.ru/doc/9168512",
-"https://www.kommersant.ru/doc/9168508",
-"https://www.kommersant.ru/doc/9168480",
-"https://www.kommersant.ru/doc/9168436",
-"https://www.kommersant.ru/doc/9168453",
-"https://www.kommersant.ru/doc/9168421",
-"https://www.kommersant.ru/doc/9166877",
-"https://www.kommersant.ru/doc/9166869",
-"https://www.kommersant.ru/doc/9166856",
-"https://www.kommersant.ru/doc/9166885",
-"https://www.kommersant.ru/doc/9166867",
-"https://www.kommersant.ru/doc/9166861",
-"https://www.kommersant.ru/doc/9166800",
-"https://www.kommersant.ru/doc/9166845",
-"https://www.kommersant.ru/doc/9166840",
-"https://www.kommersant.ru/doc/9166835",
-"https://www.kommersant.ru/doc/9182628",
-"https://www.kommersant.ru/doc/9182596",
-"https://www.kommersant.ru/doc/9168418",
-"https://www.kommersant.ru/doc/9168405",
-"https://www.kommersant.ru/doc/9168391",
-"https://www.kommersant.ru/doc/9168365",
-"https://www.kommersant.ru/doc/9168318",
-"https://www.kommersant.ru/doc/9168329",
-"https://www.kommersant.ru/doc/9168328",
-"https://www.kommersant.ru/doc/9168333",
-"https://www.kommersant.ru/doc/9168330",
-"https://www.kommersant.ru/doc/9168298",
-"https://www.kommersant.ru/doc/9168283",
-"https://www.kommersant.ru/doc/9168289",
-"https://www.kommersant.ru/doc/9168291",
-"https://www.kommersant.ru/doc/9168051"
+"https://www.kommersant.ru/doc/9167101"
 ],
 "fails": 0
 },
@@ -1435,7 +1435,7 @@
 "rssexport.rbc.ru:politics:6b1970c980a7b8a9da52e368",
 "rssexport.rbc.ru:politics:6b1971cd1527412268a9c86f"
 ],
-"fails": 0
+"fails": 1
 },
 "fontanka": {
 "seen": [],
@@ -1443,6 +1443,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118976/",
 "https://habr.com/ru/articles/1118968/",
 "https://habr.com/ru/articles/1116458/",
 "https://habr.com/ru/companies/pt/articles/1118920/",
@@ -1941,8 +1942,7 @@
 "https://habr.com/ru/articles/1117462/",
 "https://habr.com/ru/articles/1117782/",
 "https://habr.com/ru/articles/1117712/",
-"https://habr.com/ru/articles/1117784/",
-"https://habr.com/ru/companies/meta-catalog/articles/1116616/"
+"https://habr.com/ru/articles/1117784/"
 ],
 "fails": 0
 },
@@ -3956,6 +3956,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51602",
 "bazabazon/51601",
 "bazabazon/51596",
 "bazabazon/51595",
@@ -4454,8 +4455,7 @@
 "bazabazon/50864",
 "bazabazon/50863",
 "bazabazon/50862",
-"bazabazon/50861",
-"bazabazon/50860"
+"bazabazon/50861"
 ],
 "fails": 0
 },
