@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64712/",
 "http://duma.gov.ru/news/64711/",
 "http://duma.gov.ru/news/64710/",
 "http://duma.gov.ru/news/64708/",
@@ -929,6 +930,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b1acb483b517e48943ef731",
 "rssexport.rbc.ru:politics:6b1b7994e4640aed98859c28",
 "rssexport.rbc.ru:quote:6b1803b4bd442d34f879319d",
 "rssexport.rbc.ru:politics:6b1b792828907be5ce80e722",
@@ -1427,8 +1429,7 @@
 "rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8",
 "rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
 "rssexport.rbc.ru:sport:6b190c858de550051684e5f5",
-"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
-"rssexport.rbc.ru:politics:6b18fba20525e4ffd4469efd"
+"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821"
 ],
 "fails": 0
 },
