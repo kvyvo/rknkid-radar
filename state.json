@@ -929,6 +929,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1b6dd8254827adc717dbf1",
 "rssexport.rbc.ru:society:6b1adf94514928ea0af34ee1",
 "rssexport.rbc.ru:society:6b1b50f6625baf0177d80196",
 "rssexport.rbc.ru:society:6b1b6b00f0dd538136e7838a",
@@ -1427,8 +1428,7 @@
 "rssexport.rbc.ru:politics:6b190391031df434a559385b",
 "rssexport.rbc.ru:politics:6b190a6f32eb4efcdd1ac08d",
 "rssexport.rbc.ru:sport:6b1903b80b7cff29cdfde4f6",
-"rssexport.rbc.ru:politics:6b1907ff0b7cff29cdfde50a",
-"rssexport.rbc.ru:society:6b19023f6255b1ca65531cc6"
+"rssexport.rbc.ru:politics:6b1907ff0b7cff29cdfde50a"
 ],
 "fails": 0
 },
@@ -1943,6 +1943,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_v_mgtu_imnebaumana_otkrylsya",
 "https://www.cnews.ru/news/line/2026-12-11_biznes_sokrashchaet_nagruzku",
 "https://www.cnews.ru/news/line/2026-12-11_ao_gk_vekus_poluchilo",
 "https://www.cnews.ru/news/line/2026-12-11_tsemros_pereshel_na_kompleksnye",
@@ -2441,8 +2442,7 @@
 "https://www.cnews.ru/news/line/2026-12-04_megafon_uluchshil_uchastok_1",
 "https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo",
 "https://www.cnews.ru/news/top/2026-11-30_gigantskij_rossijskij_ritejler",
-"https://www.cnews.ru/news/line/2026-12-04_oborot_ozon_v_period_rasprodazh",
-"https://www.cnews.ru/news/top/2026-12-04_naperekor_rabotodatelyu_sotrudnik"
+"https://www.cnews.ru/news/line/2026-12-04_oborot_ozon_v_period_rasprodazh"
 ],
 "fails": 0
 },
