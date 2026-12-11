@@ -929,6 +929,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1b7994e4640aed98859c28",
+"rssexport.rbc.ru:quote:6b1803b4bd442d34f879319d",
 "rssexport.rbc.ru:politics:6b1b792828907be5ce80e722",
 "rssexport.rbc.ru:society:6b1b76c06cf4333089278310",
 "rssexport.rbc.ru:economics:6b1b0fb3cfc0788faf14b2f2",
@@ -1426,9 +1428,7 @@
 "rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
 "rssexport.rbc.ru:sport:6b190c858de550051684e5f5",
 "rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
-"rssexport.rbc.ru:politics:6b18fba20525e4ffd4469efd",
-"rssexport.rbc.ru:politics:6b1902fd0086b5637c5d3fb5",
-"rssexport.rbc.ru:society:6b19069dc7eec9bac2b0f83d"
+"rssexport.rbc.ru:politics:6b18fba20525e4ffd4469efd"
 ],
 "fails": 0
 },
@@ -1943,6 +1943,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_zvonki_na_pryamuyu_liniyu_s",
 "https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo",
 "https://www.cnews.ru/news/line/2026-12-11_stabilnyj_internet_i_zvonki",
 "https://www.cnews.ru/news/line/2026-12-11_set_magazinov_keramix_poluchila",
@@ -2441,8 +2442,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_lyubimye_milliardami_windows",
 "https://www.cnews.ru/news/top/2026-11-30_hakery_vzlomali_oblachnuyu",
 "https://www.cnews.ru/news/line/2026-12-07_v_oez_tehnopolis_moskva",
-"https://www.cnews.ru/news/line/2026-12-07_filosoft_vnedryaet_mazhordom",
-"https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit"
+"https://www.cnews.ru/news/line/2026-12-07_filosoft_vnedryaet_mazhordom"
 ],
 "fails": 0
 },
