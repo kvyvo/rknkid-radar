@@ -428,6 +428,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9182496",
+"https://www.kommersant.ru/doc/9167050",
+"https://www.kommersant.ru/doc/9167056",
+"https://www.kommersant.ru/doc/9167057",
+"https://www.kommersant.ru/doc/9167003",
+"https://www.kommersant.ru/doc/9167045",
+"https://www.kommersant.ru/doc/9166669",
 "https://www.kommersant.ru/doc/9181484",
 "https://www.kommersant.ru/doc/9166649",
 "https://www.kommersant.ru/doc/9166659",
@@ -920,19 +927,14 @@
 "https://www.kommersant.ru/doc/9167274",
 "https://www.kommersant.ru/doc/9167269",
 "https://www.kommersant.ru/doc/9167263",
-"https://www.kommersant.ru/doc/9167268",
-"https://www.kommersant.ru/doc/9167265",
-"https://www.kommersant.ru/doc/9167153",
-"https://www.kommersant.ru/doc/9167105",
-"https://www.kommersant.ru/doc/9167048",
-"https://www.kommersant.ru/doc/9167066",
-"https://www.kommersant.ru/doc/9167068",
-"https://www.kommersant.ru/doc/9167069"
+"https://www.kommersant.ru/doc/9167268"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b1bc9681b2ae9defb2d94c1",
+"rssexport.rbc.ru:politics:6b1bc1fdc410cc0d10239293",
 "rssexport.rbc.ru::6b1bc8dd54d8aa8b37e80507",
 "rssexport.rbc.ru:society:6b1bc76d6077579e451ae8a7",
 "rssexport.rbc.ru:politics:6b1bc7b0acf87734375da234",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru:society:6b193c5911cb9e41b5cff9e3",
 "rssexport.rbc.ru:politics:6b195444f30243c668a827e4",
 "rssexport.rbc.ru:society:6b1943986d063e46a220e84b",
-"rssexport.rbc.ru:technology_and_media:6b191f2432eb4efcdd1ac0e8",
-"rssexport.rbc.ru:radio:6b19518cf30243c668a827da",
-"rssexport.rbc.ru:technology_and_media:6b19189a0ab4ad6115057cfb"
+"rssexport.rbc.ru:technology_and_media:6b191f2432eb4efcdd1ac0e8"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/tuturu/articles/1118384/",
+"https://habr.com/ru/companies/nspk/articles/1005492/",
+"https://habr.com/ru/companies/selectel/articles/1118372/",
 "https://habr.com/ru/companies/X5Tech/articles/1118870/",
 "https://habr.com/ru/companies/yandex_praktikum/articles/1114302/",
 "https://habr.com/ru/companies/infostart/articles/1118866/",
@@ -1938,15 +1941,13 @@
 "https://habr.com/ru/articles/1117738/",
 "https://habr.com/ru/articles/1117224/",
 "https://habr.com/ru/articles/1117736/",
-"https://habr.com/ru/articles/1117704/",
-"https://habr.com/ru/articles/1117734/",
-"https://habr.com/ru/companies/ggsel/articles/1117692/",
-"https://habr.com/ru/companies/dorfa/articles/1117230/"
+"https://habr.com/ru/articles/1117704/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_aktivsonsulting_zapustila_veb-platformu",
 "https://www.cnews.ru/news/line/2026-12-11_yandeks_predstavil_mcp_commerce",
 "https://www.cnews.ru/news/line/2026-12-11_k2teh_okolo_70_predpriyatij",
 "https://www.cnews.ru/news/line/2026-12-11_okolo_80_moshchnostej_tsodov",
@@ -2445,8 +2446,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_laboratoriya_kasperskogo",
 "https://www.cnews.ru/news/line/2026-12-07_uchenye_permskogo_politeha",
 "https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj",
-"https://www.cnews.ru/news/top/2026-12-07_v_rossii_vpervye_zapustili",
-"https://www.cnews.ru/news/line/2026-12-07_mts_kolichestvo_nezhelatelnyh"
+"https://www.cnews.ru/news/top/2026-12-07_v_rossii_vpervye_zapustili"
 ],
 "fails": 0
 },
