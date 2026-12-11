@@ -930,6 +930,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1ba0fd9be84afab51b01a6",
 "rssexport.rbc.ru:sport:6b1ba4500a52e5a893015665",
 "rssexport.rbc.ru:politics:6b1ba4391b2ae9defb2d9444",
 "rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru:politics:6b191ff08de550051684e6b7",
 "rssexport.rbc.ru:politics:6b192d9974ae7e073c8139fe",
 "rssexport.rbc.ru:technology_and_media:6b19221c32eb4efcdd1ac0f3",
-"rssexport.rbc.ru:politics:6b191e22de6ec21e912d90d9",
-"rssexport.rbc.ru:sport:6b1927b9f8175b6f8ce01102"
+"rssexport.rbc.ru:politics:6b191e22de6ec21e912d90d9"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,11 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118674/",
+"https://habr.com/ru/articles/1118748/",
+"https://habr.com/ru/articles/1118746/",
+"https://habr.com/ru/companies/nanosoft/articles/1118744/",
+"https://habr.com/ru/companies/alfa/articles/1117450/",
 "https://habr.com/ru/articles/1118742/",
 "https://habr.com/ru/articles/1118726/",
 "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/",
@@ -1933,17 +1938,15 @@
 "https://habr.com/ru/articles/1117356/",
 "https://habr.com/ru/articles/1117606/",
 "https://habr.com/ru/articles/1117600/",
-"https://habr.com/ru/articles/1117598/",
-"https://habr.com/ru/articles/1117596/",
-"https://habr.com/ru/articles/1117594/",
-"https://habr.com/ru/articles/1117592/",
-"https://habr.com/ru/companies/cloud_ru/articles/1117354/",
-"https://habr.com/ru/articles/1117574/"
+"https://habr.com/ru/articles/1117598/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_uchenye_itmo_predlozhili_ii-podhod",
+"https://www.cnews.ru/news/line/2026-12-11_step_logic_vnedril_kompleksnuyu",
+"https://www.cnews.ru/news/line/2026-12-11_48_zayavlenij_o_sovmestimosti",
 "https://www.cnews.ru/news/line/2026-12-11_uchenye_pnipu_raskryli_mehanizm",
 "https://www.cnews.ru/news/top/2026-12-07_rosteh_obognal_northrop_grumman",
 "https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov",
@@ -2440,10 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_v_rossii_zapustili_proizvodstvo",
 "https://www.cnews.ru/news/line/2026-12-07_icl_tehno_osnastil_uchebnyj",
 "https://www.cnews.ru/news/line/2026-12-07_promyshlennye_kompyutery",
-"https://www.cnews.ru/news/line/2026-12-07_crafttalk_rasshiryaet_omnikanalnuyu",
-"https://www.cnews.ru/news/line/2026-12-07_vygoranie_znakomo_7_iz_10_rossiyan",
-"https://www.cnews.ru/news/line/2026-12-07_greendata_podtverdila_sovmestimost",
-"https://www.cnews.ru/news/line/2026-12-07_mts_razrabotala_platformu"
+"https://www.cnews.ru/news/line/2026-12-07_crafttalk_rasshiryaet_omnikanalnuyu"
 ],
 "fails": 0
 },
@@ -3446,6 +3446,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80076",
 "mash/80073",
 "mash/80072",
 "mash/80065",
@@ -3944,13 +3945,13 @@
 "mash/79362",
 "mash/79361",
 "mash/79360",
-"mash/79359",
-"mash/79358"
+"mash/79359"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51584",
 "bazabazon/51583",
 "bazabazon/51581",
 "bazabazon/51580",
@@ -4449,8 +4450,7 @@
 "bazabazon/50854",
 "bazabazon/50853",
 "bazabazon/50852",
-"bazabazon/50851",
-"bazabazon/50850"
+"bazabazon/50851"
 ],
 "fails": 0
 },
