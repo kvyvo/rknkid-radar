@@ -428,6 +428,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9181197",
+"https://www.kommersant.ru/doc/9166631",
+"https://www.kommersant.ru/doc/9166629",
+"https://www.kommersant.ru/doc/9166630",
+"https://www.kommersant.ru/doc/9166628",
 "https://www.kommersant.ru/doc/9180152",
 "https://www.kommersant.ru/doc/9166627",
 "https://www.kommersant.ru/doc/9166625",
@@ -922,17 +927,14 @@
 "https://www.kommersant.ru/doc/9166659",
 "https://www.kommersant.ru/doc/9166660",
 "https://www.kommersant.ru/doc/9166648",
-"https://www.kommersant.ru/doc/9166644",
-"https://www.kommersant.ru/doc/9166645",
-"https://www.kommersant.ru/doc/9166633",
-"https://www.kommersant.ru/doc/9166636",
-"https://www.kommersant.ru/doc/9166635",
-"https://www.kommersant.ru/doc/9166632"
+"https://www.kommersant.ru/doc/9166644"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1bc7b0acf87734375da234",
+"rssexport.rbc.ru:sport:6b1bc108acf87734375da20e",
 "rssexport.rbc.ru:technology_and_media:6b1bb75bacf87734375da1bd",
 "rssexport.rbc.ru:politics:6b1bc1521ae23b14902ee2af",
 "rssexport.rbc.ru:sport:6b1bb6ef7e3557b7453a2e92",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru:radio:6b19518cf30243c668a827da",
 "rssexport.rbc.ru:technology_and_media:6b19189a0ab4ad6115057cfb",
 "rssexport.rbc.ru::6b194c5a6a8e64586489b0b4",
-"rssexport.rbc.ru:society:6b19482d64af1f7ec35cf838",
-"rssexport.rbc.ru:technology_and_media:6b1948a68c4f6668b8a0b737",
-"rssexport.rbc.ru:radio:6b194baed08add21631a7812"
+"rssexport.rbc.ru:society:6b19482d64af1f7ec35cf838"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,9 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118852/",
+"https://habr.com/ru/articles/1118858/",
+"https://habr.com/ru/companies/arenadata/articles/1118398/",
 "https://habr.com/ru/articles/1118854/",
 "https://habr.com/ru/companies/spacevm/articles/1118720/",
 "https://habr.com/ru/companies/skbkontur/articles/1118524/",
@@ -1938,15 +1941,17 @@
 "https://habr.com/ru/articles/1021486/",
 "https://habr.com/ru/articles/1116592/",
 "https://habr.com/ru/articles/1117702/",
-"https://habr.com/ru/articles/1117724/",
-"https://habr.com/ru/articles/1117604/",
-"https://habr.com/ru/companies/ispsystem/articles/1117720/",
-"https://habr.com/ru/articles/1117718/"
+"https://habr.com/ru/articles/1117724/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_podtverzhdena_sovmestimost",
+"https://www.cnews.ru/news/line/2026-12-11_na_novogodnej_elke_yandeksa",
+"https://www.cnews.ru/news/line/2026-12-11_ii_dlya_industrii_tsentr_promyshlennogo",
+"https://www.cnews.ru/news/line/2026-12-11_gk_softline_obespechila_kompleksnoe",
+"https://www.cnews.ru/news/top/2026-12-11_importozameshchenie_svernulo",
 "https://www.cnews.ru/news/line/2026-12-11_wildberries_testiruet_novuyu_uslugu",
 "https://www.cnews.ru/news/line/2026-12-11_yutrejs_obnovila_platformu",
 "https://www.cnews.ru/news/line/2026-12-11_v_kirove_protestirovali",
@@ -2441,12 +2446,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_mts_kolichestvo_nezhelatelnyh",
 "https://www.cnews.ru/news/line/2026-12-07_mont_budet_prodvigat_platformu",
 "https://www.cnews.ru/news/line/2026-12-07_reglab_otkryvaet_zakazchikam",
-"https://www.cnews.ru/news/line/2026-12-07_tenderpro_spros_na_razrabotku",
-"https://www.cnews.ru/news/line/2026-12-07_sferum_zapuskaet_poznavatelnyj",
-"https://www.cnews.ru/news/line/2026-12-07_itprotect_kazhdaya_vtoraya_rossijskaya",
-"https://www.cnews.ru/news/line/2026-12-07_sitroniks_kt_postavila",
-"https://www.cnews.ru/news/line/2026-12-07_sistema_upravleniya_sekretami",
-"https://www.cnews.ru/news/top/2026-12-01_rossiyane_sozdali_supersovremennyj"
+"https://www.cnews.ru/news/line/2026-12-07_tenderpro_spros_na_razrabotku"
 ],
 "fails": 0
 },
