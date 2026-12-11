@@ -425,6 +425,11 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168639",
+"https://www.kommersant.ru/doc/9166998",
+"https://www.kommersant.ru/doc/9167002",
+"https://www.kommersant.ru/doc/9166936",
+"https://www.kommersant.ru/doc/9166966",
 "https://www.kommersant.ru/doc/9166897",
 "https://www.kommersant.ru/doc/9166980",
 "https://www.kommersant.ru/doc/9166972",
@@ -919,17 +924,13 @@
 "https://www.kommersant.ru/doc/9166993",
 "https://www.kommersant.ru/doc/9167004",
 "https://www.kommersant.ru/doc/9167026",
-"https://www.kommersant.ru/doc/9167028",
-"https://www.kommersant.ru/doc/9167015",
-"https://www.kommersant.ru/doc/9167013",
-"https://www.kommersant.ru/doc/9167001",
-"https://www.kommersant.ru/doc/9166959",
-"https://www.kommersant.ru/doc/9167006"
+"https://www.kommersant.ru/doc/9167028"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:quote:6b1b8c24254827adc717dc0f",
 "rssexport.rbc.ru:politics:6b1b8d066cf4333089278316",
 "rssexport.rbc.ru:business:6b1aaad9761ee9237c277caa",
 "rssexport.rbc.ru:sport:6b131bb11ac9142f5abd88f6",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru:business:6b19186f7793e798d0cccf53",
 "rssexport.rbc.ru:technology_and_media:6b1911313680cc4bedb9ba10",
 "rssexport.rbc.ru::6b191bb211cb9e41b5cff96d",
-"rssexport.rbc.ru:politics:6b191b853e3360f8b48d835d",
-"rssexport.rbc.ru:sport:6b191381569158bf4fee46fa"
+"rssexport.rbc.ru:politics:6b191b853e3360f8b48d835d"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ussc/articles/1118710/",
 "https://habr.com/ru/articles/1118716/",
 "https://habr.com/ru/articles/1116066/",
 "https://habr.com/ru/companies/diasoft_company/articles/1118534/",
@@ -1937,13 +1938,13 @@
 "https://habr.com/ru/companies/otus/articles/1106840/",
 "https://habr.com/ru/companies/infostart/articles/1117556/",
 "https://habr.com/ru/articles/1117554/",
-"https://habr.com/ru/articles/1117208/",
-"https://habr.com/ru/articles/1117546/"
+"https://habr.com/ru/articles/1117208/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_mts_uluchshila_svyaz_dlya_passazhirov",
 "https://www.cnews.ru/news/line/2026-12-11_eltex_vypustil_obnovlenie_1",
 "https://www.cnews.ru/news/line/2026-12-11_na_wildberries_poyavyatsya_utsenennye",
 "https://www.cnews.ru/news/line/2026-12-11_fit_service_zapustila_profit",
@@ -2442,8 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_konfident_vypustil_novuyu",
 "https://www.cnews.ru/news/line/2026-12-07_yakutiya_zanyala_pervoe_mesto",
 "https://www.cnews.ru/news/line/2026-12-07_letaj_ukrepil_mobilnuyu",
-"https://www.cnews.ru/news/line/2026-12-07_v_ekosisteme_spb_birzhi_otkryta",
-"https://www.cnews.ru/news/line/2026-12-07_f6_raskryla_set_iz_1100_moshennicheskih"
+"https://www.cnews.ru/news/line/2026-12-07_v_ekosisteme_spb_birzhi_otkryta"
 ],
 "fails": 0
 },
