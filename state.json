@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 6
+"fails": 7
 },
 "minjust_extremist": {
 "seen": [
@@ -932,7 +932,7 @@
 "https://www.kommersant.ru/doc/9168362",
 "https://www.kommersant.ru/doc/9168349"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1970c980a7b8a9da52e368",
 "rssexport.rbc.ru:politics:6b1971cd1527412268a9c86f"
 ],
-"fails": 49
+"fails": 50
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/studyai/articles/1117640/",
 "https://habr.com/ru/articles/1119100/",
 "https://habr.com/ru/articles/1119094/",
 "https://habr.com/ru/articles/1119098/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/articles/1117878/",
 "https://habr.com/ru/articles/1117880/",
 "https://habr.com/ru/articles/1117874/",
-"https://habr.com/ru/articles/1117872/",
-"https://habr.com/ru/articles/1117870/"
+"https://habr.com/ru/articles/1117872/"
 ],
 "fails": 0
 },
