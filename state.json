@@ -426,6 +426,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168770",
 "https://www.kommersant.ru/doc/9168766",
 "https://www.kommersant.ru/doc/9168764",
 "https://www.kommersant.ru/doc/9168738",
@@ -924,13 +925,14 @@
 "https://www.kommersant.ru/doc/9166550",
 "https://www.kommersant.ru/doc/9166581",
 "https://www.kommersant.ru/doc/9165836",
-"https://www.kommersant.ru/doc/9165848",
-"https://www.kommersant.ru/doc/9165822"
+"https://www.kommersant.ru/doc/9165848"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b1ba14754703d6350df001f",
+"rssexport.rbc.ru:society:6b1bb5f0feb6ca2c05d103f2",
 "rssexport.rbc.ru:radio:6b1bb6d4254827adc717dc34",
 "rssexport.rbc.ru:sport:6b1bb243acf87734375da19e",
 "rssexport.rbc.ru:society:6b1bac14acf87734375da15f",
@@ -1428,9 +1430,7 @@
 "rssexport.rbc.ru:society:6b193d0b64af1f7ec35cf805",
 "rssexport.rbc.ru:society:6b167d956eb1aa76c0e45bbd",
 "rssexport.rbc.ru:politics:6b193cbedc23672f97ebd12f",
-"rssexport.rbc.ru:sport:6b193491d9024be90fceca53",
-"rssexport.rbc.ru:politics:6b1939420525e4ffd4469f8b",
-"rssexport.rbc.ru:politics:6b1935e2fe6cbed72e33cdd3"
+"rssexport.rbc.ru:sport:6b193491d9024be90fceca53"
 ],
 "fails": 0
 },
@@ -1440,6 +1440,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118796/",
 "https://habr.com/ru/companies/spring_aio/articles/1102198/",
 "https://habr.com/ru/articles/1118768/",
 "https://habr.com/ru/companies/selectel/articles/1118760/",
@@ -1938,13 +1939,14 @@
 "https://habr.com/ru/articles/1117680/",
 "https://habr.com/ru/articles/1117676/",
 "https://habr.com/ru/articles/1117678/",
-"https://habr.com/ru/articles/1117666/",
-"https://habr.com/ru/articles/1117668/"
+"https://habr.com/ru/articles/1117666/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_bft-holdingid_byudzhet",
+"https://www.cnews.ru/news/line/2026-12-11_rynok_elektronnoj_torgovli",
 "https://www.cnews.ru/news/line/2026-12-11_dexp_vyvodit_na_rynok_kompyutery",
 "https://www.cnews.ru/news/line/2026-12-11_uchenye_sozdali_platformu",
 "https://www.cnews.ru/news/line/2026-12-11_bizone_preduprezhdaet_ob_uyazvimosti",
@@ -2442,9 +2444,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_vk_tech_predstavil_konstruktor",
 "https://www.cnews.ru/news/line/2026-12-07_t2_obespechil_svyaz_dlya_26_tys",
 "https://www.cnews.ru/news/line/2026-12-07_simpleone_137_pomogaet_servisnym",
-"https://www.cnews.ru/news/line/2026-12-07_qlever_solutions_predlozhit_resheniya",
-"https://www.cnews.ru/news/line/2026-12-07_rossijskaya_it-kompaniya_vyvedet",
-"https://www.cnews.ru/news/line/2026-12-07_flant_i_nexign_podtverdili"
+"https://www.cnews.ru/news/line/2026-12-07_qlever_solutions_predlozhit_resheniya"
 ],
 "fails": 0
 },
@@ -3447,6 +3447,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80081",
 "mash/80080",
 "mash/80079",
 "mash/80076",
@@ -3945,13 +3946,13 @@
 "mash/79365",
 "mash/79364",
 "mash/79363",
-"mash/79362",
-"mash/79361"
+"mash/79362"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51587",
 "bazabazon/51586",
 "bazabazon/51585",
 "bazabazon/51584",
@@ -4450,13 +4451,13 @@
 "bazabazon/50857",
 "bazabazon/50856",
 "bazabazon/50855",
-"bazabazon/50854",
-"bazabazon/50853"
+"bazabazon/50854"
 ],
 "fails": 0
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103034",
 "shot_shot/103030",
 "shot_shot/103029",
 "shot_shot/103028",
@@ -4955,8 +4956,7 @@
 "shot_shot/102210",
 "shot_shot/102209",
 "shot_shot/102208",
-"shot_shot/102207",
-"shot_shot/102205"
+"shot_shot/102207"
 ],
 "fails": 0
 }
