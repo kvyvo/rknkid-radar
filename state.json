@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 59
+"fails": 60
 },
 "minjust_extremist": {
 "seen": [
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1117408/",
 "https://habr.com/ru/articles/1119144/",
 "https://habr.com/ru/articles/1119142/",
 "https://habr.com/ru/articles/1119140/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/companies/glowbyte/articles/1117922/",
 "https://habr.com/ru/articles/1117876/",
 "https://habr.com/ru/articles/1117898/",
-"https://habr.com/ru/companies/habr_career/articles/1117920/",
-"https://habr.com/ru/companies/rudesktop/articles/1117914/"
+"https://habr.com/ru/companies/habr_career/articles/1117920/"
 ],
 "fails": 0
 },
@@ -4469,6 +4469,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103065",
 "shot_shot/103062",
 "shot_shot/103061",
 "shot_shot/103058",
@@ -4967,8 +4968,7 @@
 "shot_shot/102235",
 "shot_shot/102229",
 "shot_shot/102228",
-"shot_shot/102227",
-"shot_shot/102225"
+"shot_shot/102227"
 ],
 "fails": 0
 }
