@@ -428,6 +428,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167441",
+"https://www.kommersant.ru/doc/9167392",
+"https://www.kommersant.ru/doc/9167405",
+"https://www.kommersant.ru/doc/9167375",
+"https://www.kommersant.ru/doc/9167376",
+"https://www.kommersant.ru/doc/9167380",
+"https://www.kommersant.ru/doc/9167331",
+"https://www.kommersant.ru/doc/9167340",
+"https://www.kommersant.ru/doc/9166838",
+"https://www.kommersant.ru/doc/9166806",
+"https://www.kommersant.ru/doc/9166808",
+"https://www.kommersant.ru/doc/9166786",
+"https://www.kommersant.ru/doc/9166763",
 "https://www.kommersant.ru/doc/9168518",
 "https://www.kommersant.ru/doc/9166754",
 "https://www.kommersant.ru/doc/9166767",
@@ -914,20 +927,7 @@
 "https://www.kommersant.ru/doc/9167555",
 "https://www.kommersant.ru/doc/9167554",
 "https://www.kommersant.ru/doc/9167553",
-"https://www.kommersant.ru/doc/9167552",
-"https://www.kommersant.ru/doc/9167550",
-"https://www.kommersant.ru/doc/9167547",
-"https://www.kommersant.ru/doc/9167543",
-"https://www.kommersant.ru/doc/9167541",
-"https://www.kommersant.ru/doc/9167532",
-"https://www.kommersant.ru/doc/9167522",
-"https://www.kommersant.ru/doc/9167531",
-"https://www.kommersant.ru/doc/9167515",
-"https://www.kommersant.ru/doc/9167524",
-"https://www.kommersant.ru/doc/9167517",
-"https://www.kommersant.ru/doc/9167513",
-"https://www.kommersant.ru/doc/9167464",
-"https://www.kommersant.ru/doc/9167467"
+"https://www.kommersant.ru/doc/9167552"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/itglobalcom/articles/1118932/",
+"https://habr.com/ru/articles/1118930/",
 "https://habr.com/ru/articles/1118922/",
 "https://habr.com/ru/companies/ua-hosting/articles/1118916/",
 "https://habr.com/ru/articles/1118832/",
@@ -1939,9 +1941,7 @@
 "https://habr.com/ru/companies/ggsel/articles/1117696/",
 "https://habr.com/ru/articles/1117746/",
 "https://habr.com/ru/articles/1117744/",
-"https://habr.com/ru/articles/1117732/",
-"https://habr.com/ru/companies/otus/articles/1117122/",
-"https://habr.com/ru/articles/1117742/"
+"https://habr.com/ru/articles/1117732/"
 ],
 "fails": 0
 },
@@ -4460,6 +4460,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103041",
 "shot_shot/103040",
 "shot_shot/103039",
 "shot_shot/103038",
@@ -4958,8 +4959,7 @@
 "shot_shot/102217",
 "shot_shot/102216",
 "shot_shot/102215",
-"shot_shot/102214",
-"shot_shot/102213"
+"shot_shot/102214"
 ],
 "fails": 0
 }
