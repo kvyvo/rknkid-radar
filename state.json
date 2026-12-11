@@ -428,6 +428,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166614",
+"https://www.kommersant.ru/doc/9166550",
 "https://www.kommersant.ru/doc/9175311",
 "https://www.kommersant.ru/doc/9168979",
 "https://www.kommersant.ru/doc/9171302",
@@ -925,14 +927,14 @@
 "https://www.kommersant.ru/doc/9166626",
 "https://www.kommersant.ru/doc/9166622",
 "https://www.kommersant.ru/doc/9166621",
-"https://www.kommersant.ru/doc/9166620",
-"https://www.kommersant.ru/doc/9166619",
-"https://www.kommersant.ru/doc/9166618"
+"https://www.kommersant.ru/doc/9166620"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b1bb6ef7e3557b7453a2e92",
+"rssexport.rbc.ru:politics:6b1bc2184841177d152995e9",
 "rssexport.rbc.ru:radio:6b1bbd5a1b2ae9defb2d94a7",
 "rssexport.rbc.ru:politics:6b1bbf8e1c4b4f1cee05f149",
 "rssexport.rbc.ru:politics:6b1bb16c2f6ef71a7f75c02e",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru:technology_and_media:6b1948a68c4f6668b8a0b737",
 "rssexport.rbc.ru:radio:6b194baed08add21631a7812",
 "rssexport.rbc.ru:politics:6b1940acf2d1f9b05704f1be",
-"rssexport.rbc.ru:sport:6b19470cd08add21631a77f0",
-"rssexport.rbc.ru:finances:6b191815f8175b6f8ce010b5",
-"rssexport.rbc.ru:society:6b193d4c74ae7e073c813ac7"
+"rssexport.rbc.ru:sport:6b19470cd08add21631a77f0"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118838/",
 "https://habr.com/ru/companies/ep/articles/1118836/",
 "https://habr.com/ru/articles/1118834/",
 "https://habr.com/ru/companies/yadro/articles/1118018/",
@@ -1940,13 +1941,17 @@
 "https://habr.com/ru/articles/1117380/",
 "https://habr.com/ru/articles/1117714/",
 "https://habr.com/ru/articles/1117710/",
-"https://habr.com/ru/articles/1117708/",
-"https://habr.com/ru/articles/1117706/"
+"https://habr.com/ru/articles/1117708/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_solar_hakery_rasprostranyayut",
+"https://www.cnews.ru/news/line/2026-12-11_yandeks_komandirovki_pomogut",
+"https://www.cnews.ru/news/line/2026-12-11_mvideo_prodazhi_nastolnyh",
+"https://www.cnews.ru/news/line/2026-12-11_laboratoriya_kasperskogo",
+"https://www.cnews.ru/news/line/2026-12-11_yandeks_predstavil_perevodchik",
 "https://www.cnews.ru/news/line/2026-12-11_megafon_uluchshil_svyaz",
 "https://www.cnews.ru/news/line/2026-12-11_yakutiya_podpisala_soglashenie",
 "https://www.cnews.ru/news/line/2026-12-11_bolee_1_mln_abonentov_t2_vospolzovalis",
@@ -2441,17 +2446,13 @@
 "https://www.cnews.ru/news/line/2026-12-07_v_gk_sistemy_prakticheskoj",
 "https://www.cnews.ru/news/line/2026-12-07_rajtek_poluchila_sertifikat",
 "https://www.cnews.ru/news/line/2026-12-07_vladimirskaya_promyshlennost",
-"https://www.cnews.ru/news/line/2026-12-07_rostender_zapustil_umnuyu",
-"https://www.cnews.ru/news/top/2026-12-01_v_rossii_predlozheno_sozdat",
-"https://www.cnews.ru/news/top/2026-12-01_gigantskij_marketplejs_vvodit",
-"https://www.cnews.ru/news/line/2026-12-07_mts_tulskie_stroitelnye",
-"https://www.cnews.ru/news/line/2026-12-07_directum_13_mln_rubv_god_v_srednem",
-"https://www.cnews.ru/news/line/2026-12-07_solar_pochti_kazhdaya_vtoraya"
+"https://www.cnews.ru/news/line/2026-12-07_rostender_zapustil_umnuyu"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28897",
 "kod_ru/28896",
 "kod_ru/28895",
 "kod_ru/28894",
@@ -2950,8 +2951,7 @@
 "kod_ru/28385",
 "kod_ru/28384",
 "kod_ru/28383",
-"kod_ru/28382",
-"kod_ru/28381"
+"kod_ru/28382"
 ],
 "fails": 0
 },
@@ -3449,6 +3449,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80083",
 "mash/80082",
 "mash/80081",
 "mash/80080",
@@ -3947,8 +3948,7 @@
 "mash/79368",
 "mash/79367",
 "mash/79365",
-"mash/79364",
-"mash/79363"
+"mash/79364"
 ],
 "fails": 0
 },
