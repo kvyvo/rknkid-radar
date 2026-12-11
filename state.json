@@ -428,6 +428,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166622",
+"https://www.kommersant.ru/doc/9166621",
+"https://www.kommersant.ru/doc/9166620",
 "https://www.kommersant.ru/doc/9177152",
 "https://www.kommersant.ru/doc/9166619",
 "https://www.kommersant.ru/doc/9166618",
@@ -924,15 +927,14 @@
 "https://www.kommersant.ru/doc/9166631",
 "https://www.kommersant.ru/doc/9166629",
 "https://www.kommersant.ru/doc/9166630",
-"https://www.kommersant.ru/doc/9166628",
-"https://www.kommersant.ru/doc/9166627",
-"https://www.kommersant.ru/doc/9166625",
-"https://www.kommersant.ru/doc/9166626"
+"https://www.kommersant.ru/doc/9166628"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b1bb75bacf87734375da1bd",
+"rssexport.rbc.ru:politics:6b1bc1521ae23b14902ee2af",
 "rssexport.rbc.ru:sport:6b1bb6ef7e3557b7453a2e92",
 "rssexport.rbc.ru:politics:6b1bc2184841177d152995e9",
 "rssexport.rbc.ru:radio:6b1bbd5a1b2ae9defb2d94a7",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru::6b194c5a6a8e64586489b0b4",
 "rssexport.rbc.ru:society:6b19482d64af1f7ec35cf838",
 "rssexport.rbc.ru:technology_and_media:6b1948a68c4f6668b8a0b737",
-"rssexport.rbc.ru:radio:6b194baed08add21631a7812",
-"rssexport.rbc.ru:politics:6b1940acf2d1f9b05704f1be",
-"rssexport.rbc.ru:sport:6b19470cd08add21631a77f0"
+"rssexport.rbc.ru:radio:6b194baed08add21631a7812"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/spacevm/articles/1118720/",
+"https://habr.com/ru/companies/skbkontur/articles/1118524/",
+"https://habr.com/ru/articles/1118842/",
+"https://habr.com/ru/articles/1118846/",
 "https://habr.com/ru/articles/1118840/",
 "https://habr.com/ru/articles/1118838/",
 "https://habr.com/ru/companies/ep/articles/1118836/",
@@ -1937,16 +1941,17 @@
 "https://habr.com/ru/articles/1117604/",
 "https://habr.com/ru/companies/ispsystem/articles/1117720/",
 "https://habr.com/ru/articles/1117718/",
-"https://habr.com/ru/articles/1117426/",
-"https://habr.com/ru/articles/1117612/",
-"https://habr.com/ru/articles/1117380/",
-"https://habr.com/ru/articles/1117714/",
-"https://habr.com/ru/articles/1117710/"
+"https://habr.com/ru/articles/1117426/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_wildberries_testiruet_novuyu_uslugu",
+"https://www.cnews.ru/news/line/2026-12-11_yutrejs_obnovila_platformu",
+"https://www.cnews.ru/news/line/2026-12-11_v_kirove_protestirovali",
+"https://www.cnews.ru/news/line/2026-12-11_megafon_uvelichil_pokrytie",
+"https://www.cnews.ru/news/top/2026-12-11_kiberzashchitnik_pentagona",
 "https://www.cnews.ru/news/line/2026-12-11_solar_hakery_rasprostranyayut",
 "https://www.cnews.ru/news/line/2026-12-11_yandeks_komandirovki_pomogut",
 "https://www.cnews.ru/news/line/2026-12-11_mvideo_prodazhi_nastolnyh",
@@ -2441,12 +2446,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_itprotect_kazhdaya_vtoraya_rossijskaya",
 "https://www.cnews.ru/news/line/2026-12-07_sitroniks_kt_postavila",
 "https://www.cnews.ru/news/line/2026-12-07_sistema_upravleniya_sekretami",
-"https://www.cnews.ru/news/top/2026-12-01_rossiyane_sozdali_supersovremennyj",
-"https://www.cnews.ru/news/top/2026-12-01_besplatnyj_ubijtsa_photoshop",
-"https://www.cnews.ru/news/line/2026-12-07_v_gk_sistemy_prakticheskoj",
-"https://www.cnews.ru/news/line/2026-12-07_rajtek_poluchila_sertifikat",
-"https://www.cnews.ru/news/line/2026-12-07_vladimirskaya_promyshlennost",
-"https://www.cnews.ru/news/line/2026-12-07_rostender_zapustil_umnuyu"
+"https://www.cnews.ru/news/top/2026-12-01_rossiyane_sozdali_supersovremennyj"
 ],
 "fails": 0
 },
