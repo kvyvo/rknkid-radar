@@ -929,6 +929,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1b76c06cf4333089278310",
+"rssexport.rbc.ru:economics:6b1b0fb3cfc0788faf14b2f2",
 "rssexport.rbc.ru:politics:6b1b79e90c3b9d5eb2c54aa6",
 "rssexport.rbc.ru:society:6b1b7697658a5fd4ae364305",
 "rssexport.rbc.ru:politics:6b1b6dd8254827adc717dbf1",
@@ -1426,9 +1428,7 @@
 "rssexport.rbc.ru:politics:6b18fba20525e4ffd4469efd",
 "rssexport.rbc.ru:politics:6b1902fd0086b5637c5d3fb5",
 "rssexport.rbc.ru:society:6b19069dc7eec9bac2b0f83d",
-"rssexport.rbc.ru:politics:6b19077a0086b5637c5d3fd8",
-"rssexport.rbc.ru:politics:6b190391031df434a559385b",
-"rssexport.rbc.ru:politics:6b190a6f32eb4efcdd1ac08d"
+"rssexport.rbc.ru:politics:6b19077a0086b5637c5d3fd8"
 ],
 "fails": 0
 },
@@ -1943,6 +1943,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_stabilnyj_internet_i_zvonki",
 "https://www.cnews.ru/news/line/2026-12-11_set_magazinov_keramix_poluchila",
 "https://www.cnews.ru/news/top/2026-12-04_naperekor_rabotodatelyu_sotrudnik",
 "https://www.cnews.ru/news/line/2026-12-11_v_mgtu_imnebaumana_otkrylsya",
@@ -2441,8 +2442,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_v_oez_tehnopolis_moskva",
 "https://www.cnews.ru/news/line/2026-12-07_filosoft_vnedryaet_mazhordom",
 "https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit",
-"https://www.cnews.ru/news/line/2026-12-04_megafon_uluchshil_uchastok_1",
-"https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo"
+"https://www.cnews.ru/news/line/2026-12-04_megafon_uluchshil_uchastok_1"
 ],
 "fails": 0
 },
@@ -3949,6 +3949,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51578",
 "bazabazon/51572",
 "bazabazon/51571",
 "bazabazon/51570",
@@ -4447,8 +4448,7 @@
 "bazabazon/50849",
 "bazabazon/50848",
 "bazabazon/50847",
-"bazabazon/50846",
-"bazabazon/50845"
+"bazabazon/50846"
 ],
 "fails": 0
 },
