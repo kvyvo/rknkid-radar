@@ -930,6 +930,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1babeaada9cafd3bd83885",
 "rssexport.rbc.ru:economics:6b1ba2af1b2ae9defb2d9427",
 "rssexport.rbc.ru:politics:6b1ba8bdc410cc0d102391d1",
 "rssexport.rbc.ru:sport:6b1ba560e4640aed98859c9c",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru:quote:6b1922628de550051684e6e4",
 "rssexport.rbc.ru:technology_and_media:6b19340111cb9e41b5cff9d6",
 "rssexport.rbc.ru:technology_and_media:6b19287f7793e798d0cccfd9",
-"rssexport.rbc.ru:politics:6b192dc074ae7e073c813a01",
-"rssexport.rbc.ru:politics:6b1930ddd9024be90fceca42"
+"rssexport.rbc.ru:politics:6b192dc074ae7e073c813a01"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118632/",
+"https://habr.com/ru/companies/timeweb/articles/1114296/",
+"https://habr.com/ru/companies/ru_mts/articles/1117962/",
+"https://habr.com/ru/companies/ru_mts/articles/1117300/",
 "https://habr.com/ru/companies/selectel/articles/1116746/",
 "https://habr.com/ru/articles/1118750/",
 "https://habr.com/ru/companies/dododev/articles/1118198/",
@@ -1934,16 +1938,13 @@
 "https://habr.com/ru/articles/1117638/",
 "https://habr.com/ru/articles/1117622/",
 "https://habr.com/ru/companies/speshu_ai/articles/1117620/",
-"https://habr.com/ru/articles/1117618/",
-"https://habr.com/ru/articles/1117614/",
-"https://habr.com/ru/articles/1117610/",
-"https://habr.com/ru/articles/1117608/",
-"https://habr.com/ru/articles/1117356/"
+"https://habr.com/ru/articles/1117618/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_koldi_vnedrila_ii-agentov",
 "https://www.cnews.ru/news/line/2026-12-11_v_nizhegorodskoj_oblasti",
 "https://www.cnews.ru/news/line/2026-12-11_gk_softline_vozglavila_rejting",
 "https://www.cnews.ru/news/top/2026-12-11_v_zonah_ru_i_rf_chislo_fishingovyh",
@@ -2442,8 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_gk_shchekinoazot_uspeshno",
 "https://www.cnews.ru/news/line/2026-12-07_obrazovanie_budushchego_rostelekom",
 "https://www.cnews.ru/news/line/2026-12-07_kak_bystro_znakomit_prodavtsov",
-"https://www.cnews.ru/news/top/2026-11-30_na_konferentsii_isp_ran_predstavyat",
-"https://www.cnews.ru/news/line/2026-12-07_v_rossii_zapustili_proizvodstvo"
+"https://www.cnews.ru/news/top/2026-11-30_na_konferentsii_isp_ran_predstavyat"
 ],
 "fails": 0
 },
