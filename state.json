@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118708/",
 "https://habr.com/ru/articles/1118706/",
 "https://habr.com/ru/companies/shtab/articles/1118508/",
 "https://habr.com/ru/articles/1113508/",
@@ -1937,8 +1938,7 @@
 "https://habr.com/ru/companies/selectel/articles/1117516/",
 "https://habr.com/ru/specials/1117434/",
 "https://habr.com/ru/companies/pt/articles/1117360/",
-"https://habr.com/ru/companies/amvera/articles/1117532/",
-"https://habr.com/ru/articles/1116532/"
+"https://habr.com/ru/companies/amvera/articles/1117532/"
 ],
 "fails": 0
 },
@@ -3950,6 +3950,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51579",
 "bazabazon/51578",
 "bazabazon/51572",
 "bazabazon/51571",
@@ -4448,8 +4449,7 @@
 "bazabazon/50850",
 "bazabazon/50849",
 "bazabazon/50848",
-"bazabazon/50847",
-"bazabazon/50846"
+"bazabazon/50847"
 ],
 "fails": 0
 },
