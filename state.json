@@ -930,6 +930,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6a6988759a7947c50b702977",
 "rssexport.rbc.ru:politics:6b1ba127ada9cafd3bd8386f",
 "rssexport.rbc.ru:politics:6b1ba5628fdacb640a805894",
 "rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru:politics:6b191e22de6ec21e912d90d9",
 "rssexport.rbc.ru:sport:6b1927b9f8175b6f8ce01102",
 "rssexport.rbc.ru:society:6b1929b6117ddfa2db665fb4",
-"rssexport.rbc.ru:politics:6b191a562af9e1ae922a888a",
-"rssexport.rbc.ru:sport:6b191ff7d9024be90fcec9c0"
+"rssexport.rbc.ru:politics:6b191a562af9e1ae922a888a"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/",
 "https://habr.com/ru/companies/otus/articles/1118334/",
 "https://habr.com/ru/companies/onlinepatent/articles/1118724/",
 "https://habr.com/ru/articles/1118670/",
@@ -1937,13 +1938,14 @@
 "https://habr.com/ru/companies/cloud_ru/articles/1117354/",
 "https://habr.com/ru/articles/1117574/",
 "https://habr.com/ru/articles/1117586/",
-"https://habr.com/ru/articles/1117584/",
-"https://habr.com/ru/articles/1117524/"
+"https://habr.com/ru/articles/1117584/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_rosteh_obognal_northrop_grumman",
+"https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov",
 "https://www.cnews.ru/news/line/2026-12-11_wildberries_pomozhet_ispolnitelyam",
 "https://www.cnews.ru/news/line/2026-12-11_rostelekom_i_t2_obedinili",
 "https://www.cnews.ru/news/line/2026-12-11_korus_konsalting_obnovil",
@@ -2441,9 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_vygoranie_znakomo_7_iz_10_rossiyan",
 "https://www.cnews.ru/news/line/2026-12-07_greendata_podtverdila_sovmestimost",
 "https://www.cnews.ru/news/line/2026-12-07_mts_razrabotala_platformu",
-"https://www.cnews.ru/news/line/2026-12-07_mts_naznachila_novogo_direktora",
-"https://www.cnews.ru/news/line/2026-12-07_mts_razvernula_tsifrovuyu",
-"https://www.cnews.ru/news/line/2026-12-07_yandeks_karty_i_ruviki"
+"https://www.cnews.ru/news/line/2026-12-07_mts_naznachila_novogo_direktora"
 ],
 "fails": 0
 },
