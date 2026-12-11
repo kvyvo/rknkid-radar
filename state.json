@@ -425,6 +425,15 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168662",
+"https://www.kommersant.ru/doc/9167481",
+"https://www.kommersant.ru/doc/9167474",
+"https://www.kommersant.ru/doc/9167259",
+"https://www.kommersant.ru/doc/9167236",
+"https://www.kommersant.ru/doc/9167240",
+"https://www.kommersant.ru/doc/9167244",
+"https://www.kommersant.ru/doc/9167243",
+"https://www.kommersant.ru/doc/9167235",
 "https://www.kommersant.ru/doc/9168657",
 "https://www.kommersant.ru/doc/9167229",
 "https://www.kommersant.ru/doc/9167148",
@@ -915,16 +924,7 @@
 "https://www.kommersant.ru/doc/9167967",
 "https://www.kommersant.ru/doc/9167964",
 "https://www.kommersant.ru/doc/9167945",
-"https://www.kommersant.ru/doc/9167929",
-"https://www.kommersant.ru/doc/9167950",
-"https://www.kommersant.ru/doc/9167952",
-"https://www.kommersant.ru/doc/9167951",
-"https://www.kommersant.ru/doc/9167545",
-"https://www.kommersant.ru/doc/9167542",
-"https://www.kommersant.ru/doc/9167540",
-"https://www.kommersant.ru/doc/9167534",
-"https://www.kommersant.ru/doc/9167518",
-"https://www.kommersant.ru/doc/9167454"
+"https://www.kommersant.ru/doc/9167929"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/flant/articles/1117190/",
 "https://habr.com/ru/articles/1118664/",
 "https://habr.com/ru/companies/ussc/articles/1118710/",
 "https://habr.com/ru/articles/1118716/",
@@ -1937,8 +1938,7 @@
 "https://habr.com/ru/articles/1117572/",
 "https://habr.com/ru/articles/1113974/",
 "https://habr.com/ru/companies/otus/articles/1106840/",
-"https://habr.com/ru/companies/infostart/articles/1117556/",
-"https://habr.com/ru/articles/1117554/"
+"https://habr.com/ru/companies/infostart/articles/1117556/"
 ],
 "fails": 0
 },
@@ -3951,6 +3951,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51583",
 "bazabazon/51581",
 "bazabazon/51580",
 "bazabazon/51579",
@@ -4449,8 +4450,7 @@
 "bazabazon/50853",
 "bazabazon/50852",
 "bazabazon/50851",
-"bazabazon/50850",
-"bazabazon/50849"
+"bazabazon/50850"
 ],
 "fails": 0
 },
