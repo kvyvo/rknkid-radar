@@ -6,6 +6,7 @@
 "_ya_ids": {},
 "duma_news": {
 "seen": [
+"http://duma.gov.ru/news/64713/",
 "http://duma.gov.ru/news/64712/",
 "http://duma.gov.ru/news/64711/",
 "http://duma.gov.ru/news/64710/",
@@ -930,6 +931,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1bac14acf87734375da15f",
 "rssexport.rbc.ru:society:6b1ba50ee4640aed98859c9a",
 "rssexport.rbc.ru:sport:6b1baf77e4640aed98859cae",
 "rssexport.rbc.ru:quote:6b1bac9cfeb6ca2c05d103df",
@@ -1428,8 +1430,7 @@
 "rssexport.rbc.ru:politics:6b1939420525e4ffd4469f8b",
 "rssexport.rbc.ru:politics:6b1935e2fe6cbed72e33cdd3",
 "rssexport.rbc.ru:sport:6b192fa374ae7e073c813a09",
-"rssexport.rbc.ru:politics:6b1933bcd9024be90fceca4f",
-"rssexport.rbc.ru:quote:6b1922628de550051684e6e4"
+"rssexport.rbc.ru:politics:6b1933bcd9024be90fceca4f"
 ],
 "fails": 0
 },
@@ -1439,6 +1440,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118768/",
+"https://habr.com/ru/companies/selectel/articles/1118760/",
 "https://habr.com/ru/articles/1118774/",
 "https://habr.com/ru/articles/1118772/",
 "https://habr.com/ru/articles/1118766/",
@@ -1936,9 +1939,7 @@
 "https://habr.com/ru/articles/1117678/",
 "https://habr.com/ru/articles/1117666/",
 "https://habr.com/ru/articles/1117668/",
-"https://habr.com/ru/articles/1117664/",
-"https://habr.com/ru/companies/otus/articles/1115164/",
-"https://habr.com/ru/articles/1117654/"
+"https://habr.com/ru/articles/1117664/"
 ],
 "fails": 0
 },
