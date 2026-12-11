@@ -427,6 +427,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9171302",
+"https://www.kommersant.ru/doc/9170880",
 "https://www.kommersant.ru/doc/9168781",
 "https://www.kommersant.ru/doc/9168770",
 "https://www.kommersant.ru/doc/9168766",
@@ -924,14 +926,14 @@
 "https://www.kommersant.ru/doc/9166619",
 "https://www.kommersant.ru/doc/9166618",
 "https://www.kommersant.ru/doc/9166614",
-"https://www.kommersant.ru/doc/9166550",
-"https://www.kommersant.ru/doc/9166581",
-"https://www.kommersant.ru/doc/9165836"
+"https://www.kommersant.ru/doc/9166550"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:economics:6b1bb3a789655714b277ef41",
+"rssexport.rbc.ru:politics:6b1bb1edfd356721fbb30a8f",
 "rssexport.rbc.ru:technology_and_media:6b1bbcdfd1a02242dd2b4bd0",
 "rssexport.rbc.ru:technology_and_media:6b1bb6504309baf9f673f419",
 "rssexport.rbc.ru:economics:6b1bb96c89655714b277ef75",
@@ -1429,9 +1431,7 @@
 "rssexport.rbc.ru:technology_and_media:6b193714bef0c976b88941e6",
 "rssexport.rbc.ru:politics:6b1943dc6a8e64586489b062",
 "rssexport.rbc.ru:technology_and_media:6b193a33dc23672f97ebd11f",
-"rssexport.rbc.ru:politics:6b193f8374ae7e073c813acf",
-"rssexport.rbc.ru:society:6b1938307793e798d0ccd042",
-"rssexport.rbc.ru:quote:6b193acede6ec21e912d9160"
+"rssexport.rbc.ru:politics:6b193f8374ae7e073c813acf"
 ],
 "fails": 0
 },
@@ -1946,6 +1946,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_bolee_15_tyspredprinimatelej",
+"https://www.cnews.ru/news/line/2026-12-11_vk_tech_dobavil_v_vk_data_platform_servisy",
 "https://www.cnews.ru/news/line/2026-12-11_bft-holdingid_byudzhet",
 "https://www.cnews.ru/news/line/2026-12-11_rynok_elektronnoj_torgovli",
 "https://www.cnews.ru/news/line/2026-12-11_dexp_vyvodit_na_rynok_kompyutery",
@@ -2443,9 +2445,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_issledovanie_krok_it-byudzhety",
 "https://www.cnews.ru/news/line/2026-12-07_nejroservis_chad_zapustil",
 "https://www.cnews.ru/news/line/2026-12-07_vk_tech_predstavil_konstruktor",
-"https://www.cnews.ru/news/line/2026-12-07_t2_obespechil_svyaz_dlya_26_tys",
-"https://www.cnews.ru/news/line/2026-12-07_simpleone_137_pomogaet_servisnym",
-"https://www.cnews.ru/news/line/2026-12-07_qlever_solutions_predlozhit_resheniya"
+"https://www.cnews.ru/news/line/2026-12-07_t2_obespechil_svyaz_dlya_26_tys"
 ],
 "fails": 0
 },
