@@ -930,6 +930,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b12e8a5ca44e1b03319001b",
+"rssexport.rbc.ru:quote:6b1b1bc9dcb62d33bc417cac",
 "rssexport.rbc.ru:society:6b1b824954703d6350deffff",
 "rssexport.rbc.ru:politics:6b1b843a930d060b6dbcadc5",
 "rssexport.rbc.ru:society:6b1b2e1aacd8776e3bb28c21",
@@ -1427,9 +1429,7 @@
 "rssexport.rbc.ru:quote:6b16bfc8ae051645f0729851",
 "rssexport.rbc.ru:society:6b190ffa569158bf4fee46f1",
 "rssexport.rbc.ru:society:6b190ead15bcf595dff28210",
-"rssexport.rbc.ru:business:6b1913172af9e1ae922a8849",
-"rssexport.rbc.ru:finances:6b1910518de550051684e60a",
-"rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8"
+"rssexport.rbc.ru:business:6b1913172af9e1ae922a8849"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118712/",
 "https://habr.com/ru/articles/1118708/",
 "https://habr.com/ru/articles/1118706/",
 "https://habr.com/ru/companies/shtab/articles/1118508/",
@@ -1937,8 +1938,7 @@
 "https://habr.com/ru/companies/ru_mts/articles/1117512/",
 "https://habr.com/ru/companies/selectel/articles/1117516/",
 "https://habr.com/ru/specials/1117434/",
-"https://habr.com/ru/companies/pt/articles/1117360/",
-"https://habr.com/ru/companies/amvera/articles/1117532/"
+"https://habr.com/ru/companies/pt/articles/1117360/"
 ],
 "fails": 0
 },
