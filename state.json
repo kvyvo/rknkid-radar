@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 43
+"fails": 44
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,19 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183317",
+"https://www.kommersant.ru/doc/9182877",
+"https://www.kommersant.ru/doc/9183001",
+"https://www.kommersant.ru/doc/9182995",
+"https://www.kommersant.ru/doc/9182968",
+"https://www.kommersant.ru/doc/9182950",
+"https://www.kommersant.ru/doc/9182952",
+"https://www.kommersant.ru/doc/9182946",
+"https://www.kommersant.ru/doc/9182944",
+"https://www.kommersant.ru/doc/9182902",
+"https://www.kommersant.ru/doc/9182887",
+"https://www.kommersant.ru/doc/9182908",
+"https://www.kommersant.ru/doc/9182889",
 "https://www.kommersant.ru/doc/9182830",
 "https://www.kommersant.ru/doc/9182765",
 "https://www.kommersant.ru/doc/9182780",
@@ -917,20 +930,7 @@
 "https://www.kommersant.ru/doc/9167206",
 "https://www.kommersant.ru/doc/9167153",
 "https://www.kommersant.ru/doc/9167123",
-"https://www.kommersant.ru/doc/9167073",
-"https://www.kommersant.ru/doc/9167102",
-"https://www.kommersant.ru/doc/9167063",
-"https://www.kommersant.ru/doc/9167062",
-"https://www.kommersant.ru/doc/9167101",
-"https://www.kommersant.ru/doc/9166968",
-"https://www.kommersant.ru/doc/9166907",
-"https://www.kommersant.ru/doc/9166942",
-"https://www.kommersant.ru/doc/9166925",
-"https://www.kommersant.ru/doc/9166886",
-"https://www.kommersant.ru/doc/9166922",
-"https://www.kommersant.ru/doc/9166899",
-"https://www.kommersant.ru/doc/9166911",
-"https://www.kommersant.ru/doc/9166913"
+"https://www.kommersant.ru/doc/9167073"
 ],
 "fails": 0
 },
