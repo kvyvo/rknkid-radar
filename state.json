@@ -428,6 +428,30 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168550",
+"https://www.kommersant.ru/doc/9168493",
+"https://www.kommersant.ru/doc/9168491",
+"https://www.kommersant.ru/doc/9168476",
+"https://www.kommersant.ru/doc/9168478",
+"https://www.kommersant.ru/doc/9168448",
+"https://www.kommersant.ru/doc/9168457",
+"https://www.kommersant.ru/doc/9168403",
+"https://www.kommersant.ru/doc/9168311",
+"https://www.kommersant.ru/doc/9168292",
+"https://www.kommersant.ru/doc/9168206",
+"https://www.kommersant.ru/doc/9168197",
+"https://www.kommersant.ru/doc/9168123",
+"https://www.kommersant.ru/doc/9168116",
+"https://www.kommersant.ru/doc/9168115",
+"https://www.kommersant.ru/doc/9168092",
+"https://www.kommersant.ru/doc/9168084",
+"https://www.kommersant.ru/doc/9168094",
+"https://www.kommersant.ru/doc/9168087",
+"https://www.kommersant.ru/doc/9168082",
+"https://www.kommersant.ru/doc/9168075",
+"https://www.kommersant.ru/doc/9168070",
+"https://www.kommersant.ru/doc/9168048",
+"https://www.kommersant.ru/doc/9168072",
 "https://www.kommersant.ru/doc/9168547",
 "https://www.kommersant.ru/doc/9167927",
 "https://www.kommersant.ru/doc/9167941",
@@ -903,36 +927,14 @@
 "https://www.kommersant.ru/doc/9168584",
 "https://www.kommersant.ru/doc/9168397",
 "https://www.kommersant.ru/doc/9168625",
-"https://www.kommersant.ru/doc/9166541",
-"https://www.kommersant.ru/doc/9166509",
-"https://www.kommersant.ru/doc/9168617",
-"https://www.kommersant.ru/doc/9168606",
-"https://www.kommersant.ru/doc/9168580",
-"https://www.kommersant.ru/doc/9168579",
-"https://www.kommersant.ru/doc/9168577",
-"https://www.kommersant.ru/doc/9168576",
-"https://www.kommersant.ru/doc/9168561",
-"https://www.kommersant.ru/doc/9168560",
-"https://www.kommersant.ru/doc/9168558",
-"https://www.kommersant.ru/doc/9168543",
-"https://www.kommersant.ru/doc/9168593",
-"https://www.kommersant.ru/doc/9168582",
-"https://www.kommersant.ru/doc/9168578",
-"https://www.kommersant.ru/doc/9168573",
-"https://www.kommersant.ru/doc/9168568",
-"https://www.kommersant.ru/doc/9168562",
-"https://www.kommersant.ru/doc/9168559",
-"https://www.kommersant.ru/doc/9168557",
-"https://www.kommersant.ru/doc/9168556",
-"https://www.kommersant.ru/doc/9168555",
-"https://www.kommersant.ru/doc/9168554",
-"https://www.kommersant.ru/doc/9168553",
-"https://www.kommersant.ru/doc/9168552"
+"https://www.kommersant.ru/doc/9166541"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1be6414a6f94cc17dc85ac",
+"rssexport.rbc.ru::6b1be506b50b3a86fb8c11e3",
 "rssexport.rbc.ru:politics:6b0018d9d921cbbc50a4168c",
 "rssexport.rbc.ru:finances:6b1bdcd68ea8a035baa3d237",
 "rssexport.rbc.ru:politics:6b1bdf908ea8a035baa3d23d",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru:politics:6b196c0e0ab4ad6115057d7b",
 "rssexport.rbc.ru:politics:6b195fdf8c4f6668b8a0b78d",
 "rssexport.rbc.ru:quote:6b190782324eb58b5e18a917",
-"rssexport.rbc.ru:society:6b196554d08add21631a78b5",
-"rssexport.rbc.ru:sport:6b19618af30243c668a82823",
-"rssexport.rbc.ru:society:6b1967732e6edd963d7eef5b"
+"rssexport.rbc.ru:society:6b196554d08add21631a78b5"
 ],
 "fails": 0
 },
@@ -1442,6 +1442,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118958/",
+"https://habr.com/ru/articles/1118956/",
+"https://habr.com/ru/companies/selectel/articles/1116918/",
+"https://habr.com/ru/articles/1118682/",
 "https://habr.com/ru/articles/1118954/",
 "https://habr.com/ru/companies/hexlet/articles/1118952/",
 "https://habr.com/ru/articles/1118950/",
@@ -1937,16 +1941,13 @@
 "https://habr.com/ru/articles/1117774/",
 "https://habr.com/ru/articles/1117772/",
 "https://habr.com/ru/articles/1117768/",
-"https://habr.com/ru/companies/ssp-soft/articles/1115224/",
-"https://habr.com/ru/articles/1117766/",
-"https://habr.com/ru/companies/lansoft_career/articles/1117552/",
-"https://habr.com/ru/articles/1117764/",
-"https://habr.com/ru/companies/finam_broker/articles/1117286/"
+"https://habr.com/ru/companies/ssp-soft/articles/1115224/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-07_novye_videokarty_nvidia_bolshe",
 "https://www.cnews.ru/news/line/2026-12-11_rostelekom_i_shkola_1_saleharda",
 "https://www.cnews.ru/news/top/2026-12-11_nvidia_perestanet_prodavat",
 "https://www.cnews.ru/news/top/2026-12-07_poyavilas_rossjiskaya_platforma",
@@ -2445,8 +2446,7 @@
 "https://www.cnews.ru/news/top/2026-12-07_protsessory_intel_tormozyat",
 "https://www.cnews.ru/news/top/2026-12-07_nejroseti_razom_polomali",
 "https://www.cnews.ru/news/line/2026-12-07_mar_consult_50_pcciyan_ne_gotovy",
-"https://www.cnews.ru/news/line/2026-12-07_novyj_rezident_oez_tehnopolis",
-"https://www.cnews.ru/news/line/2026-12-07_votour_zapustil_onlajn-vitrinu"
+"https://www.cnews.ru/news/line/2026-12-07_novyj_rezident_oez_tehnopolis"
 ],
 "fails": 0
 },
@@ -4460,6 +4460,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103044",
 "shot_shot/103041",
 "shot_shot/103040",
 "shot_shot/103039",
@@ -4958,8 +4959,7 @@
 "shot_shot/102218",
 "shot_shot/102217",
 "shot_shot/102216",
-"shot_shot/102215",
-"shot_shot/102214"
+"shot_shot/102215"
 ],
 "fails": 0
 }
