@@ -428,6 +428,13 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9167289",
+"https://www.kommersant.ru/doc/9167293",
+"https://www.kommersant.ru/doc/9167276",
+"https://www.kommersant.ru/doc/9167274",
+"https://www.kommersant.ru/doc/9167269",
+"https://www.kommersant.ru/doc/9167263",
+"https://www.kommersant.ru/doc/9167268",
 "https://www.kommersant.ru/doc/9167265",
 "https://www.kommersant.ru/doc/9167153",
 "https://www.kommersant.ru/doc/9167105",
@@ -920,14 +927,7 @@
 "https://www.kommersant.ru/doc/9167343",
 "https://www.kommersant.ru/doc/9167354",
 "https://www.kommersant.ru/doc/9167360",
-"https://www.kommersant.ru/doc/9167339",
-"https://www.kommersant.ru/doc/9167336",
-"https://www.kommersant.ru/doc/9167323",
-"https://www.kommersant.ru/doc/9167322",
-"https://www.kommersant.ru/doc/9167327",
-"https://www.kommersant.ru/doc/9167252",
-"https://www.kommersant.ru/doc/9167321",
-"https://www.kommersant.ru/doc/9167298"
+"https://www.kommersant.ru/doc/9167339"
 ],
 "fails": 0
 },
@@ -1947,6 +1947,7 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_space_vyvel_na_rynok_alternativu",
 "https://www.cnews.ru/news/line/2026-12-11_aktivsonsulting_zapustila_veb-platformu",
 "https://www.cnews.ru/news/line/2026-12-11_yandeks_predstavil_mcp_commerce",
 "https://www.cnews.ru/news/line/2026-12-11_k2teh_okolo_70_predpriyatij",
@@ -2445,8 +2446,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_bitriks24_obnovil_messendzher",
 "https://www.cnews.ru/news/line/2026-12-07_laboratoriya_kasperskogo",
 "https://www.cnews.ru/news/line/2026-12-07_uchenye_permskogo_politeha",
-"https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj",
-"https://www.cnews.ru/news/top/2026-12-07_v_rossii_vpervye_zapustili"
+"https://www.cnews.ru/news/top/2026-12-07_rossii_predrekli_tsifrovoj"
 ],
 "fails": 0
 },
@@ -3450,6 +3450,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80086",
 "mash/80084",
 "mash/80083",
 "mash/80082",
@@ -3948,8 +3949,7 @@
 "mash/79371",
 "mash/79369",
 "mash/79368",
-"mash/79367",
-"mash/79365"
+"mash/79367"
 ],
 "fails": 0
 },
@@ -4460,6 +4460,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103040",
 "shot_shot/103039",
 "shot_shot/103038",
 "shot_shot/103037",
@@ -4958,8 +4959,7 @@
 "shot_shot/102216",
 "shot_shot/102215",
 "shot_shot/102214",
-"shot_shot/102213",
-"shot_shot/102210"
+"shot_shot/102213"
 ],
 "fails": 0
 }
