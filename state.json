@@ -425,6 +425,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168460",
+"https://www.kommersant.ru/doc/9168406",
+"https://www.kommersant.ru/doc/9168362",
+"https://www.kommersant.ru/doc/9168349",
+"https://www.kommersant.ru/doc/9168375",
+"https://www.kommersant.ru/doc/9168380",
+"https://www.kommersant.ru/doc/9168354",
+"https://www.kommersant.ru/doc/9168353",
+"https://www.kommersant.ru/doc/9168319",
+"https://www.kommersant.ru/doc/9168317",
 "https://www.kommersant.ru/doc/9168261",
 "https://www.kommersant.ru/doc/9168213",
 "https://www.kommersant.ru/doc/9168192",
@@ -914,17 +924,7 @@
 "https://www.kommersant.ru/doc/9165757",
 "https://www.kommersant.ru/doc/9165770",
 "https://www.kommersant.ru/doc/9165758",
-"https://www.kommersant.ru/doc/9165755",
-"https://www.kommersant.ru/doc/9165751",
-"https://www.kommersant.ru/doc/9165750",
-"https://www.kommersant.ru/doc/9165746",
-"https://www.kommersant.ru/doc/9165732",
-"https://www.kommersant.ru/doc/9165726",
-"https://www.kommersant.ru/doc/9165733",
-"https://www.kommersant.ru/doc/9165731",
-"https://www.kommersant.ru/doc/9165676",
-"https://www.kommersant.ru/doc/9168474",
-"https://www.kommersant.ru/doc/9168462"
+"https://www.kommersant.ru/doc/9165755"
 ],
 "fails": 0
 },
@@ -1944,6 +1944,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_korus_konsalting_obnovil",
+"https://www.cnews.ru/news/line/2026-12-11_tverichanam_stali_dostupny",
+"https://www.cnews.ru/news/top/2026-12-07_populyarnye_v_rossii_smart-tv",
 "https://www.cnews.ru/news/line/2026-12-11_hybrid_ii-agenty_menyayut_put",
 "https://www.cnews.ru/news/line/2026-12-11_tsifrovoj_koridor_dlya_voditelej",
 "https://www.cnews.ru/news/line/2026-12-11_megafon_razvivaet_telekom-infrastrukturu",
@@ -2440,10 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_mts_razvernula_tsifrovuyu",
 "https://www.cnews.ru/news/line/2026-12-07_yandeks_karty_i_ruviki",
 "https://www.cnews.ru/news/top/2026-12-07_rosteh_obognal_northrop_grumman",
-"https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov",
-"https://www.cnews.ru/news/line/2026-12-07_mvideo_perezapuskaet",
-"https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
-"https://www.cnews.ru/news/line/2026-12-07_servicepipe_vyvodit_na_rynok_otechestvennyj"
+"https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov"
 ],
 "fails": 0
 },
