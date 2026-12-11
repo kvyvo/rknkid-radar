@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 44
+"fails": 45
 },
 "minjust_extremist": {
 "seen": [
@@ -936,6 +936,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b1c7044e053f0846144fd50",
 "rssexport.rbc.ru:society:6b1c637c79a9b3a7096d6785",
 "rssexport.rbc.ru:society:6b1c67c1912bd44993f4d89d",
 "rssexport.rbc.ru:politics:6b1c642f429a875de7811024",
@@ -1434,8 +1435,7 @@
 "rssexport.rbc.ru:society:6b193e5464af1f7ec35cf80a",
 "rssexport.rbc.ru:society:6b19bada4dd5af00c045c3db",
 "rssexport.rbc.ru:politics:6b19b925d03e5c847ba6b23f",
-"rssexport.rbc.ru:society:6b19b39a181081cfba9419e7",
-"rssexport.rbc.ru:sport:6b19b15d5330fbbf0527d925"
+"rssexport.rbc.ru:society:6b19b39a181081cfba9419e7"
 ],
 "fails": 0
 },
@@ -4469,6 +4469,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103062",
 "shot_shot/103061",
 "shot_shot/103058",
 "shot_shot/103057",
@@ -4967,8 +4968,7 @@
 "shot_shot/102229",
 "shot_shot/102228",
 "shot_shot/102227",
-"shot_shot/102225",
-"shot_shot/102224"
+"shot_shot/102225"
 ],
 "fails": 0
 }
