@@ -929,6 +929,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1b3951625baf0177d80190",
 "rssexport.rbc.ru:politics:6b1b3efe2128becbb0cd16cb",
 "rssexport.rbc.ru:politics:6b1b3b44254827adc717dbda",
 "rssexport.rbc.ru:politics:6b1b33c5f0dd538136e78364",
@@ -1427,8 +1428,7 @@
 "rssexport.rbc.ru:politics:6b18f8580245a8dd95932ba5",
 "rssexport.rbc.ru:politics:6b18f3c9c7eec9bac2b0f82e",
 "rssexport.rbc.ru:politics:6b18f477324eb58b5e18a87c",
-"rssexport.rbc.ru:society:6b18f148324eb58b5e18a860",
-"rssexport.rbc.ru:quote:6b18f3fa89cabbe2c1e0c76b"
+"rssexport.rbc.ru:society:6b18f148324eb58b5e18a860"
 ],
 "fails": 0
 },
@@ -1438,6 +1438,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118690/",
 "https://habr.com/ru/articles/1118688/",
 "https://habr.com/ru/articles/1118686/",
 "https://habr.com/ru/articles/1118680/",
@@ -1936,8 +1937,7 @@
 "https://habr.com/ru/companies/mts_ai/articles/1117512/",
 "https://habr.com/ru/articles/1117472/",
 "https://habr.com/ru/companies/avitoads/articles/1117504/",
-"https://habr.com/ru/articles/1117502/",
-"https://habr.com/ru/companies/swordfish_security/articles/1117500/"
+"https://habr.com/ru/articles/1117502/"
 ],
 "fails": 0
 },
