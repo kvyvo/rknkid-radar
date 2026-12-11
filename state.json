@@ -425,6 +425,12 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168645",
+"https://www.kommersant.ru/doc/9167015",
+"https://www.kommersant.ru/doc/9167013",
+"https://www.kommersant.ru/doc/9167001",
+"https://www.kommersant.ru/doc/9166959",
+"https://www.kommersant.ru/doc/9167006",
 "https://www.kommersant.ru/doc/9168639",
 "https://www.kommersant.ru/doc/9166998",
 "https://www.kommersant.ru/doc/9167002",
@@ -918,18 +924,13 @@
 "https://www.kommersant.ru/doc/9167168",
 "https://www.kommersant.ru/doc/9167164",
 "https://www.kommersant.ru/doc/9167159",
-"https://www.kommersant.ru/doc/9167037",
-"https://www.kommersant.ru/doc/9167032",
-"https://www.kommersant.ru/doc/9167019",
-"https://www.kommersant.ru/doc/9166993",
-"https://www.kommersant.ru/doc/9167004",
-"https://www.kommersant.ru/doc/9167026",
-"https://www.kommersant.ru/doc/9167028"
+"https://www.kommersant.ru/doc/9167037"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1b96ebe4640aed98859c89",
 "rssexport.rbc.ru:quote:6b1b8c24254827adc717dc0f",
 "rssexport.rbc.ru:politics:6b1b8d066cf4333089278316",
 "rssexport.rbc.ru:business:6b1aaad9761ee9237c277caa",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru::6b191dd0569158bf4fee4717",
 "rssexport.rbc.ru:business:6b19186f7793e798d0cccf53",
 "rssexport.rbc.ru:technology_and_media:6b1911313680cc4bedb9ba10",
-"rssexport.rbc.ru::6b191bb211cb9e41b5cff96d",
-"rssexport.rbc.ru:politics:6b191b853e3360f8b48d835d"
+"rssexport.rbc.ru::6b191bb211cb9e41b5cff96d"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118664/",
 "https://habr.com/ru/companies/ussc/articles/1118710/",
 "https://habr.com/ru/articles/1118716/",
 "https://habr.com/ru/articles/1116066/",
@@ -1937,8 +1938,7 @@
 "https://habr.com/ru/articles/1113974/",
 "https://habr.com/ru/companies/otus/articles/1106840/",
 "https://habr.com/ru/companies/infostart/articles/1117556/",
-"https://habr.com/ru/articles/1117554/",
-"https://habr.com/ru/articles/1117208/"
+"https://habr.com/ru/articles/1117554/"
 ],
 "fails": 0
 },
