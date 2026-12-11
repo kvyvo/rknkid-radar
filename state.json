@@ -424,6 +424,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168557",
 "https://www.kommersant.ru/doc/9168556",
 "https://www.kommersant.ru/doc/9168555",
 "https://www.kommersant.ru/doc/9168554",
@@ -922,8 +923,7 @@
 "https://www.kommersant.ru/doc/9166552",
 "https://www.kommersant.ru/doc/9166542",
 "https://www.kommersant.ru/doc/9166534",
-"https://www.kommersant.ru/doc/9166531",
-"https://www.kommersant.ru/doc/9166504"
+"https://www.kommersant.ru/doc/9166531"
 ],
 "fails": 0
 },
@@ -1438,6 +1438,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118694/",
 "https://habr.com/ru/articles/1118128/",
 "https://habr.com/ru/articles/1118692/",
 "https://habr.com/ru/articles/1118690/",
@@ -1936,8 +1937,7 @@
 "https://habr.com/ru/companies/selectel/articles/1117384/",
 "https://habr.com/ru/articles/1113548/",
 "https://habr.com/ru/articles/1117508/",
-"https://habr.com/ru/companies/mts_ai/articles/1117512/",
-"https://habr.com/ru/articles/1117472/"
+"https://habr.com/ru/companies/mts_ai/articles/1117512/"
 ],
 "fails": 0
 },
