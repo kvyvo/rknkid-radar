@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 58
+"fails": 59
 },
 "minjust_extremist": {
 "seen": [
@@ -3459,6 +3459,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80114",
 "mash/80112",
 "mash/80111",
 "mash/80110",
@@ -3957,13 +3958,13 @@
 "mash/79394",
 "mash/79391",
 "mash/79390",
-"mash/79389",
-"mash/79388"
+"mash/79389"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51616",
 "bazabazon/51615",
 "bazabazon/51614",
 "bazabazon/51613",
@@ -4462,8 +4463,7 @@
 "bazabazon/50883",
 "bazabazon/50882",
 "bazabazon/50879",
-"bazabazon/50877",
-"bazabazon/50876"
+"bazabazon/50877"
 ],
 "fails": 0
 },
