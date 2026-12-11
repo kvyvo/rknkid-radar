@@ -425,6 +425,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168758",
 "https://www.kommersant.ru/doc/9168746",
 "https://www.kommersant.ru/doc/9168742",
 "https://www.kommersant.ru/doc/9168722",
@@ -923,8 +924,7 @@
 "https://www.kommersant.ru/doc/9165822",
 "https://www.kommersant.ru/doc/9165811",
 "https://www.kommersant.ru/doc/9165823",
-"https://www.kommersant.ru/doc/9165793",
-"https://www.kommersant.ru/doc/9165790"
+"https://www.kommersant.ru/doc/9165793"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118766/",
 "https://habr.com/ru/articles/1118762/",
 "https://habr.com/ru/companies/yandex/articles/1117550/",
 "https://habr.com/ru/articles/1118578/",
@@ -1937,13 +1938,14 @@
 "https://habr.com/ru/companies/otus/articles/1115164/",
 "https://habr.com/ru/articles/1117654/",
 "https://habr.com/ru/articles/1117652/",
-"https://habr.com/ru/companies/bothub/articles/1117650/",
-"https://habr.com/ru/articles/1117648/"
+"https://habr.com/ru/companies/bothub/articles/1117650/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_kak_menyaetsya_telemeditsina",
+"https://www.cnews.ru/news/line/2026-12-11_u_88_proverennyh_kompanij",
 "https://www.cnews.ru/news/line/2026-12-11_ii-agent_dlya_platformy_simpleone",
 "https://www.cnews.ru/news/line/2026-12-11_ao_iit_banki_rasshiryayut_stsenarii",
 "https://www.cnews.ru/news/line/2026-12-11_koldi_vnedrila_ii-agentov",
@@ -2441,14 +2443,13 @@
 "https://www.cnews.ru/news/line/2026-12-07_ryazanskaya_torgovlya_i_promyshlennost",
 "https://www.cnews.ru/news/line/2026-12-07_ultimatek_i_dis_group_budut",
 "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
-"https://www.cnews.ru/news/line/2026-12-07_ekspert_positive_technologies_obnaruzhil",
-"https://www.cnews.ru/news/line/2026-12-07_gk_shchekinoazot_uspeshno",
-"https://www.cnews.ru/news/line/2026-12-07_obrazovanie_budushchego_rostelekom"
+"https://www.cnews.ru/news/line/2026-12-07_ekspert_positive_technologies_obnaruzhil"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28896",
 "kod_ru/28895",
 "kod_ru/28894",
 "kod_ru/28893",
@@ -2947,8 +2948,7 @@
 "kod_ru/28384",
 "kod_ru/28383",
 "kod_ru/28382",
-"kod_ru/28381",
-"kod_ru/28380"
+"kod_ru/28381"
 ],
 "fails": 0
 },
