@@ -929,6 +929,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1b792828907be5ce80e722",
 "rssexport.rbc.ru:society:6b1b76c06cf4333089278310",
 "rssexport.rbc.ru:economics:6b1b0fb3cfc0788faf14b2f2",
 "rssexport.rbc.ru:politics:6b1b79e90c3b9d5eb2c54aa6",
@@ -1427,8 +1428,7 @@
 "rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
 "rssexport.rbc.ru:politics:6b18fba20525e4ffd4469efd",
 "rssexport.rbc.ru:politics:6b1902fd0086b5637c5d3fb5",
-"rssexport.rbc.ru:society:6b19069dc7eec9bac2b0f83d",
-"rssexport.rbc.ru:politics:6b19077a0086b5637c5d3fd8"
+"rssexport.rbc.ru:society:6b19069dc7eec9bac2b0f83d"
 ],
 "fails": 0
 },
@@ -1438,6 +1438,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118700/",
 "https://habr.com/ru/articles/1118558/",
 "https://habr.com/ru/articles/1118696/",
 "https://habr.com/ru/articles/1118498/",
@@ -1936,13 +1937,13 @@
 "https://habr.com/ru/articles/1116532/",
 "https://habr.com/ru/companies/piter/articles/1117520/",
 "https://habr.com/ru/articles/1117518/",
-"https://habr.com/ru/companies/cleverence/articles/1117108/",
-"https://habr.com/ru/companies/selectel/articles/1117384/"
+"https://habr.com/ru/companies/cleverence/articles/1117108/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/top/2026-12-04_gosudarstvo_vyshlo_iz_ambitsioznogo",
 "https://www.cnews.ru/news/line/2026-12-11_stabilnyj_internet_i_zvonki",
 "https://www.cnews.ru/news/line/2026-12-11_set_magazinov_keramix_poluchila",
 "https://www.cnews.ru/news/top/2026-12-04_naperekor_rabotodatelyu_sotrudnik",
@@ -2441,8 +2442,7 @@
 "https://www.cnews.ru/news/top/2026-11-30_hakery_vzlomali_oblachnuyu",
 "https://www.cnews.ru/news/line/2026-12-07_v_oez_tehnopolis_moskva",
 "https://www.cnews.ru/news/line/2026-12-07_filosoft_vnedryaet_mazhordom",
-"https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit",
-"https://www.cnews.ru/news/line/2026-12-04_megafon_uluchshil_uchastok_1"
+"https://www.cnews.ru/news/top/2026-11-30_mintsifry_predlozhilo_otsrochit"
 ],
 "fails": 0
 },
