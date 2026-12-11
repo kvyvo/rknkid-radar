@@ -428,6 +428,31 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9182677",
+"https://www.kommersant.ru/doc/9168617",
+"https://www.kommersant.ru/doc/9168606",
+"https://www.kommersant.ru/doc/9168580",
+"https://www.kommersant.ru/doc/9168579",
+"https://www.kommersant.ru/doc/9168577",
+"https://www.kommersant.ru/doc/9168593",
+"https://www.kommersant.ru/doc/9168576",
+"https://www.kommersant.ru/doc/9168582",
+"https://www.kommersant.ru/doc/9168578",
+"https://www.kommersant.ru/doc/9168573",
+"https://www.kommersant.ru/doc/9168561",
+"https://www.kommersant.ru/doc/9168560",
+"https://www.kommersant.ru/doc/9168568",
+"https://www.kommersant.ru/doc/9168562",
+"https://www.kommersant.ru/doc/9168558",
+"https://www.kommersant.ru/doc/9168559",
+"https://www.kommersant.ru/doc/9168557",
+"https://www.kommersant.ru/doc/9168556",
+"https://www.kommersant.ru/doc/9168555",
+"https://www.kommersant.ru/doc/9168554",
+"https://www.kommersant.ru/doc/9168553",
+"https://www.kommersant.ru/doc/9168552",
+"https://www.kommersant.ru/doc/9168543",
+"https://www.kommersant.ru/doc/9166509",
 "https://www.kommersant.ru/doc/9168550",
 "https://www.kommersant.ru/doc/9168493",
 "https://www.kommersant.ru/doc/9168491",
@@ -902,37 +927,14 @@
 "https://www.kommersant.ru/doc/9167013",
 "https://www.kommersant.ru/doc/9167001",
 "https://www.kommersant.ru/doc/9166959",
-"https://www.kommersant.ru/doc/9167006",
-"https://www.kommersant.ru/doc/9168639",
-"https://www.kommersant.ru/doc/9166998",
-"https://www.kommersant.ru/doc/9167002",
-"https://www.kommersant.ru/doc/9166936",
-"https://www.kommersant.ru/doc/9166966",
-"https://www.kommersant.ru/doc/9166897",
-"https://www.kommersant.ru/doc/9166980",
-"https://www.kommersant.ru/doc/9166972",
-"https://www.kommersant.ru/doc/9166975",
-"https://www.kommersant.ru/doc/9166937",
-"https://www.kommersant.ru/doc/9166946",
-"https://www.kommersant.ru/doc/9166549",
-"https://www.kommersant.ru/doc/9166543",
-"https://www.kommersant.ru/doc/9166566",
-"https://www.kommersant.ru/doc/9166539",
-"https://www.kommersant.ru/doc/9166612",
-"https://www.kommersant.ru/doc/9166613",
-"https://www.kommersant.ru/doc/9166610",
-"https://www.kommersant.ru/doc/9166609",
-"https://www.kommersant.ru/doc/9166591",
-"https://www.kommersant.ru/doc/9166545",
-"https://www.kommersant.ru/doc/9168584",
-"https://www.kommersant.ru/doc/9168397",
-"https://www.kommersant.ru/doc/9168625",
-"https://www.kommersant.ru/doc/9166541"
+"https://www.kommersant.ru/doc/9167006"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1bbbdaada9cafd3bd838a9",
+"rssexport.rbc.ru:society:6b1be3b799c6e1ec2a757802",
 "rssexport.rbc.ru:politics:6b1be6414a6f94cc17dc85ac",
 "rssexport.rbc.ru::6b1be506b50b3a86fb8c11e3",
 "rssexport.rbc.ru:politics:6b0018d9d921cbbc50a4168c",
@@ -1430,9 +1432,7 @@
 "rssexport.rbc.ru:politics:6b195daf50c6e0d747a631db",
 "rssexport.rbc.ru:society:6b1963e3dbdba696f59ba950",
 "rssexport.rbc.ru:politics:6b196c0e0ab4ad6115057d7b",
-"rssexport.rbc.ru:politics:6b195fdf8c4f6668b8a0b78d",
-"rssexport.rbc.ru:quote:6b190782324eb58b5e18a917",
-"rssexport.rbc.ru:society:6b196554d08add21631a78b5"
+"rssexport.rbc.ru:politics:6b195fdf8c4f6668b8a0b78d"
 ],
 "fails": 0
 },
@@ -3955,6 +3955,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51601",
 "bazabazon/51596",
 "bazabazon/51595",
 "bazabazon/51593",
@@ -4453,8 +4454,7 @@
 "bazabazon/50863",
 "bazabazon/50862",
 "bazabazon/50861",
-"bazabazon/50860",
-"bazabazon/50859"
+"bazabazon/50860"
 ],
 "fails": 0
 },
