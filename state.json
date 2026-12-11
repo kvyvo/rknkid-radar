@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118706/",
 "https://habr.com/ru/companies/shtab/articles/1118508/",
 "https://habr.com/ru/articles/1113508/",
 "https://habr.com/ru/articles/1118700/",
@@ -1937,8 +1938,7 @@
 "https://habr.com/ru/specials/1117434/",
 "https://habr.com/ru/companies/pt/articles/1117360/",
 "https://habr.com/ru/companies/amvera/articles/1117532/",
-"https://habr.com/ru/articles/1116532/",
-"https://habr.com/ru/companies/piter/articles/1117520/"
+"https://habr.com/ru/articles/1116532/"
 ],
 "fails": 0
 },
@@ -4455,6 +4455,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103026",
 "shot_shot/103023",
 "shot_shot/103022",
 "shot_shot/103021",
@@ -4953,8 +4954,7 @@
 "shot_shot/102204",
 "shot_shot/102203",
 "shot_shot/102202",
-"shot_shot/102201",
-"shot_shot/102200"
+"shot_shot/102201"
 ],
 "fails": 0
 }
