@@ -425,6 +425,16 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168261",
+"https://www.kommersant.ru/doc/9168213",
+"https://www.kommersant.ru/doc/9168192",
+"https://www.kommersant.ru/doc/9168132",
+"https://www.kommersant.ru/doc/9168118",
+"https://www.kommersant.ru/doc/9168035",
+"https://www.kommersant.ru/doc/9168031",
+"https://www.kommersant.ru/doc/9168023",
+"https://www.kommersant.ru/doc/9167966",
+"https://www.kommersant.ru/doc/9167987",
 "https://www.kommersant.ru/doc/9167991",
 "https://www.kommersant.ru/doc/9167983",
 "https://www.kommersant.ru/doc/9167981",
@@ -914,22 +924,15 @@
 "https://www.kommersant.ru/doc/9165731",
 "https://www.kommersant.ru/doc/9165676",
 "https://www.kommersant.ru/doc/9168474",
-"https://www.kommersant.ru/doc/9168462",
-"https://www.kommersant.ru/doc/9168460",
-"https://www.kommersant.ru/doc/9168406",
-"https://www.kommersant.ru/doc/9168362",
-"https://www.kommersant.ru/doc/9168349",
-"https://www.kommersant.ru/doc/9168375",
-"https://www.kommersant.ru/doc/9168380",
-"https://www.kommersant.ru/doc/9168354",
-"https://www.kommersant.ru/doc/9168353",
-"https://www.kommersant.ru/doc/9168319",
-"https://www.kommersant.ru/doc/9168317"
+"https://www.kommersant.ru/doc/9168462"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821",
+"rssexport.rbc.ru:sport:6b1b9dce9be84afab51b0198",
+"rssexport.rbc.ru:society:6b1b9d24658a5fd4ae36436e",
 "rssexport.rbc.ru:politics:6b1b98889be84afab51b0178",
 "rssexport.rbc.ru:sport:6b1b949cf0dd538136e783dd",
 "rssexport.rbc.ru:sport:6b13176a397ee161b22c695e",
@@ -1426,10 +1429,7 @@
 "rssexport.rbc.ru:politics:6b191a562af9e1ae922a888a",
 "rssexport.rbc.ru:sport:6b191ff7d9024be90fcec9c0",
 "rssexport.rbc.ru:society:6b192683664d827ec37d8f51",
-"rssexport.rbc.ru:radio:6b18f69bdbdba696f59ba878",
-"rssexport.rbc.ru:sport:6b191b9e7793e798d0cccf74",
-"rssexport.rbc.ru::6b1922f7cee93eeb48150199",
-"rssexport.rbc.ru:politics:6b191ca311cb9e41b5cff978"
+"rssexport.rbc.ru:radio:6b18f69bdbdba696f59ba878"
 ],
 "fails": 0
 },
@@ -1944,6 +1944,8 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_hybrid_ii-agenty_menyayut_put",
+"https://www.cnews.ru/news/line/2026-12-11_tsifrovoj_koridor_dlya_voditelej",
 "https://www.cnews.ru/news/line/2026-12-11_megafon_razvivaet_telekom-infrastrukturu",
 "https://www.cnews.ru/news/line/2026-12-11_konfident_i_depo_elektroniks",
 "https://www.cnews.ru/news/top/2026-12-11_titan_protiv_titanaogromnyj",
@@ -2441,9 +2443,7 @@
 "https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov",
 "https://www.cnews.ru/news/line/2026-12-07_mvideo_perezapuskaet",
 "https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
-"https://www.cnews.ru/news/line/2026-12-07_servicepipe_vyvodit_na_rynok_otechestvennyj",
-"https://www.cnews.ru/news/line/2026-12-07_rossijskij_otvet_topovym",
-"https://www.cnews.ru/news/top/2026-12-07_populyarnye_v_rossii_smart-tv"
+"https://www.cnews.ru/news/line/2026-12-07_servicepipe_vyvodit_na_rynok_otechestvennyj"
 ],
 "fails": 0
 },
