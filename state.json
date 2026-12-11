@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118726/",
 "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1117550/",
 "https://habr.com/ru/companies/otus/articles/1118334/",
 "https://habr.com/ru/companies/onlinepatent/articles/1118724/",
@@ -1937,13 +1938,13 @@
 "https://habr.com/ru/articles/1117592/",
 "https://habr.com/ru/companies/cloud_ru/articles/1117354/",
 "https://habr.com/ru/articles/1117574/",
-"https://habr.com/ru/articles/1117586/",
-"https://habr.com/ru/articles/1117584/"
+"https://habr.com/ru/articles/1117586/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_uchenye_pnipu_raskryli_mehanizm",
 "https://www.cnews.ru/news/top/2026-12-07_rosteh_obognal_northrop_grumman",
 "https://www.cnews.ru/news/top/2026-12-07_znamenitoj_seti_magazinov",
 "https://www.cnews.ru/news/line/2026-12-11_wildberries_pomozhet_ispolnitelyam",
@@ -2442,8 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_crafttalk_rasshiryaet_omnikanalnuyu",
 "https://www.cnews.ru/news/line/2026-12-07_vygoranie_znakomo_7_iz_10_rossiyan",
 "https://www.cnews.ru/news/line/2026-12-07_greendata_podtverdila_sovmestimost",
-"https://www.cnews.ru/news/line/2026-12-07_mts_razrabotala_platformu",
-"https://www.cnews.ru/news/line/2026-12-07_mts_naznachila_novogo_direktora"
+"https://www.cnews.ru/news/line/2026-12-07_mts_razrabotala_platformu"
 ],
 "fails": 0
 },
