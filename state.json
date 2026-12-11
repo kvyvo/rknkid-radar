@@ -425,6 +425,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9168584",
+"https://www.kommersant.ru/doc/9168397",
+"https://www.kommersant.ru/doc/9168625",
+"https://www.kommersant.ru/doc/9166541",
 "https://www.kommersant.ru/doc/9166509",
 "https://www.kommersant.ru/doc/9168617",
 "https://www.kommersant.ru/doc/9168606",
@@ -920,16 +924,14 @@
 "https://www.kommersant.ru/doc/9166566",
 "https://www.kommersant.ru/doc/9166539",
 "https://www.kommersant.ru/doc/9166612",
-"https://www.kommersant.ru/doc/9166613",
-"https://www.kommersant.ru/doc/9166610",
-"https://www.kommersant.ru/doc/9166609",
-"https://www.kommersant.ru/doc/9166591",
-"https://www.kommersant.ru/doc/9166545"
+"https://www.kommersant.ru/doc/9166613"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:business:6b1aaad9761ee9237c277caa",
+"rssexport.rbc.ru:sport:6b131bb11ac9142f5abd88f6",
 "rssexport.rbc.ru:politics:6b1b8d60ada9cafd3bd8383d",
 "rssexport.rbc.ru:technology_and_media:6b1b8c41fd356721fbb30a61",
 "rssexport.rbc.ru:politics:6b1b8609dcb62d33bc417cc8",
@@ -1427,9 +1429,7 @@
 "rssexport.rbc.ru::6b191bb211cb9e41b5cff96d",
 "rssexport.rbc.ru:politics:6b191b853e3360f8b48d835d",
 "rssexport.rbc.ru:sport:6b191381569158bf4fee46fa",
-"rssexport.rbc.ru:radio:6b191394fe6cbed72e33cd5a",
-"rssexport.rbc.ru:society:6b1917053840490aa5695392",
-"rssexport.rbc.ru:politics:6b1914f43680cc4bedb9ba2b"
+"rssexport.rbc.ru:radio:6b191394fe6cbed72e33cd5a"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/diasoft_company/articles/1118534/",
+"https://habr.com/ru/articles/1118662/",
 "https://habr.com/ru/articles/1118546/",
 "https://habr.com/ru/companies/amiga_ru/articles/1118660/",
 "https://habr.com/ru/articles/1118714/",
@@ -1936,14 +1938,13 @@
 "https://habr.com/ru/articles/1117208/",
 "https://habr.com/ru/articles/1117546/",
 "https://habr.com/ru/companies/selectel/articles/1117386/",
-"https://habr.com/ru/articles/1117548/",
-"https://habr.com/ru/companies/aquaphor/articles/1111990/",
-"https://habr.com/ru/articles/1117544/"
+"https://habr.com/ru/articles/1117548/"
 ],
 "fails": 0
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_produkty_arenadata_catalog_i_arenadata",
 "https://www.cnews.ru/news/line/2026-12-11_rostelekom_podpisal_paket",
 "https://www.cnews.ru/news/line/2026-12-11_chislo_nezhelatelnyh_zvonkov_1",
 "https://www.cnews.ru/news/line/2026-12-11_za_god_chislo_nezhelatelnyh",
@@ -2442,13 +2443,13 @@
 "https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet",
 "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
 "https://www.cnews.ru/news/line/2026-12-07_prozrachnoe_shifrovanie_dannyh",
-"https://www.cnews.ru/news/line/2026-12-07_mts_obespechila_svyazyu_poselok",
-"https://www.cnews.ru/news/top/2026-11-30_rossijskij_razrabotchik_subd"
+"https://www.cnews.ru/news/line/2026-12-07_mts_obespechila_svyazyu_poselok"
 ],
 "fails": 0
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28895",
 "kod_ru/28894",
 "kod_ru/28893",
 "kod_ru/28892",
@@ -2947,8 +2948,7 @@
 "kod_ru/28383",
 "kod_ru/28382",
 "kod_ru/28381",
-"kod_ru/28380",
-"kod_ru/28379"
+"kod_ru/28380"
 ],
 "fails": 0
 },
@@ -2995,6 +2995,7 @@
 },
 "gorelkin_tg": {
 "seen": [
+"webstrangler/5100",
 "webstrangler/5098",
 "webstrangler/5097",
 "webstrangler/5096",
@@ -3445,6 +3446,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80073",
 "mash/80072",
 "mash/80065",
 "mash/80063",
@@ -3943,13 +3945,13 @@
 "mash/79361",
 "mash/79360",
 "mash/79359",
-"mash/79358",
-"mash/79357"
+"mash/79358"
 ],
 "fails": 0
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51580",
 "bazabazon/51579",
 "bazabazon/51578",
 "bazabazon/51572",
@@ -4448,8 +4450,7 @@
 "bazabazon/50851",
 "bazabazon/50850",
 "bazabazon/50849",
-"bazabazon/50848",
-"bazabazon/50847"
+"bazabazon/50848"
 ],
 "fails": 0
 },
