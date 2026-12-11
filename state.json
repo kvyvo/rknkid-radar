@@ -930,6 +930,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1b2e1aacd8776e3bb28c21",
 "rssexport.rbc.ru:quote:6b1acb483b517e48943ef731",
 "rssexport.rbc.ru:politics:6b1b7994e4640aed98859c28",
 "rssexport.rbc.ru:quote:6b1803b4bd442d34f879319d",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru:finances:6b1910518de550051684e60a",
 "rssexport.rbc.ru:technology_and_media:6b190a931527412268a9c7c8",
 "rssexport.rbc.ru:economics:6b1907450086b5637c5d3fd6",
-"rssexport.rbc.ru:sport:6b190c858de550051684e5f5",
-"rssexport.rbc.ru:politics:6216fb4d9a79474dc80e8821"
+"rssexport.rbc.ru:sport:6b190c858de550051684e5f5"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/shtab/articles/1118508/",
+"https://habr.com/ru/articles/1113508/",
 "https://habr.com/ru/articles/1118700/",
 "https://habr.com/ru/articles/1118558/",
 "https://habr.com/ru/articles/1118696/",
@@ -1936,9 +1938,7 @@
 "https://habr.com/ru/companies/pt/articles/1117360/",
 "https://habr.com/ru/companies/amvera/articles/1117532/",
 "https://habr.com/ru/articles/1116532/",
-"https://habr.com/ru/companies/piter/articles/1117520/",
-"https://habr.com/ru/articles/1117518/",
-"https://habr.com/ru/companies/cleverence/articles/1117108/"
+"https://habr.com/ru/companies/piter/articles/1117520/"
 ],
 "fails": 0
 },
@@ -3445,6 +3445,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80072",
 "mash/80065",
 "mash/80063",
 "mash/80061",
@@ -3943,8 +3944,7 @@
 "mash/79360",
 "mash/79359",
 "mash/79358",
-"mash/79357",
-"mash/79352"
+"mash/79357"
 ],
 "fails": 0
 },
