@@ -930,6 +930,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b1ba9482f6ef71a7f75c006",
 "rssexport.rbc.ru:politics:6b1ba0fd9be84afab51b01a6",
 "rssexport.rbc.ru:sport:6b1ba4500a52e5a893015665",
 "rssexport.rbc.ru:politics:6b1ba4391b2ae9defb2d9444",
@@ -1428,8 +1429,7 @@
 "rssexport.rbc.ru:politics:6b192e0364af1f7ec35cf7b7",
 "rssexport.rbc.ru:politics:6b191ff08de550051684e6b7",
 "rssexport.rbc.ru:politics:6b192d9974ae7e073c8139fe",
-"rssexport.rbc.ru:technology_and_media:6b19221c32eb4efcdd1ac0f3",
-"rssexport.rbc.ru:politics:6b191e22de6ec21e912d90d9"
+"rssexport.rbc.ru:technology_and_media:6b19221c32eb4efcdd1ac0f3"
 ],
 "fails": 0
 },
@@ -1439,6 +1439,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/dododev/articles/1118198/",
 "https://habr.com/ru/articles/1118674/",
 "https://habr.com/ru/articles/1118748/",
 "https://habr.com/ru/articles/1118746/",
@@ -1937,8 +1938,7 @@
 "https://habr.com/ru/articles/1117608/",
 "https://habr.com/ru/articles/1117356/",
 "https://habr.com/ru/articles/1117606/",
-"https://habr.com/ru/articles/1117600/",
-"https://habr.com/ru/articles/1117598/"
+"https://habr.com/ru/articles/1117600/"
 ],
 "fails": 0
 },
