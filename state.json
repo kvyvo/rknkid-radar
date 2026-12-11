@@ -425,6 +425,10 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9166610",
+"https://www.kommersant.ru/doc/9166609",
+"https://www.kommersant.ru/doc/9166591",
+"https://www.kommersant.ru/doc/9166545",
 "https://www.kommersant.ru/doc/9168584",
 "https://www.kommersant.ru/doc/9168397",
 "https://www.kommersant.ru/doc/9168625",
@@ -920,11 +924,7 @@
 "https://www.kommersant.ru/doc/9166937",
 "https://www.kommersant.ru/doc/9166946",
 "https://www.kommersant.ru/doc/9166549",
-"https://www.kommersant.ru/doc/9166543",
-"https://www.kommersant.ru/doc/9166566",
-"https://www.kommersant.ru/doc/9166539",
-"https://www.kommersant.ru/doc/9166612",
-"https://www.kommersant.ru/doc/9166613"
+"https://www.kommersant.ru/doc/9166543"
 ],
 "fails": 0
 },
@@ -1944,6 +1944,9 @@
 },
 "cnews": {
 "seen": [
+"https://www.cnews.ru/news/line/2026-12-11_na_wildberries_poyavyatsya_utsenennye",
+"https://www.cnews.ru/news/line/2026-12-11_fit_service_zapustila_profit",
+"https://www.cnews.ru/news/line/2026-12-11_krupnejshie_postavshchiki_oblachnogo",
 "https://www.cnews.ru/news/line/2026-12-11_produkty_arenadata_catalog_i_arenadata",
 "https://www.cnews.ru/news/line/2026-12-11_rostelekom_podpisal_paket",
 "https://www.cnews.ru/news/line/2026-12-11_chislo_nezhelatelnyh_zvonkov_1",
@@ -2440,10 +2443,7 @@
 "https://www.cnews.ru/news/line/2026-12-07_letaj_ukrepil_mobilnuyu",
 "https://www.cnews.ru/news/line/2026-12-07_v_ekosisteme_spb_birzhi_otkryta",
 "https://www.cnews.ru/news/line/2026-12-07_f6_raskryla_set_iz_1100_moshennicheskih",
-"https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet",
-"https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
-"https://www.cnews.ru/news/line/2026-12-07_prozrachnoe_shifrovanie_dannyh",
-"https://www.cnews.ru/news/line/2026-12-07_mts_obespechila_svyazyu_poselok"
+"https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet"
 ],
 "fails": 0
 },
