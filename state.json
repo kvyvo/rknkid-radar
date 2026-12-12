@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 136
+"fails": 137
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183380",
+"https://www.kommersant.ru/doc/9183377",
 "https://www.kommersant.ru/doc/9183374",
 "https://www.kommersant.ru/doc/9183365",
 "https://www.kommersant.ru/doc/9183363",
@@ -928,9 +930,7 @@
 "https://www.kommersant.ru/doc/9167340",
 "https://www.kommersant.ru/doc/9167339",
 "https://www.kommersant.ru/doc/9167336",
-"https://www.kommersant.ru/doc/9167323",
-"https://www.kommersant.ru/doc/9167322",
-"https://www.kommersant.ru/doc/9167327"
+"https://www.kommersant.ru/doc/9167323"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 7
+"fails": 8
 },
 "fontanka": {
 "seen": [],
