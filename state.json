@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 226
+"fails": 227
 },
 "minjust_extremist": {
 "seen": [
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119294/",
 "https://habr.com/ru/companies/redatlas/articles/1119292/",
 "https://habr.com/ru/articles/1119282/",
 "https://habr.com/ru/articles/1119266/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/articles/1118108/",
 "https://habr.com/ru/articles/1117844/",
 "https://habr.com/ru/articles/1118102/",
-"https://habr.com/ru/articles/1118100/",
-"https://habr.com/ru/companies/selectel/articles/1118032/"
+"https://habr.com/ru/articles/1118100/"
 ],
 "fails": 0
 },
