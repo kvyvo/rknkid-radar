@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 196
+"fails": 197
 },
 "minjust_extremist": {
 "seen": [
@@ -936,6 +936,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1d4da18f16183fb9063ab9",
 "rssexport.rbc.ru:society:6b1d472e178c646d7314cfa1",
 "rssexport.rbc.ru:radio:6b1d4b808f16183fb9063ab4",
 "rssexport.rbc.ru:politics:6b1d3e3a5f1fdab07d3e7379",
@@ -1434,8 +1435,7 @@
 "rssexport.rbc.ru:politics:6b1a53a9d0747adeabb58bbb",
 "rssexport.rbc.ru:politics:6b1a5af9c54438faf043535d",
 "rssexport.rbc.ru:society:6b1a59b6a7c1f0bd810aa9cf",
-"rssexport.rbc.ru:politics:6b1a4bc77119ff95ac067251",
-"rssexport.rbc.ru:politics:6b190f090b7cff29cdfde548"
+"rssexport.rbc.ru:politics:6b1a4bc77119ff95ac067251"
 ],
 "fails": 0
 },
