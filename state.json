@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 172
+"fails": 173
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,14 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183449",
+"https://www.kommersant.ru/doc/9168552",
+"https://www.kommersant.ru/doc/9168550",
+"https://www.kommersant.ru/doc/9168547",
+"https://www.kommersant.ru/doc/9168546",
+"https://www.kommersant.ru/doc/9168544",
+"https://www.kommersant.ru/doc/9168503",
+"https://www.kommersant.ru/doc/9168466",
 "https://www.kommersant.ru/doc/9168424",
 "https://www.kommersant.ru/doc/9168447",
 "https://www.kommersant.ru/doc/9168413",
@@ -922,15 +930,7 @@
 "https://www.kommersant.ru/doc/9182981",
 "https://www.kommersant.ru/doc/9182929",
 "https://www.kommersant.ru/doc/9182891",
-"https://www.kommersant.ru/doc/9182845",
-"https://www.kommersant.ru/doc/9182847",
-"https://www.kommersant.ru/doc/9182789",
-"https://www.kommersant.ru/doc/9182729",
-"https://www.kommersant.ru/doc/9182513",
-"https://www.kommersant.ru/doc/9182527",
-"https://www.kommersant.ru/doc/9182525",
-"https://www.kommersant.ru/doc/9168554",
-"https://www.kommersant.ru/doc/9168553"
+"https://www.kommersant.ru/doc/9182845"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 43
+"fails": 44
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119228/",
 "https://habr.com/ru/articles/1119220/",
 "https://habr.com/ru/articles/1119226/",
 "https://habr.com/ru/articles/1119224/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/articles/1118026/",
 "https://habr.com/ru/companies/garda/articles/1117510/",
 "https://habr.com/ru/companies/rshb/articles/1117860/",
-"https://habr.com/ru/companies/smclinic/articles/1118012/",
-"https://habr.com/ru/articles/1117998/"
+"https://habr.com/ru/companies/smclinic/articles/1118012/"
 ],
 "fails": 0
 },
