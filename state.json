@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 202
+"fails": 203
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183514",
 "https://www.kommersant.ru/doc/9183511",
 "https://www.kommersant.ru/doc/9183510",
 "https://www.kommersant.ru/doc/9183508",
@@ -929,13 +930,13 @@
 "https://www.kommersant.ru/doc/9167460",
 "https://www.kommersant.ru/doc/9167429",
 "https://www.kommersant.ru/doc/9167441",
-"https://www.kommersant.ru/doc/9167419",
-"https://www.kommersant.ru/doc/9167426"
+"https://www.kommersant.ru/doc/9167419"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1d53042e0ab8d5385ba914",
 "rssexport.rbc.ru:politics:6b1d56e17a1dae7e1eaa4c0e",
 "rssexport.rbc.ru:sport:6b1d5638b102cdc90d7072e0",
 "rssexport.rbc.ru:politics:6b1d2d4e5f1fdab07d3e7368",
@@ -1434,8 +1435,7 @@
 "rssexport.rbc.ru:radio:6b1a51dcd9d916cd556e01e2",
 "rssexport.rbc.ru:politics:6b1a59716eee4adcb7da182b",
 "rssexport.rbc.ru::6b1a5f55d9d916cd556e0229",
-"rssexport.rbc.ru:society:6b1a56fe5b0ddad1bc5eb414",
-"rssexport.rbc.ru:politics:6b1a5d99271fc436eb917077"
+"rssexport.rbc.ru:society:6b1a56fe5b0ddad1bc5eb414"
 ],
 "fails": 0
 },
@@ -1445,6 +1445,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119248/",
+"https://habr.com/ru/articles/1119246/",
 "https://habr.com/ru/companies/timeweb/articles/1118998/",
 "https://habr.com/ru/articles/1119024/",
 "https://habr.com/ru/articles/1119244/",
@@ -1942,9 +1944,7 @@
 "https://habr.com/ru/articles/1118068/",
 "https://habr.com/ru/articles/1118080/",
 "https://habr.com/ru/articles/1118062/",
-"https://habr.com/ru/companies/selectel/articles/1118024/",
-"https://habr.com/ru/articles/1118042/",
-"https://habr.com/ru/articles/1118078/"
+"https://habr.com/ru/companies/selectel/articles/1118024/"
 ],
 "fails": 0
 },
@@ -3965,6 +3965,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51638",
 "bazabazon/51635",
 "bazabazon/51634",
 "bazabazon/51633",
@@ -4463,8 +4464,7 @@
 "bazabazon/50894",
 "bazabazon/50893",
 "bazabazon/50892",
-"bazabazon/50891",
-"bazabazon/50890"
+"bazabazon/50891"
 ],
 "fails": 0
 },
