@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 207
+"fails": 208
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183521",
 "https://www.kommersant.ru/doc/9183519",
 "https://www.kommersant.ru/doc/9183514",
 "https://www.kommersant.ru/doc/9183511",
@@ -929,13 +930,13 @@
 "https://www.kommersant.ru/doc/9167468",
 "https://www.kommersant.ru/doc/9167457",
 "https://www.kommersant.ru/doc/9167460",
-"https://www.kommersant.ru/doc/9167429",
-"https://www.kommersant.ru/doc/9167441"
+"https://www.kommersant.ru/doc/9167429"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:technology_and_media:6b1d5db2b208d51105200dbe",
 "rssexport.rbc.ru:sport:6b1d5afaa60e9915775ba32d",
 "rssexport.rbc.ru:politics:6b1d53042e0ab8d5385ba914",
 "rssexport.rbc.ru:politics:6b1d56e17a1dae7e1eaa4c0e",
@@ -1434,8 +1435,7 @@
 "rssexport.rbc.ru:politics:6b1a60099853db36a62b272b",
 "rssexport.rbc.ru:radio:6b1a55fe9853db36a62b26da",
 "rssexport.rbc.ru:radio:6b1a51dcd9d916cd556e01e2",
-"rssexport.rbc.ru:politics:6b1a59716eee4adcb7da182b",
-"rssexport.rbc.ru::6b1a5f55d9d916cd556e0229"
+"rssexport.rbc.ru:politics:6b1a59716eee4adcb7da182b"
 ],
 "fails": 0
 },
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119258/",
 "https://habr.com/ru/articles/1119248/",
 "https://habr.com/ru/articles/1119246/",
 "https://habr.com/ru/companies/timeweb/articles/1118998/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/articles/1118086/",
 "https://habr.com/ru/articles/1118068/",
 "https://habr.com/ru/articles/1118080/",
-"https://habr.com/ru/articles/1118062/",
-"https://habr.com/ru/companies/selectel/articles/1118024/"
+"https://habr.com/ru/articles/1118062/"
 ],
 "fails": 0
 },
@@ -2455,6 +2455,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28915",
 "kod_ru/28914",
 "kod_ru/28913",
 "kod_ru/28911",
@@ -2953,8 +2954,7 @@
 "kod_ru/28400",
 "kod_ru/28399",
 "kod_ru/28398",
-"kod_ru/28397",
-"kod_ru/28396"
+"kod_ru/28397"
 ],
 "fails": 0
 },
