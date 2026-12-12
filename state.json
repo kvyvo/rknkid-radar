@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 173
+"fails": 174
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,15 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183450",
+"https://www.kommersant.ru/doc/9182847",
+"https://www.kommersant.ru/doc/9182789",
+"https://www.kommersant.ru/doc/9182729",
+"https://www.kommersant.ru/doc/9182513",
+"https://www.kommersant.ru/doc/9182527",
+"https://www.kommersant.ru/doc/9182525",
+"https://www.kommersant.ru/doc/9168554",
+"https://www.kommersant.ru/doc/9168553",
 "https://www.kommersant.ru/doc/9183449",
 "https://www.kommersant.ru/doc/9168552",
 "https://www.kommersant.ru/doc/9168550",
@@ -921,16 +930,7 @@
 "https://www.kommersant.ru/doc/9167302",
 "https://www.kommersant.ru/doc/9167201",
 "https://www.kommersant.ru/doc/9167130",
-"https://www.kommersant.ru/doc/9167143",
-"https://www.kommersant.ru/doc/9167017",
-"https://www.kommersant.ru/doc/9167118",
-"https://www.kommersant.ru/doc/9167129",
-"https://www.kommersant.ru/doc/9183010",
-"https://www.kommersant.ru/doc/9183009",
-"https://www.kommersant.ru/doc/9182981",
-"https://www.kommersant.ru/doc/9182929",
-"https://www.kommersant.ru/doc/9182891",
-"https://www.kommersant.ru/doc/9182845"
+"https://www.kommersant.ru/doc/9167143"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 44
+"fails": 45
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119222/",
 "https://habr.com/ru/articles/1119228/",
 "https://habr.com/ru/articles/1119220/",
 "https://habr.com/ru/articles/1119226/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/articles/1118030/",
 "https://habr.com/ru/articles/1118026/",
 "https://habr.com/ru/companies/garda/articles/1117510/",
-"https://habr.com/ru/companies/rshb/articles/1117860/",
-"https://habr.com/ru/companies/smclinic/articles/1118012/"
+"https://habr.com/ru/companies/rshb/articles/1117860/"
 ],
 "fails": 0
 },
