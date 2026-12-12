@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 184
+"fails": 185
 },
 "minjust_extremist": {
 "seen": [
@@ -936,6 +936,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1d389f09e57907390a0813",
 "rssexport.rbc.ru:sport:6b1d38d280595b5180102d5c",
 "rssexport.rbc.ru:sport:6b1d320b395e45c88bbd26a7",
 "rssexport.rbc.ru:politics:6b1d02e55ccbfa1e98eaa181",
@@ -1434,8 +1435,7 @@
 "rssexport.rbc.ru:quote:6ae31d5b9a794729c2e67d54",
 "rssexport.rbc.ru:radio:6b1a552cbda19483135d1146",
 "rssexport.rbc.ru:politics:6b1a525c404aeadb0b63f3aa",
-"rssexport.rbc.ru:sport:6b1a4a4c4bb552eaaf9158fd",
-"rssexport.rbc.ru:society:6b1a4affd9d916cd556e01cd"
+"rssexport.rbc.ru:sport:6b1a4a4c4bb552eaaf9158fd"
 ],
 "fails": 0
 },
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/ru_mts/articles/1118294/",
 "https://habr.com/ru/companies/selectel/articles/1115202/",
 "https://habr.com/ru/articles/1119160/",
 "https://habr.com/ru/articles/1119232/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/companies/361robotics/articles/1118046/",
 "https://habr.com/ru/companies/pvs-studio/articles/1118038/",
 "https://habr.com/ru/articles/1118036/",
-"https://habr.com/ru/companies/alfa/articles/1116802/",
-"https://habr.com/ru/companies/otus/articles/1101908/"
+"https://habr.com/ru/companies/alfa/articles/1116802/"
 ],
 "fails": 0
 },
