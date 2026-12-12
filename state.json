@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 156
+"fails": 157
 },
 "minjust_extremist": {
 "seen": [
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 27
+"fails": 28
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119196/",
+"https://habr.com/ru/companies/finam_broker/articles/1118252/",
 "https://habr.com/ru/articles/1119122/",
 "https://habr.com/ru/articles/1119156/",
 "https://habr.com/ru/articles/1119192/",
@@ -1942,9 +1944,7 @@
 "https://habr.com/ru/articles/1117974/",
 "https://habr.com/ru/articles/1117990/",
 "https://habr.com/ru/articles/1117988/",
-"https://habr.com/ru/articles/1117986/",
-"https://habr.com/ru/companies/infowatch/articles/1117656/",
-"https://habr.com/ru/articles/1117984/"
+"https://habr.com/ru/articles/1117986/"
 ],
 "fails": 0
 },
@@ -3965,6 +3965,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51629",
 "bazabazon/51624",
 "bazabazon/51622",
 "bazabazon/51621",
@@ -4463,8 +4464,7 @@
 "bazabazon/50889",
 "bazabazon/50888",
 "bazabazon/50887",
-"bazabazon/50886",
-"bazabazon/50885"
+"bazabazon/50886"
 ],
 "fails": 0
 },
