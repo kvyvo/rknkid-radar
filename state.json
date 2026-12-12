@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 150
+"fails": 151
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183407",
+"https://www.kommersant.ru/doc/9183404",
 "https://www.kommersant.ru/doc/9183398",
 "https://www.kommersant.ru/doc/9183397",
 "https://www.kommersant.ru/doc/9183394",
@@ -928,9 +930,7 @@
 "https://www.kommersant.ru/doc/9167951",
 "https://www.kommersant.ru/doc/9167545",
 "https://www.kommersant.ru/doc/9167542",
-"https://www.kommersant.ru/doc/9167540",
-"https://www.kommersant.ru/doc/9167534",
-"https://www.kommersant.ru/doc/9167518"
+"https://www.kommersant.ru/doc/9167540"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 21
+"fails": 22
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119186/",
 "https://habr.com/ru/articles/1119188/",
 "https://habr.com/ru/companies/ru_mts/articles/1118306/",
 "https://habr.com/ru/articles/1119184/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/companies/x-com/articles/1117982/",
 "https://habr.com/ru/companies/infostart/articles/1117980/",
 "https://habr.com/ru/companies/Linx/articles/1117978/",
-"https://habr.com/ru/articles/1116604/",
-"https://habr.com/ru/articles/1117972/"
+"https://habr.com/ru/articles/1116604/"
 ],
 "fails": 0
 },
@@ -4470,6 +4470,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103077",
 "shot_shot/103076",
 "shot_shot/103069",
 "shot_shot/103066",
@@ -4968,8 +4969,7 @@
 "shot_shot/102239",
 "shot_shot/102238",
 "shot_shot/102237",
-"shot_shot/102236",
-"shot_shot/102235"
+"shot_shot/102236"
 ],
 "fails": 0
 }
