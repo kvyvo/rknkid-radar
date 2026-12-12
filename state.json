@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 145
+"fails": 146
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183394",
 "https://www.kommersant.ru/doc/9183393",
 "https://www.kommersant.ru/doc/9183391",
 "https://www.kommersant.ru/doc/9183389",
@@ -929,8 +930,7 @@
 "https://www.kommersant.ru/doc/9167534",
 "https://www.kommersant.ru/doc/9167518",
 "https://www.kommersant.ru/doc/9167454",
-"https://www.kommersant.ru/doc/9167481",
-"https://www.kommersant.ru/doc/9167474"
+"https://www.kommersant.ru/doc/9167481"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 16
+"fails": 17
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,10 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119172/",
+"https://habr.com/ru/articles/1119174/",
+"https://habr.com/ru/articles/1119170/",
+"https://habr.com/ru/articles/1119118/",
 "https://habr.com/ru/articles/1119168/",
 "https://habr.com/ru/articles/1119150/",
 "https://habr.com/ru/companies/selectel/articles/1118740/",
@@ -1940,11 +1944,7 @@
 "https://habr.com/ru/articles/1117958/",
 "https://habr.com/ru/companies/yandex/articles/1107098/",
 "https://habr.com/ru/companies/syntx_ai/articles/1117340/",
-"https://habr.com/ru/companies/infostart/articles/1117952/",
-"https://habr.com/ru/companies/spacevm/articles/1117948/",
-"https://habr.com/ru/companies/t2/articles/1117560/",
-"https://habr.com/ru/articles/1117944/",
-"https://habr.com/ru/companies/tbank/articles/1117812/"
+"https://habr.com/ru/companies/infostart/articles/1117952/"
 ],
 "fails": 0
 },
@@ -4469,6 +4469,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103076",
 "shot_shot/103069",
 "shot_shot/103066",
 "shot_shot/103065",
@@ -4967,8 +4968,7 @@
 "shot_shot/102238",
 "shot_shot/102237",
 "shot_shot/102236",
-"shot_shot/102235",
-"shot_shot/102229"
+"shot_shot/102235"
 ],
 "fails": 0
 }
