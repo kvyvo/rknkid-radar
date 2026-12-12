@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 211
+"fails": 212
 },
 "minjust_extremist": {
 "seen": [
@@ -936,6 +936,7 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:society:6b1d63878f16183fb9063aec",
 "rssexport.rbc.ru:sport:6b1d639a1ebbf076261ad81e",
 "rssexport.rbc.ru:society:6b1d635f56ff59a8b2661ecd",
 "rssexport.rbc.ru:politics:6b1d5fd082ca2789a8c5d466",
@@ -1434,8 +1435,7 @@
 "rssexport.rbc.ru:politics:6b1a635a271fc436eb9170a3",
 "rssexport.rbc.ru:politics:6b1a640f40abd98c7bf63794",
 "rssexport.rbc.ru:politics:6b1a5cb8d37be0941ae9be4e",
-"rssexport.rbc.ru:politics:6b1a6051271fc436eb917092",
-"rssexport.rbc.ru:finances:6b1a605ad9d916cd556e022c"
+"rssexport.rbc.ru:politics:6b1a6051271fc436eb917092"
 ],
 "fails": 0
 },
@@ -3966,6 +3966,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51639",
 "bazabazon/51638",
 "bazabazon/51635",
 "bazabazon/51634",
@@ -4464,8 +4465,7 @@
 "bazabazon/50895",
 "bazabazon/50894",
 "bazabazon/50893",
-"bazabazon/50892",
-"bazabazon/50891"
+"bazabazon/50892"
 ],
 "fails": 0
 },
