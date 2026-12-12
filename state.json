@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 197
+"fails": 198
 },
 "minjust_extremist": {
 "seen": [
@@ -2455,6 +2455,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28914",
 "kod_ru/28913",
 "kod_ru/28911",
 "kod_ru/28909",
@@ -2953,8 +2954,7 @@
 "kod_ru/28399",
 "kod_ru/28398",
 "kod_ru/28397",
-"kod_ru/28396",
-"kod_ru/28395"
+"kod_ru/28396"
 ],
 "fails": 0
 },
