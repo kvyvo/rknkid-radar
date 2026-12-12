@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 208
+"fails": 209
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,9 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183525",
+"https://www.kommersant.ru/doc/9183524",
+"https://www.kommersant.ru/doc/9183523",
 "https://www.kommersant.ru/doc/9183521",
 "https://www.kommersant.ru/doc/9183519",
 "https://www.kommersant.ru/doc/9183514",
@@ -927,15 +930,14 @@
 "https://www.kommersant.ru/doc/9167482",
 "https://www.kommersant.ru/doc/9167485",
 "https://www.kommersant.ru/doc/9167467",
-"https://www.kommersant.ru/doc/9167468",
-"https://www.kommersant.ru/doc/9167457",
-"https://www.kommersant.ru/doc/9167460",
-"https://www.kommersant.ru/doc/9167429"
+"https://www.kommersant.ru/doc/9167468"
 ],
 "fails": 0
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:politics:6b1d5fd082ca2789a8c5d466",
+"rssexport.rbc.ru:business:6b1d55cb6c62b83f8280528f",
 "rssexport.rbc.ru:technology_and_media:6b1d5db2b208d51105200dbe",
 "rssexport.rbc.ru:sport:6b1d5afaa60e9915775ba32d",
 "rssexport.rbc.ru:politics:6b1d53042e0ab8d5385ba914",
@@ -1433,9 +1435,7 @@
 "rssexport.rbc.ru:politics:6b1a6051271fc436eb917092",
 "rssexport.rbc.ru:finances:6b1a605ad9d916cd556e022c",
 "rssexport.rbc.ru:politics:6b1a60099853db36a62b272b",
-"rssexport.rbc.ru:radio:6b1a55fe9853db36a62b26da",
-"rssexport.rbc.ru:radio:6b1a51dcd9d916cd556e01e2",
-"rssexport.rbc.ru:politics:6b1a59716eee4adcb7da182b"
+"rssexport.rbc.ru:radio:6b1a55fe9853db36a62b26da"
 ],
 "fails": 0
 },
