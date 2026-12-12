@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 215
+"fails": 216
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183539",
+"https://www.kommersant.ru/doc/9183537",
 "https://www.kommersant.ru/doc/9183538",
 "https://www.kommersant.ru/doc/9183536",
 "https://www.kommersant.ru/doc/9183535",
@@ -928,9 +930,7 @@
 "https://www.kommersant.ru/doc/9167504",
 "https://www.kommersant.ru/doc/9167510",
 "https://www.kommersant.ru/doc/9167497",
-"https://www.kommersant.ru/doc/9167507",
-"https://www.kommersant.ru/doc/9167501",
-"https://www.kommersant.ru/doc/9167464"
+"https://www.kommersant.ru/doc/9167507"
 ],
 "fails": 0
 },
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119262/",
 "https://habr.com/ru/articles/1119264/",
 "https://habr.com/ru/articles/1119260/",
 "https://habr.com/ru/articles/1119258/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/companies/postgrespro/articles/1117956/",
 "https://habr.com/ru/companies/amiga_ru/articles/1118092/",
 "https://habr.com/ru/articles/1118088/",
-"https://habr.com/ru/articles/1118086/",
-"https://habr.com/ru/articles/1118068/"
+"https://habr.com/ru/articles/1118086/"
 ],
 "fails": 0
 },
