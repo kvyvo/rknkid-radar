@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 141
+"fails": 142
 },
 "minjust_extremist": {
 "seen": [
@@ -932,7 +932,7 @@
 "https://www.kommersant.ru/doc/9167354",
 "https://www.kommersant.ru/doc/9167360"
 ],
-"fails": 0
+"fails": 1
 },
 "rbc": {
 "seen": [
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 12
+"fails": 13
 },
 "fontanka": {
 "seen": [],
