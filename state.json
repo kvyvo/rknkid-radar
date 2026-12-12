@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 233
+"fails": 234
 },
 "minjust_extremist": {
 "seen": [
@@ -936,6 +936,8 @@
 },
 "rbc": {
 "seen": [
+"rssexport.rbc.ru:sport:6b1d6e5a057a2b8fd6f70c91",
+"rssexport.rbc.ru:society:6b1d80982e0ab8d5385ba921",
 "rssexport.rbc.ru:politics:6b1d763e56ff59a8b2661ef1",
 "rssexport.rbc.ru:politics:6b1d82ea83397bfccd417135",
 "rssexport.rbc.ru:politics:6b1d7f456c62b83f828052b1",
@@ -1433,9 +1435,7 @@
 "rssexport.rbc.ru:politics:6b1a6ea60cc5d70705cfac98",
 "rssexport.rbc.ru:sport:6b1a60169853db36a62b272d",
 "rssexport.rbc.ru:politics:6b17f0a3e1f27b0ff4876411",
-"rssexport.rbc.ru:politics:6b17b8df48ef6f4290499b0d",
-"rssexport.rbc.ru:society:6b1a6a6f4bb552eaaf9159bf",
-"rssexport.rbc.ru:quote:6ad1fc529a794764879477a6"
+"rssexport.rbc.ru:politics:6b17b8df48ef6f4290499b0d"
 ],
 "fails": 0
 },
@@ -3461,6 +3461,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80137",
 "mash/80136",
 "mash/80135",
 "mash/80129",
@@ -3959,8 +3960,7 @@
 "mash/79406",
 "mash/79405",
 "mash/79404",
-"mash/79403",
-"mash/79402"
+"mash/79403"
 ],
 "fails": 0
 },
