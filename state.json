@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 230
+"fails": 231
 },
 "minjust_extremist": {
 "seen": [
@@ -4471,6 +4471,7 @@
 },
 "shot_tg": {
 "seen": [
+"shot_shot/103084",
 "shot_shot/103083",
 "shot_shot/103082",
 "shot_shot/103079",
@@ -4969,8 +4970,7 @@
 "shot_shot/102245",
 "shot_shot/102244",
 "shot_shot/102243",
-"shot_shot/102242",
-"shot_shot/102240"
+"shot_shot/102242"
 ],
 "fails": 0
 }
