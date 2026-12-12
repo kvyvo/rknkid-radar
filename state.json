@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 148
+"fails": 149
 },
 "minjust_extremist": {
 "seen": [
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 19
+"fails": 20
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119184/",
+"https://habr.com/ru/articles/1119182/",
 "https://habr.com/ru/articles/1119180/",
 "https://habr.com/ru/articles/1118926/",
 "https://habr.com/ru/companies/hstx/articles/1119178/",
@@ -1942,9 +1944,7 @@
 "https://habr.com/ru/articles/1116604/",
 "https://habr.com/ru/articles/1117972/",
 "https://habr.com/ru/companies/ru_mts/articles/1117486/",
-"https://habr.com/ru/articles/1117966/",
-"https://habr.com/ru/companies/speshu_ai/articles/1117964/",
-"https://habr.com/ru/articles/1117960/"
+"https://habr.com/ru/articles/1117966/"
 ],
 "fails": 0
 },
@@ -2455,6 +2455,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28908",
 "kod_ru/28907",
 "kod_ru/28906",
 "kod_ru/28905",
@@ -2953,8 +2954,7 @@
 "kod_ru/28395",
 "kod_ru/28394",
 "kod_ru/28393",
-"kod_ru/28392",
-"kod_ru/28391"
+"kod_ru/28392"
 ],
 "fails": 0
 },
