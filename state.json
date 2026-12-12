@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 188
+"fails": 189
 },
 "minjust_extremist": {
 "seen": [
@@ -1445,6 +1445,7 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1118328/",
 "https://habr.com/ru/articles/1119240/",
 "https://habr.com/ru/companies/amiga_ru/articles/1119238/",
 "https://habr.com/ru/companies/ru_mts/articles/1118294/",
@@ -1943,8 +1944,7 @@
 "https://habr.com/ru/companies/se_blog/articles/1118052/",
 "https://habr.com/ru/companies/361robotics/articles/1118050/",
 "https://habr.com/ru/companies/F6/articles/1118048/",
-"https://habr.com/ru/companies/361robotics/articles/1118046/",
-"https://habr.com/ru/companies/pvs-studio/articles/1118038/"
+"https://habr.com/ru/companies/361robotics/articles/1118046/"
 ],
 "fails": 0
 },
