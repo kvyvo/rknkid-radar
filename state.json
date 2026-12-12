@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 144
+"fails": 145
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,7 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183393",
 "https://www.kommersant.ru/doc/9183391",
 "https://www.kommersant.ru/doc/9183389",
 "https://www.kommersant.ru/doc/9183388",
@@ -929,8 +930,7 @@
 "https://www.kommersant.ru/doc/9167518",
 "https://www.kommersant.ru/doc/9167454",
 "https://www.kommersant.ru/doc/9167481",
-"https://www.kommersant.ru/doc/9167474",
-"https://www.kommersant.ru/doc/9167343"
+"https://www.kommersant.ru/doc/9167474"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 15
+"fails": 16
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/articles/1119168/",
+"https://habr.com/ru/articles/1119150/",
 "https://habr.com/ru/companies/selectel/articles/1118740/",
 "https://habr.com/ru/articles/1118566/",
 "https://habr.com/ru/companies/otus/articles/1118960/",
@@ -1942,9 +1944,7 @@
 "https://habr.com/ru/companies/spacevm/articles/1117948/",
 "https://habr.com/ru/companies/t2/articles/1117560/",
 "https://habr.com/ru/articles/1117944/",
-"https://habr.com/ru/companies/tbank/articles/1117812/",
-"https://habr.com/ru/companies/se_blog/articles/1117942/",
-"https://habr.com/ru/companies/vktech/articles/1117926/"
+"https://habr.com/ru/companies/tbank/articles/1117812/"
 ],
 "fails": 0
 },
@@ -3459,6 +3459,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80120",
 "mash/80119",
 "mash/80118",
 "mash/80116",
@@ -3957,8 +3958,7 @@
 "mash/79399",
 "mash/79397",
 "mash/79396",
-"mash/79395",
-"mash/79394"
+"mash/79395"
 ],
 "fails": 0
 },
