@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 108
+"fails": 109
 },
 "minjust_extremist": {
 "seen": [
@@ -3459,6 +3459,7 @@
 "_ping": "e33fc6befd21",
 "mash_tg": {
 "seen": [
+"mash/80116",
 "mash/80114",
 "mash/80112",
 "mash/80111",
@@ -3957,8 +3958,7 @@
 "mash/79395",
 "mash/79394",
 "mash/79391",
-"mash/79390",
-"mash/79389"
+"mash/79390"
 ],
 "fails": 0
 },
