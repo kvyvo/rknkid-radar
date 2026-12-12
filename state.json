@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 245
+"fails": 246
 },
 "minjust_extremist": {
 "seen": [
@@ -2455,6 +2455,7 @@
 },
 "kod_tg": {
 "seen": [
+"kod_ru/28918",
 "kod_ru/28917",
 "kod_ru/28916",
 "kod_ru/28915",
@@ -2953,8 +2954,7 @@
 "kod_ru/28403",
 "kod_ru/28402",
 "kod_ru/28401",
-"kod_ru/28400",
-"kod_ru/28399"
+"kod_ru/28400"
 ],
 "fails": 0
 },
@@ -2962,7 +2962,7 @@
 "seen": [
 "RU-merit-nt-1795320660"
 ],
-"fails": 0
+"fails": 1
 },
 "netblocks": {
 "seen": [],
