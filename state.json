@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 179
+"fails": 180
 },
 "minjust_extremist": {
 "seen": [
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 50
+"fails": 51
 },
 "fontanka": {
 "seen": [],
@@ -1445,6 +1445,8 @@
 },
 "habr_news": {
 "seen": [
+"https://habr.com/ru/companies/selectel/articles/1115202/",
+"https://habr.com/ru/articles/1119160/",
 "https://habr.com/ru/articles/1119232/",
 "https://habr.com/ru/articles/1119230/",
 "https://habr.com/ru/articles/1119120/",
@@ -1942,9 +1944,7 @@
 "https://habr.com/ru/companies/pvs-studio/articles/1118038/",
 "https://habr.com/ru/articles/1118036/",
 "https://habr.com/ru/companies/alfa/articles/1116802/",
-"https://habr.com/ru/companies/otus/articles/1101908/",
-"https://habr.com/ru/companies/sofros/articles/1116812/",
-"https://habr.com/ru/articles/1118030/"
+"https://habr.com/ru/companies/otus/articles/1101908/"
 ],
 "fails": 0
 },
