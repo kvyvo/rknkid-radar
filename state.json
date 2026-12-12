@@ -307,7 +307,7 @@
 "http://duma.gov.ru/news/64342/",
 "http://duma.gov.ru/news/64340/"
 ],
-"fails": 139
+"fails": 140
 },
 "minjust_extremist": {
 "seen": [
@@ -431,6 +431,8 @@
 },
 "kommersant": {
 "seen": [
+"https://www.kommersant.ru/doc/9183386",
+"https://www.kommersant.ru/doc/9183384",
 "https://www.kommersant.ru/doc/9183383",
 "https://www.kommersant.ru/doc/9183380",
 "https://www.kommersant.ru/doc/9183377",
@@ -928,9 +930,7 @@
 "https://www.kommersant.ru/doc/9167343",
 "https://www.kommersant.ru/doc/9167354",
 "https://www.kommersant.ru/doc/9167360",
-"https://www.kommersant.ru/doc/9167340",
-"https://www.kommersant.ru/doc/9167339",
-"https://www.kommersant.ru/doc/9167336"
+"https://www.kommersant.ru/doc/9167340"
 ],
 "fails": 0
 },
@@ -1437,7 +1437,7 @@
 "rssexport.rbc.ru:politics:6b1a2aeed0747adeabb58b03",
 "rssexport.rbc.ru:business:6b183af048e48c57755d5494"
 ],
-"fails": 10
+"fails": 11
 },
 "fontanka": {
 "seen": [],
@@ -3964,6 +3964,7 @@
 },
 "baza_tg": {
 "seen": [
+"bazabazon/51622",
 "bazabazon/51621",
 "bazabazon/51620",
 "bazabazon/51617",
@@ -4462,8 +4463,7 @@
 "bazabazon/50887",
 "bazabazon/50886",
 "bazabazon/50885",
-"bazabazon/50884",
-"bazabazon/50883"
+"bazabazon/50884"
 ],
 "fails": 0
 },
